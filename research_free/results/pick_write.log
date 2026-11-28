@@ -1,10 +1,6 @@
-writing [N]: விபத்து இழப்பீடு தொகைக்குவட்டி தராத அரசு பஸ் ஜப்தி
+writing [N]: கள் விற்பனை: மீண்டும் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -20,81 +16,99 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
+ok groq/openai/gpt-oss-120b (7s)
+attempt 1 groq/openai/gpt-oss-120b: 3 problems
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/openai/gpt-oss-120b (4s)
-factcheck by groq/openai/gpt-oss-120b: 1 problems
-  Slide 2 incorrectly says Asokumar's wife filed the compensation case, but the article says the family (not specifically the wife) filed the case
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: Slide 2 incorrectly says Asokumar's wife filed the compensation case, but the article says the family (not specifically the wife) filed the case
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok groq/openai/gpt-oss-120b (5s)
-factcheck by groq/openai/gpt-oss-120b: 1 problems
-  Draft says "குடும்பத்தினர்" filed the petition for interest, but the article specifies that it was Asokumar's wife who filed the petition (person role mismatch)
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: Draft says "குடும்பத்தினர்" filed the petition for interest, but the article specifies that it was Asokumar's wife who filed the petition (person role mismatch)
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
+ok groq/qwen/qwen3.8-27b (3s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (4s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 5 problems
-  reel_script says the bus was seized 'கோர்ட் உத்தரவின்படி' and that the bus was standing at Tiruppur Central Bus Stand; this is consistent, but the reel_script omits that the bus was taken to the court (it does mention it), so no issue there — however, the slides_spec 'ஜப்தி ஏன்?' slide and reel_script state the Tamil 'அக். மாதம்' as 'அக்டோபர் மாதம்' which is an expanded date not in the article
-  reel_script says 'அசோக்குமார், 38 வயது' while the article says 'அவிநாசி, வெள்ளியம்பாளையத்தைச் ரே்ந்தவர் அசோக்குமார், 38' - the age is correct, but the draft's 'அக்டோபர் மாதம்' adds a month name that the article only abbreviates as 'அக்.' (the year is not stated, so the claim is unsupported as a full date)
-  reel_script says the appeal was filed in Chennai High Court and the case dismissed; the article says the govt transport corporation appealed to Chennai ICourt, consistent, but the reel_script omits that the principal compensation of 59.33 lakh was paid after dismissal (only the interest was not paid)
-  reel_script says 'வட்டி தொகை வழங்காத' but omits that the compensation amount itself was paid after the appeal was dismissed, which is an important fact missing from the reel_script
-  The slides_spec 'ஜப்தி ஏன்?' slide says 'இழப்பீடு மட்டும் வழங்கப்பட்டது' without stating that this followed the October dismissal, leaving the sequence unclear
-proofread rejected (5 problems)
-  fact-check: reel_script says the bus was seized 'கோர்ட் உத்தரவின்படி' and that the bus was standing at Tiruppur Central Bus Stand; this is consistent, but the reel_script omits that the bus was taken to the court (it does mention it), so no issue there — however, the slides_spec 'ஜப்தி ஏன்?' slide and reel_script state the Tamil 'அக். மாதம்' as 'அக்டோபர் மாதம்' which is an expanded date not in the article
-  fact-check: reel_script says 'அசோக்குமார், 38 வயது' while the article says 'அவிநாசி, வெள்ளியம்பாளையத்தைச் ரே்ந்தவர் அசோக்குமார், 38' - the age is correct, but the draft's 'அக்டோபர் மாதம்' adds a month name that the article only abbreviates as 'அக்.' (the year is not stated, so the claim is unsupported as a full date)
-  fact-check: reel_script says the appeal was filed in Chennai High Court and the case dismissed; the article says the govt transport corporation appealed to Chennai ICourt, consistent, but the reel_script omits that the principal compensation of 59.33 lakh was paid after dismissal (only the interest was not paid)
-  fact-check: reel_script says 'வட்டி தொகை வழங்காத' but omits that the compensation amount itself was paid after the appeal was dismissed, which is an important fact missing from the reel_script
-  fact-check: The slides_spec 'ஜப்தி ஏன்?' slide says 'இழப்பீடு மட்டும் வழங்கப்பட்டது' without stating that this followed the October dismissal, leaving the sequence unclear
+  The slides_spec 'முந்தைய கைதுகள்' slide says 'போலீஸ் தொடர்ந்து கண்காணிப்பு நடத்துகிறது' (police are continuing surveillance), which is not stated in the article.
+  The caption's 'மக்கள் கவனத்திற்கு' line claims police continue monitoring, an invented detail not in the article.
+  The slides_spec 'விவரம்' slide says the inspection was 'நடப்பு' (ongoing), which is not in the article; the article describes a completed raid on Saturday.
+  The caption's 'நாள்: சனிக்கிழமை' and reel_script's 'சனிக்கிழமை' are consistent with the article, but the caption's 'Honey seller arrested for the 6th time...' English line is a translation of 'கள்' (toddy) as 'honey', which is a mistranslation of the article's meaning.
+  The reel_script omits that the arrested person was Veerakumar's previous 5 arrests were specifically 'சில மாதங்களில்' (in recent months); this is included, so no issue there, but the 6ᵗʰ-arrest wording in the headline 'கள் விற்பனையாளர்' is acceptable.
+attempt 2 groq/qwen/qwen3.8-27b: 5 problems
+  fact-check: The slides_spec 'முந்தைய கைதுகள்' slide says 'போலீஸ் தொடர்ந்து கண்காணிப்பு நடத்துகிறது' (police are continuing surveillance), which is not stated in the article.
+  fact-check: The caption's 'மக்கள் கவனத்திற்கு' line claims police continue monitoring, an invented detail not in the article.
+  fact-check: The slides_spec 'விவரம்' slide says the inspection was 'நடப்பு' (ongoing), which is not in the article; the article describes a completed raid on Saturday.
+  fact-check: The caption's 'நாள்: சனிக்கிழமை' and reel_script's 'சனிக்கிழமை' are consistent with the article, but the caption's 'Honey seller arrested for the 6th time...' English line is a translation of 'கள்' (toddy) as 'honey', which is a mistranslation of the article's meaning.
+  fact-check: The reel_script omits that the arrested person was Veerakumar's previous 5 arrests were specifically 'சில மாதங்களில்' (in recent months); this is included, so no issue there, but the 6ᵗʰ-arrest wording in the headline 'கள் விற்பனையாளர்' is acceptable.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (1s)
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  Caption says the 5 previous arrests were 'in the last few months' and the reel says 'சில மாதங்களில்' – consistent, but the caption's '5 முறை சிக்கியிருந்த... இது 6-ஆவது முறை' is fine; however the slide 'சில மாதங்களில் 5 முறை' drops the fact that these were prior arrests for the same offence, which is acceptable.
+  Slide 1 bolds 'போலீசார்' and the slide 2 claims 'தென்னை மரங்களில் இருந்து கள் இறக்கி விற்றது தெரியவந்தது' – the article supports this, no issue; however slide 1 line 'சனிக்கிழமை போலீசார் நடவடிக்கை எடுத்தனர்' is vague but not false.
+  Reel script omits the arrest of the person from the 'என்ன நடந்தது' summary? No – it is included. Reel script calls the person 'ஒருவர்' in the first sentence while the headline names Veerakumar; not an error.
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: Caption says the 5 previous arrests were 'in the last few months' and the reel says 'சில மாதங்களில்' – consistent, but the caption's '5 முறை சிக்கியிருந்த... இது 6-ஆவது முறை' is fine; however the slide 'சில மாதங்களில் 5 முறை' drops the fact that these were prior arrests for the same offence, which is acceptable.
+  fact-check: Slide 1 bolds 'போலீசார்' and the slide 2 claims 'தென்னை மரங்களில் இருந்து கள் இறக்கி விற்றது தெரியவந்தது' – the article supports this, no issue; however slide 1 line 'சனிக்கிழமை போலீசார் நடவடிக்கை எடுத்தனர்' is vague but not false.
+  fact-check: Reel script omits the arrest of the person from the 'என்ன நடந்தது' summary? No – it is included. Reel script calls the person 'ஒருவர்' in the first sentence while the headline names Veerakumar; not an error.
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
-real photo: vision check out of free quota
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script and slides say the toddy seller was arrested the 6th time, but the article says he was caught 5 times earlier and arrested now (so 6th is an inference from 'ஐந்து முறை' plus this arrest — acceptable), however the article says 'கைது' for the current arrest and does not state 'ஐந்து முறை சிக்கியது' as prior arrests explicitly beyond 'சிக்கியது'; this is consistent, so the main issue is: the reel_script omits the detail that the arrest was made by Vellakoil police (வெள்ளக்கோவில் போலீசார்) in the reel, which is minor.
+  The slides_spec 'cat' and 'loc' and the 'திருமங்கலம் பகுதியில் ... ஆய்வு' location are not contradicted, but the slide line 'இதே குற்றத்துக்காக கடந்த சில மாதங்களில் 5 முறை' says 'இந்த முறை 6-ஆவது முறை கைது' which is consistent with the article.
+  The slide line 'கள் விற்பனை சட்டவிரோதம்' (toddy selling is illegal) is an added claim not stated in the article.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script and slides say the toddy seller was arrested the 6th time, but the article says he was caught 5 times earlier and arrested now (so 6th is an inference from 'ஐந்து முறை' plus this arrest — acceptable), however the article says 'கைது' for the current arrest and does not state 'ஐந்து முறை சிக்கியது' as prior arrests explicitly beyond 'சிக்கியது'; this is consistent, so the main issue is: the reel_script omits the detail that the arrest was made by Vellakoil police (வெள்ளக்கோவில் போலீசார்) in the reel, which is minor.
+  fact-check: The slides_spec 'cat' and 'loc' and the 'திருமங்கலம் பகுதியில் ... ஆய்வு' location are not contradicted, but the slide line 'இதே குற்றத்துக்காக கடந்த சில மாதங்களில் 5 முறை' says 'இந்த முறை 6-ஆவது முறை கைது' which is consistent with the article.
+  fact-check: The slide line 'கள் விற்பனை சட்டவிரோதம்' (toddy selling is illegal) is an added claim not stated in the article.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'வெள்ளக்கோவில் அருகே கள் விற்பனை: மீண்டும் கைது' -> 'வெள்ளக்கோவில் அருகே கள் மீண்டும் கைது'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+real photo skipped (photo uploaded 2026-11-14 (older than the news)): https://media.dinamani.com/dinamani/2026-11-14/3zpfxwhp/%E0%AE%95%E0%AF%88%E0%AE%A4%E0%AF%
+real photo skipped (photo uploaded 2026-11-14 (older than the news)): https://media.dinamani.com/dinamani/2026-11-14/3zpfxwhp/கைது.jfif?w=1200&h=675&auto=format
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 63 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 63 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Tiruppur govt bus seized by court for no'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0032","first":"RN-375"}
+images made: 2 for 'Man arrested for the sixth time for sell'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0157","first":"RN-376"}
 posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/government-bus-impounded-for-non-payment-of-accident-compensation/4388850
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Nov/28/கள்-விற்பனை-மீண்டும்-கைது
 candidate filter: collected=1
 to write: 1 Tirupur district candidates (max 1 stories)
 round: top 1 of 1 candidates
 candidates waiting: 1 Tirupur; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 78 min
 filed: 1 Tirupur district stories (target 1), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":1,"updated":0} 
