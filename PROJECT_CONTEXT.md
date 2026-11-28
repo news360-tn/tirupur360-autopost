@@ -86,34 +86,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-11-28 | `c8348ea` | stories shared / Instagram pause |
-| 2026-11-28 | `6f2c0a3` | Facebook: a block with no stated time waits 24 hours again (owner 28 Nov) - with 2 hours five pages retried every 2 hours, were refused each time (368) and stayed blocked |
-| 2026-11-28 | `1e9e409` | stories shared / Instagram pause |
-| 2026-11-28 | `6ad3f14` | stories shared / Instagram pause |
-| 2026-11-28 | `2c0b5de` | stories shared / Instagram pause |
-| 2026-11-28 | `457275c` | stories shared / Instagram pause |
-| 2026-11-28 | `27e9547` | stories shared / Instagram pause |
-| 2026-11-28 | `dabf362` | stories shared / Instagram pause |
-| 2026-11-28 | `f7323da` | stories shared / Instagram pause |
-| 2026-11-28 | `33a4e67` | stories shared / Instagram pause |
-| 2026-11-28 | `f163546` | stories shared / Instagram pause |
-| 2026-11-28 | `eec993c` | stories shared / Instagram pause |
-| 2026-11-28 | `f4fd7ca` | stories shared / Instagram pause |
-| 2026-11-28 | `ac8016a` | stories shared / Instagram pause |
-| 2026-11-28 | `1548718` | stories shared / Instagram pause |
-| 2026-11-28 | `32a1e65` | stories shared / Instagram pause |
-| 2026-11-28 | `838211e` | stories shared / Instagram pause |
-| 2026-11-28 | `cbdac84` | stories shared / Instagram pause |
-| 2026-11-28 | `18296d1` | stories shared / Instagram pause |
-| 2026-11-28 | `431f950` | pick: written and posted |
-| 2026-11-28 | `64c0190` | facebook RN-371 |
-| 2026-11-28 | `705dc1f` | posted RN-371 |
-| 2026-11-28 | `94bc35c` | stories shared / Instagram pause |
-| 2026-11-28 | `c0dd6fb` | pick: picked news saved |
-| 2026-11-28 | `72bb828` | stories shared / Instagram pause |
-| 2026-11-28 | `d8f74cf` | pick: picked news saved |
-| 2026-11-28 | `b14ba35` | pick: list sent |
-| 2026-11-28 | `ea3c03e` | stories shared / Instagram pause |
-| 2026-11-28 | `872c3f3` | stories shared / Instagram pause |
-| 2026-11-28 | `cf4902d` | stories shared / Instagram pause |
+| 2026-11-28 | `73bcdb8` | Backend Add news (owner 28 Nov): a news typed in the News360 Backend - content, extra details, follow-up, link, picture, note with instructions, format reel / post / carousel - is taken by the page job, written by the usual writer and posted through every usual check; only DASH_POSTERS logins may add |
+| 2026-11-28 | `164596f` | stories shared / Instagram pause |
+| 2026-11-28 | `795799d` | stories shared / Instagram pause |
+| 2026-11-28 | `633beff` | powercut: notices written |
+| 2026-11-28 | `9b70c88` | stories shared / Instagram pause |
+| 2026-11-28 | `5fff8fb` | stories shared / Instagram pause |
+| 2026-11-28 | `f97b0ea` | stories shared / Instagram pause |
+| 2026-11-28 | `4845dc4` | autofix: corrected held news |
+| 2026-11-28 | `9d2fcc6` | stories shared / Instagram pause |
+| 2026-11-28 | `234d068` | stories shared / Instagram pause |
+| 2026-11-28 | `fc1aea1` | pick: written and posted |
+| 2026-11-28 | `75a6a4d` | pick: picked news saved |
+| 2026-11-28 | `318dc65` | powercut: notices written |
+| 2026-11-28 | `0ca3584` | stories shared / Instagram pause |
+| 2026-11-28 | `0f80bb2` | pick: picked news saved |
+| 2026-11-28 | `77b57e5` | pick: list sent |
+| 2026-11-28 | `274af35` | stories shared / Instagram pause |
+| 2026-11-28 | `092ba95` | stories shared / Instagram pause |
+| 2026-11-28 | `fd7749e` | stories shared / Instagram pause |
+| 2026-11-28 | `2e05df9` | stories shared / Instagram pause |
+| 2026-11-28 | `5a34b60` | stories shared / Instagram pause |
+| 2026-11-28 | `af0597a` | stories shared / Instagram pause |
+| 2026-11-28 | `f22bdf3` | stories shared / Instagram pause |
+| 2026-11-28 | `e1dba66` | stories shared / Instagram pause |
+| 2026-11-28 | `9c7c808` | stories shared / Instagram pause |
+| 2026-11-28 | `63279e8` | stories shared / Instagram pause |
+| 2026-11-28 | `ae8e07b` | stories shared / Instagram pause |
+| 2026-11-28 | `3f0698d` | stories shared / Instagram pause |
+| 2026-11-28 | `09b511f` | stories shared / Instagram pause |
+| 2026-11-28 | `e458f12` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
