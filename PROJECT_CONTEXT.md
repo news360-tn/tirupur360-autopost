@@ -85,34 +85,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-11-28 | `21be7dc` | reel: one line in the job log for every reel - what the design additions and the news reader did ("news reader added: ...", "reel additions: ...", or why not), so a posting run shows it was really drawn |
-| 2026-11-28 | `1200715` | stories shared / Instagram pause |
-| 2026-11-28 | `a251b84` | stories shared / Instagram pause |
-| 2026-11-28 | `0542fbf` | reel: the NEWS360-TN news reader in a round window on every news reel (owner 28 Nov) - the owner's own 9 drawings, the mouth chosen from the reel's voice (closed in every pause, open while the news is read); the place card sits beside it. Top 5 reel: headline clear of the buttons, the time chip above the caption area, the 5-4-3-2-1 row down the left side - one video for Instagram, Facebook and YouTube Shorts |
-| 2026-11-28 | `7af3d38` | stories shared / Instagram pause |
-| 2026-11-28 | `746df15` | stories shared / Instagram pause |
-| 2026-11-28 | `395a279` | stories shared / Instagram pause |
-| 2026-11-28 | `f0039d2` | stories shared / Instagram pause |
-| 2026-11-28 | `f09f161` | stories shared / Instagram pause |
-| 2026-11-28 | `9f6e43a` | stories shared / Instagram pause |
-| 2026-11-28 | `5c12ff3` | stories shared / Instagram pause |
-| 2026-11-28 | `c71cca7` | English search line now ends in Tiruppur news (owner 28 Nov: the official two-p spelling, as in the hashtags) |
-| 2026-11-28 | `786d16a` | stories shared / Instagram pause |
-| 2026-11-28 | `c8ecac7` | stories shared / Instagram pause |
-| 2026-11-28 | `2f08396` | Tiruppur spelling everywhere (owner 28 Nov): page tag #Tiruppur360 and district tags #Tiruppur / #TiruppurNews / #TiruppurRain / #TiruppurPowerCut (official two-p spelling); no-town news gets #TiruppurDistrict |
-| 2026-11-28 | `d043d24` | stories shared / Instagram pause |
-| 2026-11-28 | `93d33d0` | stories shared / Instagram pause |
-| 2026-11-28 | `a4315ce` | powercut: notices written |
-| 2026-11-28 | `5a6786e` | facebook RN-336 |
-| 2026-11-28 | `0dda118` | posted RN-336 |
-| 2026-11-28 | `0bc1887` | Hashtag fixes (owner 28 Nov): a source link's #part is no longer a hidden YouTube tag (district-section); a Facebook hashtag is never repeated and the top 5 reel gets topic + district + page tag |
-| 2026-11-28 | `cc8d40d` | stories shared / Instagram pause |
-| 2026-11-28 | `2062a2a` | autofix: corrected held news |
-| 2026-11-28 | `71a025e` | stories shared / Instagram pause |
-| 2026-11-28 | `6432a52` | stories shared / Instagram pause |
-| 2026-11-28 | `069702a` | stories shared / Instagram pause |
-| 2026-11-28 | `366c8f7` | stories shared / Instagram pause |
-| 2026-11-28 | `9569ffe` | stories shared / Instagram pause |
-| 2026-11-28 | `c746cea` | stories shared / Instagram pause |
-| 2026-11-28 | `0e03f2a` | powercut: notices written |
+| 2026-11-28 | `c8348ea` | stories shared / Instagram pause |
+| 2026-11-28 | `6f2c0a3` | Facebook: a block with no stated time waits 24 hours again (owner 28 Nov) - with 2 hours five pages retried every 2 hours, were refused each time (368) and stayed blocked |
+| 2026-11-28 | `1e9e409` | stories shared / Instagram pause |
+| 2026-11-28 | `6ad3f14` | stories shared / Instagram pause |
+| 2026-11-28 | `2c0b5de` | stories shared / Instagram pause |
+| 2026-11-28 | `457275c` | stories shared / Instagram pause |
+| 2026-11-28 | `27e9547` | stories shared / Instagram pause |
+| 2026-11-28 | `dabf362` | stories shared / Instagram pause |
+| 2026-11-28 | `f7323da` | stories shared / Instagram pause |
+| 2026-11-28 | `33a4e67` | stories shared / Instagram pause |
+| 2026-11-28 | `f163546` | stories shared / Instagram pause |
+| 2026-11-28 | `eec993c` | stories shared / Instagram pause |
+| 2026-11-28 | `f4fd7ca` | stories shared / Instagram pause |
+| 2026-11-28 | `ac8016a` | stories shared / Instagram pause |
+| 2026-11-28 | `1548718` | stories shared / Instagram pause |
+| 2026-11-28 | `32a1e65` | stories shared / Instagram pause |
+| 2026-11-28 | `838211e` | stories shared / Instagram pause |
+| 2026-11-28 | `cbdac84` | stories shared / Instagram pause |
+| 2026-11-28 | `18296d1` | stories shared / Instagram pause |
+| 2026-11-28 | `431f950` | pick: written and posted |
+| 2026-11-28 | `64c0190` | facebook RN-371 |
+| 2026-11-28 | `705dc1f` | posted RN-371 |
+| 2026-11-28 | `94bc35c` | stories shared / Instagram pause |
+| 2026-11-28 | `c0dd6fb` | pick: picked news saved |
+| 2026-11-28 | `72bb828` | stories shared / Instagram pause |
+| 2026-11-28 | `d8f74cf` | pick: picked news saved |
+| 2026-11-28 | `b14ba35` | pick: list sent |
+| 2026-11-28 | `ea3c03e` | stories shared / Instagram pause |
+| 2026-11-28 | `872c3f3` | stories shared / Instagram pause |
+| 2026-11-28 | `cf4902d` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
