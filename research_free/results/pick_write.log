@@ -1,14 +1,10 @@
-writing [N]: மின்சாரம் தாக்கி பெண் பரிதாப பலி
-writing [N]: வாகன ஓட்டிகளுக்கு காத்திருக்கும் ஆபத்து
+writing [N]: விபத்து இழப்பீடு தொகைக்குவட்டி தராத அரசு பஸ் ஜப்தி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+    "code": 503,
+    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -19,48 +15,64 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (11s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  numbers not found in the article: 6
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  numbers not found in the article: 6
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  numbers not found in the article: 6
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  numbers not found in the article: 6
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/openai/gpt-oss-120b (6s)
-proofread rejected (3 problems)
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/openai/gpt-oss-120b (4s)
+factcheck by groq/openai/gpt-oss-120b: 1 problems
+  Slide 2 incorrectly says Asokumar's wife filed the compensation case, but the article says the family (not specifically the wife) filed the case
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: Slide 2 incorrectly says Asokumar's wife filed the compensation case, but the article says the family (not specifically the wife) filed the case
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/openai/gpt-oss-120b (3s)
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+ok groq/openai/gpt-oss-120b (5s)
+factcheck by groq/openai/gpt-oss-120b: 1 problems
+  Draft says "குடும்பத்தினர்" filed the petition for interest, but the article specifies that it was Asokumar's wife who filed the petition (person role mismatch)
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: Draft says "குடும்பத்தினர்" filed the petition for interest, but the article specifies that it was Asokumar's wife who filed the petition (person role mismatch)
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (4s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says the bus was seized 'கோர்ட் உத்தரவின்படி' and that the bus was standing at Tiruppur Central Bus Stand; this is consistent, but the reel_script omits that the bus was taken to the court (it does mention it), so no issue there — however, the slides_spec 'ஜப்தி ஏன்?' slide and reel_script state the Tamil 'அக். மாதம்' as 'அக்டோபர் மாதம்' which is an expanded date not in the article
+  reel_script says 'அசோக்குமார், 38 வயது' while the article says 'அவிநாசி, வெள்ளியம்பாளையத்தைச் ரே்ந்தவர் அசோக்குமார், 38' - the age is correct, but the draft's 'அக்டோபர் மாதம்' adds a month name that the article only abbreviates as 'அக்.' (the year is not stated, so the claim is unsupported as a full date)
+  reel_script says the appeal was filed in Chennai High Court and the case dismissed; the article says the govt transport corporation appealed to Chennai ICourt, consistent, but the reel_script omits that the principal compensation of 59.33 lakh was paid after dismissal (only the interest was not paid)
+  reel_script says 'வட்டி தொகை வழங்காத' but omits that the compensation amount itself was paid after the appeal was dismissed, which is an important fact missing from the reel_script
+  The slides_spec 'ஜப்தி ஏன்?' slide says 'இழப்பீடு மட்டும் வழங்கப்பட்டது' without stating that this followed the October dismissal, leaving the sequence unclear
+proofread rejected (5 problems)
+  fact-check: reel_script says the bus was seized 'கோர்ட் உத்தரவின்படி' and that the bus was standing at Tiruppur Central Bus Stand; this is consistent, but the reel_script omits that the bus was taken to the court (it does mention it), so no issue there — however, the slides_spec 'ஜப்தி ஏன்?' slide and reel_script state the Tamil 'அக். மாதம்' as 'அக்டோபர் மாதம்' which is an expanded date not in the article
+  fact-check: reel_script says 'அசோக்குமார், 38 வயது' while the article says 'அவிநாசி, வெள்ளியம்பாளையத்தைச் ரே்ந்தவர் அசோக்குமார், 38' - the age is correct, but the draft's 'அக்டோபர் மாதம்' adds a month name that the article only abbreviates as 'அக்.' (the year is not stated, so the claim is unsupported as a full date)
+  fact-check: reel_script says the appeal was filed in Chennai High Court and the case dismissed; the article says the govt transport corporation appealed to Chennai ICourt, consistent, but the reel_script omits that the principal compensation of 59.33 lakh was paid after dismissal (only the interest was not paid)
+  fact-check: reel_script says 'வட்டி தொகை வழங்காத' but omits that the compensation amount itself was paid after the appeal was dismissed, which is an important fact missing from the reel_script
+  fact-check: The slides_spec 'ஜப்தி ஏன்?' slide says 'இழப்பீடு மட்டும் வழங்கப்பட்டது' without stating that this followed the October dismissal, leaving the sequence unclear
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (1s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
 real photo: vision check out of free quota
@@ -68,102 +80,22 @@ image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requ
 Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 63 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 63 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Potholes every ten feet on Avinashi Road'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261128-2230","first":"RN-373"}
+images made: 2 for 'Tiruppur govt bus seized by court for no'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0032","first":"RN-375"}
 posting job started at once
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-ok groq/qwen/qwen3.8-27b (4s)
-attempt 1 groq/qwen/qwen3.8-27b: 2 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 43 ('திருப்பூர்: திருப்பூர் மாவட்டம், ஊதியூர், நிழலி கிராமத்தில் ')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script and caption say Chinthamani was hanging clothes after washing them at home, and the draft adds 'வீட்டில் துணி துவைத்து' (washing clothes at home), which the article does not clearly state; the article says she washed clothes at home and hung them on a nearby wire, so this is consistent, but the reel_script says 'அவரைத் தனியார் மருத்துவமனையில் முதலுதவிக்காக அனுமதித்தனர்' which is fine, however the slides_spec says 'சத்தம் கேட்டு ஓடி வந்தவர்கள் அவரைக் கீழே விழுந்த நிலையில்' which is ungrammatical and has no clear meaning in Tamil
-  The reel_script states she 'உயிரிழந்தார்' on the way to Tiruppur, and the caption says 'திருப்பூருக்கு அழைத்துச் செல்லும் வழியில் உயிரிழந்தார்' — consistent with the article; no issue there.
-  The caption's line 'சத்தம் கேட்டு ஓடி வந்து பார்த்தபோது... கீழே விழுந்து கிடந்தார்' is accurate, but the slides_spec line 'எல்லப்பாளையம் புதூர் காலனியை சேர்ந்த சிந்தாமணி' drops the location mention 'நிழலி கிராமத்தில்' from that slide, which is acceptable; however the slides_spec 'என்ன நடந்தது?' first line mixes the place and the victim's identity into one sentence ('ஊதியூர், நிழலி கிராமத்தில் மின்சாரம் தாக்கி பெண்') while the 'கம்பியில் துணியை' and 'மின் ஒயர்' description is split across slides, combining two facts (location and the electrocution) into one incomplete line
-  The reel_script omits the detail that the electric current struck her while hanging clothes on a wire, but this is covered; the article's detail that the husband Muthu is a labourer is present in the reel_script, so no omission.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script and caption say Chinthamani was hanging clothes after washing them at home, and the draft adds 'வீட்டில் துணி துவைத்து' (washing clothes at home), which the article does not clearly state; the article says she washed clothes at home and hung them on a nearby wire, so this is consistent, but the reel_script says 'அவரைத் தனியார் மருத்துவமனையில் முதலுதவிக்காக அனுமதித்தனர்' which is fine, however the slides_spec says 'சத்தம் கேட்டு ஓடி வந்தவர்கள் அவரைக் கீழே விழுந்த நிலையில்' which is ungrammatical and has no clear meaning in Tamil
-  fact-check: The reel_script states she 'உயிரிழந்தார்' on the way to Tiruppur, and the caption says 'திருப்பூருக்கு அழைத்துச் செல்லும் வழியில் உயிரிழந்தார்' — consistent with the article; no issue there.
-  fact-check: The caption's line 'சத்தம் கேட்டு ஓடி வந்து பார்த்தபோது... கீழே விழுந்து கிடந்தார்' is accurate, but the slides_spec line 'எல்லப்பாளையம் புதூர் காலனியை சேர்ந்த சிந்தாமணி' drops the location mention 'நிழலி கிராமத்தில்' from that slide, which is acceptable; however the slides_spec 'என்ன நடந்தது?' first line mixes the place and the victim's identity into one sentence ('ஊதியூர், நிழலி கிராமத்தில் மின்சாரம் தாக்கி பெண்') while the 'கம்பியில் துணியை' and 'மின் ஒயர்' description is split across slides, combining two facts (location and the electrocution) into one incomplete line
-  fact-check: The reel_script omits the detail that the electric current struck her while hanging clothes on a wire, but this is covered; the article's detail that the husband Muthu is a labourer is present in the reel_script, so no omission.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 8 problems
-  Reel script and slides say 'ஊதியூர் அருகே நிழலி கிராமத்தில்' / 'ஊதியூர், நிழலி கிராமத்தில' while the article places Nizhali village within Uthiyur; minor location framing, acceptable but 'அருகே' (near) adds a claim not in the article
-  Reel script says 'அவரைக் கீழே விழுந்த நிலையில் கண்டனர்' and 'அவரைத் தனியார் மருத்துவமனையில் முதலுதவிக்காக அனுமதித்தனர்' — article says she was rescued and given first aid at a private hospital; 'அனுமதித்தனர்' (admitted) is not stated in the article
-  Reel script states the husband 'முத்து (43 வயது), ஒரு தொழிலாளி' is her husband; article gives this relation, so no issue, but the reel script omits that she 'அலறினார்' was heard and then the rescuers ran — ordering is acceptable
-  Reel script says 'வீட்டில் துணி துவைத்து, அருகில் இருந்த கம்பியில் துணியைக் காயப்போட்டுக் கொண்டிருந்தார்' — article matches; however slide 1 line 'வீட்டில் துணி துவைத்து, கம்பியில் காயப் போட்டபோது சம்பவம்' is fine
-  Slide 'hl2' says 'துணி காய போட்டபோது விபத்து' — the article attributes the shock to the wire touching her while hanging clothes; acceptable
-  Caption says 'உயிரிழந்தார்' on the way to Tiruppur, consistent with article; caption adds 'சத்தம் கேட்டு ஓடி வந்து பார்த்தபோது' which matches article
-  Reel script's sentence 'அவர் அலறினார்' followed by 'சத்தம் கேட்டு ஓடி வந்தவர்கள்' is consistent with the article
-  Reel script says 'மின்சாரம் அவர் மீது பாய்ந்தது' — article matches, no problem
-claude rewrite 2 anthropic/claude-haiku-5-5: 8 problems
-  fact-check: Reel script and slides say 'ஊதியூர் அருகே நிழலி கிராமத்தில்' / 'ஊதியூர், நிழலி கிராமத்தில' while the article places Nizhali village within Uthiyur; minor location framing, acceptable but 'அருகே' (near) adds a claim not in the article
-  fact-check: Reel script says 'அவரைக் கீழே விழுந்த நிலையில் கண்டனர்' and 'அவரைத் தனியார் மருத்துவமனையில் முதலுதவிக்காக அனுமதித்தனர்' — article says she was rescued and given first aid at a private hospital; 'அனுமதித்தனர்' (admitted) is not stated in the article
-  fact-check: Reel script states the husband 'முத்து (43 வயது), ஒரு தொழிலாளி' is her husband; article gives this relation, so no issue, but the reel script omits that she 'அலறினார்' was heard and then the rescuers ran — ordering is acceptable
-  fact-check: Reel script says 'வீட்டில் துணி துவைத்து, அருகில் இருந்த கம்பியில் துணியைக் காயப்போட்டுக் கொண்டிருந்தார்' — article matches; however slide 1 line 'வீட்டில் துணி துவைத்து, கம்பியில் காயப் போட்டபோது சம்பவம்' is fine
-  fact-check: Slide 'hl2' says 'துணி காய போட்டபோது விபத்து' — the article attributes the shock to the wire touching her while hanging clothes; acceptable
-  fact-check: Caption says 'உயிரிழந்தார்' on the way to Tiruppur, consistent with article; caption adds 'சத்தம் கேட்டு ஓடி வந்து பார்த்தபோது' which matches article
-  fact-check: Reel script's sentence 'அவர் அலறினார்' followed by 'சத்தம் கேட்டு ஓடி வந்தவர்கள்' is consistent with the article
-  fact-check: Reel script says 'மின்சாரம் அவர் மீது பாய்ந்தது' — article matches, no problem
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The draft says the incident happened in Nizhali village but the article says it was in Nizhali village within Uthiyur; the location 'ஊதியூர் அருகே' (near Uthiyur) misstates the article's 'ஊதியூர், நிழலி கிராமத்தில்' (in Nizhali village, Uthiyur) — minor, but the headline and reel script frame it as 'near' rather than within.
-  The caption says the victim was found 'lying' on the ground, but the reel script and article say 'fell down' (கீழே விழுந்தார); the caption's 'கீழே விழுந்து கிடப்பதைக் கண்டனர்' is an acceptable paraphrase, but the reel script claims rescuers found her in a fallen state without noting she was rescued, which is roughly consistent.
-  The reel script says the victim was 'கீழே விழுந்த நிலையில்' and that a wire hit the cloth-drying wire; the slides say 'துணி காயப்போட்ட கம்பியில் அருகிலிருந்த மின் ஒயர் பாய்ந்தது', which mixes the electric wire and the clothesline into one sentence, implying the clothes wire carried the current, which the article does not state (the article says electricity struck her from the nearby electric wire).
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The draft says the incident happened in Nizhali village but the article says it was in Nizhali village within Uthiyur; the location 'ஊதியூர் அருகே' (near Uthiyur) misstates the article's 'ஊதியூர், நிழலி கிராமத்தில்' (in Nizhali village, Uthiyur) — minor, but the headline and reel script frame it as 'near' rather than within.
-  fact-check: The caption says the victim was found 'lying' on the ground, but the reel script and article say 'fell down' (கீழே விழுந்தார); the caption's 'கீழே விழுந்து கிடப்பதைக் கண்டனர்' is an acceptable paraphrase, but the reel script claims rescuers found her in a fallen state without noting she was rescued, which is roughly consistent.
-  fact-check: The reel script says the victim was 'கீழே விழுந்த நிலையில்' and that a wire hit the cloth-drying wire; the slides say 'துணி காயப்போட்ட கம்பியில் அருகிலிருந்த மின் ஒயர் பாய்ந்தது', which mixes the electric wire and the clothesline into one sentence, implying the clothes wire carried the current, which the article does not state (the article says electricity struck her from the nearby electric wire).
-hl1 shortened at a natural break: 'ஊதியூரில் மின்சாரம் தாக்கி பெண் உயிரிழப்பு' -> 'ஊதியூரில் மின்சாரம் பெண் உயிரிழப்பு'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-real photo: no picture on the source page -> AI pictures
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 63 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 63 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Woman dies after electric shock in Uthiy'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261128-2231","first":"RN-374"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/woman-electrocuted-to-death/4388846
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/the-danger-of-waiting-for-motorists/4388700
-candidate filter: collected=2
-to write: 2 Tirupur district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Tirupur; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/government-bus-impounded-for-non-payment-of-accident-compensation/4388850
+candidate filter: collected=1
+to write: 1 Tirupur district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 77 min
-filed: 2 Tirupur district stories (target 2), reels only
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min
+filed: 1 Tirupur district stories (target 1), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 2
+All News sheet: {"ok":true,"added":1,"updated":0} 
+stories: 1
