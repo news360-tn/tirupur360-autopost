@@ -87,6 +87,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-29 | `c430ef9` | Backend Add news: a news added in the backend is started by hand - it posts at once, no gap (owner 28 Nov rule for manual news; 29 Nov Coimbatore RN-806 waited in line) |
+| 2026-11-29 | `13e13d4` | stories shared / Instagram pause |
+| 2026-11-29 | `74a143a` | pick: written and posted |
+| 2026-11-29 | `0829e80` | stories shared / Instagram pause |
+| 2026-11-29 | `c9b81f4` | history posted |
 | 2026-11-29 | `6c18524` | history workflow: no Google voice key on this page (the page speaks with the free Valluvar voice only - the existing voice rule test) |
 | 2026-11-29 | `3311e22` | stories shared / Instagram pause |
 | 2026-11-29 | `14e0502` | stories shared / Instagram pause |
@@ -112,9 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-11-29 | `d91f176` | stories shared / Instagram pause |
 | 2026-11-29 | `fd32264` | stories shared / Instagram pause |
 | 2026-11-29 | `cfaf91d` | facebook RN-377 |
-| 2026-11-29 | `abe2a94` | posted RN-377 |
-| 2026-11-29 | `e414a59` | stories shared / Instagram pause |
-| 2026-11-29 | `d4a9f62` | stories shared / Instagram pause |
-| 2026-11-29 | `44cd5f6` | stories shared / Instagram pause |
-| 2026-11-29 | `d78d34c` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
