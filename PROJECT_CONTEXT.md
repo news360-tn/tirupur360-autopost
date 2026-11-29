@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-11-29 | `c24e97b` | Captions: the word for evidence is no longer deleted (owner 29 Nov - Coimbatore RN-806 went out as a broken line); only its use as a source label is removed or reported |
-| 2026-11-29 | `27ee81a` | stories shared / Instagram pause |
-| 2026-11-29 | `978ec09` | stories shared / Instagram pause |
-| 2026-11-29 | `554d491` | stories shared / Instagram pause |
-| 2026-11-29 | `c430ef9` | Backend Add news: a news added in the backend is started by hand - it posts at once, no gap (owner 28 Nov rule for manual news; 29 Nov Coimbatore RN-806 waited in line) |
-| 2026-11-29 | `13e13d4` | stories shared / Instagram pause |
-| 2026-11-29 | `74a143a` | pick: written and posted |
-| 2026-11-29 | `0829e80` | stories shared / Instagram pause |
-| 2026-11-29 | `c9b81f4` | history posted |
-| 2026-11-29 | `6c18524` | history workflow: no Google voice key on this page (the page speaks with the free Valluvar voice only - the existing voice rule test) |
-| 2026-11-29 | `3311e22` | stories shared / Instagram pause |
-| 2026-11-29 | `14e0502` | stories shared / Instagram pause |
-| 2026-11-29 | `427cfd0` | history reel on this page (owner 29 Nov: "history reels as all pages") - one sourced story a day at 07:15 IST, made here because this repository holds the page's Instagram and Facebook access; the same job as on the Namakkal page (history/, lanes/), the news voice, no approval hold; the watchdog starts it when GitHub skips the schedule |
-| 2026-11-29 | `8b1d44c` | stories shared / Instagram pause |
-| 2026-11-29 | `5f26486` | POCSO news names nobody and tells only the town (owner 29 Nov) - the writer rule (research_free/rules.md), a check that sends a story with a name, an age in brackets or a village / street / school back to be rewritten and holds it if it stays (research_free/pocso.py, validate.py); the news reader is never on news about a sexual offence |
-| 2026-11-29 | `bd33b43` | stories shared / Instagram pause |
-| 2026-11-29 | `a26ca50` | stories shared / Instagram pause |
-| 2026-11-29 | `00a3cad` | goldrate posted |
-| 2026-11-29 | `517eed7` | stories shared / Instagram pause |
-| 2026-11-29 | `a0a0c86` | Backend Add news: a news the owner typed in the backend needs no source link (owner 29 Nov - Coimbatore RN-806, typed without a link, was held by the 21 Nov source-link rule) |
-| 2026-11-29 | `a6157f9` | facebook RN-384 |
-| 2026-11-29 | `6b77b00` | posted RN-384 |
-| 2026-11-29 | `15ab559` | stories shared / Instagram pause |
-| 2026-11-29 | `28a8373` | stories shared / Instagram pause |
-| 2026-11-29 | `828a6e5` | autofix: corrected held news |
-| 2026-11-29 | `0aabb02` | stories shared / Instagram pause |
-| 2026-11-29 | `10960fa` | stories shared / Instagram pause |
-| 2026-11-29 | `7cf4195` | facebook RN-378 |
-| 2026-11-29 | `580cd9d` | posted RN-378 |
-| 2026-11-29 | `de62386` | stories shared / Instagram pause |
+| 2026-11-29 | `7ec5ac2` | Facebook news caption names its source (owner 29 Nov): it ended with the stray heading line and named no source on every news - the short text took the heading instead of the Source line |
+| 2026-11-29 | `3fef1e1` | stories shared / Instagram pause |
+| 2026-11-29 | `38207e7` | stories shared / Instagram pause |
+| 2026-11-29 | `566a055` | stories shared / Instagram pause |
+| 2026-11-29 | `c95ade4` | stories shared / Instagram pause |
+| 2026-11-29 | `e6e5c3f` | stories shared / Instagram pause |
+| 2026-11-29 | `f7b05e3` | stories shared / Instagram pause |
+| 2026-11-29 | `8de5d5f` | stories shared / Instagram pause |
+| 2026-11-29 | `76a3d5b` | facebook RN-386 |
+| 2026-11-29 | `705d0f3` | posted RN-386 |
+| 2026-11-29 | `79e8842` | stories shared / Instagram pause |
+| 2026-11-29 | `1a3a5ff` | stories shared / Instagram pause |
+| 2026-11-29 | `aa65b9b` | stories shared / Instagram pause |
+| 2026-11-29 | `654a142` | stories shared / Instagram pause |
+| 2026-11-29 | `3fb8ea6` | stories shared / Instagram pause |
+| 2026-11-29 | `d7a6016` | pick: written and posted |
+| 2026-11-29 | `3753f90` | stories shared / Instagram pause |
+| 2026-11-29 | `9836632` | facebook RN-388 |
+| 2026-11-29 | `265ac67` | posted RN-388 |
+| 2026-11-29 | `473b7dd` | stories shared / Instagram pause |
+| 2026-11-29 | `11323f8` | stories shared / Instagram pause |
+| 2026-11-29 | `297a431` | stories shared / Instagram pause |
+| 2026-11-29 | `95b3faf` | stories shared / Instagram pause |
+| 2026-11-29 | `315e81a` | stories shared / Instagram pause |
+| 2026-11-29 | `b731993` | stories shared / Instagram pause |
+| 2026-11-29 | `b4f8f60` | facebook RN-391 |
+| 2026-11-29 | `5ff7f96` | posted RN-391 |
+| 2026-11-29 | `7797ef6` | facebook RN-389 |
+| 2026-11-29 | `5970d78` | posted RN-389 |
+| 2026-11-29 | `9682a3c` | facebook RN-390 |
 <!-- recent-changes:end -->
