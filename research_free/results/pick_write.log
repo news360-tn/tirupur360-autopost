@@ -1,28 +1,24 @@
-writing [N]: பறிமுதல் வாகனங்கள் டிச. 3ம் தேதி பொது ஏலம்
+writing [N]: மிரட்டி பணம் பறிக்க முயன்ற வழக்கில் இரண்டு பேருக்கு ஆறு மாதங
+writing [N]: தடையை மீறி கம்யூனிஸ்ட் கட்சிகள் பேரணி! 200-க்கும் மேற்பட்டோா
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-writing [N]: 2ம் தேதி கண்டன ஆர்ப்பாட்டம் அ.தி.மு.க., வினர் ஆலோசனை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-writing [N]: டெங்கு கொசுக்கள் உற்பத்திக்கு அபராதம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-ok gemini/gemini-3.6-flash (10s)
-attempt 1 gemini/gemini-3.6-flash: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.6-flash (12s)
-attempt 1 gemini/gemini-3.6-flash: 2 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -33,185 +29,171 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok gemini/gemini-3.5-flash (17s)
-attempt 1 gemini/gemini-3.5-flash: 3 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  numbers not found in the article: 38, 38000
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('அவ்வகையில், வீட்டு உரிமையாளருக்கு, 5 ஆயிரம் ரூபாய் அபராதம் வ'); 33 ('இதனால், நான்கு நிறுவனங்களுக்கு, 33 ஆயிரம் ரூபாய் அபராதம் வித')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.5-flash (9s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
-ok groq/qwen/qwen3.8-27b (3s)
-attempt 2 groq/qwen/qwen3.8-27b: 1 problems
-  numbers not found in the article: 38, 38000
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-free models unavailable: no free model answered: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 51 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok groq/openai/gpt-oss-120b (3s)
-factcheck by groq/openai/gpt-oss-120b: 0 problems
-attempt 2 gemini/gemini-3.5-flash: 0 problems
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+writing [N]: நில அளவைப் பணிகளை விரைவுபடுத்த நடவடிக்கை: புதிதாக சர்வேயர்கள
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (3s)
+attempt 1 groq/qwen/qwen3.8-27b: 3 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption must contain the exact follow line
+  hl1 (the first headline on screen) must name the place 'திருப்பூர் நகரம்', e.g. 'திருப்பூர் நகரம்: ...' or 'திருப்பூர் நகரம்-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2v9kzesta80vz1eq9kyc0` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1622. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2v9kzesta80vz1eq9kyc0` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1622. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The caption adds a public-advice line ('மக்கள் கவனத்திற்கு: வீடுகள், கட்டுமான இடங்கள், கடைகளில் தண்ணீர் தேங்காமல் பார்த்துக்கொள்ளுங்கள்') that is not in the article.
-  The reel_script states that the 'வீட்டு உரிமையாளர்' was fined, and the slides say 'வீட்டு உரிமையாளருக்கு', which matches the article; however the reel_script and caption say the 'கட்டுமான இடங்கள்' inspection found mosquito larvae, while the article says the larvae were found in the construction sites but the owner is described as the house owner, so the link between the owner and the construction site is not clearly stated in the article (minor mismatch of who is being fined).
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The caption adds a public-advice line ('மக்கள் கவனத்திற்கு: வீடுகள், கட்டுமான இடங்கள், கடைகளில் தண்ணீர் தேங்காமல் பார்த்துக்கொள்ளுங்கள்') that is not in the article.
-  fact-check: The reel_script states that the 'வீட்டு உரிமையாளர்' was fined, and the slides say 'வீட்டு உரிமையாளருக்கு', which matches the article; however the reel_script and caption say the 'கட்டுமான இடங்கள்' inspection found mosquito larvae, while the article says the larvae were found in the construction sites but the owner is described as the house owner, so the link between the owner and the construction site is not clearly stated in the article (minor mismatch of who is being fined).
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok anthropic/claude-haiku-5-5
-real photo: no picture on the source page -> AI pictures
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 63 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  numbers not found in the article: 38
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('அவ்வகையில், வீட்டு உரிமையாளருக்கு, 5 ஆயிரம் ரூபாய் அபராதம் வ'); 33 ('இதனால், நான்கு நிறுவனங்களுக்கு, 33 ஆயிரம் ரூபாய் அபராதம் வித')
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 63 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for '12 vehicles seized in prohibition cases '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0429","first":"RN-377"}
-posting job started at once
-real photo: no picture on the source page -> AI pictures
-writing [N]: கொலை முயற்சி, வழிப்பறி வழக்கில் குண்டா் சட்டத்தில் இளைஞா் கை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script and slides say 'உள்ளிட்ட இடதுசாரி கட்சிகள்' and the slides say 'இடதுசாரி கட்சிகள் சார்பில் போராட்டம் அழைப்பு', but the article says the rally was planned by CPI, CPI(M) and some other organisations; the 'other organisations' detail is loosely rendered, not an exact claim.
+  The reel_script omits the route of the planned procession (from Kumaran Memorial to the Gandhi statue near the municipal office), which is an important detail of the event.
+  The reel_script and slides say the court verdict was described as unconstitutional, but the article says the rally was called to protest the verdict as against the constitution; this matches, but the caption says 'அரசியல் சாசனத்துக்கு எதிரானது எனக் கண்டித்து, இடதுசாரி கட்சிகள் பேரணிக்கு அழைப்பு விடுத்திருந்தன' which is accurate; no error here.
+  The slide 'எங்கே தடுத்தனர்?' says போலீசார் தடுத்தனர் but the article says the protesters were blocked by police in front of Tiruppur railway station, matching; however the slide 'முடிவு என்ன?' states 'இடதுசாரி கட்சிகள் சார்பில் போராட்டம் அழைப்பு' as a result, which is a mislabeled outcome not stated in the article as a result.
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script and slides say 'உள்ளிட்ட இடதுசாரி கட்சிகள்' and the slides say 'இடதுசாரி கட்சிகள் சார்பில் போராட்டம் அழைப்பு', but the article says the rally was planned by CPI, CPI(M) and some other organisations; the 'other organisations' detail is loosely rendered, not an exact claim.
+  fact-check: The reel_script omits the route of the planned procession (from Kumaran Memorial to the Gandhi statue near the municipal office), which is an important detail of the event.
+  fact-check: The reel_script and slides say the court verdict was described as unconstitutional, but the article says the rally was called to protest the verdict as against the constitution; this matches, but the caption says 'அரசியல் சாசனத்துக்கு எதிரானது எனக் கண்டித்து, இடதுசாரி கட்சிகள் பேரணிக்கு அழைப்பு விடுத்திருந்தன' which is accurate; no error here.
+  fact-check: The slide 'எங்கே தடுத்தனர்?' says போலீசார் தடுத்தனர் but the article says the protesters were blocked by police in front of Tiruppur railway station, matching; however the slide 'முடிவு என்ன?' states 'இடதுசாரி கட்சிகள் சார்பில் போராட்டம் அழைப்பு' as a result, which is a mislabeled outcome not stated in the article as a result.
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'திருப்பூரில் டெங்கு கொசு உற்பத்திக்கு அபராதம்' -> 'திருப்பூரில் டெங்கு உற்பத்திக்கு அபராதம்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 63 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-ok groq/qwen/qwen3.8-27b (3s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 63 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-images made: 2 for 'AIADMK plans protest on Dec 2 in Tirupur'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0430","first":"RN-378"}
+  reel_script must tell how the story ENDED, as the article's last lines say ('நில அளவைப் பணிகளை விரைவுபடுத்த நடவடிக்கை: புதிதாக சர்வேயர்கள் நியமனம்?') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 1 problems
-  The draft specifies the date as 'October 1st' (அக்டோபர் 1ஆம் தேதி) in the reel_script and 'அக். 1ஆம் தேதி' in the caption, but the article only states '1st date' (1-ஆம் தேதி) without mentioning the month.
+factcheck by anthropic/claude-haiku-5-5: 7 problems
+  The caption's 'முழு விவரம்' section adds an English-language headline line 'Tiruppur protest defies ban, over 200 arrested | Tiruppur news' that is not a Tamil claim but is extra text not from the article; minor, but the caption body otherwise repeats facts consistently.
+  The reel_script says 'சனிக்கிழமை ஊர்வலம் நடத்த திட்டமிடப்பட்டிருந்தது' which is accurate, but the reel_script omits that the rally was called across Tamil Nadu by Left parties with the purpose of protesting the verdict as 'அரசியல் சாசனத்துக்கு எதிரானது'; the article's statement that the demonstration was called as a 'மத நல்லிணக்க மக்கள் ஒற்றுமைப் பேரணி' is not mentioned, which is a missing detail of the event.
+  The slides_spec line 'திருப்பரங்குன்றம் தீபம் தொடர்பான' is an incomplete sentence with no clear meaning in Tamil (it is cut off before the verdict is named), and 'தமிழகம் முழுவதும் இடதுசாரி கட்சிகள் சார்பில் மத நல்லிணக்க' is also an unfinished fragment.
+  The slides_spec line 'குமரன் நினைவகத்திலிருந்து காந்தி சிலை வரை ஊர்வலம் திட்டம்' is ungrammatical and does not form a clear sentence in Tamil.
+  The slides_spec 'என்ன நடந்தது?' slide mixes two facts in one line ('தடையை மீறி பேரணி நடத்திய கம்யூனிஸ்ட் கட்சியினர்' with the verdict fragment), and the 'எங்கே தடுத்தனர்?' slide mixes the planned route with the ban and the railway station blockade into one sentence.
+  The slides_spec 'பின்னர் நடந்தது' slide's last line 'தடையை மீறிய 200-க்கும் மேற்பட்டோர் போலீசாரால் கைது' contains a stray HTML <b> tag, which is an invalid text artifact.
+  The reel_script states the protesters were 'தடையை மீறி பேரணி நடத்திய' before saying they were stopped at the railway station, which is consistent, but it does not name Tiruppur Kumaran memorial as the assembly point for the defiance as clearly as the article; this is a minor fidelity point.
+claude rewrite 2 anthropic/claude-haiku-5-5: 7 problems
+  fact-check: The caption's 'முழு விவரம்' section adds an English-language headline line 'Tiruppur protest defies ban, over 200 arrested | Tiruppur news' that is not a Tamil claim but is extra text not from the article; minor, but the caption body otherwise repeats facts consistently.
+  fact-check: The reel_script says 'சனிக்கிழமை ஊர்வலம் நடத்த திட்டமிடப்பட்டிருந்தது' which is accurate, but the reel_script omits that the rally was called across Tamil Nadu by Left parties with the purpose of protesting the verdict as 'அரசியல் சாசனத்துக்கு எதிரானது'; the article's statement that the demonstration was called as a 'மத நல்லிணக்க மக்கள் ஒற்றுமைப் பேரணி' is not mentioned, which is a missing detail of the event.
+  fact-check: The slides_spec line 'திருப்பரங்குன்றம் தீபம் தொடர்பான' is an incomplete sentence with no clear meaning in Tamil (it is cut off before the verdict is named), and 'தமிழகம் முழுவதும் இடதுசாரி கட்சிகள் சார்பில் மத நல்லிணக்க' is also an unfinished fragment.
+  fact-check: The slides_spec line 'குமரன் நினைவகத்திலிருந்து காந்தி சிலை வரை ஊர்வலம் திட்டம்' is ungrammatical and does not form a clear sentence in Tamil.
+  fact-check: The slides_spec 'என்ன நடந்தது?' slide mixes two facts in one line ('தடையை மீறி பேரணி நடத்திய கம்யூனிஸ்ட் கட்சியினர்' with the verdict fragment), and the 'எங்கே தடுத்தனர்?' slide mixes the planned route with the ban and the railway station blockade into one sentence.
+  fact-check: The slides_spec 'பின்னர் நடந்தது' slide's last line 'தடையை மீறிய 200-க்கும் மேற்பட்டோர் போலீசாரால் கைது' contains a stray HTML <b> tag, which is an invalid text artifact.
+  fact-check: The reel_script states the protesters were 'தடையை மீறி பேரணி நடத்திய' before saying they were stopped at the railway station, which is consistent, but it does not name Tiruppur Kumaran memorial as the assembly point for the defiance as clearly as the article; this is a minor fidelity point.
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  Reel script and slides/headline say 'Tiruppur city' (திருப்பூர் நகரம்/நகரில்), but the article only names Tiruppur and the Central police station area; 'city' is an added descriptor
+  Reel script says a case was registered (வழக்கு பதிவு செய்யப்பட்டது), a detail not stated in the article
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: Reel script and slides/headline say 'Tiruppur city' (திருப்பூர் நகரம்/நகரில்), but the article only names Tiruppur and the Central police station area; 'city' is an added descriptor
+  fact-check: Reel script says a case was registered (வழக்கு பதிவு செய்யப்பட்டது), a detail not stated in the article
+ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The draft specifies the date as 'October 1st' (அக்டோபர் 1ஆம் தேதி) in the reel_script and 'அக். 1ஆம் தேதி' in the caption, but the article only states '1st date' (1-ஆம் தேதி) without mentioning the month.
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+  reel_script must tell how the story ENDED, as the article's last lines say ('நில அளவைப் பணிகளை விரைவுபடுத்த நடவடிக்கை: புதிதாக சர்வேயர்கள் நியமனம்?') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The reel_script says the officials inspected the construction sites and found mosquito larvae, but the article does not say the inspection was of a specific site type beyond 'கட்டுமான இடங்கள' (construction sites) — this matches, so no issue there.
-  The reel_script and slides say 'டெங்கு கொசு ஒழிப்புப் பணிகள் மும்முரமாக நடைபெற்று வருகின்றன' and the advice to keep water from stagnating, which are not stated in the article (the article only says the work is 'மும்முரப்படுத்தப்பட்டுள்ளது' and does not mention the household water advice); the water-stagnation advice is an invented detail.
-  The reel_script says the fine was imposed on 'டெங்கு கொசு உற்பத்திக்குக் காரணமான இடங்களுக்கு' (places causing dengue mosquito breeding), mixing the general finding with the specific sites; minor but the article says the places causing breeding were identified and fined, which is consistent.
-  The caption says the commercial establishments were inspected 'போது டெங்கு கொசுக்கள் இருந்தது' and the slide says 'வணிக நிறுவனங்களில் டெங்கு கொசுக்கள் இருந்தன'; the article says 'டெங்கு கொசுக்கள் இருந்தது', so the slide's plural wording slightly differs in detail but is not a new fact.
-  The slides_spec 'என்ன செய்ய' slide line 'கொசு உற்பத்திக்கு காரணமான இடங்கள் கண்டறியப்படுகின்றன' is present in the article, so fine.
-proofread rejected (5 problems)
-  fact-check: The reel_script says the officials inspected the construction sites and found mosquito larvae, but the article does not say the inspection was of a specific site type beyond 'கட்டுமான இடங்கள' (construction sites) — this matches, so no issue there.
-  fact-check: The reel_script and slides say 'டெங்கு கொசு ஒழிப்புப் பணிகள் மும்முரமாக நடைபெற்று வருகின்றன' and the advice to keep water from stagnating, which are not stated in the article (the article only says the work is 'மும்முரப்படுத்தப்பட்டுள்ளது' and does not mention the household water advice); the water-stagnation advice is an invented detail.
-  fact-check: The reel_script says the fine was imposed on 'டெங்கு கொசு உற்பத்திக்குக் காரணமான இடங்களுக்கு' (places causing dengue mosquito breeding), mixing the general finding with the specific sites; minor but the article says the places causing breeding were identified and fined, which is consistent.
-  fact-check: The caption says the commercial establishments were inspected 'போது டெங்கு கொசுக்கள் இருந்தது' and the slide says 'வணிக நிறுவனங்களில் டெங்கு கொசுக்கள் இருந்தன'; the article says 'டெங்கு கொசுக்கள் இருந்தது', so the slide's plural wording slightly differs in detail but is not a new fact.
-  fact-check: The slides_spec 'என்ன செய்ய' slide line 'கொசு உற்பத்திக்கு காரணமான இடங்கள் கண்டறியப்படுகின்றன' is present in the article, so fine.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  hl1 (the first headline on screen) must name the place 'திருப்பூர்', e.g. 'திருப்பூர்: ...' or 'திருப்பூர்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('மிரட்டி பணம் பறிக்க முயன்ற வழக்கில் இரண்டு பேருக்கு 6 மாதங்க')
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  reel_script says the 200+ people were arrested for holding a 'பேரணி' (rally) that broke a ban; the article says the rally was stopped at the station and the group sat down in a road blockade (மறியல்), and 'பேரணி' is used for the planned march generally — minor framing mismatch, not a clear factual error
+  reel_script and slides_spec say the Tamil Nadu-wide 'மத நல்லிணக்க மக்கள் ஒற்றுமைப் பேரணி' was called, but the article only says the call was made by left parties across Tamil Nadu; the wording 'அழைப்பு விடுத்திருந்தன' is accurate, however the slide 'ரயில் நிலையத்தில்' line 'ஆத்திரமடைந்த கட்சியினர் சாலையில் அமர்ந்து மறியல் செய்தனர்' is accurate; no clear invented detail found beyond the framing point above
+  slides_spec line 'திருப்பூரில் சனிக்கிழமை ஊர்வலம் திட்டமிடப்பட்டிருந்தது' merges the planned Saturday march with the statewide rally in the same list, mixing two related but distinct events under 'என்ன நடந்தது?'
+  reel_script describes the group as 'இடதுசாரி கட்சியினர்' while the caption says 'கம்யூனிஸ்ட் பேரணி' in the headline; the article names the Indian Communist Party and CPI(M) and some organisations, so the label is a broad simplification rather than an error
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: reel_script says the 200+ people were arrested for holding a 'பேரணி' (rally) that broke a ban; the article says the rally was stopped at the station and the group sat down in a road blockade (மறியல்), and 'பேரணி' is used for the planned march generally — minor framing mismatch, not a clear factual error
+  fact-check: reel_script and slides_spec say the Tamil Nadu-wide 'மத நல்லிணக்க மக்கள் ஒற்றுமைப் பேரணி' was called, but the article only says the call was made by left parties across Tamil Nadu; the wording 'அழைப்பு விடுத்திருந்தன' is accurate, however the slide 'ரயில் நிலையத்தில்' line 'ஆத்திரமடைந்த கட்சியினர் சாலையில் அமர்ந்து மறியல் செய்தனர்' is accurate; no clear invented detail found beyond the framing point above
+  fact-check: slides_spec line 'திருப்பூரில் சனிக்கிழமை ஊர்வலம் திட்டமிடப்பட்டிருந்தது' merges the planned Saturday march with the statewide rally in the same list, mixing two related but distinct events under 'என்ன நடந்தது?'
+  fact-check: reel_script describes the group as 'இடதுசாரி கட்சியினர்' while the caption says 'கம்யூனிஸ்ட் பேரணி' in the headline; the article names the Indian Communist Party and CPI(M) and some organisations, so the label is a broad simplification rather than an error
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
+real photo skipped (photo uploaded 2026-01-31 (older than the news)): https://media.dinamani.com/dinamani/2026-01-31/e7upakoz/%E0%AE%95%E0%AF%88%E0%AE%A4%E0%AF%
+real photo skipped (photo uploaded 2026-01-31 (older than the news)): https://media.dinamani.com/dinamani/2026-01-31/e7upakoz/கைது?w=1200&h=675&auto=format%2Cco
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-real photo: no picture on the source page -> AI pictures
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('மிரட்டி பணம் பறிக்க முயன்ற வழக்கில் இரண்டு பேருக்கு 6 மாதங்க')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('நில அளவைப் பணிகளை விரைவுபடுத்த நடவடிக்கை: புதிதாக சர்வேயர்கள் நியமனம்?') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 63 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Communist parties defy ban in Tiruppur r'
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0631","first":"RN-381"}
+posting job started at once
+real photo: no picture on the source page -> AI pictures
 ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 63 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Tirupur Corporation fines owners for den'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0430","first":"RN-379"}
-real photo skipped (photo uploaded 2026-11-14 (older than the news)): https://media.dinamani.com/dinamani/2026-11-14/3zpfxwhp/%E0%AE%95%E0%AF%88%E0%AE%A4%E0%AF%
-real photo skipped (photo uploaded 2026-11-14 (older than the news)): https://media.dinamani.com/dinamani/2026-11-14/3zpfxwhp/கைது.jfif?w=1200&h=675&auto=format
-image match: False The image appears to be an AI-generated illustration of police officers in an office rather than real news footage of an
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 63 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Tirupur city to appoint 4 new surveyors '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0631","first":"RN-382"}
+real photo skipped (photo uploaded 2026-11-02 (older than the news)): https://media.dinamani.com/dinamani/2026-11-02/6xbbxwvu/ANI_20260219055114.jpg
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 63 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Youth arrested under Goondas Act in Veer'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0431","first":"RN-380"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Tirupur: Two men jailed for six months f'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261129-0631","first":"RN-383"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Nov/28/கொலை-முயற்சி-வழிப்பறி-வழக்கில்-குண்டா்-சட்டத்தில்-இளைஞா்-கைது
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/seized-general-auction-of-vehicles-dec-3/4388848
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/fines-for-dengue-mosquito-production/4388843
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/aiadmk-to-hold-protest-on-2nd/4388845
-candidate filter: collected=4
-to write: 4 Tirupur district candidates (max 4 stories)
-round: top 4 of 4 candidates
-candidates waiting: 4 Tirupur; time left 79 min
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Nov/28/தடையை-மீறி-கம்யூனிஸ்ட்-கட்சிகள்-பேரணி-200-க்கும்-மேற்பட்டோா்-கைது
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Nov/28/மிரட்டி-பணம்-பறிக்க-முயன்ற-வழக்கில்-இரண்டு-பேருக்கு-ஆறு-மாதங்கள்-சிறை
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/steps-to-expedite-survey-work-new-surveyors-appointed/4388387
+candidate filter: collected=3
+to write: 3 Tirupur district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 9})
-candidate loop ended: left 0, tried={'N': 4}, done={'N': 4}, time left 77 min
-filed: 4 Tirupur district stories (target 4), reels only
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Tirupur district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":4,"updated":0} 
-stories: 4
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
