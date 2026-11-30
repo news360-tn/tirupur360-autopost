@@ -1,16 +1,299 @@
+writing [N]: ரூ.10 கோடி கோவில் நிலம் தனியாருக்கு தாரைவார்ப்பு? கலெக்டரிடம
+writing [N]: திருட்டு வழக்கில் ஆசாமிக்கு 9 ஆண்டு சிறை தண்டனை பல்லடம் கோர்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+writing [N]: வருவாய் துறை சான்றிதழில் மத்திய அரசு திட்டம் இருட்டடிப்பு பா
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok groq/qwen/qwen3.8-27b (3s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  reel_script talks about the article instead of the news (குறிப்பிடப்படவில்லை) - if the article has no real news, return an empty reel_script
+  caption talks about the article instead of the news (குறிப்பிடப்படவில்லை) - if the article has no real news, return an empty reel_script
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  known issue meta_article: script talks about the article instead of the news ('குறிப்பிடப்படவில்லை') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The draft says Manimadhu is from Tamil Nadu state; the article only says he is from Dharmapuri district.
+  The draft says the case was in Palladam court and the 9-year sentence was given there, which matches, but the caption's date line '30 நவம்பர் 2026 (தீர்ப்பு)' gives a verdict date that does not appear in the article.
+  The reel_script and caption state 'தமிழ்நாடு மாநிலத்தைச் சேர்ந்தவர்', which is an invented location detail not in the article (article says Dharmapuri district).
+attempt 1 groq/qwen/qwen3.8-27b: 3 problems
+  fact-check: The draft says Manimadhu is from Tamil Nadu state; the article only says he is from Dharmapuri district.
+  fact-check: The draft says the case was in Palladam court and the 9-year sentence was given there, which matches, but the caption's date line '30 நவம்பர் 2026 (தீர்ப்பு)' gives a verdict date that does not appear in the article.
+  fact-check: The reel_script and caption state 'தமிழ்நாடு மாநிலத்தைச் சேர்ந்தவர்', which is an invented location detail not in the article (article says Dharmapuri district).
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script says 'விவசாயிகளின் அடங்கல் சான்றில்' and the caption says 'திட்டப் பெயர் குறிப்பிடப்படாமல்' — the article says the name is omitted in Tiruppur district certificates, which matches, but the reel_script's claim that the grievance is 'ஏன் என்ற சந்தேகம்' is a mild paraphrase of the article's suspicion about intent, not a stated fact; however the more concrete issue: the reel_script and slides omit that the complaint raises a suspicion that the central government's name is intentionally kept from farmers, an important stated point of the article's grievance
+  The caption states 'நடவடிக்கை: மனு அளிக்கப்பட்டுள்ளது' as an action heading, which is presented as a separate outcome; the article only says a petition was submitted and requests action, so this framing is not clearly supported
+  The caption's 'Palladam farmers land certificate PM Crop Insurance name missing' English line is a summary, not a problem by itself, but the slide 'இதற்கு நடவடிக்கை எடுக்க மனுவில் கோரப்பட்டுள்ளது' is acceptable
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script says 'விவசாயிகளின் அடங்கல் சான்றில்' and the caption says 'திட்டப் பெயர் குறிப்பிடப்படாமல்' — the article says the name is omitted in Tiruppur district certificates, which matches, but the reel_script's claim that the grievance is 'ஏன் என்ற சந்தேகம்' is a mild paraphrase of the article's suspicion about intent, not a stated fact; however the more concrete issue: the reel_script and slides omit that the complaint raises a suspicion that the central government's name is intentionally kept from farmers, an important stated point of the article's grievance
+  fact-check: The caption states 'நடவடிக்கை: மனு அளிக்கப்பட்டுள்ளது' as an action heading, which is presented as a separate outcome; the article only says a petition was submitted and requests action, so this framing is not clearly supported
+  fact-check: The caption's 'Palladam farmers land certificate PM Crop Insurance name missing' English line is a summary, not a problem by itself, but the slide 'இதற்கு நடவடிக்கை எடுக்க மனுவில் கோரப்பட்டுள்ளது' is acceptable
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  Caption says the temple land was 'ஆக்கிரமிப்பு' by a person 'முஸ்லிம்' is not mentioned in draft, but draft omits the article's claim that the occupant belongs to the Muslim religion — missing key fact (not a strict error, but the article's point is dropped)
+  Reel script and caption say the 58-cent land is the land being given patta, while article says 58-cent land is the temple property; the caption/reel conflates the 58 cent land with the disputed plot (article does not state the patta area)
+  Reel script says the occupant 'பலமுறை பட்டா கேட்டும்' and the 'ஆக்கிரமித்துள்ளார்' detail is attributed to the complainants correctly, but the slides_spec line 'தாசில்தார் பட்டா வழங்க உத்தரவிட்டதாக புகார்' and reel say the Tahsildar ordered patta without any measurement — the reel's sentence 'எவ்வித அளவீடும் செய்யாமல் நிலத்தை உட்பிரிவு செய்து' is fine, but the caption's 'பட்டா' is linked to 'இதற்குப் பட்டா வழங்கக்கூடாது' ambiguously; the 'இதற்கு' reference is unclear in Tamil
+  Caption headline says 'பல்லடத்தில் ₹10 கோடி கோவில் நிலத்துக்கு பட்டா?' merging the 10 crore value with the temple land as if the whole 58-cent plot is worth 10 crore, while the article ties the 10 crore value to the land receiving patta, not to the 58-cent temple plot
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: Caption says the temple land was 'ஆக்கிரமிப்பு' by a person 'முஸ்லிம்' is not mentioned in draft, but draft omits the article's claim that the occupant belongs to the Muslim religion — missing key fact (not a strict error, but the article's point is dropped)
+  fact-check: Reel script and caption say the 58-cent land is the land being given patta, while article says 58-cent land is the temple property; the caption/reel conflates the 58 cent land with the disputed plot (article does not state the patta area)
+  fact-check: Reel script says the occupant 'பலமுறை பட்டா கேட்டும்' and the 'ஆக்கிரமித்துள்ளார்' detail is attributed to the complainants correctly, but the slides_spec line 'தாசில்தார் பட்டா வழங்க உத்தரவிட்டதாக புகார்' and reel say the Tahsildar ordered patta without any measurement — the reel's sentence 'எவ்வித அளவீடும் செய்யாமல் நிலத்தை உட்பிரிவு செய்து' is fine, but the caption's 'பட்டா' is linked to 'இதற்குப் பட்டா வழங்கக்கூடாது' ambiguously; the 'இதற்கு' reference is unclear in Tamil
+  fact-check: Caption headline says 'பல்லடத்தில் ₹10 கோடி கோவில் நிலத்துக்கு பட்டா?' merging the 10 crore value with the temple land as if the whole 58-cent plot is worth 10 crore, while the article ties the 10 crore value to the land receiving patta, not to the 58-cent temple plot
+ok groq/qwen/qwen3.8-27b (5s)
+proofread rejected (2 problems)
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2v9kzesta80vz1eq9kyc0` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1504. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The reel_script states the temple land is in Palladam and that the Hindu Temple Protection Movement submitted the complaint, which matches the article, but the caption's first line says 'பல்லடத்தில் கோவில் நிலத்துக்குப் பட்டா?' while the article says the patta is for the private person; minor wording is fine. However, the reel_script and caption omit that the complaint was filed at the grievance meeting held 'நேற்று' — not a real error. The main issue: the article says the encroacher is a person of the Muslim religion and the draft caption includes this, which is accurate, but the reel_script omits it, which is an omitted fact is not required.
+  The tamil_headline says 'தனியாருக்கு?' implying the land is being given to a private party, which is consistent with the article's question mark headline, so no error there.
+  The reel_script says the land is 'ரூ.10 கோடி மதிப்புள்ள கோவில் நிலத்துக்குப் பட்டா வழங்கப்படுவதாக புகார்' — the article says the patta was ordered by the Tahsildar, which the reel_script does not mention explicitly as 'தாசில்தார் உத்தரவிட்டுள்ளார்' in the opening, but later states 'தாசில்தார் அவருக்குப் பட்டா வழங்க உத்தரவிட்டுள்ளதாக புகார்தாரர்கள் கூறுகின்றனர்', which is accurate attribution.
+  The caption states the 'Palladam temple land patta complaint to Tirupur Collector' English line, which is outside the Tamil content but not a fact claim beyond the article.
+  The slides_spec slide 'புகார்' lines say 'அறநிலையத்துறை கட்டுப்பாட்டில் உள்ள கோவில்' under the complaint heading, which is accurate.
+  The caption says the complaint was submitted 'நேற்று நடந்த குறைகேட்பு கூட்டத்தில்' at the Collector's office; the article confirms this.
+claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The reel_script states the temple land is in Palladam and that the Hindu Temple Protection Movement submitted the complaint, which matches the article, but the caption's first line says 'பல்லடத்தில் கோவில் நிலத்துக்குப் பட்டா?' while the article says the patta is for the private person; minor wording is fine. However, the reel_script and caption omit that the complaint was filed at the grievance meeting held 'நேற்று' — not a real error. The main issue: the article says the encroacher is a person of the Muslim religion and the draft caption includes this, which is accurate, but the reel_script omits it, which is an omitted fact is not required.
+  fact-check: The tamil_headline says 'தனியாருக்கு?' implying the land is being given to a private party, which is consistent with the article's question mark headline, so no error there.
+  fact-check: The reel_script says the land is 'ரூ.10 கோடி மதிப்புள்ள கோவில் நிலத்துக்குப் பட்டா வழங்கப்படுவதாக புகார்' — the article says the patta was ordered by the Tahsildar, which the reel_script does not mention explicitly as 'தாசில்தார் உத்தரவிட்டுள்ளார்' in the opening, but later states 'தாசில்தார் அவருக்குப் பட்டா வழங்க உத்தரவிட்டுள்ளதாக புகார்தாரர்கள் கூறுகின்றனர்', which is accurate attribution.
+  fact-check: The caption states the 'Palladam temple land patta complaint to Tirupur Collector' English line, which is outside the Tamil content but not a fact claim beyond the article.
+  fact-check: The slides_spec slide 'புகார்' lines say 'அறநிலையத்துறை கட்டுப்பாட்டில் உள்ள கோவில்' under the complaint heading, which is accurate.
+  fact-check: The caption says the complaint was submitted 'நேற்று நடந்த குறைகேட்பு கூட்டத்தில்' at the Collector's office; the article confirms this.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
+real photo: vision check out of free quota
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 60 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+ok anthropic/claude-haiku-5-5
+images made: 1 for 'Palladam court sentences 55-year-old man'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-0033","first":"RN-437"}
+posting job started at once
+real photo: no picture on the source page -> AI pictures
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2v9kzesta80vz1eq9kyc0` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1457. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: கடன் வாங்கி தருவதாக, ரூ.5.5 கோடி மோசடி
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  Draft says the complaint about Sugan Ya's fraud was filed with the Commissioner's office, but the article says the earlier complaint was made to the Commissioner's office and the petition now was given to the Collector's office; the reel_script and caption mention Collector office for the petition, which is correct, so no error there, but the reel_script says 'வெள்ளியங்காட்டில்' fraud occurred while article only says the people are from Velliyangadu (location of the fraud itself is not stated)
+  Reel_script says 'சுகன்யா ... ஜாமினில் எடுத்ததாகவும்' the people (complainants) took her on bail, which matches the article, but the reel_script omits that the earlier complaint was lodged on the same matter; it is included, so no omission
+  Caption and reel_script state the fraud amount as 'ரூ.5.5 கோடி வரை' which matches; however the slide 'loc' and headline assert the fraud took place in Velliyangadu, which the article does not state as the fraud location
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: Draft says the complaint about Sugan Ya's fraud was filed with the Commissioner's office, but the article says the earlier complaint was made to the Commissioner's office and the petition now was given to the Collector's office; the reel_script and caption mention Collector office for the petition, which is correct, so no error there, but the reel_script says 'வெள்ளியங்காட்டில்' fraud occurred while article only says the people are from Velliyangadu (location of the fraud itself is not stated)
+  fact-check: Reel_script says 'சுகன்யா ... ஜாமினில் எடுத்ததாகவும்' the people (complainants) took her on bail, which matches the article, but the reel_script omits that the earlier complaint was lodged on the same matter; it is included, so no omission
+  fact-check: Caption and reel_script state the fraud amount as 'ரூ.5.5 கோடி வரை' which matches; however the slide 'loc' and headline assert the fraud took place in Velliyangadu, which the article does not state as the fraud location
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'வெள்ளியங்காடு', e.g. 'வெள்ளியங்காடு: ...' or 'வெள்ளியங்காடு-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The draft's headline and reel_script say the fraud happened in Velliyangadu (வெள்ளியங்காடு) as a place, but the article only says the people belong to Velliyangadu; the location of the fraud itself is not stated as such (minor, but the place is attributed to the fraud rather than the residents).
+  The draft's reel_script and caption say the complaint was given to the Commissioner's office 'a few months ago' and that the 'renewed complaint' was made, but the article says only that complaints were made to the commissioner's office and the petition was given to the Collector's office; the draft says victims 'again complained' which is an added detail not clearly in the article.
+  The draft's slides_spec says 'சுகன்யாவை கைது செய்ய வேண்டும்' and the slide 'மக்களின் கோரிக்கை' is supported, but the slide 'வீடு, தொழில் கடன் வாங்கித் தருவதாகக் கூறி பலரிடம் பணம் பெற்ற தொகை ரூ.5.5 கோடி வரை' mixes two facts in one line (money taken and the amount) in a way that reads awkwardly, though the amount is correct.
+  The reel_script states the complaints were made 'சில மாதங்களுக்கு முன்' and that police arrested 'சுகன்யா, அவரது கணவர், தந்தை' — the article says police arrested them, which matches; however the reel_script omits that the victims pledged assets and took interest loans only as a general statement, which is fine. No missing key facts are identified beyond this.
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The draft's headline and reel_script say the fraud happened in Velliyangadu (வெள்ளியங்காடு) as a place, but the article only says the people belong to Velliyangadu; the location of the fraud itself is not stated as such (minor, but the place is attributed to the fraud rather than the residents).
+  fact-check: The draft's reel_script and caption say the complaint was given to the Commissioner's office 'a few months ago' and that the 'renewed complaint' was made, but the article says only that complaints were made to the commissioner's office and the petition was given to the Collector's office; the draft says victims 'again complained' which is an added detail not clearly in the article.
+  fact-check: The draft's slides_spec says 'சுகன்யாவை கைது செய்ய வேண்டும்' and the slide 'மக்களின் கோரிக்கை' is supported, but the slide 'வீடு, தொழில் கடன் வாங்கித் தருவதாகக் கூறி பலரிடம் பணம் பெற்ற தொகை ரூ.5.5 கோடி வரை' mixes two facts in one line (money taken and the amount) in a way that reads awkwardly, though the amount is correct.
+  fact-check: The reel_script states the complaints were made 'சில மாதங்களுக்கு முன்' and that police arrested 'சுகன்யா, அவரது கணவர், தந்தை' — the article says police arrested them, which matches; however the reel_script omits that the victims pledged assets and took interest loans only as a general statement, which is fine. No missing key facts are identified beyond this.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 60 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 60 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Palladam: Pradhan Mantri Fasal Bima Yoja'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-0034","first":"RN-438"}
+real photo: vision check resting (free quota busy)
+writing [N]: நாளை மறுதினம்(டிச.2) மின் நிறுத்தம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 60 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  slides must have 3 or 4 items
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 60 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Palladam: complaint to Collector over Rs'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-0035","first":"RN-439"}
+real photo: no picture on the source page -> AI pictures
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 60 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 1 for 'Velliyangadu residents petition Collecto'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-0035","first":"RN-440"}
+real photo: no picture on the source page -> AI pictures
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 60 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 60 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Power cut in Thirunagar area on 2 Decemb'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261201-0035","first":"RN-441"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/garbage-pilferage-in-pab-goes-unnoticed-by-officials/4390605
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/some-of-the-lines/4390623
-candidate filter: collected=2
-to write: 2 Tirupur district candidates (max 2 stories)
-round: top 2 of 2 candidates
-daily cap: 31 stories already written today (cap 30) - only main / important news is written now
-archive round: priority scan only (urgent local news, if any)
-candidates waiting: 0 Tirupur; time left 79 min
-candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min
-filed: 0 Tirupur district stories (target 2), reels only
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/power-outage-tomorrow/4390292
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/rs-55-million-fraud-claiming-to-take-a-loan/4390664
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/palladam-court-sentences-asami-to-9-years-in-jail-in-theft-case/4390695
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/bjp-executive-accuses-centre-of-blacklisting-project-on-revenue-department-certificate/4390575
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/rs-10-crore-temple-land-to-be-privatized-complaint-to-collector/4390727
+candidate filter: collected=5
+to write: 5 Tirupur district candidates (max 5 stories)
+round: top 5 of 5 candidates
+candidates waiting: 5 Tirupur; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
+posting job started at once
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
+candidate loop ended: left 0, tried={'N': 5}, done={'N': 5}, time left 76 min
+filed: 5 Tirupur district stories (target 5), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 0
+All News sheet: {"ok":true,"added":3,"updated":2} 
+stories: 5
