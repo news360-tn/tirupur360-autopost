@@ -1,29 +1,9 @@
-writing [N]: அவிநாசியில் பள்ளி மாணவி மாயம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-writing [N]: தென்னையில் இயற்கை பூச்சி மேலாண்மை: செயல்விளக்க கண்காட்சி
-writing [N]: அரசு பள்ளியில் கணித கண்காட்சி; மாணவர்கள் படைப்புகள் அசத்தல்
+writing [N]: பறவைகள் சரணாலயமா... குப்பைக் கிடங்கா?
+writing [N]: கண்வலி கிழங்கு திருடிய மூவர் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -34,203 +14,115 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-ok gemini/gemini-3-flash-preview (12s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3.5-flash (15s)
-attempt 1 gemini/gemini-3.5-flash: 3 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  numbers not found in the article: 9442105989, 9498101328
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 94421 ('சிறுமி குறித்து தகவலறிந்தவா்கள் 9498184748, 94421 05989, 949'); 05989, ('சிறுமி குறித்து தகவலறிந்தவா்கள் 9498184748, 94421 05989, 949'); 94981 ('சிறுமி குறித்து தகவலறிந்தவா்கள் 9498184748, 94421 05989, 949'); 01328 ('சிறுமி குறித்து தகவலறிந்தவா்கள் 9498184748, 94421 05989, 949')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok groq/openai/gpt-oss-120b (7s)
-attempt 2 groq/openai/gpt-oss-120b: 3 problems
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+ok groq/qwen/qwen3.8-27b (4s)
+attempt 1 groq/qwen/qwen3.8-27b: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 36, ('இதுகுறித்து வழக்குப்பதிவு செய்த தாராபுரம் போலீசார், ஈரோடு மா'); 35, ('இதுகுறித்து வழக்குப்பதிவு செய்த தாராபுரம் போலீசார், ஈரோடு மா'); 31 ('இதுகுறித்து வழக்குப்பதிவு செய்த தாராபுரம் போலீசார், ஈரோடு மா')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
+free models unavailable: no free model answered: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
+switching away from gemini/gemini-3-flash-preview for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok gemini/gemini-3-flash-preview (12s)
-attempt 2 gemini/gemini-3-flash-preview: 1 problems
-  reel_script has 96 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (1s)
-factcheck by groq/qwen/qwen3.8-27b: 2 problems
-  Missing important fact: The father's name 'Anbazhagan' (அன்பழகன்) is not mentioned in the reel_script, slides_spec, or caption, although it is a key identifier in the article.
-  Missing important fact: The daughter's name 'Yashika' (யாஷிகா) is not mentioned in the reel_script, slides_spec, or caption, although it is a key identifier in the article.
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: Missing important fact: The father's name 'Anbazhagan' (அன்பழகன்) is not mentioned in the reel_script, slides_spec, or caption, although it is a key identifier in the article.
-  fact-check: Missing important fact: The daughter's name 'Yashika' (யாஷிகா) is not mentioned in the reel_script, slides_spec, or caption, although it is a key identifier in the article.
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 98 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3-flash-preview (19s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 180 ('காரணிகள், வட்டத்தின் பரப்பளவை கண்டுபிடித்தல், பையின் மதிப்பு')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  numbers not found in the article: 9442105989, 9498101328
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 94421 ('சிறுமி குறித்து தகவலறிந்தவா்கள் 9498184748, 94421 05989, 949'); 05989, ('சிறுமி குறித்து தகவலறிந்தவா்கள் 9498184748, 94421 05989, 949'); 94981 ('சிறுமி குறித்து தகவலறிந்தவா்கள் 9498184748, 94421 05989, 949'); 01328 ('சிறுமி குறித்து தகவலறிந்தவா்கள் 9498184748, 94421 05989, 949')
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 53 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 92 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 2 problems
-  The reel_script states that farmers 'asked their doubts' (சந்தேகங்களைக் கேட்டறிந்தனர்), which is grammatically incorrect in Tamil; the article states they 'raised/asked their doubts' (சந்தேகங்களைக் கேட்டறிந்தனர் implies they heard the doubts, but the context is farmers asking questions, so the verb usage is awkward or implies the wrong subject performing the action of hearing).
-  The caption footer contains the English text 'Natural pest control demo for coconut farmers, Madathukulam | Tiruppur news', which is not part of the Tamil article and introduces an English summary not present in the source text.
+ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The reel_script states that farmers 'asked their doubts' (சந்தேகங்களைக் கேட்டறிந்தனர்), which is grammatically incorrect in Tamil; the article states they 'raised/asked their doubts' (சந்தேகங்களைக் கேட்டறிந்தனர் implies they heard the doubts, but the context is farmers asking questions, so the verb usage is awkward or implies the wrong subject performing the action of hearing).
-  fact-check: The caption footer contains the English text 'Natural pest control demo for coconut farmers, Madathukulam | Tiruppur news', which is not part of the Tamil article and introduces an English summary not present in the source text.
+  reel_script has 90 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok groq/qwen/qwen3.8-27b (1s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  numbers not found in the article: 9442105989, 9498101328
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 94421 ('சிறுமி குறித்து தகவலறிந்தவா்கள் 9498184748, 94421 05989, 949'); 05989, ('சிறுமி குறித்து தகவலறிந்தவா்கள் 9498184748, 94421 05989, 949'); 94981 ('சிறுமி குறித்து தகவலறிந்தவா்கள் 9498184748, 94421 05989, 949'); 01328 ('சிறுமி குறித்து தகவலறிந்தவா்கள் 9498184748, 94421 05989, 949')
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 92 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+hl1 shortened at a natural break: 'நஞ்சராயன் குளத்தில் கழிவு கொட்டுவதால் கோரிக்கை' -> 'நஞ்சராயன் குளத்தில் கொட்டுவதால் கோரிக்கை'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 1 problems
-  Missing important fact: The reel_script omits that Math Teacher Anitha made the arrangements and Senior Tamil Teacher Saravanan gave thanks, which are key details in the article.
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: Missing important fact: The reel_script omits that Math Teacher Anitha made the arrangements and Senior Tamil Teacher Saravanan gave thanks, which are key details in the article.
-ok groq/qwen/qwen3.8-27b (3s)
-proofread by groq/qwen/qwen3.8-27b: 2 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  Reel script says 'மாணவர்கள் ... மாதிரிகளை காட்சிப்படுத்தினர்' listing only some items; minor omission but reel_script omits the teacher Saravanan's role? (no)
-  Slide 1 line 'ஆசிரியர் அனிதா ஏற்பாடுகளைச் செய்தார்' is an accurate fact; however slide 3 says 'ஆசிரியர் அனிதா' while article says 'கணித ஆசிரியர் அனிதா' — consistent
-  Slides_spec 'hl2' and slide 1 header: the slide 3 title 'கண்காட்சியைப்' and slide 2 title 'மாணவர்களின்' are incomplete/ungrammatical fragments with no clear meaning as headings
-  Slide 1 line 'உடுமலை பூலாங்கிணறு அரசு மேல்நிலைப் பள்ளியில் கணித கண்காட்சி' is grammatically incomplete as a standalone line lacking a verb (கண்காட்சி நடைபெற்றது), making it unclear
-  Reel script omits the fact that ஆசிரியர் சண்முகவேல் welcomed attendees, a key who-did-what detail from the article
-  Reel script omits the fact that முதுகலை தமிழ் ஆசிரியர் சரவணன் gave the vote of thanks — no, it is included; however the reel script omits that the event was in the 'கணிதச்சோலை' event's 200+ attendees being 'பார்வையிட்டனர' — included; main missing item is the explicit opening result/outcome sentence about students' creations impressing (அசத்தல்) is not an issue
-claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: Reel script says 'மாணவர்கள் ... மாதிரிகளை காட்சிப்படுத்தினர்' listing only some items; minor omission but reel_script omits the teacher Saravanan's role? (no)
-  fact-check: Slide 1 line 'ஆசிரியர் அனிதா ஏற்பாடுகளைச் செய்தார்' is an accurate fact; however slide 3 says 'ஆசிரியர் அனிதா' while article says 'கணித ஆசிரியர் அனிதா' — consistent
-  fact-check: Slides_spec 'hl2' and slide 1 header: the slide 3 title 'கண்காட்சியைப்' and slide 2 title 'மாணவர்களின்' are incomplete/ungrammatical fragments with no clear meaning as headings
-  fact-check: Slide 1 line 'உடுமலை பூலாங்கிணறு அரசு மேல்நிலைப் பள்ளியில் கணித கண்காட்சி' is grammatically incomplete as a standalone line lacking a verb (கண்காட்சி நடைபெற்றது), making it unclear
-  fact-check: Reel script omits the fact that ஆசிரியர் சண்முகவேல் welcomed attendees, a key who-did-what detail from the article
-  fact-check: Reel script omits the fact that முதுகலை தமிழ் ஆசிரியர் சரவணன் gave the vote of thanks — no, it is included; however the reel script omits that the event was in the 'கணிதச்சோலை' event's 200+ attendees being 'பார்வையிட்டனர' — included; main missing item is the explicit opening result/outcome sentence about students' creations impressing (அசத்தல்) is not an issue
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m7a2v9kzesta80vz1eq9kyc0` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Used 6150, Requested 1970. Please try again in 9.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
+ok groq/qwen/qwen3.8-27b (4s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 7 problems
-  Headline and reel_script say the 25+ maths works were 'மாணவர் படைப்புகள்' (student works) and the reel says students 'காட்சிப்படுத்தினர்', but the article's exhibition items are only described generally; the article does not explicitly say all 25+ works were made by students (minor attribution, but stated as fact)
-  reel_script says ஆசிரியர் சண்முகவேல் 'வரவேற்புரை வழங்கினார்' (gave welcome address) - article says he 'வரவேற்றார' (welcomed); the caption says 'வரவேற்றார' so the reel's wording is a slight mismatch, though not materially different
-  slides_spec third slide says 'ஆசிரியர் அனிதா ஏற்பாடுகளைச் செய்தார்' - article says Anitha is a maths teacher who arranged the event; the slide omits her subject role, which is a minor omission rather than error
-  slides_spec third slide mixes the audience (students) with the arrangement by Anitha in one bullet group, combining two different facts into one slide block
-  slides_spec second slide lists 'முக்கோண கோண கூடுதல், பின்னங்கள், வர்க்கம் கணம் மாதிரிகள்' - the phrase 'கோண கூடுதல்' is a compressed form that loses the 180-degree detail, making the sentence's meaning unclear in Tamil
-  slides_spec and reel_script attribute the 'பூலாங்கிணறு ஊராட்சி ஒன்றிய தொடக்கப்பள்ளி' participation as students only, while the article says both students and teachers participated, which the slide omits (the 'ஆசிரியர்களும்' part is missing from the slide line)
-  The reel_script's first sentence 'உடுமலை பூலாங்கிணறு அரசு மேல்நிலைப் பள்ளியில் 25க்கும் மேற்பட்ட கணித படைப்புகள் காட்சிப்படுத்தப்பட்டன' combines the school name, the count and the display into one sentence while the headline puts the count after 'மாணவர்', creating inconsistent framing of who made the works
-claude rewrite 3 anthropic/claude-haiku-5-5: 7 problems
-  fact-check: Headline and reel_script say the 25+ maths works were 'மாணவர் படைப்புகள்' (student works) and the reel says students 'காட்சிப்படுத்தினர்', but the article's exhibition items are only described generally; the article does not explicitly say all 25+ works were made by students (minor attribution, but stated as fact)
-  fact-check: reel_script says ஆசிரியர் சண்முகவேல் 'வரவேற்புரை வழங்கினார்' (gave welcome address) - article says he 'வரவேற்றார' (welcomed); the caption says 'வரவேற்றார' so the reel's wording is a slight mismatch, though not materially different
-  fact-check: slides_spec third slide says 'ஆசிரியர் அனிதா ஏற்பாடுகளைச் செய்தார்' - article says Anitha is a maths teacher who arranged the event; the slide omits her subject role, which is a minor omission rather than error
-  fact-check: slides_spec third slide mixes the audience (students) with the arrangement by Anitha in one bullet group, combining two different facts into one slide block
-  fact-check: slides_spec second slide lists 'முக்கோண கோண கூடுதல், பின்னங்கள், வர்க்கம் கணம் மாதிரிகள்' - the phrase 'கோண கூடுதல்' is a compressed form that loses the 180-degree detail, making the sentence's meaning unclear in Tamil
-  fact-check: slides_spec and reel_script attribute the 'பூலாங்கிணறு ஊராட்சி ஒன்றிய தொடக்கப்பள்ளி' participation as students only, while the article says both students and teachers participated, which the slide omits (the 'ஆசிரியர்களும்' part is missing from the slide line)
-  fact-check: The reel_script's first sentence 'உடுமலை பூலாங்கிணறு அரசு மேல்நிலைப் பள்ளியில் 25க்கும் மேற்பட்ட கணித படைப்புகள் காட்சிப்படுத்தப்பட்டன' combines the school name, the count and the display into one sentence while the headline puts the count after 'மாணவர்', creating inconsistent framing of who made the works
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:ge
 real photo: vision check out of free quota
-ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 53 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 53 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Natural pest control demo for coconut fa'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1838","first":"RN-494"}
+images made: 2 for 'Three arrested for stealing kanvali tube'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-2032","first":"RN-496"}
 posting job started at once
-real photo: vision check resting (free quota busy)
+real photo skipped (photo uploaded 2022-01-24 (older than the news)): https://images.dinamalar.com/data/large_2025/Tamil_News_lrg_439246720261202201242.jpg?im=R
+real photo skipped (photo uploaded 2012-03-24 (older than the news)): https://images.dinamalar.com/data/large_2025/Tamil_News_lrg_439145120261201203248.jpg?im=R
+real photo skipped (photo uploaded 2012-02-10 (older than the news)): https://images.dinamalar.com/data/large_2025/Tamil_News_lrg_439144020261201202108.jpg?im=R
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 53 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 53 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Maths exhibition at Udumalaipettai Poola'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-1839","first":"RN-495"}
+images made: 2 for 'Nanjarayan Lake bird sanctuary faces was'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261202-2032","first":"RN-497"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/natural-pest-management-in-the-south-demonstration/4392072
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/math-exhibition-in-government-school/4392042
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/01/schoolgirl-goes-missing-in-avinashi
-candidate filter: collected=3
-to write: 3 Tirupur district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Tirupur; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/three-men-steal-an-eyelid-arrested/4392476
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/is-it-a-bird-sanctuary-or-a-garbage-dump/4392467
+candidate filter: collected=2
+to write: 2 Tirupur district candidates (max 2 stories)
+round: top 2 of 2 candidates
+candidates waiting: 2 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-NOT filed (N) அவிநாசியில் பள்ளி மாணவி மாயம்: duplicate after write
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 77 min
-filed: 2 Tirupur district stories (target 3), reels only
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min
+filed: 2 Tirupur district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":0} 
+All News sheet: {"ok":true,"added":2,"updated":0} 
 stories: 2
