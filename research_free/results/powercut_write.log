@@ -2984,3 +2984,142 @@ filed: 0 Tirupur district stories (target 2), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":1,"updated":1} 
 stories: 0
+writing [N]: திருப்பூர் மாவட்டத்தில் நாளை மின்தடை: 18 இடங்கள், கோயம்புத்த
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+writing [N]: நாளை மறுதினம் (5ம் தேதி) மின் நிறுத்தம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  numbers not found in the article: 1000
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  reel_script: The sentence 'காவல் கண்காணிப்பாளர்ஐ., ஐ ஓ பி வங்கிகள் வழக்கம்போல் செயல்பட்டன' is ungrammatical and contains a nonsensical phrase ('காவல் கண்காணிப்பாளர்ஐ' - Police Superintendent I?); it likely intended to list SBI and IOB banks as per the article.
+  reel_script: Missing the fact that SBI and IOB banks were operational, which is explicitly stated in the article ('விழுப்புரத்தில் எஸ்.பி.ஐ., ஐ.ஓ.பி., உள்ளிட்ட வங்கிகள் செயல்பட்டன').
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: reel_script: The sentence 'காவல் கண்காணிப்பாளர்ஐ., ஐ ஓ பி வங்கிகள் வழக்கம்போல் செயல்பட்டன' is ungrammatical and contains a nonsensical phrase ('காவல் கண்காணிப்பாளர்ஐ' - Police Superintendent I?); it likely intended to list SBI and IOB banks as per the article.
+  fact-check: reel_script: Missing the fact that SBI and IOB banks were operational, which is explicitly stated in the article ('விழுப்புரத்தில் எஸ்.பி.ஐ., ஐ.ஓ.பி., உள்ளிட்ட வங்கிகள் செயல்பட்டன').
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  reel_script incorrectly identifies 'காவல் கண்காணிப்பாளர்' (Police Superintendent) as a bank, whereas the article states 'எஸ்.பி.ஐ.' (SBI) banks were operational.
+  reel_script omits the detail that Secretary Lazar delivered a condemnation speech, which is present in the article and slides_spec.
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: reel_script incorrectly identifies 'காவல் கண்காணிப்பாளர்' (Police Superintendent) as a bank, whereas the article states 'எஸ்.பி.ஐ.' (SBI) banks were operational.
+  fact-check: reel_script omits the detail that Secretary Lazar delivered a condemnation speech, which is present in the article and slides_spec.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (4s)
+proofread by groq/qwen/qwen3.8-27b: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (2s)
+writing [N]: அவிநாசியில் டிசம்பா் 5-இல் மின்தடை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  numbers not found in the article: 25
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 13 ('திருப்பூர் மாவட்டம் - மின்தடை ஏற்படும் பகுதிகள்: 18 இடங்கள்,'); 9 ('திருப்பூர் மாவட்டம் - மின்தடை ஏற்படும் பகுதிகள்: 18 இடங்கள்,'); 13 ('திருப்பூர் மாவட்டத்தில் நாளை மின்தடை: 18 இடங்கள், கோயம்புத்த'); 9 ('திருப்பூர் மாவட்டத்தில் நாளை மின்தடை: 18 இடங்கள், கோயம்புத்த')
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says 'நாளை' (tomorrow), but the article gives only the date 5 December, with no relative day reference
+  reel_script says 'காவல் கண்காணிப்பாளர்அப்பேரல்' (Superintendent of Police), which mistranslates 'எஸ்.பி.அப்பேரல்' (SP Apparel, a company name) and adds a role that is not in the article
+  reel_script says the power cut is 'இந்த மின்தடை' due to maintenance but the article says it is 'மின் விநியோகம் நிறுத்தப்படும்' by the electricity board, a minor wording shift; the reel also states 'மின்சாரம் நிறுத்தப்படும் நேரத்துக்கு முன் மொபைல் சார்ஜ் செய்து, குடிநீரை தயார் செய்துகொள்ளுங்கள்' which is advice not in the article
+  reel_script lists the areas but omits 'சின்னேரிபாளையம' and 'முத்துசெட்டிபாளையம' from the listed areas, so the list is incomplete compared with the article
+  slides_spec 'மேலும் பகுதிகள்' slide lists 'எஸ்.பி.அப்பேரல் பகுதி' as an area, mislabelling a company name as an area
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script says 'நாளை' (tomorrow), but the article gives only the date 5 December, with no relative day reference
+  fact-check: reel_script says 'காவல் கண்காணிப்பாளர்அப்பேரல்' (Superintendent of Police), which mistranslates 'எஸ்.பி.அப்பேரல்' (SP Apparel, a company name) and adds a role that is not in the article
+  fact-check: reel_script says the power cut is 'இந்த மின்தடை' due to maintenance but the article says it is 'மின் விநியோகம் நிறுத்தப்படும்' by the electricity board, a minor wording shift; the reel also states 'மின்சாரம் நிறுத்தப்படும் நேரத்துக்கு முன் மொபைல் சார்ஜ் செய்து, குடிநீரை தயார் செய்துகொள்ளுங்கள்' which is advice not in the article
+  fact-check: reel_script lists the areas but omits 'சின்னேரிபாளையம' and 'முத்துசெட்டிபாளையம' from the listed areas, so the list is incomplete compared with the article
+  fact-check: slides_spec 'மேலும் பகுதிகள்' slide lists 'எஸ்.பி.அப்பேரல் பகுதி' as an area, mislabelling a company name as an area
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 13 ('திருப்பூர் மாவட்டம் - மின்தடை ஏற்படும் பகுதிகள்: 18 இடங்கள்,'); 9 ('திருப்பூர் மாவட்டம் - மின்தடை ஏற்படும் பகுதிகள்: 18 இடங்கள்,'); 13 ('திருப்பூர் மாவட்டத்தில் நாளை மின்தடை: 18 இடங்கள், கோயம்புத்த'); 9 ('திருப்பூர் மாவட்டத்தில் நாளை மின்தடை: 18 இடங்கள், கோயம்புத்த')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/02/அவிநாசியில்-டிசம்பா்-5-இல்-மின்தடை
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/tomorrow-5th-power-outage/4393544
+manual link added: https://tamil.samayam.com/tamil-nadu/news/power-outage-in-tamilnadu-on-december-4-2026-due-to-maintenance-work/articleshow/136415191.cms#district-section
+candidate filter: collected=3
+to write: 3 Tirupur district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Tirupur; time left 39 min
+try (N) manual=True: https://tamil.samayam.com/tamil-nadu/news/power-outage-in-ta
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+NOT filed (N) நாளை மறுதினம் (5ம் தேதி) மின் நிறுத்தம்: not Tirupur district news (the story's first lines name another place and no Tirupur place)
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
+NOT filed (N) அவிநாசியில் டிசம்பா் 5-இல் மின்தடை: duplicate after write
+NOT filed (N) திருப்பூர் மாவட்டத்தில் நாளை மின்தடை: 18 இடங்கள், : duplicate after write
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 0}, time left 37 min
+filed: 0 Tirupur district stories (target 3), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":1,"updated":2} 
+stories: 0
