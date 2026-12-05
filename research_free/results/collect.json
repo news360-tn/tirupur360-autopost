@@ -3,9 +3,9 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/are-ritanya-s-parents-trying-to-destroy-the-video-evidence/4394998",
   "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/rainwater-harvesting-infrastructure-in-government-hospital/4394876",
   "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/incinerated-garbage-is-a-questionable-environment/4394887",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/aebc-chief-stresses-need-for-more-incentives-to-deal-with-repo-rate-hike/4394476",
   "candidate filter: collected=3",
   "to write: 3 Tirupur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -13,36 +13,133 @@
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru",
-  "NOT filed (N) எரியூட்டப்படும் குப்பைக்கழிவு கேள்விக்குறியாகும் ச: all free models failed: no usable answer from the models",
-  "NOT filed (N) வீடியோ ஆதாரத்தை அழிக்க முயல்வதா? ரிதன்யா பெற்றோர் : all free models failed: no usable answer from the models",
+  "NOT filed (N) ‘ரெப்போ ரேட்’ உயர்வை சமாளிக்க கூடுதல் சலுகை மிகவும: not Tirupur district news (the story's first lines name another place and no Tirupur place)",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "posting job started at once",
   "NOT filed (N) அரசு மருத்துவமனையில் மழைநீர் சேகரிப்பு கட்டமைப்பு!: all free models failed: no usable answer from the models",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 0}, time left 78 min",
-  "filed: 0 Tirupur district stories (target 3), reels only",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 78 min",
+  "filed: 1 Tirupur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":1}"
+  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":2}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (11s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3.6-flash (18s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (16s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (15s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (13s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
+  "ok gemini/gemini-3-flash-preview (13s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
   "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7"
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/qwen/qwen3.8-27b (1s)",
+  "ok groq/openai/gpt-oss-120b (6s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/qwen/qwen3.8-27b (1s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7"
  ],
- "stories": []
+ "stories": [
+  {
+   "tamil_headline": "உடுமலையில் வீணாகும் கண்காணிப்பு கேமராக்கள்: நகரின் பாதுகாப்பு கேள்விக்குறி",
+   "english_headline": "Udumalaipettai CCTV cameras non-functional due to lack of maintenance; security at risk",
+   "category": "Crime & Safety",
+   "location": "Udumalaipettai town, Tirupur district",
+   "importance": "High",
+   "scope": "local",
+   "post_to": "Tirupur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "பாதுகாப்பு",
+    "loc": "உடுமலை",
+    "hl1": "உடுமலையில் வீணாகும் கேமராக்கள்",
+    "hl2": "100-க்கும் மேற்பட்டவை பழுது",
+    "slides": [
+     {
+      "title": "எத்தனை கேமராக்கள்?",
+      "lines": [
+       "நகராட்சி சார்பில் <b>96</b> கேமராக்கள்",
+       "போலீஸ், தன்னார்வலர்கள் மூலம் <b>78</b>",
+       "உடுமலை நகரின் <b>33</b> வார்டுகளில் அமைப்பு"
+      ]
+     },
+     {
+      "title": "திட்டம் என்ன?",
+      "lines": [
+       "ரூ. <b>40 லட்சம்</b> செலவில் திட்டம்",
+       "கட்டுப்பாட்டு அறை பஸ் ஸ்டாண்டில் உள்ளது",
+       "தற்போது <b>30</b> கேமராக்கள் மட்டுமே இயக்கம்"
+      ]
+     },
+     {
+      "title": "என்ன பிரச்சனை?",
+      "lines": [
+       "பராமரிப்பு இல்லாததால் கேமராக்கள் பழுது",
+       "பராமரிப்பு நிதி ரூ. <b>4.90 லட்சம்</b> ஒதுக்கப்பட்டது",
+       "பாதுகாப்பை உறுதி செய்ய மக்கள் கோரிக்கை"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "உடுமலையில் பராமரிப்பு இல்லாததால் கண்காணிப்பு கேமராக்கள் வீணாகி வருகின்றன. உடுமலை நகரப் பகுதிகளில் குற்றங்களைத் தடுக்க போலீஸ் மற்றும் தன்னார்வ அமைப்புகள் சார்பில் 78 கேமராக்கள் பொருத்தப்பட்டன. மேலும் நகராட்சி சார்பில் நமக்கு நாமே திட்டத்தின் கீழ் 33 வார்டுகளிலும் 96 கேமராக்கள் பொருத்தப்பட்டன. சுமார் 40 லட்சம் ரூபாய் செலவில் பேருந்து நிலையம், தளி சாலை, தாராபுரம் சாலை உள்ளிட்ட முக்கிய இடங்களில் இவை அமைக்கப்பட்டன. இந்த கேமராக்கள் அனைத்தும் உடுமலை பேருந்து நிலைய போலீஸ் நிலையத்தில் உள்ள கட்டுப்பாட்டு அறையுடன் இணைக்கப்பட்டன. ஆனால் கடந்த பல மாதங்களாகப் பராமரிப்பு இல்லாததால் பெரும்பாலான கேமராக்கள் செயல்படாமல் உள்ளன. தற்போது போலீஸ் மற்றும் குடியிருப்போர் சங்கங்கள் அமைத்த 30 கேமராக்கள் மட்டுமே பயன்பாட்டில் உள்ளன. பராமரிப்புப் பணிகளுக்காக நகராட்சி சார்பில் ஒருமுறை 4.90 லட்சம் ரூபாய் ஒதுக்கப்பட்டது. இருந்தும் நிதி பற்றாக்குறையால் போலீசாரும், கண்காணிப்பு இல்லாததால் நகராட்சி அதிகாரிகளும் இதைக் கண்டுகொள்ளவில்லை. இதனால் குற்றவாளிகளைக் கண்டறிவதில் சிக்கல் ஏற்பட்டு நகரின் பாதுகாப்பு கேள்விக்குறியாகி உள்ளது. அனைத்து கேமராக்களையும் சீரமைக்க பொதுமக்கள் கோரிக்கை விடுத்துள்ளனர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 உடுமலையில் வீணாகும் கண்காணிப்பு கேமராக்கள்: நகரின் பாதுகாப்பு கேள்விக்குறி\n\n📰 முழு விவரம்:\nஉடுமலை நகரப் பகுதிகளில் குற்றங்களைத் தடுக்கவும், குற்றவாளிகளைக் கண்டறியவும் நகரின் பல்வேறு இடங்களில் கண்காணிப்பு கேமராக்கள் பொருத்தப்பட்டன. போலீஸ் மற்றும் தன்னார்வ அமைப்புகள் சார்பில் 78 கேமராக்களும், நகராட்சி சார்பில் நமக்கு நாமே திட்டத்தின் கீழ் 33 வார்டுகளில் 96 கேமராக்களும் அமைக்கப்பட்டன. சுமார் 40 லட்சம் ரூபாய் செலவில் பேருந்து நிலையம், தளி சாலை, தாராபுரம் சாலை, திருப்பூர் சாலை மற்றும் குடியிருப்பு பகுதிகளில் இவை பொருத்தப்பட்டன.\nஇவை அனைத்தும் பேருந்து நிலைய போலீஸ் நிலைய கட்டுப்பாட்டு அறையுடன் இணைக்கப்பட்டன. ஆனால் பராமரிப்பு இல்லாததால் தற்போது 100-க்கும் மேற்பட்ட கேமராக்கள் செயல்படாமல் உள்ளன. தற்போது 30 கேமராக்கள் மட்டுமே இயங்கி வருகின்றன. பராமரிப்புப் பணிகளுக்காக நகராட்சி சார்பில் ஒருமுறை 4.90 லட்சம் ரூபாய் ஒதுக்கப்பட்டது. இருந்தும் நிதி பற்றாக்குறையால் போலீசாரும், கண்காணிப்பு இல்லாததால் நகராட்சி அதிகாரிகளும் இதைக் கண்டுகொள்ளவில்லை எனப் புகார் எழுந்துள்ளது. இதனால் நகரின் பாதுகாப்பு பாதிக்கப்பட்டுள்ளது.\n\n📍 இடம்: உடுமலை நகரம், திருப்பூர் மாவட்டம்\n💰 திட்ட மதிப்பு: ரூ. 40 லட்சம்\n📹 கேமராக்கள்: 78 (போலீஸ்/தன்னார்வலர்கள்), 96 (நகராட்சி)\n👮 நடவடிக்கை: கேமராக்களை சீரமைக்க பொதுமக்கள் கோரிக்கை\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்.\n\nUdumalaipettai CCTV cameras maintenance issue | Tiruppur news\n📍 Udumalaipettai, Tirupur | 05 December 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Udumalaipettai #பாதுகாப்பு #TiruppurNews",
+   "prompts": "A broken CCTV camera hangs loosely from a concrete pole on a busy street in Udumalaipettai town, its lens cracked and cable dangling. The location is a main road intersection near the bus stand, with typical Tirupur district traffic including autorickshaws and two-wheelers passing by. In the background, a police officer in khaki uniform stands near a parked police jeep, looking towards the damaged equipment. The camera is mounted high on the pole, showing signs of rust and dust. Daylight illuminates the scene, highlighting the disrepair of the public safety infrastructure. The shot is taken from eye level with a 35 mm lens, wide enough to show the street context and the police presence, emphasizing the failure of the surveillance system in this specific town area. Photorealistic press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of a dusty, non-functional CCTV camera mounted on a metal bracket attached to a concrete utility pole. The camera body is grey and covered in dirt, with a visible crack in the lens cover. A thick black cable hangs loosely from the back of the camera, disconnected or frayed, indicating a lack of maintenance. In the blurred background, the facade of a local shop and a glimpse of a Tamil Nadu police jeep are visible, situating the object in a public urban space. The lighting is natural daylight, casting soft shadows on the camera housing. The camera angle is slightly high, focusing entirely on the broken equipment to highlight the specific issue of non-functional security devices in Udumalaipettai. Photorealistic press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/incinerated-garbage-is-a-questionable-environment/4394887",
+   "published": "2026-12-04T21:44:36+05:30",
+   "verification": "DRAFT (gemini/gemini-3-flash-preview) - NOT CLEAN, held from posting - problems: reel_script must tell how the story ENDED, as the article's last lines say ('எரியூட்டப்படும் குப்பைக்கழிவு கேள்விக்குறியாகும் சுற்றுச்சூழல்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown; numbers not found in the article: 100",
+   "note": "free-model draft gemini/gemini-3-flash-preview, 3 attempt(s), 2 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261205/d1133b6aa6206043.jpg",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261205/155765d81a1d8de3.jpg"
+   ]
+  }
+ ]
 }
