@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-05 | `8e88d51` | Sheet status Expired for news older than 24 h (Apps Script expire action) |
+| 2026-12-05 | `fd74b6d` | stories shared / Instagram pause |
 | 2026-12-05 | `216e2ca` | Power cut news is never dropped by age; e-mail alert when a power cut is not posted 1 hour after filing |
 | 2026-12-05 | `4abbeca` | stories shared / Instagram pause |
 | 2026-12-05 | `b6064da` | stories shared / Instagram pause |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-05 | `ad05f78` | stories shared / Instagram pause |
 | 2026-12-05 | `9e89d2e` | stories shared / Instagram pause |
 | 2026-12-05 | `5df53b5` | stories shared / Instagram pause |
-| 2026-12-05 | `14840f0` | stories shared / Instagram pause |
-| 2026-12-05 | `a8efb3a` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
