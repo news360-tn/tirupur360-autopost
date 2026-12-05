@@ -288,7 +288,8 @@
    "score": 11.0,
    "power_cut": false,
    "listed_at": "2026-12-05T22:32:41.599268+05:30",
-   "picked_at": "2026-12-05T22:34:54.075052+05:30"
+   "picked_at": "2026-12-05T22:34:54.075052+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models"
   },
   "C6e8166f": {
    "id": "C6e8166f",
@@ -301,7 +302,8 @@
    "score": 10.0,
    "power_cut": false,
    "listed_at": "2026-12-05T22:32:41.599268+05:30",
-   "picked_at": "2026-12-05T22:34:54.075054+05:30"
+   "picked_at": "2026-12-05T22:34:54.075054+05:30",
+   "refused": "not filed: bad draft: 'scenes'"
   },
   "Ca5b46ac": {
    "id": "Ca5b46ac",
@@ -1603,7 +1605,11 @@
    "written": [
     "C366aaa3",
     "C6e8166f"
-   ]
+   ],
+   "refused": {
+    "C6e8166f": "not filed: bad draft: 'scenes'",
+    "C366aaa3": "not filed: all free models failed: no usable answer from the models"
+   }
   }
  },
  "retry": {},
