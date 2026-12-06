@@ -1,80 +1,128 @@
-writing [N]: பாதாள சாக்கடை குழாய் சீரமைப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 writing [N]: டில்லியில் பிப்., 17 முதல் 20 வரை ‘பாரத் டெக்ஸ்’: கண்காட்சிய
+writing [N]: ஆபாச பேச்சால் ஆயுதப்படைக்கு ஏட்டு மாற்றம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-writing [N]: 9ம் தேதி மக்கள் தொடர்பு முகாம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (38s)
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('நீதிமன்றத்தில் நியாயத்தை எடுத்து வைத்து, நிரபராதி என வெளியே வருவோம்
-- வேலு, முன்னாள் அமைச்சர், தி.மு.க., @@quote@@ 9ம் தேதி மக்கள் தொடர்பு முகாம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 28 ('கடந்த 28ம் தேதி, கள்ளக்குறிச்சி நீதித்துறை நடுவர் நீதிமன்ற ந'); 13 ('இதற்கிடையில், அந்த பெண் அதிகாரி, நவம்பர் 13ம் தேதி கள்ளக்குற'); 2 ('இதற்கிடையில், அந்த பெண் அதிகாரி, நவம்பர் 13ம் தேதி கள்ளக்குற'); 7 ('போலீசார் அவரை சமாதானப்படுத்தி, காலை, 7:00 மணிக்கு, கள்ளக்குற'); 9 ('எம்.எல்.ஏ.,விடம், விசாரணை முடிந்து, காலை, 9:30 மணியளவில், கள'); 10 ('இதையடுத்து காலை, 10:20 மணிக்கு, கடலூர் மத்திய சிறைக்கு அழைத்')
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (25s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (19s)
-attempt 2 gemini/gemini-3-flash-preview: 6 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script must tell how the story ENDED, as the article's last lines say ('நீதிமன்றத்தில் நியாயத்தை எடுத்து வைத்து, நிரபராதி என வெளியே வருவோம்
-- வேலு, முன்னாள் அமைச்சர், தி.மு.க., @@quote@@ 9ம் தேதி மக்கள் தொடர்பு முகாம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption needs 5 hashtags (Instagram max), has 6
-  hl1 (the first headline on screen) must name the place 'கள்ளக்குறிச்சி - ஈரோடு', e.g. 'கள்ளக்குறிச்சி - ஈரோடு: ...' or 'கள்ளக்குறிச்சி - ஈரோடு-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 28 ('கடந்த 28ம் தேதி, கள்ளக்குறிச்சி நீதித்துறை நடுவர் நீதிமன்ற ந')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+ok groq/openai/gpt-oss-120b (6s)
+factcheck by groq/openai/gpt-oss-120b: 5 problems
+  Slide line "எல்.இ.டி திரை மீது கல்வீச்சு" is nonsensical Tamil
+  Police officer is misidentified as "உதவி ஆய்வாளர்"/"காவல் உதவி ஆய்வாளர்" instead of the article’s "ஏ.எஸ்.ஐ., நாராயணப்பா"
+  Draft says the officer was "பணியிடை நீக்கம்" (dismissed) while article says he was "சஸ்பெண்ட்" (suspended)
+  Reel script and slides omit the officer’s name "நாராயணப்பா", an important fact from the article
+  Caption includes a specific date "5 டிசம்பர் 2026" which is not stated in the article
+attempt 1 gemini/gemini-3-flash-preview: 5 problems
+  fact-check: Slide line "எல்.இ.டி திரை மீது கல்வீச்சு" is nonsensical Tamil
+  fact-check: Police officer is misidentified as "உதவி ஆய்வாளர்"/"காவல் உதவி ஆய்வாளர்" instead of the article’s "ஏ.எஸ்.ஐ., நாராயணப்பா"
+  fact-check: Draft says the officer was "பணியிடை நீக்கம்" (dismissed) while article says he was "சஸ்பெண்ட்" (suspended)
+  fact-check: Reel script and slides omit the officer’s name "நாராயணப்பா", an important fact from the article
+  fact-check: Caption includes a specific date "5 டிசம்பர் 2026" which is not stated in the article
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-claude rewrite failed: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-claude rewrite failed: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-claude rewrite failed: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go
+ok groq/qwen/qwen3.8-27b (1s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  reel_script incorrectly identifies the police officer as 'ஹெச்.ஏ எல் உதவி ஆய்வாளர்' (HAL Assistant Investigator), whereas the article states he is 'ஹெச்.ஏ.எல்., உதவி எஸ்.ஏ.' (HAL Assistant Superintendent) and later refers to him as 'ஏ.எஸ்.ஐ.' (A.S.I.).
+  reel_script contains a grammatical error in the sentence 'அவரைத் தடுக்க வந்த ஹெச்.ஏ எல் உதவி ஆய்வாளர் போலீசாரை ஆபாச வார்த்தைகளால் திட்டினார்', which implies the officer abused the police, instead of stating that the YouTuber abused the officer.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: reel_script incorrectly identifies the police officer as 'ஹெச்.ஏ எல் உதவி ஆய்வாளர்' (HAL Assistant Investigator), whereas the article states he is 'ஹெச்.ஏ.எல்., உதவி எஸ்.ஏ.' (HAL Assistant Superintendent) and later refers to him as 'ஏ.எஸ்.ஐ.' (A.S.I.).
+  fact-check: reel_script contains a grammatical error in the sentence 'அவரைத் தடுக்க வந்த ஹெச்.ஏ எல் உதவி ஆய்வாளர் போலீசாரை ஆபாச வார்த்தைகளால் திட்டினார்', which implies the officer abused the police, instead of stating that the YouTuber abused the officer.
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  slides must have 3 or 4 items
+  reel_script has 40 words; need 95-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'திருப்பூர்', e.g. 'திருப்பூர்: ...' or 'திருப்பூர்-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (11s)
-proofread by groq/qwen/qwen3.8-27b: 2 problems
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 1 problems
+  Slide 2, Line 1 is an incomplete sentence fragment ('H.A.L. Assistant S.A. Narayanappa Sonu's hair') that lacks a verb and does not clearly convey the action of pulling the hair as stated in the article and other parts of the draft.
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: Slide 2, Line 1 is an incomplete sentence fragment ('H.A.L. Assistant S.A. Narayanappa Sonu's hair') that lacks a verb and does not clearly convey the action of pulling the hair as stated in the article and other parts of the draft.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 55 words; need 95-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 62 words; need 95-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'திருப்பூர்', e.g. 'திருப்பூர்: ...' or 'திருப்பூர்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (3s)
+proofread by groq/qwen/qwen3.8-27b: 2 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (5s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+ok anthropic/claude-haiku-5-5
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
-image brief failed, using the writer's image prompt: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to acces
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
+real photo: vision check out of free quota
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Bharat Tex in Delhi from 17 to 20 Feb: T'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1030","first":"RN-557"}
+posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/mass-communication-camp-on-9th/4395762
 manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/bharat-tex-in-delhi-17-to-20-tiruppur-exporters-interested-in-participating-in-the-exhibition/4395805
 manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/underwater-sewerage-tube-renovation/4395751
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/shift-to-armed-forces-due-to-vulgarity/4395600
 candidate filter: collected=3
 to write: 3 Tirupur district candidates (max 3 stories)
 round: top 3 of 3 candidates
@@ -82,11 +130,12 @@ candidates waiting: 3 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-NOT filed (N) டில்லியில் பிப்., 17 முதல் 20 வரை ‘பாரத் டெக்ஸ்’: : all free models failed: no usable answer from the models
-NOT filed (N) பாதாள சாக்கடை குழாய் சீரமைப்பு: all free models failed: no usable answer from the models
-NOT filed (N) 9ம் தேதி மக்கள் தொடர்பு முகாம்: not Tirupur district news (the story's first lines name another place and no Tirupur place)
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 0}, time left 77 min
-filed: 0 Tirupur district stories (target 3), reels only
+skip (N) could not open:  [https://www.dinamalar.com/news/tamil-nadu-district-news-tiru] HTTPSConnectionPool(host='www.dinamalar.com', port=443): Read timed out. (read t
+NOT filed (N) ஆபாச பேச்சால் ஆயுதப்படைக்கு ஏட்டு மாற்றம்: not Tirupur district news (the story's first lines name another place and no Tirupur place)
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+posting job started at once
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 77 min
+filed: 1 Tirupur district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":1,"updated":2} 
-stories: 0
+stories: 1
