@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-06 | `ad16e17` | Brighter, district-specific news picture prompt |
-| 2026-12-06 | `79a77af` | stories shared / Instagram pause |
-| 2026-12-06 | `e179a82` | Use 3 pictures per reel on every page |
-| 2026-12-06 | `69b4ea4` | pick: picked news saved |
-| 2026-12-06 | `870f952` | pick: picked news saved |
-| 2026-12-06 | `f370252` | pick: list sent |
-| 2026-12-06 | `00b2eb9` | stories shared / Instagram pause |
-| 2026-12-06 | `fb57e4a` | stories shared / Instagram pause |
-| 2026-12-06 | `ef5aafe` | Use one hashtag rule on Instagram, Facebook and YouTube |
-| 2026-12-06 | `21b5127` | stories shared / Instagram pause |
-| 2026-12-06 | `03a1890` | stories shared / Instagram pause |
-| 2026-12-06 | `5b3a120` | stories shared / Instagram pause |
-| 2026-12-06 | `69af68c` | autofix: corrected held news |
-| 2026-12-06 | `529c6fb` | goldrate posted |
-| 2026-12-06 | `5bd1d12` | stories shared / Instagram pause |
-| 2026-12-06 | `39ed719` | stories shared / Instagram pause |
-| 2026-12-06 | `8edb34e` | stories shared / Instagram pause |
-| 2026-12-06 | `33e6266` | stories shared / Instagram pause |
-| 2026-12-06 | `a407425` | stories shared / Instagram pause |
-| 2026-12-06 | `d624d2f` | stories shared / Instagram pause |
-| 2026-12-06 | `53c93f4` | pick: written and posted |
-| 2026-12-06 | `86db567` | pick: picked news saved |
-| 2026-12-06 | `8c8af0b` | pick: picked news saved |
-| 2026-12-06 | `704c4d2` | pick: list sent |
-| 2026-12-06 | `0b256c2` | stories shared / Instagram pause |
-| 2026-12-06 | `156471b` | stories shared / Instagram pause |
-| 2026-12-06 | `503176c` | pick: written and posted |
-| 2026-12-06 | `5afcf06` | pick: picked news saved |
-| 2026-12-06 | `f09fcab` | pick: picked news saved |
-| 2026-12-06 | `729616f` | pick: list sent |
+| 2026-12-06 | `ddc2540` | Dinamalar: write each story from its own article only |
+| 2026-12-06 | `7798a26` | stories shared / Instagram pause |
+| 2026-12-06 | `78d4156` | stories shared / Instagram pause |
+| 2026-12-06 | `73f5163` | stories shared / Instagram pause |
+| 2026-12-06 | `cbf7879` | stories shared / Instagram pause |
+| 2026-12-06 | `b710887` | stories shared / Instagram pause |
+| 2026-12-06 | `5bd63f4` | pick: written and posted |
+| 2026-12-06 | `3694b29` | facebook RN-562 |
+| 2026-12-06 | `29a9661` | posted RN-562 |
+| 2026-12-06 | `47aacc1` | stories shared / Instagram pause |
+| 2026-12-06 | `8e5a03c` | pick: picked news saved |
+| 2026-12-06 | `91aea3d` | pick: picked news saved |
+| 2026-12-06 | `2c81a9f` | pick: list sent |
+| 2026-12-06 | `6a0fc84` | stories shared / Instagram pause |
+| 2026-12-06 | `a0b3e26` | stories shared / Instagram pause |
+| 2026-12-06 | `cca51a4` | stories shared / Instagram pause |
+| 2026-12-06 | `58ac304` | stories shared / Instagram pause |
+| 2026-12-06 | `5840b74` | stories shared / Instagram pause |
+| 2026-12-06 | `991b3a0` | stories shared / Instagram pause |
+| 2026-12-06 | `9f4347d` | stories shared / Instagram pause |
+| 2026-12-06 | `59f6bdd` | stories shared / Instagram pause |
+| 2026-12-06 | `356f8cf` | stories shared / Instagram pause |
+| 2026-12-06 | `4976125` | pick: written and posted |
+| 2026-12-06 | `7340752` | pick: picked news saved |
+| 2026-12-06 | `db3909c` | pick: picked news saved |
+| 2026-12-06 | `820e4f1` | pick: list sent |
+| 2026-12-06 | `9fc4908` | stories shared / Instagram pause |
+| 2026-12-06 | `4079478` | stories shared / Instagram pause |
+| 2026-12-06 | `d3df89d` | stories shared / Instagram pause |
+| 2026-12-06 | `128ed09` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
