@@ -1,201 +1,117 @@
-writing [N]: நெல் நடவு பணியில் வேளாண் மாணவியர்
+writing [N]: சாலை வசதி ஏற்படுத்தப்படுமா?
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-writing [N]: மாநில வாலிபால் போட்டி துள்ளிக்குதிக்கும் வீரர்கள்
+writing [N]: சாலை இருள்மயம்... செல்லவோ பயமயம்
+writing [N]: நகரில் திறந்தவெளி இறைச்சிக்கடைகளால் சிக்கல்! சந்தைக்குள் தனி
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-writing [N]: அவசர அவசியம்! நிதிச்சுமையை குறைக்க அரசு சலுகை: ‘ரெப்போ ரேட்’
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+ok gemini/gemini-3.5-flash (16s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.5-flash (2s)
+factcheck by gemini/gemini-3.5-flash: 0 problems
+attempt 1 gemini/gemini-3.5-flash: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (22s)
+ok gemini/gemini-3.6-flash (19s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.5-flash: Expecting ',' delimiter: line 1 column 1450 (char 1449)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (13s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (20s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
-  numbers not found in the article: 9
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (46s)
-factcheck by gemini/gemini-3-flash-preview: 5 problems
-  The date 'December 5' is not mentioned in the article.
-  The draft incorrectly groups 12 government-aided schools and 209 matriculation players together, and Slide 2 misattributes the number 12 to matriculation schools, whereas the article lists them as separate categories.
-  The draft invents a specific schedule (quarter-finals today, semi-finals and finals tomorrow) that is not specified in the article.
-  The caption includes invented details regarding the event's coordination by the education department and a suggestion for spectators to cheer the players.
-  The article headline mentions a Volleyball competition, while the draft and article body refer to a Football competition.
-attempt 1 gemini/gemini-3-flash-preview: 5 problems
-  fact-check: The date 'December 5' is not mentioned in the article.
-  fact-check: The draft incorrectly groups 12 government-aided schools and 209 matriculation players together, and Slide 2 misattributes the number 12 to matriculation schools, whereas the article lists them as separate categories.
-  fact-check: The draft invents a specific schedule (quarter-finals today, semi-finals and finals tomorrow) that is not specified in the article.
-  fact-check: The caption includes invented details regarding the event's coordination by the education department and a suggestion for spectators to cheer the players.
-  fact-check: The article headline mentions a Volleyball competition, while the draft and article body refer to a Football competition.
+fail gemini/gemini-3.6-flash: Expecting ',' delimiter: line 1 column 1169 (char 1168)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+ok gemini/gemini-3-flash-preview (9s)
+proofread rejected (2 problems)
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (16s)
-attempt 2 gemini/gemini-3-flash-preview: 1 problems
-  numbers not found in the article: 9
+ok gemini/gemini-3-flash-preview (12s)
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+attempt 1 gemini/gemini-3.6-flash: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (10s)
 fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-ok groq/openai/gpt-oss-120b (7s)
-attempt 2 groq/openai/gpt-oss-120b: 3 problems
-  missing key: reel_script
-  missing key: caption
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
+ok groq/qwen/qwen3.8-27b (3s)
+attempt 1 groq/qwen/qwen3.8-27b: 1 problems
+  hl1 is 52 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+ok groq/openai/gpt-oss-120b (4s)
+proofread rejected (1 problems)
   missing key: scenes
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+not available on this plan: groq/openai/gpt-oss-120b
+ok anthropic/claude-haiku-5-5
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 57 words; need 69-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generati
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 400: {"error":{"message":"Failed to generate JSON. Ple
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+  reel_script has 51 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The article describes the tournament as 'மாநில வாலிபால் போட்டி' (state volleyball tournament) in the headline, but the body text consistently says 'மாநில மாணவர் கால்பந்து போட்டி' (state student football tournament); the draft uses football, which matches the body but the article's own headline conflicts, so the sport is ambiguous in the source — draft is consistent with body text
-  The article says the tournament 'துவங்கியது' yesterday; the draft says 'நேற்று தொடங்கின' in reel_script, which is consistent, but the reel_script says 'இந்தப் போட்டி நடைபெறுகிறது' and 'போட்டியில் உள்ளனர' which is acceptable; no clear error found beyond the sport ambiguity
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The article describes the tournament as 'மாநில வாலிபால் போட்டி' (state volleyball tournament) in the headline, but the body text consistently says 'மாநில மாணவர் கால்பந்து போட்டி' (state student football tournament); the draft uses football, which matches the body but the article's own headline conflicts, so the sport is ambiguous in the source — draft is consistent with body text
-  fact-check: The article says the tournament 'துவங்கியது' yesterday; the draft says 'நேற்று தொடங்கின' in reel_script, which is consistent, but the reel_script says 'இந்தப் போட்டி நடைபெறுகிறது' and 'போட்டியில் உள்ளனர' which is acceptable; no clear error found beyond the sport ambiguity
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  slides_spec.loc 'கரூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok groq/qwen/qwen3.8-27b (1s)
-factcheck by groq/qwen/qwen3.8-27b: 2 problems
-  The reel_script states that the 176 and 209 players are included in the total of 703 (using 'இதில் அடங்குவர்'), which contradicts the article's math (176 + 209 + 2 = 387, not 703) and implies the other ~316 players are unaccounted for or the total is wrong.
-  The reel_script omits the specific number of players from the two S.D.A.T. teams, stating only that they participated, whereas the article specifies 'two S.D.A.T. team players' (implying 2 players total or 2 teams, but the draft is vague compared to the source's specific count context).
 claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The reel_script states that the 176 and 209 players are included in the total of 703 (using 'இதில் அடங்குவர்'), which contradicts the article's math (176 + 209 + 2 = 387, not 703) and implies the other ~316 players are unaccounted for or the total is wrong.
-  fact-check: The reel_script omits the specific number of players from the two S.D.A.T. teams, stating only that they participated, whereas the article specifies 'two S.D.A.T. team players' (implying 2 players total or 2 teams, but the draft is vague compared to the source's specific count context).
+  reel_script has 50 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'அப்பனநல்லூர்', e.g. 'அப்பனநல்லூர்: ...' or 'அப்பனநல்லூர்-இல் ...' - viewers share news of their own area
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  slides must have 3 or 4 items
+  reel_script has 49 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-claude answer not JSON (Expecting ',' delimiter: line 1 column 3650 (char 3649)); stop_reason=end_turn blocks=['text'] usage={'input_tokens': 1531, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 14374, 'cache_creation': {'ephemeral_5m_input_tokens': 0, 'ephemeral_1h_input_tokens': 0}, 'output_tokens': 2421, 'output_tokens_details': {'thinking_tokens': 0}, 'service_tier': 'standard', 'inference_geo': 'global', 'speed': 'standard'} head='{"tamil_headline": "கரூர்: புலியூரில் இலை சாறு பயிற்சி முகாம்", "english_headline": "Karur: leaf extract training camp held at Puliyur village", "category": "Weather & Agriculture", "location": "Puliy'
-claude rewrite failed: Expecting ',' delimiter: line 1 column 3650 (char 3649)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok groq/qwen/qwen3.8-27b (4s)
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (9s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok anthropic/claude-haiku-5-5
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The article says the event is a 'மாநில வாலிபால்' (volleyball) tournament in the headline, but the draft calls it a football (கால்பந்து) tournament throughout the headline, reel_script, slides_spec and caption. The article body also says 'கால்பந்து போட்டி', so the headline and body conflict; the draft follows the body without noting the discrepancy.
-  The article says the tournament started 'நேற்று' (yesterday). The draft's caption and reel_script treat this consistently, but the slides_spec line 'நேற்று போட்டி துவங்கியது' is acceptable; no date problem found there.
-  The reel_script and caption say the teams are from 'மாநிலம் முழுதும்' and the article's 10 government and 12 government-aided school counts are reported correctly; however the reel_script says 'எஸ் டி ஏ டி' with spacing differing from the article's 'எஸ்.டி.ஏ.டி', which is a wording variant only and not a factual problem.
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The article says the event is a 'மாநில வாலிபால்' (volleyball) tournament in the headline, but the draft calls it a football (கால்பந்து) tournament throughout the headline, reel_script, slides_spec and caption. The article body also says 'கால்பந்து போட்டி', so the headline and body conflict; the draft follows the body without noting the discrepancy.
-  fact-check: The article says the tournament started 'நேற்று' (yesterday). The draft's caption and reel_script treat this consistently, but the slides_spec line 'நேற்று போட்டி துவங்கியது' is acceptable; no date problem found there.
-  fact-check: The reel_script and caption say the teams are from 'மாநிலம் முழுதும்' and the article's 10 government and 12 government-aided school counts are reported correctly; however the reel_script says 'எஸ் டி ஏ டி' with spacing differing from the article's 'எஸ்.டி.ஏ.டி', which is a wording variant only and not a factual problem.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script says the Puliyur camp was held in 'கரூர் புலியூர் கிராமத்தில்' — consistent with article, fine; however the reel_script states the Muthaiyan Valasu camp 'இதே போல்... விளக்க முகாம் நடைபெற்றது' and the slides_spec says 'முத்தையன் வலசு கிராமத்திலும் விளக்க முகாம்', which is acceptable, but the reel_script omits that the Muthaiyan Valasu camp involved Karur Government Agricultural College students explaining sunlight insect traps — this is included. Overall no clear factual errors found in reel_script beyond the note below.
-  The caption's Tamil sentence 'இந்த முறை பயன்படும்' (this method will be useful) is an added claim not stated in the article, which only says the camp explained the trap setup for crop pests.
-  The caption's sentence 'எருக்கன் செடி இலைகளைப் பயன்படுத்தி... விளக்கினார்' is correct, but the slides_spec 'hl2' claims 'கரூர் வேளாண் மாணவியர்' while the leaf-extract demonstration is attributed to a single student, which is consistent; no problem there.
-  The slides_spec 'லோக்' field 'புலியூர், கரூர்' and the 'எங்கே நடந்தது?' slide state the Puliyur camp was held by 'கரூர் அரசு வேளாண்மை கல்லூரி சார்பில்', matching the article.
-proofread rejected (4 problems)
-  fact-check: The reel_script says the Puliyur camp was held in 'கரூர் புலியூர் கிராமத்தில்' — consistent with article, fine; however the reel_script states the Muthaiyan Valasu camp 'இதே போல்... விளக்க முகாம் நடைபெற்றது' and the slides_spec says 'முத்தையன் வலசு கிராமத்திலும் விளக்க முகாம்', which is acceptable, but the reel_script omits that the Muthaiyan Valasu camp involved Karur Government Agricultural College students explaining sunlight insect traps — this is included. Overall no clear factual errors found in reel_script beyond the note below.
-  fact-check: The caption's Tamil sentence 'இந்த முறை பயன்படும்' (this method will be useful) is an added claim not stated in the article, which only says the camp explained the trap setup for crop pests.
-  fact-check: The caption's sentence 'எருக்கன் செடி இலைகளைப் பயன்படுத்தி... விளக்கினார்' is correct, but the slides_spec 'hl2' claims 'கரூர் வேளாண் மாணவியர்' while the leaf-extract demonstration is attributed to a single student, which is consistent; no problem there.
-  fact-check: The slides_spec 'லோக்' field 'புலியூர், கரூர்' and the 'எங்கே நடந்தது?' slide state the Puliyur camp was held by 'கரூர் அரசு வேளாண்மை கல்லூரி சார்பில்', matching the article.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
+real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:ge
+real photo: vision check out of free quota
+image match: True The image shows school students and local residents navigating an unpaved, cracked dirt path in a rural village setting 
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Vasanthapuram in Thottiyam lacks a road '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1834","first":"RN-561"}
+posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/agricultural-girl-in-the-field-of-paddy-plantation/4395974
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/urgent-need-government-offer-to-reduce-financial-burden-expectations-from-repo-rate-hike/4395597
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/state-volleyball-tournament-jumpers/4395715
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/open-air-meat-shops-in-the-city-are-a-problem-a-separate-complex-will-be-set-up-inside-the-market/4396165
+manual link added: https://pukaarpetti.dailythanthi.com/road/news-69069
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/the-road-is-dark/4396148
 candidate filter: collected=3
 to write: 3 Tirupur district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/road/news-69069
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-NOT filed (N) அவசர அவசியம்! நிதிச்சுமையை குறைக்க அரசு சலுகை: ‘ரெ: not Tirupur district news (the story's first lines name another place and no Tirupur place)
-NOT filed (N) மாநில வாலிபால் போட்டி துள்ளிக்குதிக்கும் வீரர்கள்: duplicate after write
-NOT filed (N) நெல் நடவு பணியில் வேளாண் மாணவியர்: not Tirupur district news (the story's first lines name another place and no Tirupur place)
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 0}, time left 75 min
-filed: 0 Tirupur district stories (target 3), reels only
+NOT filed (N) சாலை இருள்மயம்... செல்லவோ பயமயம்: not Tirupur district news (the story's first lines name another place and no Tirupur place)
+NOT filed (N) நகரில் திறந்தவெளி இறைச்சிக்கடைகளால் சிக்கல்! சந்தை: not Tirupur district news (the story's first lines name another place and no Tirupur place)
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+posting job started at once
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 75 min
+filed: 1 Tirupur district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 0
+stories: 1
