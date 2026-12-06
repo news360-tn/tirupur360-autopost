@@ -1,151 +1,148 @@
-writing [N]: காயலான் கடைக்கு தயாராகும் வாகனங்கள் தேசிய நெடுஞ்சாலையில் விப
-writing [N]: போலீஸ் செய்திகள்: திருப்பூர்
+writing [N]: ‘போக்சோ’ வழக்கில் கைதான மே.வங்க வாலிபர் தப்பியோட்டம்
+writing [N]: மிளகாய் பொடி தூவி நகை கொள்ளை உடுமலை அருகே 4 பேர் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+    "code": 503,
+    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (11s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok groq/openai/gpt-oss-120b (7s)
-attempt 1 groq/openai/gpt-oss-120b: 3 problems
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+ok groq/openai/gpt-oss-120b (4s)
+factcheck by groq/openai/gpt-oss-120b: 4 problems
+  Incorrect claim that the suspect is from “மேற்கு வங்க மாநிலத்தைச் சேர்ந்த”, which is not in the article (article says “மேற்குவங்கத்தைச் சேர்ந்த”)
+  Repeated use of “மேற்கு வங்க” instead of the correct “மேற்குவங்க” throughout the draft, mismatching the source
+  Missing the accused’s name “ராகேஷ்” – an important fact absent from the reel_script (and caption)
+  Slide 3 line 2 incorrectly states that “திருப்பூர் வடக்கு போலீசில் புகார்” (Tirupur North police filed a complaint), which contradicts the article (the complaint came from Western Vanga police)
+attempt 1 gemini/gemini-3-flash-preview: 4 problems
+  fact-check: Incorrect claim that the suspect is from “மேற்கு வங்க மாநிலத்தைச் சேர்ந்த”, which is not in the article (article says “மேற்குவங்கத்தைச் சேர்ந்த”)
+  fact-check: Repeated use of “மேற்கு வங்க” instead of the correct “மேற்குவங்க” throughout the draft, mismatching the source
+  fact-check: Missing the accused’s name “ராகேஷ்” – an important fact absent from the reel_script (and caption)
+  fact-check: Slide 3 line 2 incorrectly states that “திருப்பூர் வடக்கு போலீசில் புகார்” (Tirupur North police filed a complaint), which contradicts the article (the complaint came from Western Vanga police)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail gemini/gemini-3-flash-preview: Expecting ',' delimiter: line 47 column 2 (char 4139)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  numbers not found in the article: 31600
-  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): தாராபுரம் ('போலீசார் நடத்திய விசாரணையில், அவர் தாராபுரம், ராக்கியாவலசைச்'); 31 ('இதையடுத்து, நாகராஜ் உட்பட 17 பேரை கைது செய்த போலீசார், அவர்க'); 600 ('இதையடுத்து, நாகராஜ் உட்பட 17 பேரை கைது செய்த போலீசார், அவர்க')
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (1s)
-factcheck by groq/qwen/qwen3.8-27b: 2 problems
-  reel_script: The abbreviation 'டி.எஸ்.பி.' (DSP) from the article is incorrectly expanded as 'காவல் துணை கண்காணிப்பாளர்' (Assistant Superintendent of Police), which is a different rank/role.
-  reel_script: The phrase 'கோரிக்கை விடுக்கப்பட்டுள்ளது' is ungrammatical; the correct form is 'கோரிக்கை விடுக்கப்பட்டுள்ளது' or 'கோரிக்கை விடுக்கப்பட்டுள்ளது' (actually 'விடுக்கப்பட்டுள்ளது' is a typo for 'விடுக்கப்பட்டுள்ளது' or 'விடுக்கப்பட்டுள்ளது' - wait, 'விடுக்க' is not a standard verb form here, it should be 'விடுக்கப்பட்டுள்ளது' or simply 'விடுக்கப்பட்டுள்ளது' is wrong, it should be 'விடுக்கப்பட்டுள்ளது' -> 'விடுக்கப்பட்டுள்ளது' is not a word. The article says 'கோரிக்கை விடுத்துள்ளனர்'. The draft says 'கோரிக்கை விடுக்கப்பட்டுள்ளது'. 'விடுக்க' is not a valid Tamil verb stem for 'to submit/file' in this context, usually 'விடுக்க' is not used, 'விடு' is. More importantly, 'விடுக்கப்பட்டுள்ளது' is grammatically awkward/incorrect.
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: reel_script: The abbreviation 'டி.எஸ்.பி.' (DSP) from the article is incorrectly expanded as 'காவல் துணை கண்காணிப்பாளர்' (Assistant Superintendent of Police), which is a different rank/role.
-  fact-check: reel_script: The phrase 'கோரிக்கை விடுக்கப்பட்டுள்ளது' is ungrammatical; the correct form is 'கோரிக்கை விடுக்கப்பட்டுள்ளது' or 'கோரிக்கை விடுக்கப்பட்டுள்ளது' (actually 'விடுக்கப்பட்டுள்ளது' is a typo for 'விடுக்கப்பட்டுள்ளது' or 'விடுக்கப்பட்டுள்ளது' - wait, 'விடுக்க' is not a standard verb form here, it should be 'விடுக்கப்பட்டுள்ளது' or simply 'விடுக்கப்பட்டுள்ளது' is wrong, it should be 'விடுக்கப்பட்டுள்ளது' -> 'விடுக்கப்பட்டுள்ளது' is not a word. The article says 'கோரிக்கை விடுத்துள்ளனர்'. The draft says 'கோரிக்கை விடுக்கப்பட்டுள்ளது'. 'விடுக்க' is not a valid Tamil verb stem for 'to submit/file' in this context, usually 'விடுக்க' is not used, 'விடு' is. More importantly, 'விடுக்கப்பட்டுள்ளது' is grammatically awkward/incorrect.
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  numbers not found in the article: 31600
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 47 ('மூலனூர், ராக்கியாவலசைச் சேர்ந்தவர் வடிவேல், 47; விவசாயி.'); 31 ('இதையடுத்து, நாகராஜ் உட்பட 17 பேரை கைது செய்த போலீசார், அவர்க'); 600 ('இதையடுத்து, நாகராஜ் உட்பட 17 பேரை கைது செய்த போலீசார், அவர்க')
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 1 problems
-  Typo in slides_spec: 'அலுவலம்' should be 'அலுவலகம்' (office).
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: Typo in slides_spec: 'அலுவலம்' should be 'அலுவலகம்' (office).
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  numbers not found in the article: 31600
-  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 47 ('மூலனூர், ராக்கியாவலசைச் சேர்ந்தவர் வடிவேல், 47; விவசாயி.'); 31 ('இதையடுத்து, நாகராஜ் உட்பட 17 பேரை கைது செய்த போலீசார், அவர்க'); 600 ('இதையடுத்து, நாகராஜ் உட்பட 17 பேரை கைது செய்த போலீசார், அவர்க')
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'பல்லடத்தில் நெடுஞ்சாலையில் பழைய வாகனங்கள்' -> 'பல்லடத்தில் பழைய வாகனங்கள்'
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok groq/qwen/qwen3.8-27b (3s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (4s)
-proofread by groq/qwen/qwen3.8-27b: 2 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (4s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  reel_script says 'காவல் துணை கண்காணிப்பாளர் அலுவலகம்' (DSP office) where the article says 'டி.எஸ்.பி., அலுவலகம்'; the abbreviation is expanded, which is acceptable, but the slide and caption say 'டி.எஸ்.பி. அலுவலகம்' so it is consistent, no error here.
-  slides_spec 'எங்கே?' slide says 'பல்லடம் போலீஸ் ஸ்டேஷன் அருகே தேசிய நெடுஞ்சாலை' which is consistent with the article.
-  slides_spec 'ஏன் குவிந்தன?' slide says 'போதிய இடவசதி இல்லாததால் வாகனங்கள் சாலைக்கு வந்துவிட்டன' — the article says vehicles are piled in police station compounds due to lack of space, and separately that old vehicles are parked along the highway; the claim that the vehicles 'came to the road' because of lack of space is a causal link not explicitly stated in the article.
-  slides_spec 'என்ன பாதிப்பு?' slide mixes the traffic congestion and school children effects with accident risk in the same slide, which is acceptable, but the caption omits that the vehicles are stored for years for cases (accurate) — no problem.
-  reel_script omits the important fact that the seized vehicles stay there until cases finish and that they have been parked for years to the point of being unfit even for scrap sale (காயலான் கடைக்குக்கூட பயன்படாத நிலை), which is the central point of the article's headline about scrap-bound vehicles.
-proofread rejected (5 problems)
-  fact-check: reel_script says 'காவல் துணை கண்காணிப்பாளர் அலுவலகம்' (DSP office) where the article says 'டி.எஸ்.பி., அலுவலகம்'; the abbreviation is expanded, which is acceptable, but the slide and caption say 'டி.எஸ்.பி. அலுவலகம்' so it is consistent, no error here.
-  fact-check: slides_spec 'எங்கே?' slide says 'பல்லடம் போலீஸ் ஸ்டேஷன் அருகே தேசிய நெடுஞ்சாலை' which is consistent with the article.
-  fact-check: slides_spec 'ஏன் குவிந்தன?' slide says 'போதிய இடவசதி இல்லாததால் வாகனங்கள் சாலைக்கு வந்துவிட்டன' — the article says vehicles are piled in police station compounds due to lack of space, and separately that old vehicles are parked along the highway; the claim that the vehicles 'came to the road' because of lack of space is a causal link not explicitly stated in the article.
-  fact-check: slides_spec 'என்ன பாதிப்பு?' slide mixes the traffic congestion and school children effects with accident risk in the same slide, which is acceptable, but the caption omits that the vehicles are stored for years for cases (accurate) — no problem.
-  fact-check: reel_script omits the important fact that the seized vehicles stay there until cases finish and that they have been parked for years to the point of being unfit even for scrap sale (காயலான் கடைக்குக்கூட பயன்படாத நிலை), which is the central point of the article's headline about scrap-bound vehicles.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 1 problems
+  Slide 2 line 'சொந்த ஊர் 16 வயது சிறுமியைக் காதலித்தார்' is ungrammatical/unclear: it attributes the love to 'சொந்த ஊர்' (hometown) instead of Rakesh, who loved a girl from his hometown
+proofread rejected (1 problems)
+  fact-check: Slide 2 line 'சொந்த ஊர் 16 வயது சிறுமியைக் காதலித்தார்' is ungrammatical/unclear: it attributes the love to 'சொந்த ஊர்' (hometown) instead of Rakesh, who loved a girl from his hometown
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  Caption invents the month 'December' (டிசம்பர்) for the date, which is not mentioned in the article.
+  Reel script contains a grammatical error: 'வாகன ஓட்டியை' is not a valid Tamil word/phrase for 'vehicle rider'.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: Caption invents the month 'December' (டிசம்பர்) for the date, which is not mentioned in the article.
+  fact-check: Reel script contains a grammatical error: 'வாகன ஓட்டியை' is not a valid Tamil word/phrase for 'vehicle rider'.
+ok anthropic/claude-haiku-5-5
+real photo: no picture on the source page -> AI pictures
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 26, ('தனிப்படை போலீசார் நடத்திய தீவிர விசாரணையில், மதுரையில் பதுங்')
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (1s)
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  Reel script says the arrested men were 'four people' but the article lists 4 arrested (including Muthuppandi, 26), which matches; however, the reel_script's phrase 'மதுரையில் பதுங்கியிருந்த 4 பேர்' is fine — no clear error here
+  Reel script and caption say the 2 men/3 men robbers: the article says three people on another two-wheeler, consistent; no issue found
+  Caption says 'ரூ.4.12 லட்சம் மதிப்புள்ள எட்டே கால் சவரன் தங்க நகைகள் பறிக்கப்பட்டன' — article matches
+  Slide 'லோக்கல்' tag and the slide line 'இருசக்கர வாகனத்தில் சென்றவர் வழிமறிக்கப்பட்டார்' are accurate
+  Caption English footer 'Udumalaipettai gold robbery' names 'Udumalaipettai', which is not in the article (article says Udumalai) — invented place name
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: Reel script says the arrested men were 'four people' but the article lists 4 arrested (including Muthuppandi, 26), which matches; however, the reel_script's phrase 'மதுரையில் பதுங்கியிருந்த 4 பேர்' is fine — no clear error here
+  fact-check: Reel script and caption say the 2 men/3 men robbers: the article says three people on another two-wheeler, consistent; no issue found
+  fact-check: Caption says 'ரூ.4.12 லட்சம் மதிப்புள்ள எட்டே கால் சவரன் தங்க நகைகள் பறிக்கப்பட்டன' — article matches
+  fact-check: Slide 'லோக்கல்' tag and the slide line 'இருசக்கர வாகனத்தில் சென்றவர் வழிமறிக்கப்பட்டார்' are accurate
+  fact-check: Caption English footer 'Udumalaipettai gold robbery' names 'Udumalaipettai', which is not in the article (article says Udumalai) — invented place name
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-real photo used (1192x818, sharpness 55.6,  The photograph shows old and damaged vehicles parked along ): https://images.dinamalar.com/data/large_2025/Tamil_News_lrg_439645520261206205432.jpg?im=R
-real photos used for 'Old vehicles piled along national highwa' (Dinamalar)
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-2235","first":"RN-563"}
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'West Bengal youth arrested under POCSO e'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0032","first":"RN-565"}
 posting job started at once
 real photo: no picture on the source page -> AI pictures
-image match: False The photo depicts a routine street scene with cars and a police officer, showing no evidence of a fatal car accident or 
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Car hits woman in Vellakoil, killed; 17 '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-2235","first":"RN-564"}
+images made: 2 for 'Chilli powder thrown, gold robbed near U'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261207-0032","first":"RN-566"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/police-news-tiruppur/4396449
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/vehicles-preparing-for-kaylan-shop-national-accident-risk-on-the-highway/4396455
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/chilli-powder-ghee-jewellery-stolen-from-udumalai-near-4-people-arrested/4396517
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/youth-arrested-in-pocso-case-escapes/4396525
 candidate filter: collected=2
 to write: 2 Tirupur district candidates (max 2 stories)
 round: top 2 of 2 candidates
 candidates waiting: 2 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-real photo from the source (Dinamalar) for 'Old vehicles piled along national highwa'
-auto images: 1 of 1 stories ({})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
 candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 77 min
 filed: 2 Tirupur district stories (target 2), reels only
 queue: 0 news waiting to be written
