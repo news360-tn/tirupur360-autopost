@@ -1,141 +1,185 @@
-writing [N]: டில்லியில் பிப்., 17 முதல் 20 வரை ‘பாரத் டெக்ஸ்’: கண்காட்சிய
-writing [N]: ஆபாச பேச்சால் ஆயுதப்படைக்கு ஏட்டு மாற்றம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (25s)
+writing [N]: தென் தமிழக வளர்ச்சிக்கு புதிய பாதை... ஒட்டன்சத்திரம் - மடத்த
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok groq/openai/gpt-oss-120b (6s)
-factcheck by groq/openai/gpt-oss-120b: 5 problems
-  Slide line "எல்.இ.டி திரை மீது கல்வீச்சு" is nonsensical Tamil
-  Police officer is misidentified as "உதவி ஆய்வாளர்"/"காவல் உதவி ஆய்வாளர்" instead of the article’s "ஏ.எஸ்.ஐ., நாராயணப்பா"
-  Draft says the officer was "பணியிடை நீக்கம்" (dismissed) while article says he was "சஸ்பெண்ட்" (suspended)
-  Reel script and slides omit the officer’s name "நாராயணப்பா", an important fact from the article
-  Caption includes a specific date "5 டிசம்பர் 2026" which is not stated in the article
-attempt 1 gemini/gemini-3-flash-preview: 5 problems
-  fact-check: Slide line "எல்.இ.டி திரை மீது கல்வீச்சு" is nonsensical Tamil
-  fact-check: Police officer is misidentified as "உதவி ஆய்வாளர்"/"காவல் உதவி ஆய்வாளர்" instead of the article’s "ஏ.எஸ்.ஐ., நாராயணப்பா"
-  fact-check: Draft says the officer was "பணியிடை நீக்கம்" (dismissed) while article says he was "சஸ்பெண்ட்" (suspended)
-  fact-check: Reel script and slides omit the officer’s name "நாராயணப்பா", an important fact from the article
-  fact-check: Caption includes a specific date "5 டிசம்பர் 2026" which is not stated in the article
+writing [N]: அன்பால் வரவேற்கும் ஆசிரியர்கள், அடம் பிடிக்காமல் கற்கும் குழ
+writing [N]: ஜூனியர் சாரண மாணவர் பங்கேற்ற பயிற்சி முகாம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): உடுமலை ('சுற்றுலாத் துறைக்கும் புதிய வாய்ப்பு திண்டுக்கல் மாவட்டத்தின'); உடுமலைப்பேட்டை ('சுற்றுலாத் துறைக்கும் புதிய வாய்ப்பு திண்டுக்கல் மாவட்டத்தின'); 37 ('மத்திய அரசின் 2025 டிசம்பர் நாடாளுமன்றத் தகவலின்படி, கமலாபுர'); 1,319 ('சாலைப் பகுதி ரூ.1,319 கோடி மதிப்பீட்டிலும், ஒட்டன்சத்திரம் -'); 50 ('பகுதி ரூ.1,608 கோடி மதிப்பீட்டிலும், மடத்துக்குளம் - பொள்ளாச'); உடுமலை ('இந்தச் சாலைத் திட்டங்கள் முழுமையாக மேம்படுத்தப்படுவதன் மூலம்')
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok groq/qwen/qwen3.8-27b (1s)
-factcheck by groq/qwen/qwen3.8-27b: 2 problems
-  reel_script incorrectly identifies the police officer as 'ஹெச்.ஏ எல் உதவி ஆய்வாளர்' (HAL Assistant Investigator), whereas the article states he is 'ஹெச்.ஏ.எல்., உதவி எஸ்.ஏ.' (HAL Assistant Superintendent) and later refers to him as 'ஏ.எஸ்.ஐ.' (A.S.I.).
-  reel_script contains a grammatical error in the sentence 'அவரைத் தடுக்க வந்த ஹெச்.ஏ எல் உதவி ஆய்வாளர் போலீசாரை ஆபாச வார்த்தைகளால் திட்டினார்', which implies the officer abused the police, instead of stating that the YouTuber abused the officer.
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: reel_script incorrectly identifies the police officer as 'ஹெச்.ஏ எல் உதவி ஆய்வாளர்' (HAL Assistant Investigator), whereas the article states he is 'ஹெச்.ஏ.எல்., உதவி எஸ்.ஏ.' (HAL Assistant Superintendent) and later refers to him as 'ஏ.எஸ்.ஐ.' (A.S.I.).
-  fact-check: reel_script contains a grammatical error in the sentence 'அவரைத் தடுக்க வந்த ஹெச்.ஏ எல் உதவி ஆய்வாளர் போலீசாரை ஆபாச வார்த்தைகளால் திட்டினார்', which implies the officer abused the police, instead of stating that the YouTuber abused the officer.
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  slides must have 3 or 4 items
-  reel_script has 40 words; need 95-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'திருப்பூர்', e.g. 'திருப்பூர்: ...' or 'திருப்பூர்-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 1 problems
-  Slide 2, Line 1 is an incomplete sentence fragment ('H.A.L. Assistant S.A. Narayanappa Sonu's hair') that lacks a verb and does not clearly convey the action of pulling the hair as stated in the article and other parts of the draft.
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: Slide 2, Line 1 is an incomplete sentence fragment ('H.A.L. Assistant S.A. Narayanappa Sonu's hair') that lacks a verb and does not clearly convey the action of pulling the hair as stated in the article and other parts of the draft.
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 55 words; need 95-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 62 words; need 95-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  hl1 (the first headline on screen) must name the place 'திருப்பூர்', e.g. 'திருப்பூர்: ...' or 'திருப்பூர்-இல் ...' - viewers share news of their own area
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok groq/qwen/qwen3.8-27b (7s)
+attempt 1 groq/qwen/qwen3.8-27b: 1 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (3s)
-proofread by groq/qwen/qwen3.8-27b: 2 problems
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 87 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (5s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  reel_script and slides_spec state the tournament started on 5 December, but the article gives no date; the date is an invented detail (caption repeats it as 'நேற்று (டிசம்பர் 5)')
+  reel_script says the tournament is 'மாநில அளவிலான' and includes 'மாநிலம் முழுவதிலுமிருந்து' participants, which matches the article; however the slide 'போட்டியைத்' title is an incomplete, ungrammatical heading that does not convey a clear meaning
+  reel_script omits the article's note that the 703 total includes teams from 10 government schools, 12 aided schools, and 2 STAT teams in a clear way; the caption's '209 மெட்ரிக் பள்ளி வீரர்கள்' mislabels the aided schools as metric school players, a description not in the article
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: reel_script and slides_spec state the tournament started on 5 December, but the article gives no date; the date is an invented detail (caption repeats it as 'நேற்று (டிசம்பர் 5)')
+  fact-check: reel_script says the tournament is 'மாநில அளவிலான' and includes 'மாநிலம் முழுவதிலுமிருந்து' participants, which matches the article; however the slide 'போட்டியைத்' title is an incomplete, ungrammatical heading that does not convey a clear meaning
+  fact-check: reel_script omits the article's note that the 703 total includes teams from 10 government schools, 12 aided schools, and 2 STAT teams in a clear way; the caption's '209 மெட்ரிக் பள்ளி வீரர்கள்' mislabels the aided schools as metric school players, a description not in the article
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 94 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 81 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'காரியாபட்டி', e.g. 'காரியாபட்டி: ...' or 'காரியாபட்டி-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The draft says the road was upgraded 'between Ottanchatram and Madathukulam' and calls Madathukulam the end point in headline; the article says the road links Ottanchatram and Madathukulam, which is consistent, but the reel_script says the 2024 opening was 'பயன்பாட்டுக்கு வந்தது' while the article attributes the date to a parliamentary document; minor sourcing change, not a contradiction.
+  The reel_script omits that the road was built to reduce traffic congestion and vehicle collision risk, and that bridges and service roads are part of the project; the article's main benefits are only partly reflected (farmers and tourism covered, but collision reduction and bridges/service roads missing).
+  The reel_script states the road 'ஒட்டன்சத்திரத்தையும்... மடத்துக்குளத்தையும் இணைக்கிறது' and the slide claims 'சாலை விரிவாக்கத்தால் வாகனங்கள் சீராகச் செல்ல முடியும' without the source's specific traffic-congestion context, which is an incomplete rendering of a key fact.
+  The slide 'எவ்வளவு தூரம்?' line 'தேசிய நெடுஞ்சாலை NH-83-இல் உள்ள சாலை' is accurate, but the reel_script claim 'பாரத்மாலா பரியோஜனா திட்டத்தின் கீழ் இந்தச் சாலை நான்கு வழிச்சாலையாக மாற்றப்பட்டது' is fine; however the slide_spec 'சாலை 2024 ஜனவரி 27 அன்று பயன்பாட்டுக்கு வந்தது' presents an official parliamentary date as a firm fact without attribution, which the article qualifies.
+  The reel_script says 'பழனி, கொடைக்கானல், உடுமலைப்பேட்டை ஆகிய இடங்களுக்கு இணைப்பு கிடைக்கும்' — the article describes the road as part of a link to these tourist areas in general terms (road connectivity to Palani, Kodaikanal, Udumalaipettai), so this is acceptable, but the reel_script's Tamil phrasing 'இதே என் ஹெச்-83 திட்டத்தில்' is an awkward, unclear sentence.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The draft says the road was upgraded 'between Ottanchatram and Madathukulam' and calls Madathukulam the end point in headline; the article says the road links Ottanchatram and Madathukulam, which is consistent, but the reel_script says the 2024 opening was 'பயன்பாட்டுக்கு வந்தது' while the article attributes the date to a parliamentary document; minor sourcing change, not a contradiction.
+  fact-check: The reel_script omits that the road was built to reduce traffic congestion and vehicle collision risk, and that bridges and service roads are part of the project; the article's main benefits are only partly reflected (farmers and tourism covered, but collision reduction and bridges/service roads missing).
+  fact-check: The reel_script states the road 'ஒட்டன்சத்திரத்தையும்... மடத்துக்குளத்தையும் இணைக்கிறது' and the slide claims 'சாலை விரிவாக்கத்தால் வாகனங்கள் சீராகச் செல்ல முடியும' without the source's specific traffic-congestion context, which is an incomplete rendering of a key fact.
+  fact-check: The slide 'எவ்வளவு தூரம்?' line 'தேசிய நெடுஞ்சாலை NH-83-இல் உள்ள சாலை' is accurate, but the reel_script claim 'பாரத்மாலா பரியோஜனா திட்டத்தின் கீழ் இந்தச் சாலை நான்கு வழிச்சாலையாக மாற்றப்பட்டது' is fine; however the slide_spec 'சாலை 2024 ஜனவரி 27 அன்று பயன்பாட்டுக்கு வந்தது' presents an official parliamentary date as a firm fact without attribution, which the article qualifies.
+  fact-check: The reel_script says 'பழனி, கொடைக்கானல், உடுமலைப்பேட்டை ஆகிய இடங்களுக்கு இணைப்பு கிடைக்கும்' — the article describes the road as part of a link to these tourist areas in general terms (road connectivity to Palani, Kodaikanal, Udumalaipettai), so this is acceptable, but the reel_script's Tamil phrasing 'இதே என் ஹெச்-83 திட்டத்தில்' is an awkward, unclear sentence.
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script and slides_spec say the 703 players were all from the state's government and aided schools, but the article's 703 total includes two SDAT team players; the 176 + 209 + 2 breakdown is not fully stated as the 703 total, and the caption's '703 பேர்' is consistent with the article, so this is minor, but the reel_script's 'மாநில அளவிலான' is a wording addition not in the article
+  The caption and reel_script describe the tournament as 'மாநில அளவிலான', which is an acceptable paraphrase of 'மாநில', but the reel_script states 'இந்தப் போட்டி துவங்கியது' which is fine; however the reel_script says 'இரண்டு எஸ் டி ஏ டி அணி வீரர்களும் பங்கேற்றனர்' while the article says 'இரண்டு எஸ்.டி.ஏ.டி அணி வீரர்' (singular 'வீரர்' with a count), so the reel_script's claim is consistent, no issue
+  The headline and reel_script state 'முதல் நாளில் லீக் போட்டிகள் மட்டுமே நடந்தன' and the article says 'நேற்று லீக் போட்டிகள் மட்டும்' – the article says 'நேற்று' (yesterday) for the first day, which the draft correctly renders as 'முதல் நாள்'; no discrepancy
+  The article states the tournament 'நேற்று துவங்கியது' and that the quarter-final, semi-final and final are 'இன்றும், நாளையும்'; the caption and reel_script say 'இன்றும் நாளையும்' which matches, no problem
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script and slides_spec say the 703 players were all from the state's government and aided schools, but the article's 703 total includes two SDAT team players; the 176 + 209 + 2 breakdown is not fully stated as the 703 total, and the caption's '703 பேர்' is consistent with the article, so this is minor, but the reel_script's 'மாநில அளவிலான' is a wording addition not in the article
+  fact-check: The caption and reel_script describe the tournament as 'மாநில அளவிலான', which is an acceptable paraphrase of 'மாநில', but the reel_script states 'இந்தப் போட்டி துவங்கியது' which is fine; however the reel_script says 'இரண்டு எஸ் டி ஏ டி அணி வீரர்களும் பங்கேற்றனர்' while the article says 'இரண்டு எஸ்.டி.ஏ.டி அணி வீரர்' (singular 'வீரர்' with a count), so the reel_script's claim is consistent, no issue
+  fact-check: The headline and reel_script state 'முதல் நாளில் லீக் போட்டிகள் மட்டுமே நடந்தன' and the article says 'நேற்று லீக் போட்டிகள் மட்டும்' – the article says 'நேற்று' (yesterday) for the first day, which the draft correctly renders as 'முதல் நாள்'; no discrepancy
+  fact-check: The article states the tournament 'நேற்று துவங்கியது' and that the quarter-final, semi-final and final are 'இன்றும், நாளையும்'; the caption and reel_script say 'இன்றும் நாளையும்' which matches, no problem
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
 real photo: vision check out of free quota
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): உடுமலை ('சுற்றுலாத் துறைக்கும் புதிய வாய்ப்பு திண்டுக்கல் மாவட்டத்தின'); உடுமலைப்பேட்டை ('சுற்றுலாத் துறைக்கும் புதிய வாய்ப்பு திண்டுக்கல் மாவட்டத்தின'); 37 ('மத்திய அரசின் 2025 டிசம்பர் நாடாளுமன்றத் தகவலின்படி, கமலாபுர'); 1,319 ('சாலைப் பகுதி ரூ.1,319 கோடி மதிப்பீட்டிலும், ஒட்டன்சத்திரம் -'); 50 ('பகுதி ரூ.1,608 கோடி மதிப்பீட்டிலும், மடத்துக்குளம் - பொள்ளாச'); உடுமலை ('இந்தச் சாலைத் திட்டங்கள் முழுமையாக மேம்படுத்தப்படுவதன் மூலம்')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Bharat Tex in Delhi from 17 to 20 Feb: T'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1030","first":"RN-557"}
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says the tournament was held 'தாராபுரம்' (Tharapuram) location correctly, but the slides_spec 'hl1' and 'loc' and the 'எங்கே' slide say the venue is in Tharapuram, which matches; however the reel_script states the tournament is 'மாநில கால்பந்து போட்டி' and 'மாநில மாணவர்' — no issue; the actual problem: the caption's English line 'Taraapuram state student football tournament' adds an invented English summary not in the article
+  The reel_script and slides say the tournament 'துவங்கியுள்ளது'/'துவக்கம்' and the slide 'தொடக்க விழா' says Perambalur physical education inspector 'துவக்கி' and Tiruppur education officer also started it, which is consistent with article; no clear factual error there
+  The reel_script's sentence 'பெரம்பலூர் மாவட்ட உடற்கல்வி ஆய்வாளரும், திருப்பூர் மாவட்ட கல்வி அலுவலர் ஜோதிமணியும் போட்டிகளைத் துவக்கி வைத்தனர்' is grammatically acceptable, but the slide text 'பெரம்பலூர் மாவட்ட உடற்கல்வி ஆய்வாளர் போட்டியைத் துவக்கி' followed by 'திருப்பூர் மாவட்ட கல்வி அலுவலர் ஜோதிமணியும் துவக்கி வைத்தார்' splits one event into two incomplete sentences and mixes the subjects, making the slide unclear
+  The caption and reel_script say 'இரண்டு எஸ் டி ஏ டி அணி வீரர்களும்' / 'SDAT அணி வீரர்கள்' while the article only says 'இரண்டு எஸ்.டி.ஏ.டி அணி வீரர்' — SDAT is an expansion of the abbreviation not present in the article but is a faithful rendering rather than a fact change
+  The slide 'இன்றும் நாளையும் நாக் அவுட் போட்டிகள் நடைபெறும்' describes 'knockout' rounds; the article lists quarterfinal, semifinal and final, which is equivalent, so not a factual error
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script says the tournament was held 'தாராபுரம்' (Tharapuram) location correctly, but the slides_spec 'hl1' and 'loc' and the 'எங்கே' slide say the venue is in Tharapuram, which matches; however the reel_script states the tournament is 'மாநில கால்பந்து போட்டி' and 'மாநில மாணவர்' — no issue; the actual problem: the caption's English line 'Taraapuram state student football tournament' adds an invented English summary not in the article
+  fact-check: The reel_script and slides say the tournament 'துவங்கியுள்ளது'/'துவக்கம்' and the slide 'தொடக்க விழா' says Perambalur physical education inspector 'துவக்கி' and Tiruppur education officer also started it, which is consistent with article; no clear factual error there
+  fact-check: The reel_script's sentence 'பெரம்பலூர் மாவட்ட உடற்கல்வி ஆய்வாளரும், திருப்பூர் மாவட்ட கல்வி அலுவலர் ஜோதிமணியும் போட்டிகளைத் துவக்கி வைத்தனர்' is grammatically acceptable, but the slide text 'பெரம்பலூர் மாவட்ட உடற்கல்வி ஆய்வாளர் போட்டியைத் துவக்கி' followed by 'திருப்பூர் மாவட்ட கல்வி அலுவலர் ஜோதிமணியும் துவக்கி வைத்தார்' splits one event into two incomplete sentences and mixes the subjects, making the slide unclear
+  fact-check: The caption and reel_script say 'இரண்டு எஸ் டி ஏ டி அணி வீரர்களும்' / 'SDAT அணி வீரர்கள்' while the article only says 'இரண்டு எஸ்.டி.ஏ.டி அணி வீரர்' — SDAT is an expansion of the abbreviation not present in the article but is a faithful rendering rather than a fact change
+  fact-check: The slide 'இன்றும் நாளையும் நாக் அவுட் போட்டிகள் நடைபெறும்' describes 'knockout' rounds; the article lists quarterfinal, semifinal and final, which is equivalent, so not a factual error
+hl1 shortened at a natural break: 'தாராபுரத்தில் மாணவர் கால்பந்து போட்டி துவக்கம்' -> 'தாராபுரத்தில் மாணவர் போட்டி துவக்கம்'
+images made: 2 for 'Over 600 saplings planted by teachers an'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1315","first":"RN-558"}
+ok anthropic/claude-haiku-5-5
 posting job started at once
+real photo: vision check resting (free quota busy)
+image match: True The photo depicts a four-lane highway surrounded by rural landscape with vehicles transporting produce, which matches th
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Ottanchatram-Madathukulam four-lane road'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1315","first":"RN-559"}
+real photo: vision check resting (free quota busy)
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'State School Football Tournament Begins '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1315","first":"RN-560"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/bharat-tex-in-delhi-17-to-20-tiruppur-exporters-interested-in-participating-in-the-exhibition/4395805
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/underwater-sewerage-tube-renovation/4395751
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/shift-to-armed-forces-due-to-vulgarity/4395600
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/junior-scout-student-participates-in-training-camp/4395646
+manual link added: https://tamil.abplive.com/news/tamil-nadu/nh83-ottanchathiram-madathukulam-four-lane-highway-agriculture-commerce-tourism-development-281285
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/heartwarming-heartfulness-in-the-education-of-children-who-learn-unbridled-by-lovingly-welcoming-teachers/4395523
 candidate filter: collected=3
 to write: 3 Tirupur district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+try (N) manual=True: https://tamil.abplive.com/news/tamil-nadu/nh83-ottanchathira
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-skip (N) could not open:  [https://www.dinamalar.com/news/tamil-nadu-district-news-tiru] HTTPSConnectionPool(host='www.dinamalar.com', port=443): Read timed out. (read t
-NOT filed (N) ஆபாச பேச்சால் ஆயுதப்படைக்கு ஏட்டு மாற்றம்: not Tirupur district news (the story's first lines name another place and no Tirupur place)
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 77 min
-filed: 1 Tirupur district stories (target 3), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Tirupur district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":2} 
-stories: 1
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
