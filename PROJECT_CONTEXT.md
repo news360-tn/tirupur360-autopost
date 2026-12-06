@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-06 | `ad16e17` | Brighter, district-specific news picture prompt |
+| 2026-12-06 | `79a77af` | stories shared / Instagram pause |
 | 2026-12-06 | `e179a82` | Use 3 pictures per reel on every page |
 | 2026-12-06 | `69b4ea4` | pick: picked news saved |
 | 2026-12-06 | `870f952` | pick: picked news saved |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-06 | `5afcf06` | pick: picked news saved |
 | 2026-12-06 | `f09fcab` | pick: picked news saved |
 | 2026-12-06 | `729616f` | pick: list sent |
-| 2026-12-06 | `e64a1f9` | stories shared / Instagram pause |
-| 2026-12-06 | `34e9223` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
