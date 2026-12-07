@@ -87,6 +87,23 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-07 | `0a14cb0` | YouTube check: manual 'youtube_now' run uploads the top news now, also outside upload hours |
+| 2026-12-07 | `444be06` | pick: written and posted |
+| 2026-12-07 | `fc92584` | pick: picked news saved |
+| 2026-12-07 | `03dccd0` | pick: picked news saved |
+| 2026-12-07 | `4be0ca8` | pick: list sent |
+| 2026-12-07 | `f8c0b0a` | stories shared / Instagram pause |
+| 2026-12-07 | `d52bf60` | stories shared / Instagram pause |
+| 2026-12-07 | `a2770ef` | stories shared / Instagram pause |
+| 2026-12-07 | `5191aa2` | stories shared / Instagram pause |
+| 2026-12-07 | `52aaf4d` | stories shared / Instagram pause |
+| 2026-12-07 | `4716941` | stories shared / Instagram pause |
+| 2026-12-07 | `daa173f` | pick: written and posted |
+| 2026-12-07 | `7966a73` | pick: picked news saved |
+| 2026-12-07 | `9a5c79d` | pick: picked news saved |
+| 2026-12-07 | `5eb2fcd` | pick: list sent |
+| 2026-12-07 | `f372b87` | pick: written and posted |
+| 2026-12-07 | `7157b50` | stories shared / Instagram pause |
 | 2026-12-07 | `3647e4f` | YouTube: on again - 7 a day (5 news + rasipalan + gold rate), power cut always |
 | 2026-12-07 | `fed63fa` | stories shared / Instagram pause |
 | 2026-12-07 | `e1bb62e` | stories shared / Instagram pause |
@@ -100,21 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-07 | `cf586c0` | stories shared / Instagram pause |
 | 2026-12-07 | `65722b9` | stories shared / Instagram pause |
 | 2026-12-07 | `dad7c59` | stories shared / Instagram pause |
-| 2026-12-07 | `ca61259` | stories shared / Instagram pause |
-| 2026-12-07 | `42d0f0a` | stories shared / Instagram pause |
-| 2026-12-07 | `e397282` | stories shared / Instagram pause |
-| 2026-12-07 | `0495d5d` | facebook RN-595 |
-| 2026-12-07 | `c15fc9b` | posted RN-595 |
-| 2026-12-07 | `37d96a9` | stories shared / Instagram pause |
-| 2026-12-07 | `bcc1840` | pick: picked news saved |
-| 2026-12-07 | `c8d3a6c` | pick: picked news saved |
-| 2026-12-07 | `6e1f75f` | pick: list sent |
-| 2026-12-07 | `29b3f61` | stories shared / Instagram pause |
-| 2026-12-07 | `d4d1ccf` | stories shared / Instagram pause |
-| 2026-12-07 | `b953299` | stories shared / Instagram pause |
-| 2026-12-07 | `967d498` | stories shared / Instagram pause |
-| 2026-12-07 | `5188190` | stories shared / Instagram pause |
-| 2026-12-07 | `ad3f691` | pick: written and posted |
-| 2026-12-07 | `c10fa4f` | facebook RN-592 |
-| 2026-12-07 | `1161d9e` | posted RN-592 |
 <!-- recent-changes:end -->
