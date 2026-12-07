@@ -87,6 +87,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-07 | `ccdb1f9` | stories shared / Instagram pause |
+| 2026-12-07 | `03d03cb` | YouTube: a page whose Google login is refused for good is switched off (no retries) until new keys; Tirupur off |
+| 2026-12-07 | `4eb92ff` | stories shared / Instagram pause |
+| 2026-12-07 | `3c5cc1e` | stories shared / Instagram pause |
+| 2026-12-07 | `bcc6df5` | stories shared / Instagram pause |
+| 2026-12-07 | `a93f2c1` | stories shared / Instagram pause |
+| 2026-12-07 | `2ce4850` | stories shared / Instagram pause |
+| 2026-12-07 | `dd664c6` | stories shared / Instagram pause |
+| 2026-12-07 | `438c3b9` | stories shared / Instagram pause |
+| 2026-12-07 | `093904c` | stories shared / Instagram pause |
 | 2026-12-07 | `0a14cb0` | YouTube check: manual 'youtube_now' run uploads the top news now, also outside upload hours |
 | 2026-12-07 | `444be06` | pick: written and posted |
 | 2026-12-07 | `fc92584` | pick: picked news saved |
@@ -107,14 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-07 | `3647e4f` | YouTube: on again - 7 a day (5 news + rasipalan + gold rate), power cut always |
 | 2026-12-07 | `fed63fa` | stories shared / Instagram pause |
 | 2026-12-07 | `e1bb62e` | stories shared / Instagram pause |
-| 2026-12-07 | `aa84022` | stories shared / Instagram pause |
-| 2026-12-07 | `6b92505` | stories shared / Instagram pause |
-| 2026-12-07 | `b458ffd` | stories shared / Instagram pause |
-| 2026-12-07 | `1dfef0c` | stories shared / Instagram pause |
-| 2026-12-07 | `b77008b` | stories shared / Instagram pause |
-| 2026-12-07 | `1973ac4` | stories shared / Instagram pause |
-| 2026-12-07 | `f700a21` | stories shared / Instagram pause |
-| 2026-12-07 | `cf586c0` | stories shared / Instagram pause |
-| 2026-12-07 | `65722b9` | stories shared / Instagram pause |
-| 2026-12-07 | `dad7c59` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
