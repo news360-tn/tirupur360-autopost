@@ -3,19 +3,196 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/power-outage-at-10/4397195",
   "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/four-including-2-students-loot-bakery-in-tiruppur-arrested/4397248",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/drinking-water-ban-for-2-months/4397198",
   "candidate filter: collected=2",
   "to write: 2 Tirupur district candidates (max 2 stories)",
   "round: top 2 of 2 candidates",
-  "daily cap: 31 stories already written today (cap 30) - only main / important news is written now",
-  "archive round: priority scan only (urgent local news, if any)",
-  "candidates waiting: 0 Tirupur; time left 79 min",
-  "candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min",
-  "filed: 0 Tirupur district stories (target 2), reels only",
+  "candidates waiting: 2 Tirupur; time left 79 min",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux.1-schnell': 3})",
+  "posting job started at once",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux.1-schnell': 5})",
+  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 76 min",
+  "filed: 2 Tirupur district stories (target 2), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":2}"
  ],
- "llm": [],
- "stories": []
+ "llm": [
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "ok groq/qwen/qwen3.8-27b (5s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5"
+ ],
+ "stories": [
+  {
+   "tamil_headline": "பழங்கரையில் நாளை காலை 10 மணி முதல் மதியம் 3 மணி வரை மின் நிறுத்தம்",
+   "english_headline": "Power cut in Pazhangarai area tomorrow from 10 AM to 3 PM",
+   "category": "மின் தடை",
+   "location": "Pazhangarai substation area, Avinashi, Tirupur district",
+   "importance": "High",
+   "scope": "",
+   "post_to": "Tirupur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "மின் தடை",
+    "loc": "அவிநாசி, பழங்கரை",
+    "hl1": "அவிநாசியில் நாளை மின் நிறுத்தம்",
+    "hl2": "காலை 10 – மதியம் 3 மணி வரை",
+    "slides": [
+     {
+      "title": "எப்போது?",
+      "lines": [
+       "காலை <b>10 மணி</b> முதல் மதியம் <b>3 மணி</b> வரை",
+       "பழங்கரை துணை மின் நிலையப் பகுதி",
+       "பராமரிப்பு பணிக்காக மின் நிறுத்தம்"
+      ]
+     },
+     {
+      "title": "எந்தப் பகுதிகள்?",
+      "lines": [
+       "அவிநாசி லிங்கம்பாளையம், அணைப்புதூர்",
+       "தங்கம் கார்டன், விஸ்வ பாரதி பார்க்",
+       "பழங்கரை, தேவம்பாளையம், ஸ்ரீ ராம் நகர்"
+      ]
+     },
+     {
+      "title": "மேலும் பகுதிகள்",
+      "lines": [
+       "நல்லிக் கவுண்டம்பாளையம், ராஜன் நகர்",
+       "ஆர்.டி.ஓ. ஆபீஸ், கமிட்டியார் காலனி",
+       "குளத்துப்பாளையம், பள்ளிபாளையம், மகாலட்சுமி நகர்"
+      ]
+     },
+     {
+      "title": "தயாராக இருங்கள்",
+      "lines": [
+       "மொபைல் சார்ஜ், தண்ணீரை முன்பே தயார் செய்யுங்கள்",
+       "வெங்கடாஜலபதி நகர், துரைசாமி நகர், முல்லை நகர்",
+       "தன்வர்ஷினி அவென்யூ உள்ளிட்ட பகுதிகளும் பாதிக்கப்படும்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "அவிநாசியில் நாளை மின் நிறுத்தம். பழங்கரை துணை மின் நிலையப் பகுதியில் நாளை காலை 10 மணி முதல் மதியம் 3 மணி வரை மின் நிறுத்தம் இருக்கும். பராமரிப்பு பணிகளுக்காக இந்த மின் நிறுத்தம் செய்யப்படுகிறது. அவிநாசி லிங்கம்பாளையம், அணைப்புதூர், தங்கம் கார்டன், விஸ்வ பாரதி பார்க், பழங்கரை, தேவம்பாளையம் உள்ளிட்ட பகுதிகளில் மின்சாரம் இருக்காது. டீ பப்ளிக் ஸ்கூல், ஸ்ரீ ராம் நகர், நல்லிக் கவுண்டம்பாளையம், ராஜன் நகர், வருவாய் கோட்டாட்சியர் ஆபீஸ் பகுதியிலும் மின்சாரம் நிறுத்தப்படும். கமிட்டியார் காலனி, குளத்துப்பாளையம், வெங்கடாஜலபதி நகர், துரைசாமி நகர், பள்ளிபாளையம், மகாலட்சுமி நகர், முல்லை நகர், தன்வர்ஷினி அவென்யூ ஆகிய பகுதிகளும் பாதிக்கப்படும். மொபைல் சார்ஜ், தண்ணீரை முன்கூட்டியே தயார் செய்துகொள்ளுங்கள். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "⚡ அவிநாசியில் நாளை மின் நிறுத்தம்: காலை 10 – மதியம் 3 மணி வரை\n\n📰 முழு விவரம்:\nபழங்கரை துணை மின் நிலையப் பகுதியில் நாளை (டிசம்பர் 8, செவ்வாய்க்கிழமை) காலை 10 மணி முதல் மதியம் 3 மணி வரை மின் நிறுத்தம் இருக்கும். இது பராமரிப்புப் பணிக்காக செய்யப்படுகிறது.\n🏘️ பகுதிகள்: அவிநாசி லிங்கம்பாளையம், அணைப்புதூர், தங்கம் கார்டன், விஸ்வ பாரதி பார்க், பழங்கரை, தேவம்பாளையம், டீ பப்ளிக் ஸ்கூல், ஸ்ரீ ராம் நகர், நல்லிக் கவுண்டம்பாளையம், கைகாட்டிப்புதூர் ஒரு பகுதி, ரங்கா நகர் ஒரு பகுதி, ராஜன் நகர், ஆர்.டி.ஓ. ஆபீஸ், கமிட்டியார் காலனி, குளத்துப்பாளையம், வெங்கடாஜலபதி நகர், துரைசாமி நகர், பெரியாயிபாளையம் ஒரு பகுதி, பள்ளிபாளையம், வி.ஜி.வி. நகர், திருநீலகண்டர் வீதி, நெசவாளர் காலனி, எம்.ஜி.ஆர் நகர், மகாலட்சுமி நகர், முல்லை நகர், தன்வர்ஷினி அவென்யூ.\n🔋 மொபைல் சார்ஜ், தண்ணீர் போன்றவற்றை முன்கூட்டியே தயார் செய்துகொள்ளுங்கள்.\n\nAvinashi power cut tomorrow 10 AM to 3 PM | Tiruppur news\n📍 பழங்கரை, அவிநாசி, திருப்பூர் மாவட்டம் | 8 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Avinashi #TiruppurPowerCut #TiruppurNews",
+   "prompts": "A TNEB lineman in khaki uniform stands on a ladder against a concrete electricity pole at the Pazhangarai substation, working on a transformer, seen from behind at a distance. Behind him rise steel lattice towers and high-tension wires crossing a Tirupur-area sky, with rows of low houses and a few tiled roofs visible beyond a boundary wall. The substation has grey metal switchgear and transformers in a fenced yard. Daylight, mid-morning, the sun high and bright. Other linemen in khaki stand near a utility van at the gate. Camera at eye level, 35 mm, wide enough to show the substation and the residential streets beyond. No readable text. Vivid, colourful, eye-catching Tamil Nadu news photograph from Tirupur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of an electricity transformer on a concrete pole in a Tirupur residential lane, with a red-and-white warning metal plate facing the street but no readable letters. Thick copper wires and porcelain insulators hang from the crossarm, and a cut-off service line dangles near a closed iron gate. Below, a narrow street with a few parked two-wheelers and a plastic water pot on a doorstep, the houses behind slightly out of focus. Bright daylight, mid-morning. Camera slightly high, 35 mm, focus on the transformer and wires, with the quiet street softly blurred behind. Vivid, colourful, eye-catching Tamil Nadu news photograph from Tirupur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/power-outage-at-10/4397195",
+   "published": "2026-12-07T21:14:22+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: slide 2 line 2 is cut off mid-phrase (', விஸ்வ பாரதி பார்க்') - write a complete short phrase; known issue card_cut_mid_phrase: card cut off mid-phrase ('்டன், விஸ்வ பாரதி பார்க்') - rewrite so it does not happen again",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796670256/tirupur360/qvybc1haawexbiwx63s7.jpg",
+    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796670292/tirupur360/wmoj76hiu5tu9hptpypk.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "திருப்பூரில் பேக்கரி சூறையாடல்: 2 கல்லூரி மாணவர்கள் உட்பட 4 பேர் கைது",
+   "english_headline": "Tirupur bakery vandalised after payment dispute; 4 arrested including 2 college students",
+   "category": "Crime & Safety",
+   "location": "15 Velampalayam, Tirupur city, Tirupur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Tirupur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "கைது",
+    "loc": "திருப்பூர்",
+    "hl1": "திருப்பூரில் பேக்கரி 4 பேர் கைது",
+    "hl2": "2 பேர் கல்லூரி மாணவர்கள்",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "டிசம்பர் <b>6</b> இரவு பணம் கொடுப்பதில் தகராறு",
+       "பேக்கரி தரப்பினர் வாலிபர்களைத் தாக்கியதாகக் கூறப்படுகிறது",
+       "ஆத்திரமடைந்த வாலிபர்கள் நண்பர்களுடன் மீண்டும் வந்தனர்"
+      ]
+     },
+     {
+      "title": "தாக்குதல்",
+      "lines": [
+       "உரிமையாளர் சிட்டிபாபு, ஊழியர் செல்வம் தாக்கப்பட்டனர்",
+       "கற்கள், கம்புகளால் தாக்கி கடையை சேதப்படுத்தினர்",
+       "இருவரும் தனியார் மருத்துவமனையில் அனுமதி"
+      ]
+     },
+     {
+      "title": "கைது",
+      "lines": [
+       "15 வேலம்பாளையம் போலீசார் <b>4</b> பேரைக் கைது செய்தனர்",
+       "<b>2</b> பேர் கல்லூரி மாணவர்கள்",
+       "தாக்குதல், கடை சூறையாடல் வழக்கு"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "திருப்பூரில் பேக்கரி கடையை சூறையாடிய 4 பேர் கைது செய்யப்பட்டனர். இதில் 2 பேர் கல்லூரி மாணவர்கள். அவிநாசி ரோடு, டி டி பி, மில் ரோட்டில் உள்ள பேக்கரியில் இந்த சம்பவம் நடந்தது. டிசம்பர் 6ஆம் தேதி இரவு, சாமுண்டிபுரம் எம் ஜி ஆர் நகரைச் சேர்ந்த சிலர் சிகரெட், குடிநீர் பாட்டில் வாங்கியபோது பணம் கொடுப்பதில் தகராறு ஏற்பட்டது. பேக்கரி தரப்பினர் அந்த வாலிபர்களைத் தாக்கியதாகக் கூறப்படுகிறது. ஆத்திரமடைந்த வாலிபர்கள் நண்பர்களுடன் மீண்டும் கடைக்கு வந்தனர். உரிமையாளர் சிட்டிபாபு, 46 வயது, ஊழியர் செல்வம், 21 வயது ஆகியோரை கற்கள், கம்புகளால் தாக்கினர். கடையிலிருந்த பிரிட்ஜ், பாட்டில்கள் உள்ளிட்ட பொருட்களையும் அடித்து சேதப்படுத்தினர். காயமடைந்த இருவரும் தனியார் மருத்துவமனையில் அனுமதிக்கப்பட்டனர். 15 வேலம்பாளையம் போலீசார் விசாரித்து, ரஞ்சித்குமார், 22 வயது, பிரசாந்த், 20 வயது, கல்லூரி மாணவர்கள் அபிலாஷ், 20 வயது, லலித்கிரி, 19 வயது ஆகிய நால்வரைக் கைது செய்தனர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 திருப்பூரில் பேக்கரியை சூறையாடிய 4 பேர் கைது: 2 பேர் கல்லூரி மாணவர்கள்\n\n📰 முழு விவரம்:\nடிசம்பர் 6 இரவு, சாமுண்டிபுரம் எம்.ஜி.ஆர். நகரைச் சேர்ந்த சிலர் அவிநாசி ரோடு, டி.டி.பி., மில் ரோட்டில் உள்ள பேக்கரியில் சிகரெட், குடிநீர் பாட்டில் வாங்கியபோது பணம் கொடுப்பதில் தகராறு ஏற்பட்டது. பேக்கரி தரப்பினர் வாலிபர்களைத் தாக்கியதாகக் கூறப்படுகிறது.\nஆத்திரமடைந்த வாலிபர்கள் நண்பர்களுடன் மீண்டும் வந்து, உரிமையாளர் சிட்டிபாபு (46 வயது), ஊழியர் செல்வம் (21 வயது), ஆகியோரை கற்கள், கம்புகளால் தாக்கினர். கடையிலிருந்த பிரிட்ஜ், பாட்டில்கள் உள்ளிட்ட பொருட்களை சேதப்படுத்திவிட்டுத் தப்பினர். காயமடைந்த இருவரும் தனியார் மருத்துவமனையில் அனுமதிக்கப்பட்டனர்.\n👮 நடவடிக்கை: 15 வேலம்பாளையம் போலீசார் ரஞ்சித்குமார் (22 வயது), பிரசாந்த் (20 வயது), கல்லூரி மாணவர்கள் அபிலாஷ் (20 வயது), லலித்கிரி (19 வயது), ஆகிய நால்வரைக் கைது செய்தனர்.\n\nTirupur bakery vandalised, 4 arrested | Tiruppur news\n📍 திருப்பூர் | 8 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர் #Avinashi Road",
+   "prompts": "Police in khaki stand beside a damaged bakery on Avinashi Road in Tirupur city at night, as a Tamil Nadu police constable in khaki escorts a group of four young men with their backs to the camera toward a waiting police jeep. Two of the youths wear college-style shirts and backpacks, and their heads are lowered. Behind them the bakery's glass front shows shattered panes and the shutter is half pulled down, with a few scattered stones and wooden sticks on the wet pavement. A nearby TNSTC bus and a parked two-wheeler are visible at the roadside, lit by yellow street lamps and the shop's lights. The scene is shot at night at eye level with a 35 mm lens, wide enough to show the shop, the road and the police station vehicle together, with no visible text except a small board reading 'VELAMPALAYAM POLICE STATION' at a nearby gate. Vivid, colourful, eye-catching Tamil Nadu news photograph from Tirupur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the inside of a small bakery in Tirupur city after a night attack: a dented steel refrigerator door hangs open with its shelf knocked askew, and broken glass bottles and shards of a shattered glass display case lie scattered across the tiled floor. On the counter sit a few unbroken water bottles and a crumpled cigarette packet, next to a wooden stick and a handful of stones. Behind the counter a bakery worker's pale blue shirt is visible, slightly blurred, while a police constable's khaki sleeve enters the frame at the edge. Night light from a single tube lamp falls on the wreckage, shot at eye level with a 35 mm lens to show the damage clearly. Vivid, colourful, eye-catching Tamil Nadu news photograph from Tirupur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/four-including-2-students-loot-bakery-in-tiruppur-arrested/4397248",
+   "published": "2026-12-07T21:56:02+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796670351/tirupur360/kxffbcnqwlsei7prpdld.jpg",
+    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796670363/tirupur360/aoz6cbnkkmv5clxs8tuu.jpg"
+   ]
+  }
+ ]
 }
