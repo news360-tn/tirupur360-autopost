@@ -1,150 +1,209 @@
-writing [N]: அண்ணாமலையுடன் கைகோர்க்கிறதா தவெக? ‘வீ த லீடர்ஸ்' நிகழ்ச்சியி
+writing [N]: Attack | Death | தவறாக நினைத்து அடித்தே கொல்லப்பட்ட  வடமாநில
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+writing [N]: மனு அல்ல... மக்களின் ரத்தமும், வியர்வையும்! காகிதங்களுக்குள்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+writing [N]: மூன்று அம்ச கோரிக்கைகள்; விவசாயிகள் தர்ணா
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (9s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (9s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (9s)
+factcheck by gemini/gemini-3-flash-preview: 3 problems
+  The claim that officials advised the public not to take the law into their hands is not in the article
+  The instruction to inform the police about suspicious persons is not in the article
+  The statement that police are searching for the remaining suspects is not in the article
+attempt 2 gemini/gemini-3-flash-preview: 3 problems
+  fact-check: The claim that officials advised the public not to take the law into their hands is not in the article
+  fact-check: The instruction to inform the police about suspicious persons is not in the article
+  fact-check: The statement that police are searching for the remaining suspects is not in the article
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (13s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): பொங்கலூர் ('பல்லடம் தாலுகா, பொங்கலூர் ஒன்றியம், காட்டூர் கிராமத்தில் உள்')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (21s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
+ok gemini/gemini-3-flash-preview (12s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
+ok gemini/gemini-3-flash-preview (7s)
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+attempt 3 gemini/gemini-3-flash-preview: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+switching away from gemini/gemini-3-flash-preview for 10 min
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-writing [N]: சீமைக் கருவேல மர வளர்ப்பு நெடுஞ்சாலைத்துறை ‘சிறப்பு’
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-writing [N]: மறுசுழற்சியில் புதுவாழ்வு பெறும் பிளாஸ்டிக்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 97 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl1 (the first headline on screen) must name the place 'ஊத்துக்குளி', e.g. 'ஊத்துக்குளி: ...' or 'ஊத்துக்குளி-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 38 ('பல்லடம் காளிவேலம்பட்டி பிரியா, 38.'); 5 ('அலகுமலை கிராமம் செட்டிபாளையத்தில் 5.75 ஏக்கர் அரசு நிலம்.'); 75 ('அலகுமலை கிராமம் செட்டிபாளையத்தில் 5.75 ஏக்கர் அரசு நிலம்.')
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 73 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 11 ('அவரது ஒரு நிலத்தின் பட்டாவில் சம்பந்தமே இல்லாத 11 பேர்.')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+ok groq/qwen/qwen3.8-27b (4s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+ok groq/qwen/qwen3.8-27b (2s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (9s)
+ok groq/qwen/qwen3.8-27b (8s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m7a2v9kzesta80vz1eq9kyc0` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6330, Requested 2366. Please try again in 5.22s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+real photo used (1192x818, sharpness 38.3, The photograph shows a queue of citizens holding petitions a): https://images.dinamalar.com/data/large_2025/Tamil_News_lrg_439707620261208072120.jpg?im=R
+real photos used for 'Pending public grievances in Tirupur: Pe' (Dinamalar)
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-1433","first":"RN-617"}
+posting job started at once
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
 free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 6 problems
-  reel_script says the 100 companies make polybags for garment packing, but the article says the 100 companies make the polybags; minor, but the reel_script states 'பாலிபேக் தயாரிக்க 100 நிறுவனங்கள் செயல்படுகின்றன' which matches. No issue there.
-  reel_script says polybag waste is bought 'கிலோ ரூ.15 முதல் ரூ.25 வரை' by 'நிறுவனங்கள்' generally; the article attributes the purchase to the manufacturers' association speaker (we buy), consistent enough.
-  slides_spec slide 1 line 'பாலிபேக் கழிவுகளுக்கு நல்ல வரவேற்பு உள்ளது' is placed under the 'உலக' title, mixing the World Plastic Day fact with the polybag-waste demand fact in one slide, and 'பிளாஸ்டிக் கழிவுகளைக் குப்பையாக வீசாமல் மறுசுழற்சி செய்ய' is an unfinished sentence with no clear meaning.
-  slides_spec slide 3 line 'கேரிபேக் பயன்பாட்டைக் கட்டுப்படுத்த வேண்டும்' is placed under 'மறுபயன்பாடு' (reuse), mixing a regulation call with the reuse fact.
-  reel_script states 'கேரிபேக் பயன்பாட்டைக் கட்டுப்படுத்த வேண்டும்' without the article's context that carry bags are not produced in Tiruppur but brought from outside; the origin detail is omitted, which is a missing important fact.
-  reel_script says 'கழிவுகளிலிருந்து பேவர் பிளாக்கும் தயாரிக்கப்படுகிறது' while the article says the waste is recycled to make paver block; acceptable, but the slide 'பிளாஸ்டிக் கழிவுகளிலிருந்து பேவர் பிளாக் தயாரிப்பு' is fine.
-claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: reel_script says the 100 companies make polybags for garment packing, but the article says the 100 companies make the polybags; minor, but the reel_script states 'பாலிபேக் தயாரிக்க 100 நிறுவனங்கள் செயல்படுகின்றன' which matches. No issue there.
-  fact-check: reel_script says polybag waste is bought 'கிலோ ரூ.15 முதல் ரூ.25 வரை' by 'நிறுவனங்கள்' generally; the article attributes the purchase to the manufacturers' association speaker (we buy), consistent enough.
-  fact-check: slides_spec slide 1 line 'பாலிபேக் கழிவுகளுக்கு நல்ல வரவேற்பு உள்ளது' is placed under the 'உலக' title, mixing the World Plastic Day fact with the polybag-waste demand fact in one slide, and 'பிளாஸ்டிக் கழிவுகளைக் குப்பையாக வீசாமல் மறுசுழற்சி செய்ய' is an unfinished sentence with no clear meaning.
-  fact-check: slides_spec slide 3 line 'கேரிபேக் பயன்பாட்டைக் கட்டுப்படுத்த வேண்டும்' is placed under 'மறுபயன்பாடு' (reuse), mixing a regulation call with the reuse fact.
-  fact-check: reel_script states 'கேரிபேக் பயன்பாட்டைக் கட்டுப்படுத்த வேண்டும்' without the article's context that carry bags are not produced in Tiruppur but brought from outside; the origin detail is omitted, which is a missing important fact.
-  fact-check: reel_script says 'கழிவுகளிலிருந்து பேவர் பிளாக்கும் தயாரிக்கப்படுகிறது' while the article says the waste is recycled to make paver block; acceptable, but the slide 'பிளாஸ்டிக் கழிவுகளிலிருந்து பேவர் பிளாக் தயாரிப்பு' is fine.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-real photo: vision check unavailable: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:ge
-real photo: vision check out of free quota
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 1 problems
-  Missing important fact: The article states that MLA Sathyabama was welcomed with a gold shawl (polnaadi) before the event, which is not mentioned in the reel_script.
-proofread rejected (1 problems)
-  fact-check: Missing important fact: The article states that MLA Sathyabama was welcomed with a gold shawl (polnaadi) before the event, which is not mentioned in the reel_script.
+  The reel_script and slides_spec say the youth was killed after being attacked by a mob, but the article only says he died from the attack; the claim that he was 'அடித்துக் கொல்லப்பட்டார்' (beaten to death) is consistent, but the article does not specify the number of attackers beyond the 5-person gang, so the caption's phrase 'the gang attacked' is fine; however, the reel_script says the 3 arrested were among the 5 attackers, which is supported only as 'the 5-person gang has 3 arrested'.
+  The caption states 'வேலை தேடி திருப்பூர் வந்திருந்தார்' and the reel_script says 'பிழைப்புத் தேடி' — both match the article's 'பிழைப்புத் தேடி', so this is not a problem.
+  The slides_spec 'விசாரணை' slide says 'திருப்பூர் போலீசார் வழக்குப் பதிவு' (Tiruppur police registered a case), which is not stated in the article.
+  The slides_spec and reel_script say the 5-person gang 'attacked' and that the youth was 'mistaken for a thief' — the article supports this, but the reel_script's 'நடத்திய விசாரணையில்' (in the investigation conducted by police) and the 'கைது செய்யப்பட்டவர்களிடம் விசாரணை' (questioning of those arrested) are only partially supported by the article.
+  The slides_spec line 'அப்பாவி இளைஞர் கொல்லப்பட்டதால் பரபரப்பு' (excitement due to the innocent youth's killing) is an editorial embellishment not in the article.
+  The reel_script states 'அப்பகுதியில் பெரும் சோகம்' / 'திருப்பூரில் பெரும் சோகத்தை ஏற்படுத்தியுள்ளது' (caused great grief in Tiruppur), which is an unsupported claim not present in the article.
+proofread rejected (6 problems)
+  fact-check: The reel_script and slides_spec say the youth was killed after being attacked by a mob, but the article only says he died from the attack; the claim that he was 'அடித்துக் கொல்லப்பட்டார்' (beaten to death) is consistent, but the article does not specify the number of attackers beyond the 5-person gang, so the caption's phrase 'the gang attacked' is fine; however, the reel_script says the 3 arrested were among the 5 attackers, which is supported only as 'the 5-person gang has 3 arrested'.
+  fact-check: The caption states 'வேலை தேடி திருப்பூர் வந்திருந்தார்' and the reel_script says 'பிழைப்புத் தேடி' — both match the article's 'பிழைப்புத் தேடி', so this is not a problem.
+  fact-check: The slides_spec 'விசாரணை' slide says 'திருப்பூர் போலீசார் வழக்குப் பதிவு' (Tiruppur police registered a case), which is not stated in the article.
+  fact-check: The slides_spec and reel_script say the 5-person gang 'attacked' and that the youth was 'mistaken for a thief' — the article supports this, but the reel_script's 'நடத்திய விசாரணையில்' (in the investigation conducted by police) and the 'கைது செய்யப்பட்டவர்களிடம் விசாரணை' (questioning of those arrested) are only partially supported by the article.
+  fact-check: The slides_spec line 'அப்பாவி இளைஞர் கொல்லப்பட்டதால் பரபரப்பு' (excitement due to the innocent youth's killing) is an editorial embellishment not in the article.
+  fact-check: The reel_script states 'அப்பகுதியில் பெரும் சோகம்' / 'திருப்பூரில் பெரும் சோகத்தை ஏற்படுத்தியுள்ளது' (caused great grief in Tiruppur), which is an unsupported claim not present in the article.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'கோதபாளையம்', e.g. 'கோதபாளையம்: ...' or 'கோதபாளையம்-இல் ...' - viewers share news of their own area
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  reel_script: The specific list of officials (V.A.O., R.I., R.D.O., Tahsildar, P.D.O., and Assistant Director of Minerals) mentioned in the article as targets for investigation is omitted and replaced with the generic term 'officers' (அதிகாரிகள்), missing a specific factual detail from the source.
+  reel_script: The detail that the unauthorized person collecting tolls was claiming to be a 'municipal market tenant' (மாநகராட்சி மார்க்கெட் குத்தகைதாரர்கள்) is missing, which is a specific factual element of the complaint in the article.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: reel_script: The specific list of officials (V.A.O., R.I., R.D.O., Tahsildar, P.D.O., and Assistant Director of Minerals) mentioned in the article as targets for investigation is omitted and replaced with the generic term 'officers' (அதிகாரிகள்), missing a specific factual detail from the source.
+  fact-check: reel_script: The detail that the unauthorized person collecting tolls was claiming to be a 'municipal market tenant' (மாநகராட்சி மார்க்கெட் குத்தகைதாரர்கள்) is missing, which is a specific factual element of the complaint in the article.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'திருப்பூர்', e.g. 'திருப்பூர்: ...' or 'திருப்பூர்-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  reel_script says the illegal quarry's clearance was given by 'அதிகாரிகள்' (officials) without naming them; the article lists specific officials (VAO, RI, RDO, Tahsildar, BDO, Assistant Director of Mines) but the draft's omission is acceptable only as summary, not an error
+  reel_script states the illegal quarry was in 'தாராபுரம் தாலுகா, காசிலிங்கம்பாளையம்' correctly, but slides_spec line 'தாராபுரம், காசிலிங்கம்பாளையம் சட்டவிரோத கல்குவாரி' omits the taluka wording, which is not a factual error
+  slides_spec 'உழவர் சந்தையில் தொடர்பில்லாதவர் சுங்கக் கட்டணம் வசூல்' merges two facts (the toll collection and the quarry) into one slide, mixing different topics
+  slides_spec and caption state the farmers 'நேற்று' protested in the title slide but the article's dharna date is given only as 'நேற்று', so this matches; however the caption phrase 'கடைமடைப் பகுதிகளுக்குத் தண்ணீர் செல்லவில்லை; பயிர்கள் கருகுகின்றன' is grammatically awkward and mixes the cause (canal blockage) with its effect in a misleading way relative to the article, which attributes the water shortfall to the canal problems generally
+  reel_script omits that the farmers alleged bribes were paid to officials was only reported as 'தகவல் கிடைத்துள்ளதாகவும்' — this is present, so no omission there; but the caption omits the bribery allegation entirely, which is an important claim from the article
+  caption omits the ரமேஷ் role description 'மாநில ஒருங்கிணைப்பாளர் ... தமிழக விவசாயிகள் பாதுகாப்பு சங்கம்' while using only the name, dropping the organization affiliation
+claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: reel_script says the illegal quarry's clearance was given by 'அதிகாரிகள்' (officials) without naming them; the article lists specific officials (VAO, RI, RDO, Tahsildar, BDO, Assistant Director of Mines) but the draft's omission is acceptable only as summary, not an error
+  fact-check: reel_script states the illegal quarry was in 'தாராபுரம் தாலுகா, காசிலிங்கம்பாளையம்' correctly, but slides_spec line 'தாராபுரம், காசிலிங்கம்பாளையம் சட்டவிரோத கல்குவாரி' omits the taluka wording, which is not a factual error
+  fact-check: slides_spec 'உழவர் சந்தையில் தொடர்பில்லாதவர் சுங்கக் கட்டணம் வசூல்' merges two facts (the toll collection and the quarry) into one slide, mixing different topics
+  fact-check: slides_spec and caption state the farmers 'நேற்று' protested in the title slide but the article's dharna date is given only as 'நேற்று', so this matches; however the caption phrase 'கடைமடைப் பகுதிகளுக்குத் தண்ணீர் செல்லவில்லை; பயிர்கள் கருகுகின்றன' is grammatically awkward and mixes the cause (canal blockage) with its effect in a misleading way relative to the article, which attributes the water shortfall to the canal problems generally
+  fact-check: reel_script omits that the farmers alleged bribes were paid to officials was only reported as 'தகவல் கிடைத்துள்ளதாகவும்' — this is present, so no omission there; but the caption omits the bribery allegation entirely, which is an important claim from the article
+  fact-check: caption omits the ரமேஷ் role description 'மாநில ஒருங்கிணைப்பாளர் ... தமிழக விவசாயிகள் பாதுகாப்பு சங்கம்' while using only the name, dropping the organization affiliation
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-images made: 2 for 'On Palladam-Dharapuram road, Highways de'
 ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-1232","first":"RN-614"}
-posting job started at once
-real photo: vision check resting (free quota busy)
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Plastic waste gets a second life through'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-1233","first":"RN-615"}
-real photo: vision check resting (free quota busy)
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'TVK MLA attends sports event organised b'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-1233","first":"RN-616"}
+real photo used (1192x818, sharpness 67.0, The photo shows a large crowd of farmers sitting on the floo): https://images.dinamalar.com/data/large_2025/Tamil_News_lrg_439713120261207202429.jpg?im=R
+real photos used for 'Farmers stage dharna at Tiruppur Collect' (Dinamalar)
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-1434","first":"RN-618"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dailythanthi.com/news/tamilnadu/is-tvk-joining-hands-with-annamalai-tvk-mla-participates-in-we-the-leaders-program
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/seemai-karuvel-tree-plantation-highway-department-special/4397243
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/recycled-plastic/4397116
+manual link added: https://www.thanthitv.com/amp/story/news/tamilnadu/an-innocent-young-man-from-north-india-was-beaten-to-death-due-to-a-case-of-mistaken-identity
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/three-point-demands-farmers-sit-in/4397131
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/not-a-petition-the-blood-and-sweat-of-the-people/4397076
 candidate filter: collected=3
 to write: 3 Tirupur district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/is-tvk-joining-h
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+try (N) manual=True: https://www.thanthitv.com/amp/story/news/tamilnadu/an-innoce
+real photo from the source (Dinamalar) for 'Pending public grievances in Tirupur: Pe'
+auto images: 1 of 1 stories ({})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Tirupur district stories (target 3), reels only
+NOT filed (N) Attack | Death | தவறாக நினைத்து அடித்தே கொல்லப்பட்: duplicate after write
+real photo from the source (Dinamalar) for 'Farmers stage dharna at Tiruppur Collect'
+auto images: 1 of 1 stories ({})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 73 min
+filed: 2 Tirupur district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+stories: 2
