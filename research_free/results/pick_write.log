@@ -1,6 +1,22 @@
-writing [N]: மே.வங்கத்தில் சிக்கிய ‘சைபர்’ குற்றவாளிகள்
+writing [N]: இன்றைய மின்தடை: செலாம்பாளையம்
+writing [N]: காங்கயம் அருகே 1.5 கிலோ கஞ்சா பறிமுதல்: இளைஞா் கைது
+writing [N]: மின்கம்பி உரசியதில் ஏற்பட்ட தீ விபத்து: பஞ்சு பேல்கள் ஏற்றி 
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,53 +27,221 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'திருப்பூர்', e.g. 'திருப்பூர்: ...' or 'திருப்பூர்-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/openai/gpt-oss-120b (6s)
-proofread rejected (3 problems)
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
+ok groq/qwen/qwen3.8-27b (4s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/openai/gpt-oss-120b (3s)
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok gemini/gemini-3-flash-preview (22s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  caption needs 5 hashtags (Instagram max), has 6
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match: False The image is an AI-generated illustration rather than an authentic news photograph, and it does not depict four cyber cr
-image match: False The photo only shows four men seen from behind outdoors—including individuals in police uniforms—and does not provide an
-Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 36 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-image match: False The photo shows five police officers standing on a tropical road looking at buses, with no depiction of an arrest or cyb
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  reel_script says the 'இன்று' (today) outage is at செலாம்பாளையம் துணை மின் நிலையம் and affects 'இந்த மின்தடை அமையும்' — the article gives the outage date as Thursday Dec 10, not explicitly 'today'; the headline's 'இன்று' is an unsupported claim about timing
+  reel_script says 'செலாம்பாளையம் துணை மின் நிலையம் இது' as the Tharapuram division station, but the article only says the affected areas belong to the Selampalayam sub-station under Tharapuram division (wording mixes the division and sub-station), and the reel_script's 'இந்த மின்தடை அமையும்' is phrased as a future event without the article's specific framing
+  reel_script says 'நாட்டுக்கல்பாளையம், கள்ளிவலசு, சிக்கினாபுரம் பகுதிகள் இதில் அடங்கும்' and 'ரஞ்சிதாபுரம், வட்டமலை புதூர் பகுதிகளிலும் மின்தடை இருக்கும்' — the article lists these areas in one list with no separation, but the slides_spec 'மீதி பகுதிகள்' (remaining areas) label is an invented grouping not present in the article
+  slides_spec title 'பாதிப்பு அடைந்த' is an ungrammatical/incomplete Tamil heading with no clear meaning
+  slides_spec 'வியாழக்கிழமை டிசம்பர் 10ஆம் தேதி மின்தடை' and the slide 'பராமரிப்புப் பணிகள் காரணமாக மின் தடை' mix the date/time fact with the cause in one line, combining separate facts
+  reel_script omits the cause-to-area link clearly but more importantly the reel_script does not mention the 'தமிழ்நாடு மின்வாரிய' attribution consistently with the slides (slides say 'மின்வாரிய தாராபுரம் கோட்ட செயற்பொறியாளர்' without தமிழ்நாடு), a minor inconsistency in the named office
+attempt 1 groq/qwen/qwen3.8-27b: 6 problems
+  fact-check: reel_script says the 'இன்று' (today) outage is at செலாம்பாளையம் துணை மின் நிலையம் and affects 'இந்த மின்தடை அமையும்' — the article gives the outage date as Thursday Dec 10, not explicitly 'today'; the headline's 'இன்று' is an unsupported claim about timing
+  fact-check: reel_script says 'செலாம்பாளையம் துணை மின் நிலையம் இது' as the Tharapuram division station, but the article only says the affected areas belong to the Selampalayam sub-station under Tharapuram division (wording mixes the division and sub-station), and the reel_script's 'இந்த மின்தடை அமையும்' is phrased as a future event without the article's specific framing
+  fact-check: reel_script says 'நாட்டுக்கல்பாளையம், கள்ளிவலசு, சிக்கினாபுரம் பகுதிகள் இதில் அடங்கும்' and 'ரஞ்சிதாபுரம், வட்டமலை புதூர் பகுதிகளிலும் மின்தடை இருக்கும்' — the article lists these areas in one list with no separation, but the slides_spec 'மீதி பகுதிகள்' (remaining areas) label is an invented grouping not present in the article
+  fact-check: slides_spec title 'பாதிப்பு அடைந்த' is an ungrammatical/incomplete Tamil heading with no clear meaning
+  fact-check: slides_spec 'வியாழக்கிழமை டிசம்பர் 10ஆம் தேதி மின்தடை' and the slide 'பராமரிப்புப் பணிகள் காரணமாக மின் தடை' mix the date/time fact with the cause in one line, combining separate facts
+  fact-check: reel_script omits the cause-to-area link clearly but more importantly the reel_script does not mention the 'தமிழ்நாடு மின்வாரிய' attribution consistently with the slides (slides say 'மின்வாரிய தாராபுரம் கோட்ட செயற்பொறியாளர்' without தமிழ்நாடு), a minor inconsistency in the named office
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  reel_script says 'நாளை' is not in the headline date context—headline says 'நாளை' (tomorrow) which is not stated in the article; article only gives Thursday (டிச.10)
+  reel_script states 'மின் தடை நேரத்தில் தேவையான பணிகளை முன்கூட்டியே முடித்துக்கொள்ளுங்கள்' as advice; this is added content not in the article
+  reel_script says 'மேலும் செய்திகளுக்கு' follow prompt is fixed closing and acceptable, but 'இந்த அறிவிப்பை ... வெளியிட்டுள்ளார்' is accurate; no further issue there
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: reel_script says 'நாளை' is not in the headline date context—headline says 'நாளை' (tomorrow) which is not stated in the article; article only gives Thursday (டிச.10)
+  fact-check: reel_script states 'மின் தடை நேரத்தில் தேவையான பணிகளை முன்கூட்டியே முடித்துக்கொள்ளுங்கள்' as advice; this is added content not in the article
+  fact-check: reel_script says 'மேலும் செய்திகளுக்கு' follow prompt is fixed closing and acceptable, but 'இந்த அறிவிப்பை ... வெளியிட்டுள்ளார்' is accurate; no further issue there
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The article gives the suspect's age nowhere; the draft states he is 19 years old in the reel_script, slides_spec and caption (the '19' is taken from the article's '(19)' age, which is actually present — so this is supported and not a problem)
+  The reel_script says 'சோதனையில் முன்னுக்குப் பின் முரணாகப் பதில் கூறியதால்' — the article says he gave contradictory answers when questioned on the road, which matches; however the slides_spec line 'சோதனையில் முன்னுக்குப் பின் முரணாகப் பதில் கூறினார்' is fine
+  Slides_spec 'யார் இவர்?' slide line 'நத்தக்காடையூர், முள்வாடிப்பளையம் பகுதியைச் சேர்ந்த <b>19' is cut off: the age is split from its unit (no 'வயது' word) and the line is malformed, leaving the sentence unclear
+  Reel_script and slides say the bag contained 1.5 kg of ganja and the caption says 'அவரது பையில் 1.5 கிலோ கஞ்சா இருந்தது' — consistent with the article, no issue
+  The draft's reel_script says the youth was arrested ('கைது செய்யப்பட்டார்') and this is in the article's headline, so no omission
+  The reel_script omits that the suspect's name is Poovarasan in the headline-level summary? No — the reel_script does include பூவரசன், so no omission
+claude rewrite 1 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The article gives the suspect's age nowhere; the draft states he is 19 years old in the reel_script, slides_spec and caption (the '19' is taken from the article's '(19)' age, which is actually present — so this is supported and not a problem)
+  fact-check: The reel_script says 'சோதனையில் முன்னுக்குப் பின் முரணாகப் பதில் கூறியதால்' — the article says he gave contradictory answers when questioned on the road, which matches; however the slides_spec line 'சோதனையில் முன்னுக்குப் பின் முரணாகப் பதில் கூறினார்' is fine
+  fact-check: Slides_spec 'யார் இவர்?' slide line 'நத்தக்காடையூர், முள்வாடிப்பளையம் பகுதியைச் சேர்ந்த <b>19' is cut off: the age is split from its unit (no 'வயது' word) and the line is malformed, leaving the sentence unclear
+  fact-check: Reel_script and slides say the bag contained 1.5 kg of ganja and the caption says 'அவரது பையில் 1.5 கிலோ கஞ்சா இருந்தது' — consistent with the article, no issue
+  fact-check: The draft's reel_script says the youth was arrested ('கைது செய்யப்பட்டார்') and this is in the article's headline, so no omission
+  fact-check: The reel_script omits that the suspect's name is Poovarasan in the headline-level summary? No — the reel_script does include பூவரசன், so no omission
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The reel_script states the young man 'was arrested' (கைது செய்யப்பட்டார்) at the opening, but the article only says the police took him to the station and produced him in court; the reel_script's closing 'பூவரசன்... கைது' wording is consistent, so this is fine, but the caption and slides say 'கைது' for the same event — no issue there.
+  The slides_spec 'நடவடிக்கை' slide line says 'அவரை கைது செய்து' but the article does not explicitly describe an arrest act beyond producing him in court; the article headline itself says 'இளைஞா் கைது', so this is supported.
+  The reel_script says the police 'stopped' the youth and questioned him, and that suspicion arose from evasive answers; the article supports this.
+  The reel_script's 'அவர் ... சந்தேகம் ஏற்பட்டது' is grammatical; no invented detail found in the reel_script beyond the closing page-follow sentence, which is excluded from checks.
+  The caption says 'நாள்: புதன்கிழமை' — the article says Wednesday, consistent.
+  The caption states '1.5 கிலோ கஞ்சா' while the article says '1.5 கிலோ இருப்பதும்' without naming the substance explicitly in that sentence; the headline names ganja, so this is supported.
+claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The reel_script states the young man 'was arrested' (கைது செய்யப்பட்டார்) at the opening, but the article only says the police took him to the station and produced him in court; the reel_script's closing 'பூவரசன்... கைது' wording is consistent, so this is fine, but the caption and slides say 'கைது' for the same event — no issue there.
+  fact-check: The slides_spec 'நடவடிக்கை' slide line says 'அவரை கைது செய்து' but the article does not explicitly describe an arrest act beyond producing him in court; the article headline itself says 'இளைஞா் கைது', so this is supported.
+  fact-check: The reel_script says the police 'stopped' the youth and questioned him, and that suspicion arose from evasive answers; the article supports this.
+  fact-check: The reel_script's 'அவர் ... சந்தேகம் ஏற்பட்டது' is grammatical; no invented detail found in the reel_script beyond the closing page-follow sentence, which is excluded from checks.
+  fact-check: The caption says 'நாள்: புதன்கிழமை' — the article says Wednesday, consistent.
+  fact-check: The caption states '1.5 கிலோ கஞ்சா' while the article says '1.5 கிலோ இருப்பதும்' without naming the substance explicitly in that sentence; the headline names ganja, so this is supported.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says 'இன்று மின்தடை' (power cut today) while the article says the cut is on Thursday (டிச.10); the day framing is inconsistent with the article's date
+  reel_script omits 'வட்டமலை புதூர்' from the list of affected areas
+  slides_spec and caption headline say 'இன்று' (today), which contradicts the article's specified Thursday date (டிச.10)
+  slides_spec 'யார் அறிவிப்பு?' slide includes 'தேவையான மின் சாதனங்களை முன்கூட்டியே தயார் செய்யுங்கள்' (advice), which is not part of the announcement's attribution content and mixes two different kinds of information into one slide
+  reel_script adds 'தேவையான மின் சாதனங்களை முன்கூட்டியே தயார் செய்துகொள்ளுங்கள்' as a tip not stated in the article as part of the announcement
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script says 'இன்று மின்தடை' (power cut today) while the article says the cut is on Thursday (டிச.10); the day framing is inconsistent with the article's date
+  fact-check: reel_script omits 'வட்டமலை புதூர்' from the list of affected areas
+  fact-check: slides_spec and caption headline say 'இன்று' (today), which contradicts the article's specified Thursday date (டிச.10)
+  fact-check: slides_spec 'யார் அறிவிப்பு?' slide includes 'தேவையான மின் சாதனங்களை முன்கூட்டியே தயார் செய்யுங்கள்' (advice), which is not part of the announcement's attribution content and mixes two different kinds of information into one slide
+  fact-check: reel_script adds 'தேவையான மின் சாதனங்களை முன்கூட்டியே தயார் செய்துகொள்ளுங்கள்' as a tip not stated in the article as part of the announcement
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The article says the 1.5 kg ganja was found in the bag the youth was carrying; the draft's reel_script says 'அவர் வைத்திருந்த பையில் 1.5 கிலோ கஞ்சா இருந்தது' which is consistent, but the slides_spec 'என்ன நடந்தது?' slide says 'இருசக்கர வாகனத்தில் கஞ்சா கடத்தல்' (ganja smuggling on two-wheeler), which is an interpretation not stated in the article and the article does not say he was smuggling it
+  The reel_script says the youth was arrested ('கைது செய்யப்பட்டார்') but the arrest is mentioned only in the headline; the article's arrest fact is present, so this is fine, however the reel_script omits that the youth was taken into custody at the police station before the arrest, which is a minor omission
+  The caption's '📰 முழு விவரம்' paragraph states he was taken to the police station and found to have ganja, consistent with the article, but the slides_spec line 'முன்னுக்குப் பின் முரணாக பதில் கூறியதால் சந்தேகம்' and the reel_script are fine; no further problems beyond the smuggling characterization
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The article says the 1.5 kg ganja was found in the bag the youth was carrying; the draft's reel_script says 'அவர் வைத்திருந்த பையில் 1.5 கிலோ கஞ்சா இருந்தது' which is consistent, but the slides_spec 'என்ன நடந்தது?' slide says 'இருசக்கர வாகனத்தில் கஞ்சா கடத்தல்' (ganja smuggling on two-wheeler), which is an interpretation not stated in the article and the article does not say he was smuggling it
+  fact-check: The reel_script says the youth was arrested ('கைது செய்யப்பட்டார்') but the arrest is mentioned only in the headline; the article's arrest fact is present, so this is fine, however the reel_script omits that the youth was taken into custody at the police station before the arrest, which is a minor omission
+  fact-check: The caption's '📰 முழு விவரம்' paragraph states he was taken to the police station and found to have ganja, consistent with the article, but the slides_spec line 'முன்னுக்குப் பின் முரணாக பதில் கூறியதால் சந்தேகம்' and the reel_script are fine; no further problems beyond the smuggling characterization
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 36 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Tiruppur police arrest four cyber crimin'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-0038","first":"RN-657"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 36 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Power cut in Selampalayam area today (10'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-0232","first":"RN-658"}
+ok anthropic/claude-haiku-5-5
 posting job started at once
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 36 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 36 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Power line touch sets fire to cotton bal'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-0232","first":"RN-659"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 36 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 36 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+images made: 2 for 'Ganja weighing 1.5 kg seized near Kangay'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-0232","first":"RN-660"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/caught-cyber-criminals/4399039
-candidate filter: collected=1
-to write: 1 Tirupur district candidates (max 1 stories)
-round: top 1 of 1 candidates
-candidates waiting: 1 Tirupur; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/09/இன்றைய-மின்தடை-செலாம்பாளையம்
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/09/15-kg-of-ganja-seized-near-kangeyam-youth-arrested
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/09/மின்கம்பி-உரசியதில்-ஏற்பட்ட-தீ-விபத்து-பஞ்சு-பேல்கள்-ஏற்றி-வந்த-லாரி-சேதம்
+candidate filter: collected=3
+to write: 3 Tirupur district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Tirupur; time left 79 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min
-filed: 1 Tirupur district stories (target 1), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Tirupur district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":0} 
-stories: 1
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
