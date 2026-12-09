@@ -3,19 +3,98 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/municipal-corporation-of-sewerage-vehicle-seized/4398913",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/top-foggy-morning/4398876",
-  "candidate filter: collected=2",
-  "to write: 2 Tirupur district candidates (max 2 stories)",
-  "round: top 2 of 2 candidates",
-  "daily cap: 30 stories already written today (cap 30) - only main / important news is written now",
-  "archive round: priority scan only (urgent local news, if any)",
-  "candidates waiting: 0 Tirupur; time left 79 min",
-  "candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min",
-  "filed: 0 Tirupur district stories (target 2), reels only",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/caught-cyber-criminals/4399039",
+  "candidate filter: collected=1",
+  "to write: 1 Tirupur district candidates (max 1 stories)",
+  "round: top 1 of 1 candidates",
+  "candidates waiting: 1 Tirupur; time left 79 min",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
+  "posting job started at once",
+  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min",
+  "filed: 1 Tirupur district stories (target 1), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
  ],
- "llm": [],
- "stories": []
+ "llm": [
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/openai/gpt-oss-120b (6s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/openai/gpt-oss-120b (3s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+ ],
+ "stories": [
+  {
+   "tamil_headline": "மே.வங்கத்தில் பதுங்கிய 4 சைபர் குற்றவாளிகள் திருப்பூர் போலீசாரால் கைது",
+   "english_headline": "Tiruppur police arrest four cyber criminals hiding in West Bengal",
+   "category": "Crime & Safety",
+   "location": "West Bengal, Tiruppur city, Tiruppur district",
+   "importance": "High",
+   "scope": "",
+   "post_to": "Tirupur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "சைபர் குற்றம்",
+    "loc": "திருப்பூர் மாவட்டம்",
+    "hl1": "மே.வங்கத்தில் சிக்கிய சைபர் குற்றவாளிகள்",
+    "hl2": "4 பேர் கைது",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "மேற்கு வங்கத்தில் பதுங்கிய <b>4 பேர்</b> கைது",
+       "திருப்பூர் போலீசார் கைது செய்தனர்",
+       "பணம் இழந்தவரின் புகார் அடிப்படையில் வழக்கு"
+      ]
+     },
+     {
+      "title": "எப்படி நடந்தது?",
+      "lines": [
+       "தகவல் பரிமாற்ற செயலி வழியாக ஏ.பி.கே. கோப்பு வந்தது",
+       "கோப்பைத் திறந்ததும் கைப்பேசித் தகவல்கள் திருடப்பட்டன",
+       "பணம் எங்கே போனது என போலீசார் தடயங்களைத் தொடர்ந்தனர்"
+      ]
+     },
+     {
+      "title": "கைது",
+      "lines": [
+       "ஜார்கண்ட் மாநிலத்தைச் சேர்ந்த ராஜா அன்சாரி, 28",
+       "முகமது தாஹிர் ரஸா, 26; பருக் அன்சாரி, 34",
+       "குலாம் ரசூல், 19; நால்வரும் நீதிமன்ற காவலில்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "மேற்கு வங்கத்தில் பதுங்கியிருந்த 4 சைபர் குற்றவாளிகள் திருப்பூர் போலீசாரால் கைது செய்யப்பட்டனர். தகவல் பரிமாற்ற செயலி வழியாக ஏ பி கே கோப்பு இணைப்பாக வருகிறது. அந்தக் கோப்பைத் திறந்தால் கைப்பேசிக்குள் இருக்கும் தகவல்கள் அவர்களுக்குப் போய்விடும். பணத்தை இழந்தவர் கொடுத்த புகாரின் பேரில் திருப்பூர் மாநகர சைபர் கிரைம் போலீசார் வழக்குப்பதிவு செய்து விசாரணையைத் தொடங்கினர். பணம் எங்கே போனது, எந்தக் கணக்குகள் வழியாகப் பயணித்தது என்று தடயங்களைத் தொடர்ந்தபோது, நால்வரின் தொடர்பு தெரியவந்தது. ஜார்கண்ட் மாநிலத்தைச் சேர்ந்த ராஜா அன்சாரி (28 வயது), முகமது தாஹிர் ரஸா (26 வயது), பருக் அன்சாரி (34 வயது), குலாம் ரசூல், 19 ஆகிய நால்வரும் மேற்கு வங்கத்தில் பதுங்கியிருந்தனர். திருப்பூர் சைபர் கிரைம் போலீசார் மேற்கு வங்கத்துக்கு விரைந்து சென்று நால்வரையும் கைது செய்து திருப்பூருக்கு அழைத்து வந்தனர். நால்வரும் நீதிமன்ற காவலுக்கு அனுப்பிவைக்கப்பட்டனர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 மே.வங்கத்தில் பதுங்கிய சைபர் குற்றவாளிகள் 4 பேர் திருப்பூர் போலீசாரால் கைது\n\n📰 முழு விவரம்:\nதகவல் பரிமாற்ற செயலி வழியாக வரும் ஏ.பி.கே. கோப்பைத் திறந்தால் கைப்பேசித் தகவல்கள் மோசடிக்காரர்களுக்குப் போய்விடும். பணத்தை இழந்தவர் அளித்த புகாரின் பேரில் திருப்பூர் மாநகர சைபர் கிரைம் போலீசார் வழக்குப்பதிவு செய்து விசாரித்தனர். பணம் சென்ற கணக்குகளைத் தொடர்ந்ததில் நால்வரின் தொடர்பு தெரியவந்தது. மேற்கு வங்கத்தில் பதுங்கியிருந்த அவர்களை போலீசார் கைது செய்து திருப்பூருக்கு அழைத்து வந்து நீதிமன்ற காவலுக்கு அனுப்பினர்.\n👤 கைது: ராஜா அன்சாரி, 28; முகமது தாஹிர் ரஸா, 26; பருக் அன்சாரி, 34; குலாம் ரசூல், 19 (ஜார்கண்ட் மாநிலத்தவர்)\n📍 இடம்: மேற்கு வங்கம் (கைது), திருப்பூர் மாநகர சைபர் கிரைம் போலீசார் விசாரணை\n👮 நடவடிக்கை: நால்வரும் நீதிமன்ற காவலில் அடைக்கப்பட்டனர்\nℹ️ மக்கள் கவனத்திற்கு: அறியாத செயலி இணைப்பு, கோப்புகளைத் திறக்க வேண்டாம்.\n\nTiruppur cyber crime four arrested in West Bengal | Tiruppur news\n📍 திருப்பூர் மாவட்டம் | 10 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர் #சைபர்குற்றம்",
+   "prompts": "Four suspected cyber criminals are being handcuffed by Tiruppur police officers. The arrest takes place at a nondescript spot in West Bengal, shown as a plain roadside backdrop with no distinctive architecture. Police in standard khaki uniforms stand behind the suspects, their backs to the camera, while the four men, dressed in casual clothes, face away, their hands bound together. No vehicles or other objects are visible, keeping the focus on the police and the detainees. The lighting is daylight with no notable weather effects. The shot is taken at eye level with a 35 mm lens, wide enough to capture the police line and the surrounding area. Vivid, colourful, eye-catching Tamil Nadu news photograph from Tirupur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA wide-angle view captures the same West Bengal location, emphasizing the context of the arrest. In the foreground, the line of Tiruppur police officers in khaki stretches across the frame, their backs to the camera, while the four handcuffed suspects stand slightly ahead, also turned away. The ground is a generic paved surface with no signage or identifiable landmarks, reinforcing the anonymity of the spot. Ambient daylight illuminates the scene, and the sky is clear. The camera is positioned slightly higher than eye level, using a 35 mm lens to include both the police line and the surrounding environment, conveying the scale of the operation. Vivid, colourful, eye-catching Tamil Nadu news photograph from Tirupur city and its local area, Tamil Nadu, India. Real local setting: red-tiled and concrete houses, palm and neem trees, dry red-brown soil, TNSTC buses, two-wheelers, autorickshaws, Tamil Nadu police in khaki uniform. Rich saturated natural colours, bright clear daylight unless the article describes night or rain, warm sunlight, high contrast, crisp sharp detail. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large in the centre, professional DSLR 35 mm news photojournalism. No text except ONE short named board (English capitals, max 4 words) when the article names a school or government office; no other letters or numbers; no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/caught-cyber-criminals/4399039",
+   "published": "2026-12-09T22:48:57+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796843301/tirupur360/o5jw840gtpm5l93retf6.jpg",
+    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796843316/tirupur360/zp4wnidgpsysxry3441b.jpg"
+   ]
+  }
+ ]
 }
