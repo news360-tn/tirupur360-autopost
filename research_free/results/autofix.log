@@ -1,11 +1,119 @@
-04:02:54 hold lifted: RN-73 - not grounded: location 'நிலையம்' is not in the article - the location IS in the article (checked again)
-04:02:54 hold lifted: RN-76 - not grounded: place word 'நகர்' is not in the article - the location IS in the article (checked again)
-04:02:57 hold lifted: RN-86 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-04:02:57 hold lifted: RN-93 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-04:02:58 hold lifted: RN-96 - not grounded: place word 'நகர்ப்புற' is not in the article - the location IS in the article (checked again)
-04:03:37 1 held news to fix: ['RN-623']
+13:32:04 hold lifted: RN-73 - not grounded: location 'நிலையம்' is not in the article - the location IS in the article (checked again)
+13:32:04 hold lifted: RN-76 - not grounded: place word 'நகர்' is not in the article - the location IS in the article (checked again)
+13:32:07 hold lifted: RN-86 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+13:32:07 hold lifted: RN-93 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+13:32:08 hold lifted: RN-96 - not grounded: place word 'நகர்ப்புற' is not in the article - the location IS in the article (checked again)
+13:32:56 3 held news to fix: ['RN-623', 'RN-637', 'RN-644']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (21s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (5s)
+factcheck by gemini/gemini-3.6-flash: 0 problems
+attempt 1 gemini/gemini-3.6-flash: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (13s)
+proofread rejected (2 problems)
+  hl2 longer than 28 characters
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+13:33:40 RN-623 FIXED - posts with the corrected text: உடுமலை போடிபட்டி கிளை நூலகத்தில் 59வது தேசிய நூலக வார விழா: வாசகர்களுக்கு பரிசுக
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (21s)
+attempt 1 gemini/gemini-3.6-flash: 4 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  numbers not found in the article: 12045, 1355
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 355 ('அதன் தொடர்ச்சியாக, மீண்டும் தற்போது, ஆயிரத்து, 355 கிலோ பாலி'); 45 ('அதன் தொடர்ச்சியாக, மீண்டும் தற்போது, ஆயிரத்து, 355 கிலோ பாலி')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (17s)
+attempt 2 gemini/gemini-3.6-flash: 2 problems
+  numbers not found in the article: 12045, 1355
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 355 ('அதன் தொடர்ச்சியாக, மீண்டும் தற்போது, ஆயிரத்து, 355 கிலோ பாலி'); 45 ('அதன் தொடர்ச்சியாக, மீண்டும் தற்போது, ஆயிரத்து, 355 கிலோ பாலி')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (22s)
+attempt 3 gemini/gemini-3.6-flash: 3 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  numbers not found in the article: 12045, 1355
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 355 ('அதன் தொடர்ச்சியாக, மீண்டும் தற்போது, ஆயிரத்து, 355 கிலோ பாலி')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (21s)
+attempt 4 gemini/gemini-3.6-flash: 3 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  numbers not found in the article: 12045, 1355
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 355 ('அதன் தொடர்ச்சியாக, மீண்டும் தற்போது, ஆயிரத்து, 355 கிலோ பாலி'); 45 ('அதன் தொடர்ச்சியாக, மீண்டும் தற்போது, ஆயிரத்து, 355 கிலோ பாலி')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (42s)
+attempt 5 gemini/gemini-3.6-flash: 1 problems
+  numbers not found in the article: 12045, 1355
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (24s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (4s)
+factcheck by gemini/gemini-3.6-flash: 0 problems
+attempt 6 gemini/gemini-3.6-flash: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (23s)
+proofread rejected (3 problems)
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  numbers not found in the article: 12045, 1355
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 355 ('அதன் தொடர்ச்சியாக, மீண்டும் தற்போது, ஆயிரத்து, 355 கிலோ பாலி'); 45 ('அதன் தொடர்ச்சியாக, மீண்டும் தற்போது, ஆயிரத்து, 355 கிலோ பாலி')
+13:36:41 RN-637 FIXED - posts with the corrected text: பெருமாநல்லூர் ஊராட்சியில் 12 டன் பாலிதீன் கவர்கள் மறுசுழற்சிக்கு அனுப்பீடு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (25s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  numbers not found in the article: 26210, 672416, 81898
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 144 ('உடுமலை: மடத்துக்குளம் ஒழுங்கு முறை விற்பனைக்கூடத்தில் நடந்த ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (39s)
+attempt 2 gemini/gemini-3.6-flash: 2 problems
+  numbers not found in the article: 26210, 672416, 81898
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 112 ('அதே போல், இரண்டாம் தரம், அதிகபட்சமாக, கிலோ ரூ.120க்கும், குற'); 1,525 ('மேலும், 59 மூட்டை அளவுள்ள, 1,525 கிலோ, தேங்காய் தொட்டியை, 11'); 2 ('இ–நாம் ஏலத்தில், 2 வியாபாரிகள் பங்கேற்ற நிலையில், ஒரு கிலோ த')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (24s)
+attempt 3 gemini/gemini-3.6-flash: 1 problems
+  numbers not found in the article: 26210, 672416, 81898
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (24s)
+attempt 4 gemini/gemini-3.6-flash: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 144 ('உடுமலை: மடத்துக்குளம் ஒழுங்கு முறை விற்பனைக்கூடத்தில் நடந்த '); 2 ('இ–நாம் ஏலத்தில், 2 வியாபாரிகள் பங்கேற்ற நிலையில், ஒரு கிலோ த')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (17s)
+attempt 5 gemini/gemini-3.6-flash: 1 problems
+  numbers not found in the article: 26210, 672416, 81898
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (21s)
+attempt 6 gemini/gemini-3.6-flash: 1 problems
+  numbers not found in the article: 26210, 672416, 81898
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (24s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (7s)
+factcheck by gemini/gemini-3.6-flash: 2 problems
+  Caption includes an invented year '2026' in the date line
+  Inconsistent price for Grade 1 copra across sections (reel_script states 142.21, slide 2 states 144.21, caption lists both as 'ரூ.142.21 (ரூ.144.21)')
+attempt 7 gemini/gemini-3.6-flash: 2 problems
+  fact-check: Caption includes an invented year '2026' in the date line
+  fact-check: Inconsistent price for Grade 1 copra across sections (reel_script states 142.21, slide 2 states 144.21, caption lists both as 'ரூ.142.21 (ரூ.144.21)')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -16,13 +124,23 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
+ok gemini/gemini-3-flash-preview (18s)
+attempt 8 gemini/gemini-3-flash-preview: 3 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  numbers not found in the article: 26210, 672416, 81898
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 5 ('ஏலத்தில், 5 வியாபாரிகள் பங்கேற்ற நிலையில், ஒரு கிலோ தேங்காய்'); 59 ('மேலும், 59 மூட்டை அளவுள்ள, 1,525 கிலோ, தேங்காய் தொட்டியை, 11'); 2 ('இ–நாம் ஏலத்தில், 2 வியாபாரிகள் பங்கேற்ற நிலையில், ஒரு கிலோ த'); திருப்பூர் ('விவசாயிகள் இந்த வசதியை பயன்படுத்திக்கொள்ள வேண்டும், என திருப')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (20s)
+attempt 9 gemini/gemini-3-flash-preview: 2 problems
+  numbers not found in the article: 26210, 672416, 81898
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 42 ('ஏலத்தில், 5 வியாபாரிகள் பங்கேற்ற நிலையில், ஒரு கிலோ தேங்காய்'); 5,083 ('தேங்காய் பருப்பு ஏலத்திற்கு, 68 விவசாயிகள், 140 மூட்டை அளவுள'); 142 ('இதில், 11 வியாபாரிகள் பங்கேற்று, முதல் தரம் அதிக பட்சமாக, கி'); 124 ('இதில், 11 வியாபாரிகள் பங்கேற்று, முதல் தரம் அதிக பட்சமாக, கி'); 60 ('அதே போல், இரண்டாம் தரம், அதிகபட்சமாக, கிலோ ரூ.120க்கும், குற'); 69 ('அதே போல், இரண்டாம் தரம், அதிகபட்சமாக, கிலோ ரூ.120க்கும், குற')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-04:03:41 RN-623 NOT fixed (try 1 of 2 ): all free models failed: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request 
+13:41:31 RN-644 NOT fixed (try 1 of 2 ): all free models failed: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request 
