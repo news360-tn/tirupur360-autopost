@@ -87,6 +87,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-09 | `a75d226` | Remove the history reel (நம்ம ஊர் வரலாறு) completely |
+| 2026-12-09 | `b8cc55a` | stories shared / Instagram pause |
+| 2026-12-09 | `16a553d` | stories shared / Instagram pause |
+| 2026-12-09 | `ef00906` | stories shared / Instagram pause |
+| 2026-12-09 | `ef7d845` | stories shared / Instagram pause |
+| 2026-12-09 | `9086c15` | stories shared / Instagram pause |
 | 2026-12-09 | `d388d97` | Use AI pictures only: the source article's photo step is off |
 | 2026-12-09 | `523e23d` | stories shared / Instagram pause |
 | 2026-12-09 | `367e4f4` | pick: written and posted |
@@ -111,10 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-09 | `f5b1141` | stories shared / Instagram pause |
 | 2026-12-09 | `5bcba73` | stories shared / Instagram pause |
 | 2026-12-09 | `a8beea7` | stories shared / Instagram pause |
-| 2026-12-09 | `2691e5f` | stories shared / Instagram pause |
-| 2026-12-09 | `9b2458c` | stories shared / Instagram pause |
-| 2026-12-09 | `fea100e` | stories shared / Instagram pause |
-| 2026-12-09 | `4393866` | stories shared / Instagram pause |
-| 2026-12-09 | `2c72334` | stories shared / Instagram pause |
-| 2026-12-09 | `f51e75e` | pick: written and posted |
 <!-- recent-changes:end -->
