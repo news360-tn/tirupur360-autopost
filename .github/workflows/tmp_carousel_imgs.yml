@@ -3,7 +3,7 @@ on:
   push:
     branches: [claude/carousel-sample-tmp]
 permissions:
-  contents: read
+  contents: write
 jobs:
   get:
     runs-on: ubuntu-24.04
@@ -12,6 +12,7 @@ jobs:
       BRIDGE_URL: ${{ secrets.BRIDGE_URL }}
       BRIDGE_KEY: ${{ secrets.BRIDGE_KEY }}
     steps:
+      - uses: actions/checkout@v4
       - name: download the news pictures of the sample stories
         run: |
           mkdir out
@@ -38,5 +39,8 @@ jobs:
                       print("  failed", i, str(e)[:100])
           PY
           ls -la out
-      - uses: actions/upload-artifact@v4
-        with: {name: imgs, path: out}
+      - name: keep the pictures on this temporary branch
+        run: |
+          mkdir -p tmp_imgs && mv out/*.jpg tmp_imgs/
+          git config user.name "news360-tn"; git config user.email "news360-tn@users.noreply.github.com"
+          git add tmp_imgs && git commit -qm "temporary pictures" && git push -q origin HEAD:claude/carousel-sample-tmp
