@@ -87,6 +87,25 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-10 | `da887e9` | Rasipalan and gold rate: no page name, handle or page tag in the caption (one collab post for all pages) |
+| 2026-12-10 | `5982365` | facebook RN-668 |
+| 2026-12-10 | `10a401b` | posted RN-668 |
+| 2026-12-10 | `ec97a83` | goldrate posted |
+| 2026-12-10 | `833e99d` | stories shared / Instagram pause |
+| 2026-12-10 | `128748a` | stories shared / Instagram pause |
+| 2026-12-10 | `a84ac61` | stories shared / Instagram pause |
+| 2026-12-10 | `38a0ccc` | stories shared / Instagram pause |
+| 2026-12-10 | `09cf5c8` | facebook RN-669 |
+| 2026-12-10 | `1ff5e47` | posted RN-669 |
+| 2026-12-10 | `2be3862` | stories shared / Instagram pause |
+| 2026-12-10 | `8d1f327` | powercut: notices written |
+| 2026-12-10 | `d865198` | stories shared / Instagram pause |
+| 2026-12-10 | `16cef68` | stories shared / Instagram pause |
+| 2026-12-10 | `2f56efe` | stories shared / Instagram pause |
+| 2026-12-10 | `5927a06` | facebook RN-664 |
+| 2026-12-10 | `fa2a63a` | posted RN-664 |
+| 2026-12-10 | `4e66f68` | powercut: notices written |
+| 2026-12-10 | `252bb37` | stories shared / Instagram pause |
 | 2026-12-10 | `a47ee5d` | Rasipalan and gold reels: group themes, 360 logo, gold collab, news accept |
 | 2026-12-10 | `da03c8c` | stories shared / Instagram pause |
 | 2026-12-10 | `40a3314` | stories shared / Instagram pause |
@@ -98,23 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-10 | `307d0e9` | stories shared / Instagram pause |
 | 2026-12-10 | `2f5a95d` | stories shared / Instagram pause |
 | 2026-12-10 | `6db8979` | stories shared / Instagram pause |
-| 2026-12-10 | `646a19f` | stories shared / Instagram pause |
-| 2026-12-10 | `948dccf` | facebook RN-661 |
-| 2026-12-10 | `b8da10c` | posted RN-661 |
-| 2026-12-10 | `e755858` | stories shared / Instagram pause |
-| 2026-12-10 | `39060e1` | stories shared / Instagram pause |
-| 2026-12-10 | `fc67330` | autofix: corrected held news |
-| 2026-12-10 | `1480f36` | stories shared / Instagram pause |
-| 2026-12-10 | `154ee39` | stories shared / Instagram pause |
-| 2026-12-10 | `3afa28e` | stories shared / Instagram pause |
-| 2026-12-10 | `1729d11` | facebook RN-663 |
-| 2026-12-10 | `dc0345a` | posted RN-663 |
-| 2026-12-10 | `185f77e` | stories shared / Instagram pause |
-| 2026-12-10 | `12c998f` | stories shared / Instagram pause |
-| 2026-12-10 | `0fae8dc` | stories shared / Instagram pause |
-| 2026-12-10 | `d5202bc` | stories shared / Instagram pause |
-| 2026-12-10 | `cb5a35b` | rasipalan posted |
-| 2026-12-10 | `23e333f` | stories shared / Instagram pause |
-| 2026-12-10 | `3c14386` | pick: written and posted |
-| 2026-12-10 | `270cf72` | facebook RN-666 |
 <!-- recent-changes:end -->
