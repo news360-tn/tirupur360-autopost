@@ -678,10 +678,41 @@ def news_today(page, now=None):
     return sum(1 for f in POSTED_DIR.glob(f"*-{page}-*.json") if f.name[:15] >= start and not re.search(r"rasipalan|gold", f.name, re.I))
 
 
+def carousel_type(row):
+    """owner 10 Dec: the low-interest news type of this news ('' = a normal reel) - poster/lowinterest.py with this page's types
+    (config.json lowcar). Urgent, priority, power-cut, hand-started, owner-picked, backend and ready-made news never go in."""
+    cfg = CONFIG.get("lowcar") or {}
+    if not cfg.get("on"):
+        return ""
+    try:
+        if (is_urgent(row) or is_priority_news(row) or is_power_cut(row) or is_manual(row) or owner_picked(row)
+                or backend_format(row) or is_ready_reel(row)):
+            return ""
+        import lowinterest
+        keys = []
+        for p in pages_of(row):
+            keys += [k for k in lowinterest.keys_for(cfg, p) if k not in keys]
+        return lowinterest.group(row.get("headline_ta"), keys)
+    except Exception as e:
+        log("carousel type not read (a normal reel):", str(e)[:120])
+        return ""
+
+
+def carousel_hold(row, now=None):
+    """owner 10 Dec ("low-view news in one carousel post"): a low-interest news filed today before the carousel time waits for the
+    evening carousel (poster/lowcar.py) instead of a reel; 90 minutes after that time it is released (a failed carousel never
+    loses news)"""
+    if not carousel_type(row):
+        return False
+    import lowinterest
+    return lowinterest.waits(filed_at(row), CONFIG.get("lowcar"), now)
+
+
 def pick_all(rows):
     """every ready story whose set has started (urgent ones always). owner 25 Nov order: power cut / shutdown news first, then
-    High news, then the topic this page's insights rank best (most views), then Medium before Low, then the oldest first"""
-    c = [r for r in rows if ready(r) and (set_started(r) or is_urgent(r))]
+    High news, then the topic this page's insights rank best (most views), then Medium before Low, then the oldest first.
+    owner 10 Dec: low-interest news waiting for the evening carousel is left out (carousel_hold)"""
+    c = [r for r in rows if ready(r) and (set_started(r) or is_urgent(r)) and not carousel_hold(r)]
     c.sort(key=lambda r: (0 if is_power_cut(r) else 1, 0 if (r.get("importance") or "").strip() == "High" else 1,
                           -insight_weight(r), IMPORTANCE.get((r.get("importance") or "").strip(), 1), -age_hours(r)))
     return c
@@ -3437,6 +3468,9 @@ def main():
         except Exception as e:
             log("combined posted e-mail skipped:", str(e)[:150])
         log(f"{len(rows)} stories in the queue, ready to post: {n}")
+        held = [r.get("story_id") for r in rows if carousel_hold(r) and ready(r)]
+        if held:      # owner 10 Dec: low-interest news waits for the evening carousel (poster/lowcar.py)
+            log("waiting for the evening news carousel (low-interest news):", held)
         dashboard_status(n, rows)      # owner 22 Nov: the owner's private dashboard reads poster/dashboard_status.json
         if rows:
             log("  keys:", sorted(rows[0].keys()))
@@ -3508,7 +3542,7 @@ def main():
                     ids = [i for i, _ in ids]
                     # stories whose set has not started yet: make the carousel/reel ahead, so they go out the moment it starts
                     urgent = set(ids)
-                    pre = [r["story_id"] for r in rows if ready(r) and r["story_id"] not in urgent and (not set_started(r) or r["story_id"] in waiting) and not all(cache_path(r["story_id"], p).exists() for p in pages_of(r) if not page_done(r, p)) and not all(igdirect.cached_ok(p) for p in pages_of(r) if not page_done(r, p))][:12]      # waiting reels are made ahead, so they go out the minute prime time starts
+                    pre = [r["story_id"] for r in rows if ready(r) and not carousel_hold(r) and r["story_id"] not in urgent and (not set_started(r) or r["story_id"] in waiting) and not all(cache_path(r["story_id"], p).exists() for p in pages_of(r) if not page_done(r, p)) and not all(igdirect.cached_ok(p) for p in pages_of(r) if not page_done(r, p))][:12]      # waiting reels are made ahead, so they go out the minute prime time starts
                     inc += [{"story": i, "slot": 0, "prebuild": "1"} for i in pre]
                     if pre:
                         log("prebuilding ahead of the set start:", pre)
