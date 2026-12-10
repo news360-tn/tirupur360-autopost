@@ -184,7 +184,8 @@
    "category": "மின்தடை",
    "score": 12.0,
    "power_cut": true,
-   "listed_at": "2026-12-10T18:30:26.335770+05:30"
+   "listed_at": "2026-12-10T18:30:26.335770+05:30",
+   "picked_at": "2026-12-10T18:34:24.428153+05:30"
   },
   "C3bcad78": {
    "id": "C3bcad78",
@@ -196,7 +197,8 @@
    "category": "குற்றம்",
    "score": 12.5,
    "power_cut": false,
-   "listed_at": "2026-12-10T18:30:26.335770+05:30"
+   "listed_at": "2026-12-10T18:30:26.335770+05:30",
+   "picked_at": "2026-12-10T18:34:24.428157+05:30"
   },
   "C3e3abdb": {
    "id": "C3e3abdb",
@@ -208,7 +210,8 @@
    "category": "விபத்து",
    "score": 11.5,
    "power_cut": false,
-   "listed_at": "2026-12-10T18:30:26.335770+05:30"
+   "listed_at": "2026-12-10T18:30:26.335770+05:30",
+   "picked_at": "2026-12-10T18:34:24.428160+05:30"
   },
   "C4ca65bf": {
    "id": "C4ca65bf",
@@ -220,7 +223,8 @@
    "category": "குற்றம்",
    "score": 11.0,
    "power_cut": false,
-   "listed_at": "2026-12-10T18:30:26.335770+05:30"
+   "listed_at": "2026-12-10T18:30:26.335770+05:30",
+   "picked_at": "2026-12-10T18:34:24.428162+05:30"
   },
   "C5acb950": {
    "id": "C5acb950",
@@ -1528,8 +1532,22 @@
    ],
    "sent": false,
    "deadline": "2026-12-10T19:30:26.335770+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 35 by insights + 1 power cut",
+    "ids": [
+     "Caa804ce",
+     "C3bcad78",
+     "C3e3abdb",
+     "C4ca65bf"
+    ],
+    "at": "2026-12-10T18:34:24.428133+05:30"
+   },
+   "written": [
+    "C3bcad78",
+    "C3e3abdb",
+    "C4ca65bf",
+    "Caa804ce"
+   ]
   }
  },
  "retry": {},
