@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-09 | `3a227a1` | Stop Facebook for the daily rasipalan and gold rate |
-| 2026-12-09 | `d714e51` | stories shared / Instagram pause |
-| 2026-12-09 | `0550a85` | stories shared / Instagram pause |
-| 2026-12-09 | `87d11b2` | stories shared / Instagram pause |
-| 2026-12-09 | `87cda3b` | stories shared / Instagram pause |
-| 2026-12-09 | `cd1abd9` | stories shared / Instagram pause |
-| 2026-12-09 | `181863f` | stories shared / Instagram pause |
-| 2026-12-09 | `461ebbe` | stories shared / Instagram pause |
-| 2026-12-09 | `210764b` | Rasipalan: one reel per group on Instagram (1 page + 3 collaborators) |
-| 2026-12-09 | `edb28d4` | stories shared / Instagram pause |
-| 2026-12-09 | `d76cc8e` | stories shared / Instagram pause |
-| 2026-12-09 | `0860a18` | stories shared / Instagram pause |
-| 2026-12-09 | `32bee92` | pick: written and posted |
-| 2026-12-09 | `f5ecda8` | pick: picked news saved |
-| 2026-12-09 | `1ac6a3f` | pick: picked news saved |
-| 2026-12-09 | `3c54fb0` | pick: list sent |
-| 2026-12-09 | `221fb39` | stories shared / Instagram pause |
-| 2026-12-09 | `2ec129f` | Remove the temporary history-reel check job (owner: do not delete the old reels) |
-| 2026-12-09 | `e18beb8` | stories shared / Instagram pause |
-| 2026-12-09 | `e211285` | temporary: check the old history reels before deleting them (branch only, never merged) |
-| 2026-12-09 | `3e8e63f` | stories shared / Instagram pause |
-| 2026-12-09 | `a75d226` | Remove the history reel (நம்ம ஊர் வரலாறு) completely |
-| 2026-12-09 | `b8cc55a` | stories shared / Instagram pause |
-| 2026-12-09 | `16a553d` | stories shared / Instagram pause |
-| 2026-12-09 | `ef00906` | stories shared / Instagram pause |
-| 2026-12-09 | `ef7d845` | stories shared / Instagram pause |
-| 2026-12-09 | `9086c15` | stories shared / Instagram pause |
-| 2026-12-09 | `d388d97` | Use AI pictures only: the source article's photo step is off |
-| 2026-12-09 | `523e23d` | stories shared / Instagram pause |
-| 2026-12-09 | `367e4f4` | pick: written and posted |
+| 2026-12-10 | `a47ee5d` | Rasipalan and gold reels: group themes, 360 logo, gold collab, news accept |
+| 2026-12-10 | `da03c8c` | stories shared / Instagram pause |
+| 2026-12-10 | `40a3314` | stories shared / Instagram pause |
+| 2026-12-10 | `93c9190` | pick: picked news saved |
+| 2026-12-10 | `916776f` | pick: picked news saved |
+| 2026-12-10 | `2eb4cac` | pick: list sent |
+| 2026-12-10 | `2f2cea4` | facebook RN-662 |
+| 2026-12-10 | `bab72dd` | posted RN-662 |
+| 2026-12-10 | `307d0e9` | stories shared / Instagram pause |
+| 2026-12-10 | `2f5a95d` | stories shared / Instagram pause |
+| 2026-12-10 | `6db8979` | stories shared / Instagram pause |
+| 2026-12-10 | `646a19f` | stories shared / Instagram pause |
+| 2026-12-10 | `948dccf` | facebook RN-661 |
+| 2026-12-10 | `b8da10c` | posted RN-661 |
+| 2026-12-10 | `e755858` | stories shared / Instagram pause |
+| 2026-12-10 | `39060e1` | stories shared / Instagram pause |
+| 2026-12-10 | `fc67330` | autofix: corrected held news |
+| 2026-12-10 | `1480f36` | stories shared / Instagram pause |
+| 2026-12-10 | `154ee39` | stories shared / Instagram pause |
+| 2026-12-10 | `3afa28e` | stories shared / Instagram pause |
+| 2026-12-10 | `1729d11` | facebook RN-663 |
+| 2026-12-10 | `dc0345a` | posted RN-663 |
+| 2026-12-10 | `185f77e` | stories shared / Instagram pause |
+| 2026-12-10 | `12c998f` | stories shared / Instagram pause |
+| 2026-12-10 | `0fae8dc` | stories shared / Instagram pause |
+| 2026-12-10 | `d5202bc` | stories shared / Instagram pause |
+| 2026-12-10 | `cb5a35b` | rasipalan posted |
+| 2026-12-10 | `23e333f` | stories shared / Instagram pause |
+| 2026-12-10 | `3c14386` | pick: written and posted |
+| 2026-12-10 | `270cf72` | facebook RN-666 |
 <!-- recent-changes:end -->
