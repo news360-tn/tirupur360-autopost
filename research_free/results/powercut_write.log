@@ -3331,3 +3331,84 @@ filed: 0 Tirupur district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":2,"updated":0} 
 stories: 0
+writing [N]: நாளைய மின்தடை: பூலாங்கிணறு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+ok groq/qwen/qwen3.8-27b (4s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script and slides_spec say 'லட்சுமிபுரம்' while the article says 'லட்சுமாபுரம்' (Lakshmapuram), so the area name is wrong.
+  The reel_script says 'பூலாங்கிணறு அருகே நாளை மின்தடை' and lists 'பூலாங்கிணறு' among the affected areas, but the article names the substation as பூலாங்கிணறு and lists பூலாங்கிணறு itself as an affected area; the reel_script's 'அருகே' (near) is an invented qualifier, consistent with the headline but not stated in the article.
+  The reel_script says 'மின்சாரம் இல்லாமல் இருக்கும்' and 'மின்சாரம் இருக்காது' for specific areas, mixing the grouping of areas (தளி, மொடக்குப்பட்டி, ஆர்.வேலூர், திருமூர்த்தி நகர், பொன்னாலம்மன்சோலை) into sentences that split the article's single list in a way that misstates which areas are affected in the other sentences; the sentence 'பூலாங்கிணறு, அந்தியூர், ஜீவா நகர், முக்கோணம் பகுதிகளில் மின்தடை இருக்கும்' is grammatically fine, but the reel_script mentions 'மின்சாரம் இல்லாமல்' and 'மின்தடை' interchangeably with 'மின் விநியோகம் நிறுத்தம்', which is acceptable.
+  The reel_script says 'உடுமலை அடுத்த பூலாங்கிணறு துணை மின் நிலையம் இதை அறிவித்துள்ளது' and 'செயற்பொறியாளர் த மூர்த்தி இந்த அறிவிப்பை வெளியிட்டுள்ளார்' — the article's name is 'த.மூர்த்தி' with a dot, which the reel_script renders as 'த மூர்த்தி' (a spacing change, not a substantive error).
+attempt 1 groq/qwen/qwen3.8-27b: 4 problems
+  fact-check: The reel_script and slides_spec say 'லட்சுமிபுரம்' while the article says 'லட்சுமாபுரம்' (Lakshmapuram), so the area name is wrong.
+  fact-check: The reel_script says 'பூலாங்கிணறு அருகே நாளை மின்தடை' and lists 'பூலாங்கிணறு' among the affected areas, but the article names the substation as பூலாங்கிணறு and lists பூலாங்கிணறு itself as an affected area; the reel_script's 'அருகே' (near) is an invented qualifier, consistent with the headline but not stated in the article.
+  fact-check: The reel_script says 'மின்சாரம் இல்லாமல் இருக்கும்' and 'மின்சாரம் இருக்காது' for specific areas, mixing the grouping of areas (தளி, மொடக்குப்பட்டி, ஆர்.வேலூர், திருமூர்த்தி நகர், பொன்னாலம்மன்சோலை) into sentences that split the article's single list in a way that misstates which areas are affected in the other sentences; the sentence 'பூலாங்கிணறு, அந்தியூர், ஜீவா நகர், முக்கோணம் பகுதிகளில் மின்தடை இருக்கும்' is grammatically fine, but the reel_script mentions 'மின்சாரம் இல்லாமல்' and 'மின்தடை' interchangeably with 'மின் விநியோகம் நிறுத்தம்', which is acceptable.
+  fact-check: The reel_script says 'உடுமலை அடுத்த பூலாங்கிணறு துணை மின் நிலையம் இதை அறிவித்துள்ளது' and 'செயற்பொறியாளர் த மூர்த்தி இந்த அறிவிப்பை வெளியிட்டுள்ளார்' — the article's name is 'த.மூர்த்தி' with a dot, which the reel_script renders as 'த மூர்த்தி' (a spacing change, not a substantive error).
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  reel_script adds an invented advisory: 'மின் தடை நேரத்துக்கு முன்பே தண்ணீர், மொபைல் சார்ஜ் போன்றவற்றைத் தயார் செய்துகொள்ளுங்கள்' (prepare water and mobile charge) is not stated in the article
+  reel_script says 'இந்தத் தகவலை ... த மூர்த்தி அறிவித்துள்ளார்' and the caption adds a '📞 தொடர்புக்கு' contact line; the article only says the engineer announced it, not that he is the contact person, so the contact role is an invented detail
+  reel_script opening line 'உடுமலை பகுதியில் நாளை மின் தடை' and caption headline present the outage as a general Udumalai area cut, while the article limits it to areas under the Poolankinaru substation; the scope is overstated
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: reel_script adds an invented advisory: 'மின் தடை நேரத்துக்கு முன்பே தண்ணீர், மொபைல் சார்ஜ் போன்றவற்றைத் தயார் செய்துகொள்ளுங்கள்' (prepare water and mobile charge) is not stated in the article
+  fact-check: reel_script says 'இந்தத் தகவலை ... த மூர்த்தி அறிவித்துள்ளார்' and the caption adds a '📞 தொடர்புக்கு' contact line; the article only says the engineer announced it, not that he is the contact person, so the contact role is an invented detail
+  fact-check: reel_script opening line 'உடுமலை பகுதியில் நாளை மின் தடை' and caption headline present the outage as a general Udumalai area cut, while the article limits it to areas under the Poolankinaru substation; the scope is overstated
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  numbers not found in the article: 20
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/09/%E0%AE%A8%E0%AE%BE%E0%AE%B3%E0%AF%88%E0%AE%AF-%E0%AE%AE%E0%AE%BF%E0%AE%A9%E0%AF%8D%E0%AE%A4%E0%AE%9F%E0%AF%88-%E0%AE%AA%E0%AF%82%E0%AE%B2%E0%AE%BE%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%A3%E0%AE%B1%E0%AF%81-5
+candidate filter: collected=1
+to write: 1 Tirupur district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Tirupur; time left 39 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
+NOT filed (N) நாளைய மின்தடை: பூலாங்கிணறு: duplicate after write
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 38 min
+filed: 0 Tirupur district stories (target 1), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":1,"updated":0} 
+stories: 0
