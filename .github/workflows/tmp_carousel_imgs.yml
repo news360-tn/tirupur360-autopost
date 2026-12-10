@@ -1,0 +1,42 @@
+name: tmp carousel images (temporary, branch only)
+on:
+  push:
+    branches: [claude/carousel-sample-tmp]
+permissions:
+  contents: read
+jobs:
+  get:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      BRIDGE_URL: ${{ secrets.BRIDGE_URL }}
+      BRIDGE_KEY: ${{ secrets.BRIDGE_KEY }}
+    steps:
+      - name: download the news pictures of the sample stories
+        run: |
+          mkdir out
+          python3 - <<'PY'
+          import os, json, requests
+          r = requests.get(os.environ["BRIDGE_URL"], params={"action": "recent", "key": os.environ["BRIDGE_KEY"]}, timeout=300).json()
+          want = ["RN-666", "RN-667", "RN-670", "RN-671", "RN-672", "RN-674", "RN-677", "RN-678", "RN-680"]
+          rows = {x.get("story_id"): x for x in r.get("rows", [])}
+          for sid in want:
+              x = rows.get(sid)
+              if not x:
+                  print(sid, "not in recent"); continue
+              imgs = x.get("images") or ""
+              if isinstance(imgs, str):
+                  try: imgs = json.loads(imgs)
+                  except Exception: imgs = [u for u in imgs.replace(",", " ").split() if u.startswith("http")]
+              imgs = [u if isinstance(u, str) else (u.get("url") or "") for u in imgs]
+              print(sid, len(imgs), "pictures", x.get("location"), x.get("category"))
+              for i, u in enumerate(imgs[:2]):
+                  try:
+                      d = requests.get(u, timeout=60); d.raise_for_status()
+                      open(f"out/{sid}_{i}.jpg", "wb").write(d.content); print("  ok", i, len(d.content))
+                  except Exception as e:
+                      print("  failed", i, str(e)[:100])
+          PY
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with: {name: imgs, path: out}
