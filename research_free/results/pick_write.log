@@ -1,27 +1,22 @@
-writing [N]: தாழ்வாக செல்லும் மின்கம்பிகள்: குடிமங்கலத்தில் மக்கள் அச்சம்
-writing [N]: ஒன்றரை ஆண்டாக வீணாகும் குடிநீர்
+writing [N]: கோழிப் பண்ணையில் தொழிலாளி திடீா் மரணம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: உயிருக்கு போராடிய கன்றுக்குட்டி: காப்பாற்றிய கால்நடை மருத்து
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+writing [N]: நல்லாற்றின் குறுக்கே பாலம் :பொங்கலுக்கு முன் திறப்பு
+writing [N]: மனித உரிமை தினம் உறுதிமொழியேற்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -37,130 +32,145 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+ok gemini/gemini-3-flash-preview (7s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok groq/qwen/qwen3.8-27b (3s)
-attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  hl1 is 54 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/openai/gpt-oss-120b (3s)
+factcheck by groq/openai/gpt-oss-120b: 0 problems
+attempt 1 gemini/gemini-3-flash-preview: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+ok gemini/gemini-3.6-flash (15s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok gemini/gemini-3-flash-preview (10s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 56 ('மங்கலம், வெள்ளஞ்செட்டிபாளையத்தை சேர்ந்த விவசாயி பொன்னுசாமி, '); 63 ('இதையடுத்து, 63 வேலம்பாளையம் கால்நடை மருத்துவர் சேதுரத்தினம் ')
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 1 problems
+  Caption states 'பாலம் திறந்ததும்' (Once the bridge is opened) which implies the bridge is already open or will be opened in the past tense context, whereas the article states it is scheduled to open before Pongal ('திறக்கப்பட உள்ளது'). This is a tense/status mismatch.
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: Caption states 'பாலம் திறந்ததும்' (Once the bridge is opened) which implies the bridge is already open or will be opened in the past tense context, whereas the article states it is scheduled to open before Pongal ('திறக்கப்பட உள்ளது'). This is a tense/status mismatch.
+ok groq/qwen/qwen3.8-27b (11s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 50 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  letters of another script inside Tamil words: ् - write every word only in Tamil letters
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The caption's 'Tirupur ward 44 water pipe leaks wasting water | Tiruppur news' English line is not in the article; it is an added English line rather than a Tamil news summary, though it is a translation of the headline and not a factual claim, so this is minor.
-  The reel_script states the complaint is about pipe repairs 'not done' but also says the councillor 'குற்றம் சாட்டியுள்ளார்' (accused) without the article's detail that the complaint was filed with the commissioner in a petition (the reel does mention the petition, so this is not missing).
-  The caption describes the petition as 'அளிக்கப்பட்டுள்ளது' and the reel says 'மனு அளித்துள்ளார', both consistent with the article.
-  The caption's 'பிரச்சனை' line and slides say the leaks are 'ஒன்றரை ஆண்டாக' — consistent with the article.
-  The slides_spec 'hl2' line 'ஒன்றரை ஆண்டாக குழாய் உடைப்பு' is a shortened summary that does not state the pipes were unrepaired, which is slightly ambiguous but not a factual error.
-claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The caption's 'Tirupur ward 44 water pipe leaks wasting water | Tiruppur news' English line is not in the article; it is an added English line rather than a Tamil news summary, though it is a translation of the headline and not a factual claim, so this is minor.
-  fact-check: The reel_script states the complaint is about pipe repairs 'not done' but also says the councillor 'குற்றம் சாட்டியுள்ளார்' (accused) without the article's detail that the complaint was filed with the commissioner in a petition (the reel does mention the petition, so this is not missing).
-  fact-check: The caption describes the petition as 'அளிக்கப்பட்டுள்ளது' and the reel says 'மனு அளித்துள்ளார', both consistent with the article.
-  fact-check: The caption's 'பிரச்சனை' line and slides say the leaks are 'ஒன்றரை ஆண்டாக' — consistent with the article.
-  fact-check: The slides_spec 'hl2' line 'ஒன்றரை ஆண்டாக குழாய் உடைப்பு' is a shortened summary that does not state the pipes were unrepaired, which is slightly ambiguous but not a factual error.
-ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 56 ('மங்கலம், வெள்ளஞ்செட்டிபாளையத்தை சேர்ந்த விவசாயி பொன்னுசாமி, '); 94866 ('அவசர உதவிக்கு மாவட்ட நோய் புலனாய்வுத்துறையை 94866 44542 என்ற'); 44542 ('அவசர உதவிக்கு மாவட்ட நோய் புலனாய்வுத்துறையை 94866 44542 என்ற')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+  hl1 is 55 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-images made: 2 for 'Low-hanging power lines on Kudimangalam '
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  slide 1 line 2 longer than 60 characters
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('இவருக்கு மனைவி மோன்கி, 2 மகள்கள் உள்ளனா்.')
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 63 ('இதையடுத்து, 63 வேலம்பாளையம் கால்நடை மருத்துவர் சேதுரத்தினம் ')
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'திருப்பூரில் பாலம் பொங்கலுக்கு முன் திறப்பு' -> 'திருப்பூரில் பாலம் முன் திறப்பு'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-0840","first":"RN-695"}
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 7 problems
+  reel_script says the oath was taken at all government offices in the district ('மாவட்டத்தில் உள்ள பல்வேறு அரசு அலுவலகங்களிலும்'), but the article only says the oath was taken at government offices generally in the context of the day, with the Tiruppur Corporation event as the reported instance; the district-wide claim is an overstatement
+  reel_script says 'இன்று டிசம்பர் 10ஆம் தேதி அனைத்து அரசு அலுவலகங்களிலும் உறுதிமொழி ஏற்பு நிகழ்ச்சி நடைபெற்றது' and caption says 'மாவட்டத்தில் உள்ள அனைத்து அரசு அலுவலகங்களிலும்', turning the article's general statement about all government offices into a confirmed event in the district
+  reel_script states 'மாநகராட்சி ஊழியர்கள் அனைவரும் மனித உரிமைகளை மதித்து நடப்பதாக உறுதி பூண்டனர்' ('all corporation employees pledged to respect human rights'), which goes beyond the article's statement that officers and staff took the pledge
+  reel_script says 'அலுவலர்கள் மற்றும் ஊழியர்கள் திரளாகப் பங்கேற்றனர்' with 'திரளாக' (in large numbers), an embellishment not stated in the article
+  slides_spec headline says 'அரசு ஊழியர்கள் பங்கேற்பு' and slide 2 says 'மாநகராட்சி ஊழியர்கள் உறுதிமொழி ஏற்றனர' as the participants list, while the article's key participants are the Assistant Commissioners who presided; the slide 2 title 'யார் பங்கேற்பு?' lists the commissioners as participants rather than presiding officials, a mild mischaracterization of roles
+  caption says the oath was taken by officers and staff 'முன்னிலையில்' under the Assistant Commissioners, but the caption attributes the oath-taking to 'ஊழியர்கள்' and 'அரசு அலுவலர்கள் மற்றும் ஊழியர்கள்' in a way that partially differs from the article's account of the head office staff
+  reel_script does not mention that the article describes the 'மைய அலுவலக' event specifically as the Tiruppur Corporation central office event with staff participation as the main reported event; the article's core fact is missing its explicit framing as the corporation central office event (the reel opening does say 'மாநகராட்சி அலுவலகத்தில', so this is minor) - no further issue
+proofread rejected (7 problems)
+  fact-check: reel_script says the oath was taken at all government offices in the district ('மாவட்டத்தில் உள்ள பல்வேறு அரசு அலுவலகங்களிலும்'), but the article only says the oath was taken at government offices generally in the context of the day, with the Tiruppur Corporation event as the reported instance; the district-wide claim is an overstatement
+  fact-check: reel_script says 'இன்று டிசம்பர் 10ஆம் தேதி அனைத்து அரசு அலுவலகங்களிலும் உறுதிமொழி ஏற்பு நிகழ்ச்சி நடைபெற்றது' and caption says 'மாவட்டத்தில் உள்ள அனைத்து அரசு அலுவலகங்களிலும்', turning the article's general statement about all government offices into a confirmed event in the district
+  fact-check: reel_script states 'மாநகராட்சி ஊழியர்கள் அனைவரும் மனித உரிமைகளை மதித்து நடப்பதாக உறுதி பூண்டனர்' ('all corporation employees pledged to respect human rights'), which goes beyond the article's statement that officers and staff took the pledge
+  fact-check: reel_script says 'அலுவலர்கள் மற்றும் ஊழியர்கள் திரளாகப் பங்கேற்றனர்' with 'திரளாக' (in large numbers), an embellishment not stated in the article
+  fact-check: slides_spec headline says 'அரசு ஊழியர்கள் பங்கேற்பு' and slide 2 says 'மாநகராட்சி ஊழியர்கள் உறுதிமொழி ஏற்றனர' as the participants list, while the article's key participants are the Assistant Commissioners who presided; the slide 2 title 'யார் பங்கேற்பு?' lists the commissioners as participants rather than presiding officials, a mild mischaracterization of roles
+  fact-check: caption says the oath was taken by officers and staff 'முன்னிலையில்' under the Assistant Commissioners, but the caption attributes the oath-taking to 'ஊழியர்கள்' and 'அரசு அலுவலர்கள் மற்றும் ஊழியர்கள்' in a way that partially differs from the article's account of the head office staff
+  fact-check: reel_script does not mention that the article describes the 'மைய அலுவலக' event specifically as the Tiruppur Corporation central office event with staff participation as the main reported event; the article's core fact is missing its explicit framing as the corporation central office event (the reel opening does say 'மாநகராட்சி அலுவலகத்தில', so this is minor) - no further issue
+ok groq/qwen/qwen3.8-27b (5s)
+proofread rejected (2 problems)
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  hl1 (the first headline on screen) must name the place 'திருப்பூர் மாநகரம்', e.g. 'திருப்பூர் மாநகரம்: ...' or 'திருப்பூர் மாநகரம்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+ok groq/qwen/qwen3.8-27b (4s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  slides_spec 'hl1' and 'loc' state the death was at a poultry farm in Muthur, which the article supports, but the 'cat' field and slides_spec 'hl2' say police investigation is ongoing with no cause yet; this is consistent, so no issue there
+  slides_spec first slide says 'வேலம்பாளையம் கோழிப் பண்ணையில் தொழிலாளி உயிரிழப்பு' and the 'எப்படி நடந்தது?' slide says 'நவம்பர் 7 ஆம் தேதி பணிக்கு வந்தார்' - this is accurate, but the slide 'அடுத்து என்ன?' merges the hospital route and the doctors' finding with the police case into one sentence ('முத்தூர் அரசு ஆரம்ப சுகாதார நிலையம், காங்கயம் அரசு'), mixing two facts into one line that is ungrammatical and unclear
+  caption and reel_script state the worker 'பணியாற்றிய' / 'வேலை செய்த' and that he went to eat when he collapsed, which is supported; however the article says he had been resting in the residential quarters because of the leg swelling, and the reel_script and caption omit that he was resting at the time of the collapse, making the sequence slightly inaccurate
+proofread rejected (3 problems)
+  fact-check: slides_spec 'hl1' and 'loc' state the death was at a poultry farm in Muthur, which the article supports, but the 'cat' field and slides_spec 'hl2' say police investigation is ongoing with no cause yet; this is consistent, so no issue there
+  fact-check: slides_spec first slide says 'வேலம்பாளையம் கோழிப் பண்ணையில் தொழிலாளி உயிரிழப்பு' and the 'எப்படி நடந்தது?' slide says 'நவம்பர் 7 ஆம் தேதி பணிக்கு வந்தார்' - this is accurate, but the slide 'அடுத்து என்ன?' merges the hospital route and the doctors' finding with the police case into one sentence ('முத்தூர் அரசு ஆரம்ப சுகாதார நிலையம், காங்கயம் அரசு'), mixing two facts into one line that is ungrammatical and unclear
+  fact-check: caption and reel_script state the worker 'பணியாற்றிய' / 'வேலை செய்த' and that he went to eat when he collapsed, which is supported; however the article says he had been resting in the residential quarters because of the leg swelling, and the reel_script and caption omit that he was resting at the time of the collapse, making the sequence slightly inaccurate
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Human Rights Day pledge taken at Tirupur'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1032","first":"RN-698"}
 posting job started at once
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  slides_spec and caption add 'immediately' (உடனே) to the request to repair the Kangayam Road pipe bursts; the article does not say this
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: slides_spec and caption add 'immediately' (உடனே) to the request to repair the Kangayam Road pipe bursts; the article does not say this
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match: False The photo does not show a fishing hook or line being removed from a calf's throat; it depicts a man crouching next to a 
-ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Calf saved near Tirupur after veterinari'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-0840","first":"RN-696"}
+images made: 2 for 'Bridge over Nallaru river in Tirupur nea'
+ok groq/qwen/qwen3.8-27b (4s)
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1032","first":"RN-699"}
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Drinking water wasted for one and a half'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-0840","first":"RN-697"}
+images made: 2 for 'Migrant worker dies suddenly at Muthur p'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1032","first":"RN-700"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/people-fear-downed-power-lines/4399749
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/wastage-of-water-for-one-and-a-half-years/4399572
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/veterinarian-saves-calf-who-fought-for-life/4399766
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/bridge-across-nallar-opens-before-pongal/4399840
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/pledge-of-allegiance-for-human-rights-day/4399907
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/10/கோழிப்-பண்ணையில்-தொழிலாளி-திடீா்-மரணம்
 candidate filter: collected=3
 to write: 3 Tirupur district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Tirupur; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
 candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
 filed: 3 Tirupur district stories (target 3), reels only
 queue: 0 news waiting to be written
