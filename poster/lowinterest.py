@@ -1,11 +1,11 @@
-"""owner 10 Dec ("the categories with very low views and low audience - post them this way"): which news goes into the evening
-news carousel (poster/lowcar.py) instead of a reel of its own.
+"""owner 10 Dec ("the categories with very low views and low audience - post them this way"): which news goes into the news
+carousel (poster/lowcar.py, twice a day) instead of a reel of its own.
 
 The news types and how they did come from the 30-day study of 3,599 news reels on all pages (views of a reel divided by the
 page's normal views in the same week; 1.00 = normal). Each page has its own weakest types in config.json lowcar.groups; the three
 types that are weak on EVERY page (sports 0.52, awareness 0.56, welfare aid 0.59) are always added (COMMON).
-Urgent kinds of news never wait for the carousel, whatever words they share (NEVER): a death, an accident, a crime, a power cut,
-rain / flood, fire, jobs."""
+Urgent or much-watched kinds of news never wait for the carousel, whatever words they share (NEVER): a death, an accident, a crime,
+a case / complaint / allegation / quarrel, gold price, disease alerts, public hardship (அவதி, சிரமம்), a power cut, rain / flood, fire, jobs (words are stems: விபத் also catches விபத்தில்)."""
 import re
 from datetime import datetime, timedelta, timezone
 
@@ -34,9 +34,11 @@ GROUPS = {
     "notice": ("அறிவிப்பு", r"தேர்வு|விண்ணப்ப|கடைசி நாள்|அவகாசம்", "doc"),
 }
 COMMON = ("sports", "awareness", "welfare")
-NEVER = re.compile(r"உயிரிழ|பலி|விபத்து|சடலம்|மரண|இறந்|தற்கொலை|கொலை|கைது|போலீஸ்|போலீசார்|திருட|கொள்ளை|மோசடி|கஞ்சா|பாலியல்|போக்சோ|"
-                   r"மின் தடை|மின்தடை|மின் நிறுத்த|மழை|வெள்ள|புயல்|வானிலை|எச்சரிக்கை|அவசர|தீ விபத்து|தீப்பிடி|காணவில்லை|"
-                   r"வேலைவாய்ப்பு|காலிப்பணி|பணியிட|ஆட்சேர்ப்பு")
+NEVER = re.compile(r"உயிரிழ|பலி|விபத்|சடல|மரண|இறந்|தற்கொலை|கொலை|கைது|போலீஸ்|போலீசார்|காவல் துறை|திருட|கொள்ளை|மோசடி|கஞ்சா|"
+                   r"பாலியல்|போக்சோ|தாக்க|வழக்கு|குற்றச்சாட்டு|புகார்|அத்துமீற|சர்ச்சை|லஞ்ச|ஊழல்|கூச்சல்|குழப்பம்|மோதல்|வாக்குவாதம்|"
+                   r"தங்கம்|காய்ச்சல்|நோய் பரவல்|தொற்று|அவதி|சிரமம்|அச்சம்|அபாயம்|"
+                   r"மின் தடை|மின்தடை|மின் நிறுத்த|மழை|வெள்ள|புயல்|வானிலை|எச்சரிக்கை|அவசர|தீ விபத்|தீப்பிடி|காணவில்லை|"
+                   r"வேலைவாய்ப்பு|வேலை வாய்ப்பு|காலிப்பணி|காலியிட|பணியிட|ஆட்சேர்ப்பு|பணி:|பணிக்கு|ஊதிய|சம்பள|ஐ\.டி\.ஐ")
 
 
 def keys_for(cfg, page):
@@ -53,21 +55,42 @@ def group(headline, keys):
     return next((k for k in keys if re.search(GROUPS[k][1], h)), "")
 
 
+def slots(cfg, day):
+    """owner 10 Dec 23:40 ("morning one time, evening the remaining news - two times a day"): the carousel times on `day` (IST
+    datetimes, earliest first), config lowcar.at - a list ["12:30", "19:30"] (a single "HH:MM" works too)"""
+    at = (cfg or {}).get("at") or ["12:30", "19:30"]
+    out = []
+    for t in ([at] if isinstance(at, str) else list(at)):
+        hh, mm = (str(t) + ":00").split(":")[:2]
+        out.append(datetime(day.year, day.month, day.day, int(hh), int(mm), tzinfo=IST))
+    return sorted(out)
+
+
 def cutoff(cfg, day):
-    """the carousel time on `day` (IST datetime), config lowcar.at (default 19:30)"""
-    hh, mm = (str((cfg or {}).get("at") or "19:30") + ":00").split(":")[:2]
-    return datetime(day.year, day.month, day.day, int(hh), int(mm), tzinfo=IST)
+    """the LAST carousel time on `day` (news filed after it is a normal reel)"""
+    return slots(cfg, day)[-1]
+
+
+def slot_for(filed, cfg):
+    """the carousel a low-interest news filed at `filed` goes into: the first carousel time of that day after it (None after the
+    last one - that news would be half a day old by the next morning, so it is a normal reel)"""
+    if filed is None:
+        return None
+    f = filed.astimezone(IST)
+    return next((s for s in slots(cfg, f) if f < s), None)
+
+
+def current_slot(cfg, now=None):
+    """the carousel time the job serves now: the latest one today that has started (None before the first)"""
+    now = (now or datetime.now(IST)).astimezone(IST)
+    return next((s for s in reversed(slots(cfg, now)) if s <= now), None)
 
 
 def waits(filed, cfg, now=None):
-    """True while a low-interest news filed at `filed` (IST datetime) waits for today's carousel: it was filed today before the
-    carousel time, and the carousel time + release_min has not passed (a carousel that failed never keeps news back: after that it is
-    posted as a normal reel). News filed after the carousel time is a normal reel (it would be a day old by the next carousel)."""
-    if filed is None:
+    """True while a low-interest news filed at `filed` (IST datetime) waits for its carousel (slot_for): until that carousel time +
+    release_min (a carousel that failed never keeps news back: after that it is posted as a normal reel)."""
+    s = slot_for(filed, cfg)
+    if s is None:
         return False
     now = (now or datetime.now(IST)).astimezone(IST)
-    f = filed.astimezone(IST)
-    if f.date() != now.date():
-        return False
-    cut = cutoff(cfg, now)
-    return f < cut and now < cut + timedelta(minutes=int((cfg or {}).get("release_min", 90)))
+    return now < s + timedelta(minutes=int((cfg or {}).get("release_min", 90)))

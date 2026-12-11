@@ -2,7 +2,7 @@
 Cloudflare Workers AI FLUX schnell (free daily allowance) -> NVIDIA NIM FLUX (free credits) -> only if both fail: FAL flux/schnell (cheapest paid)
 -> FAL flux/dev. generate(prompt, seed) -> JPEG bytes, or raises. A model that answers 401/403/404 (not in the plan / bad key) is skipped for the
 rest of the run, 402/429 (credits / rate limit) switches to the next model."""
-import base64, json, os, sys, time, requests
+import base64, json, os, re, sys, time, requests
 
 GEN = "https://ai.api.nvidia.com/v1/genai/"
 # (model path, request body builder). FLUX only accepts sizes that are multiples of 64 inside 768..1344 -> 768x1344 is 9:16.
@@ -298,7 +298,7 @@ def _generate(prompt, seed=0, key=None, cheap=False, free_only=False):
     raise RuntimeError(f"all image models failed: {last or 'no image service configured'}")
 
 
-# ---- owner 10 Dec: the evening news carousel (poster/lowcar.py) - ONE clear picture per news in the WIDE shape of the owner's
+# ---- owner 10 Dec: the news carousel (poster/lowcar.py, 12:30 and 19:30) - ONE clear picture per news in the WIDE shape of the owner's
 # templates (news slide photo box 1050x326, cover boxes about 965x410). The same free-first order; every service is asked for its
 # widest size and the picture is cut to 5:2 (1600x640) around the centre, so the prompt keeps the subject in the middle band.
 WIDE_W, WIDE_H = 1600, 640
@@ -323,6 +323,18 @@ def to_wide_size(data):
     out = BytesIO()
     im.save(out, "JPEG", quality=93)
     return out.getvalue()
+
+
+def wide_prompt(prompt):
+    """the story's reel picture prompt (research_free/collect.py IMG_TEMPLATE: tall 9:16) rewritten for the carousel's wide photo box:
+    the same news scene, a wide 5:2 banner with the whole subject in the middle band (the top and bottom edges are cut off)."""
+    p = str(prompt or "")
+    p = re.sub(r"tall vertical 9:16 composition", "wide horizontal panoramic 5:2 banner composition", p)
+    p = re.sub(r"Keep the lower third visually simple[^.]*\.", "The whole subject inside the middle band of the frame, nothing important "
+               "near the top or bottom edge; clear, uncluttered and instantly readable at a small size.", p)
+    if "panoramic" not in p:
+        p = p.rstrip(". ") + ". Wide horizontal panoramic 5:2 banner composition, the whole subject inside the middle band of the frame."
+    return p[:1800]
 
 
 def generate_wide(prompt, seed=0, free_only=False):
