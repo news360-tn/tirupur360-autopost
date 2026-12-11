@@ -87,6 +87,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `27fbfb6` | stories shared / Instagram pause |
+| 2026-12-11 | `db4880e` | Power cuts: the posting job's watchdog starts the power-cut check every 50 min, 05:45-22:15 IST (owner 11 Dec: GitHub ran it only 2-6 times a day since 16 Nov, so our power-cut reels went out 6-15 h late) |
+| 2026-12-11 | `802e6f2` | stories shared / Instagram pause |
+| 2026-12-11 | `3c3b7fb` | stories shared / Instagram pause |
+| 2026-12-11 | `1442175` | stories shared / Instagram pause |
+| 2026-12-11 | `84894b0` | stories shared / Instagram pause |
+| 2026-12-11 | `72a1be4` | stories shared / Instagram pause |
+| 2026-12-11 | `b7351a7` | stories shared / Instagram pause |
+| 2026-12-11 | `fff97bb` | stories shared / Instagram pause |
+| 2026-12-11 | `e456710` | stories shared / Instagram pause |
 | 2026-12-11 | `89f0e82` | Power-cut reels: animated advertise-with-us banner on every page |
 | 2026-12-11 | `dc35f85` | stories shared / Instagram pause |
 | 2026-12-11 | `75ec59b` | stories shared / Instagram pause |
@@ -107,14 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `a80467e` | pick: written and posted |
 | 2026-12-11 | `96b8ce5` | pick: picked news saved |
 | 2026-12-11 | `485ff32` | stories shared / Instagram pause |
-| 2026-12-11 | `77c3a42` | pick: picked news saved |
-| 2026-12-11 | `f9479ee` | pick: list sent |
-| 2026-12-11 | `3a983cc` | stories shared / Instagram pause |
-| 2026-12-11 | `901e5a8` | stories shared / Instagram pause |
-| 2026-12-11 | `3208269` | stories shared / Instagram pause |
-| 2026-12-11 | `e41b0b3` | pick: written and posted |
-| 2026-12-11 | `f431e83` | stories shared / Instagram pause |
-| 2026-12-11 | `ed5cf07` | facebook RN-701 |
-| 2026-12-11 | `c77a9b0` | posted RN-701 |
-| 2026-12-11 | `dc6e2ce` | facebook RN-702 |
 <!-- recent-changes:end -->
