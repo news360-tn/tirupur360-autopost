@@ -3,18 +3,24 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/city-under-drone-surveillance/4401080",
-  "candidate filter: collected=1",
-  "to write: 1 Tirupur district candidates (max 1 stories)",
-  "round: top 1 of 1 candidates",
-  "candidates waiting: 1 Tirupur; time left 79 min",
+  "manual link added: https://www.hindutamil.in/news/crime/rs-5-crore-seized-from-udumalpet-aiadmk-functionary",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/ritanya-s-parents-are-worried-about-the-negligence-of-the-police-in-recovering-the-jewellery-despite-the-court-order/4400868",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/drainage-canal-poses-danger-to-pap-outlets/4400981",
+  "candidate filter: collected=3",
+  "to write: 3 Tirupur district candidates (max 3 stories)",
+  "round: top 3 of 3 candidates",
+  "candidates waiting: 3 Tirupur; time left 79 min",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/ritanya-s-par",
+  "try (N) manual=True: https://www.hindutamil.in/news/crime/rs-5-crore-seized-from-",
+  "NOT filed (N) உடுமலை அதிமுக நிர்வாகியிடம் ரூ.5 கோடி பறிமுதல்: ஹவ: duplicate after write",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 77 min",
-  "filed: 1 Tirupur district stories (target 1), reels only",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min",
+  "filed: 2 Tirupur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":2,\"updated\":1}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
@@ -23,86 +29,185 @@
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "ok gemini/gemini-3-flash-preview (10s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "ok groq/openai/gpt-oss-120b (7s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "switching away from groq/openai/gpt-oss-120b for 10 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "ok groq/qwen/qwen3.8-27b (3s)",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok groq/qwen/qwen3.8-27b (1s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/qwen/qwen3.8-27b (0s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "ok groq/qwen/qwen3.8-27b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok groq/qwen/qwen3.8-27b (1s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/qwen/qwen3.8-27b (2s)",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "திருப்பூர் மாநகரில் ட்ரோன் கண்காணிப்பு: 24 ரோந்து வாகனங்கள், இரவிலும் வான்வழிக் கண்காணிப்பு",
-   "english_headline": "Tiruppur city under drone watch: 24 patrol bikes run round the clock, two night-vision drones added for crime prevention",
-   "category": "Crime & Safety",
-   "location": "Tiruppur city, Tiruppur district",
+   "tamil_headline": "பி.ஏ.பி. வாய்க்காலில் குப்பை: கடைமடைக்குத் தண்ணீர் செல்வதில் ஆபத்து",
+   "english_headline": "Plastic waste dumped in PAP canal threatens water flow to tail-end areas up to Vellakoil",
+   "category": "Civic Issues",
+   "location": "Pongalur, Tirupur district",
    "importance": "High",
    "scope": "",
    "post_to": "Tirupur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "போலீஸ் கண்காணிப்பு",
-    "loc": "திருப்பூர் மாநகரம்",
-    "hl1": "திருப்பூரில் ட்ரோன் கண்காணிப்பு",
-    "hl2": "இரவிலும் வான்வழி கண்காணிப்பு",
+    "cat": "பாசனம் & சுற்றுச்சூழல்",
+    "loc": "பொங்கலூர், திருப்பூர் மாவட்டம்",
+    "hl1": "பொங்கலூரில் வாய்க்காலில் குப்பை குவிப்பு",
+    "hl2": "கடைமடைக்கு தண்ணீர் பாதிப்பு",
     "slides": [
      {
-      "title": "என்ன மாற்றம்?",
+      "title": "என்ன நடக்கிறது?",
       "lines": [
-       "போலீசார் <b>அதிநவீன கேமராக்கள்</b> பொருத்திய ட்ரோன்களில்",
-       "குற்றத் தடுப்பு, பொதுமக்கள் பாதுகாப்புக்காக இந்த ஏற்பாடு",
-       "தொடக்கி வைத்தவர் மாநகர போலீஸ் கமிஷனர் ராஜேஸ்வரி"
+       "பொங்கலூர், காங்கயம் பகுதி பிளாஸ்டிக் குப்பைகள் பி.ஏ.பி.",
+       "வாய்க்கால் குப்பைத் தொட்டியாக மாறியுள்ளது",
+       "உள்ளாட்சி அமைப்புகளின் அலட்சியம் காரணம் எனக் கூறப்படுகிறது"
       ]
      },
      {
-      "title": "24 மணி நேர ரோந்து",
+      "title": "ஏன் ஆபத்து?",
       "lines": [
-       "<b>24 இருசக்கர</b> ரோந்து வாகனங்கள் சுழற்சி முறையில் கண்காணிப்பு",
-       "எச்சரிக்கை விளக்குகள், சைரன் பொருத்தப்பட்டுள்ளன",
-       "100, 112 அவசர எண்கள் மூலம் வரும் தகவலில் விரைந்து செல்வர்"
+       "வெள்ளகோவில் வரை கடைமடைக்குத் தண்ணீர் செல்வதில் சிக்கல்",
+       "ஏற்கனவே தண்ணீர் பற்றாக்குறையால் கடைமடை விவசாயிகள் போராட்டம்",
+       "இந்த ஆண்டு அணைகளில் நீர் இருப்பு குறைந்துள்ளது"
       ]
      },
      {
-      "title": "இரவிலும்",
+      "title": "என்ன கோரிக்கை?",
       "lines": [
-       "<b>2 ட்ரோன்கள்</b> இரவிலும் துல்லியமாகப் படம் பிடிக்கும்",
-       "குற்றவாளிகளின் நடமாட்டம், மறைவிடங்களைக் கண்டறிய பயன்",
-       "சிறப்புப் பயிற்சி பெற்றவர்கள் ட்ரோன்களை இயக்குகின்றனர்"
+       "வாய்க்காலில் குப்பை கொட்டுவதை நிரந்தரமாகத் தடுக்க வேண்டும்",
+       "குப்பை கொட்டுவோருக்கு அதிக அபராதம் விதிக்க வேண்டும்",
+       "தடுக்கத் தவறும் ஊராட்சி, நகராட்சி மீதும் நடவடிக்கை வேண்டும்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "திருப்பூர் மாநகரில் இனி ட்ரோன் மூலம் போலீசார் கண்காணிப்பு செய்கின்றனர். அதிநவீன கேமராக்கள் பொருத்தப்பட்ட ட்ரோன்கள் மூலம் குற்றத் தடுப்பு மற்றும் பொதுமக்கள் பாதுகாப்புப் பணிகள் மேம்படுத்தப்படுகின்றன. இதன் மூலம் 24 இருசக்கர ரோந்து வாகனங்கள் மூலம் 24 மணி நேரமும் சுழற்சி முறையில் கண்காணிப்பு மேற்கொள்ளப்படுகிறது. இந்த வாகனங்களில் அதிக ஒளித்திறன் கொண்ட எச்சரிக்கை விளக்குகள் மற்றும் சைரன் பொருத்தப்பட்டுள்ளன. மேலும், 100, 112 ஆகிய அவசர உதவி எண்களில் பெறப்படும் தகவலின் அடிப்படையில் போலீசார் சம்பவ இடங்களுக்கு விரைந்து செல்கின்றனர். குற்றவாளிகளின் நடமாட்டத்தைக் கண்காணிக்கவும், மறைவிடங்களைக் கண்டறியவும் இரவு நேரத்திலும் துல்லியமாகப் படம் பிடிக்கும் இரண்டு ட்ரோன்கள் பயன்பாட்டில் உள்ளன. சிறப்புப் பயிற்சி பெற்றவர்கள் இவற்றை இயக்குகின்றனர். இரவு நேரங்களிலும் வான்வழிக் கண்காணிப்பு மேற்கொள்ளப்படுகிறது. இந்தப் பணிகளைத் தொடங்கி வைத்த மாநகர போலீஸ் கமிஷனர் ராஜேஸ்வரி, பெண்கள், குழந்தைகள் உள்ளிட்ட அனைவரின் பாதுகாப்புக்கும் நவீன கண்காணிப்பு வசதிகள் உதவும் என்றார். பொதுமக்கள் பாதுகாப்பே மாநகர போலீசின் முதன்மையான நோக்கம் என்றும் அவர் தெரிவித்தார். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 திருப்பூர் மாநகரில் ட்ரோன் கண்காணிப்பு: இரவிலும் வான்வழிக் கண்காணிப்பு\n\n📰 முழு விவரம்:\nதிருப்பூர் மாநகரில் குற்றத் தடுப்பு, பொதுமக்கள் பாதுகாப்புக்காக அதிநவீன கேமராக்கள் பொருத்திய ட்ரோன்கள் மூலம் போலீசார் கண்காணிப்புப் பணியில் ஈடுபட்டுள்ளனர்.\n🚓 24 இருசக்கர ரோந்து வாகனங்கள் மூலம் 24 மணி நேரமும் சுழற்சி முறையில் கண்காணிப்பு நடக்கிறது. வாகனங்களில் எச்சரிக்கை விளக்குகள், சைரன் பொருத்தப்பட்டுள்ளன.\n📞 100, 112 அவசர எண்கள் மூலம் பெறப்படும் தகவல்களின் அடிப்படையில் போலீசார் விரைந்து செல்கின்றனர்.\n🛸 இரவிலும் துல்லியமாகப் படம் பிடிக்கும் 2 ட்ரோன்கள் பயன்பாட்டில் உள்ளன. சிறப்புப் பயிற்சி பெற்றவர்கள் இயக்குகின்றனர்.\n🗣️ பணிகளைத் தொடங்கி வைத்த மாநகர போலீஸ் கமிஷனர் ராஜேஸ்வரி, பெண்கள், குழந்தைகள் உள்ளிட்ட அனைவரின் பாதுகாப்புக்கும் இது உதவும் என்றார்.\n\nTiruppur city drone surveillance, 24-hour patrol | Tiruppur news\n📍 திருப்பூர் மாநகரம் | 12 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர் #TiruppurPolice",
-   "prompts": "A City Police Commissioner in a formal uniform stands beside two police officers in khaki as they launch a new surveillance system. The scene is set in the courtyard of a government police office building in Tirupur, featuring a two-storey concrete structure with barred windows and a flagpole. In the foreground, two small black drones with visible camera lenses are mounted on a display stand, ready for operation. Behind them, a row of 24 police two-wheeler patrol bikes is parked neatly, each fitted with blue and red warning lights and sirens on the handlebars. The police officers stand at attention, seen from behind or the side, wearing standard khaki uniforms. The lighting is bright daylight, casting sharp shadows on the paved ground. The camera is positioned at eye level, 35 mm, capturing the official launch moment with the technology and vehicles clearly visible in the frame. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of two black surveillance drones resting on a metal table, highlighting their night-vision camera lenses and propellers. The drones are the central focus, showing the high-tech equipment used for aerial monitoring. In the blurred background, the rear view of a police officer in khaki is visible, standing near a row of parked police two-wheeler patrol bikes. The bikes have distinct warning lights and sirens attached to their frames. The setting is an outdoor paved area of a police station in Tirupur, with the corner of a government building visible in the distance. The lighting is natural daylight, emphasizing the sleek, dark finish of the drones and the metallic sheen of the patrol bikes. The camera is slightly high, 35 mm, focusing on the objects that define the new safety initiative. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/city-under-drone-surveillance/4401080",
-   "published": "2026-12-11T21:56:23+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: reel_script has numbers without their meaning (100); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'",
-   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "பொங்கலூர் பகுதியில் பி ஏ பி வாய்க்காலில் பிளாஸ்டிக் குப்பைகள் குவிந்து கிடக்கின்றன. பொங்கலூர், காங்கயம் பகுதிகளில் சேகரமாகும் பிளாஸ்டிக் குப்பைகள் பெருமளவில் இந்த வாய்க்காலில் கொட்டப்படுகின்றன. வாய்க்காலை குப்பைத் தொட்டியாகப் பயன்படுத்துவதால் குப்பைகள் குவிகின்றன. உள்ளாட்சி அமைப்புகளின் அலட்சியமும் இதற்குக் காரணம் எனக் கூறப்படுகிறது. இதனால் வெள்ளகோவில் வரையிலான கடைமடைப் பகுதிகளுக்குத் தண்ணீர் செல்வதில் சிக்கல் ஏற்பட்டுள்ளது. ஏற்கனவே தண்ணீர் பற்றாக்குறையால் கடைமடை விவசாயிகள் போராட்டத்தில் ஈடுபட்டு வருகின்றனர். இந்த ஆண்டு பி ஏ பி அணைகளில் நீர் இருப்பு குறைந்துள்ளது. கிடைக்கும் தண்ணீரைக் கொண்டு நிலத்தடி நீர்மட்டத்தை உயர்த்தி, குடிநீர் தட்டுப்பாட்டைத் தவிர்க்க விவசாயிகள் முயற்சித்து வருகின்றனர். வாய்க்காலில் குப்பை கொட்டுவதை நிரந்தரமாகத் தடுக்க மாவட்ட நிர்வாகம் நடவடிக்கை எடுக்க வேண்டும் என கோரிக்கை எழுந்துள்ளது. மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 பொங்கலூரில் பி.ஏ.பி. வாய்க்காலில் குப்பை குவிப்பு: கடைமடைக்குத் தண்ணீர் ஆபத்து\n\n📰 முழு விவரம்:\nபொங்கலூர், காங்கயம் உள்ளிட்ட பகுதிகளில் சேகரமாகும் பிளாஸ்டிக் குப்பைகள் பெருமளவில் பி.ஏ.பி. வாய்க்காலில் கொட்டப்படுகின்றன. வாய்க்காலை குப்பைத் தொட்டியாகப் பயன்படுத்துவதால் குப்பைகள் குவிந்து கிடக்கின்றன. உள்ளாட்சி அமைப்புகளின் அலட்சியமும் காரணம் எனக் கூறப்படுகிறது.\nஇதனால் வெள்ளகோவில் வரையிலான கடைமடைப் பகுதிகளுக்குத் தண்ணீர் செல்வதில் சிக்கல் ஏற்பட்டுள்ளது. ஏற்கனவே தண்ணீர் பற்றாக்குறையால் கடைமடை விவசாயிகள் போராட்டத்தில் ஈடுபட்டு வருகின்றனர். இந்த ஆண்டு பி.ஏ.பி. நீர்ப்பிடிப்புப் பகுதிகளில் போதிய மழை பெய்யாததால் அணைகளில் நீர் இருப்பு குறைந்துள்ளது.\nகடைமடை வரை தண்ணீர் செல்ல ரூ.14 கோடி செலவில் தூர்வாரும் பணி நடைபெற்றது. தற்போது இரண்டாம் மண்டல பாசனத்துக்குத் தண்ணீர் திறக்கப்பட்டுள்ளது. கிடைக்கும் தண்ணீரைக் கொண்டு நிலத்தடி நீர்மட்டத்தை உயர்த்தி, குடிநீர் தட்டுப்பாட்டைத் தவிர்க்க விவசாயிகள் முயற்சித்து வருகின்றனர்.\n📍 இடம்: பொங்கலூர், தொட்டம்பட்டி ரோடு\n👮 கோரிக்கை: வாய்க்காலில் குப்பை கொட்டுவதைத் தடுக்க மாவட்ட நிர்வாகம் நிரந்தர நடவடிக்கை எடுக்க வேண்டும். குப்பை கொட்டுவோருக்கு அதிக அபராதம் விதிக்கவும், தடுக்கத் தவறும் ஊராட்சி, நகராட்சி நிர்வாகங்கள் மீதும் நடவடிக்கை எடுக்கவும் வேண்டும்.\n\nPAP canal garbage threatens tail-end water supply | Tiruppur news\n📍 பொங்கலூர், திருப்பூர் மாவட்டம் | 12 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Pongalur #TiruppurNews #திருப்பூர்",
+   "prompts": "A heap of plastic waste (torn plastic bags, bottles and wrappers) lies piled along the concrete bank of the PAP irrigation canal at Pongalur, Tirupur district, while a thin stream of muddy water flows slowly through the channel below. The canal runs alongside a rural road lined with palm trees and a few small houses, with the open countryside and dry farmland stretching behind it. Two or three farmers stand at a distance on the far bank, seen from behind, looking toward the garbage, and a single panchayat worker in a plain shirt and trousers stands near a rusting handcart. The scene is bright daylight under a pale sky, with no rain, and the water level looks low. The camera is at eye level, about 35 mm, wide enough to show the canal bank, the rubbish, the water and the road together. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of plastic waste clogging the shallow water of the PAP irrigation canal at Pongalur. Crumpled plastic bags, broken bottles and plastic wrappers are tangled among weeds and silt on the surface, blocking the slow-moving water that flows toward the tail-end fields. The concrete canal wall and a dry mud bank are visible at the edge of the frame, with the greenish water reflecting the daylight. Some plastic sticks up out of the water and gathers against a stone at the channel side. The bright daylight shows the mass of rubbish clearly, with no people in the frame. The camera is slightly high and close, about 35 mm, to emphasise the garbage choking the canal. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/drainage-canal-poses-danger-to-pap-outlets/4400981",
+   "published": "2026-12-11T20:44:19+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: fact-check: The reel_script states that water storage in P.A.P. dams has decreased this year, but omits the cause mentioned in the article (insufficient rainfall in catchment areas), which is a key factual detail.; fact-check: The reel_script is missing the important fact that desilting work worth 14 crore rupees was carried out in the current year to facilitate water flow to the tail-end, which is a central part of the article's context.",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/pwybfhuf/image/upload/v1797023239/tirupur360/lpx75svvuqaqgnce1te5.jpg#ai",
-    "https://res.cloudinary.com/pwybfhuf/image/upload/v1797023272/tirupur360/kl493atkc357zmk1wx50.jpg#ai"
+    "https://res.cloudinary.com/pwybfhuf/image/upload/v1797030379/tirupur360/ck8rtfe4lbqyekwsoqle.jpg#ai",
+    "https://res.cloudinary.com/pwybfhuf/image/upload/v1797030383/tirupur360/vvyieulhfamfjhlzarcn.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "ரிதன்யா வழக்கு: 98 சவரன் நகைகள் மீட்கப்படவில்லை, பெற்றோர் குற்றச்சாட்டு",
+   "english_headline": "Ridhanya case: parents allege police negligence, 98 sovereigns of gold not recovered despite High Court order",
+   "category": "Crime & Safety",
+   "location": "Avinashi, Tirupur district",
+   "importance": "High",
+   "scope": "local",
+   "post_to": "Tirupur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "வழக்கு செய்தி",
+    "loc": "அவிநாசி",
+    "hl1": "அவிநாசியில் நகைகள் மீட்பதில் அலட்சியம்",
+    "hl2": "98 சவரன் நகைகள்",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "வரதட்சணை கொடுமையால் தற்கொலை செய்த ரிதன்யா வழக்கு",
+       "நகை, பொருட்களை மீட்க ஐகோர்ட் உத்தரவு",
+       "<b>98 சவரன்</b> தங்க நகைகள் இன்னும் மீட்கப்படவில்லை"
+      ]
+     },
+     {
+      "title": "என்ன",
+      "lines": [
+       "கவின் வீட்டில் அக். <b>3</b> ஆம் தேதி சோதனை",
+       "மீட்ட கார், பொருட்கள் தந்தையிடம் ஒப்படைப்பு",
+       "நீதிமன்றம் முன்னிலையில் ஒப்படைக்கப்பட்டன"
+      ]
+     },
+     {
+      "title": "பெற்றோர் கூறுவது",
+      "lines": [
+       "டி.எஸ்.பி. காலதாமதம் செய்ததாகக் குற்றச்சாட்டு",
+       "திருப்பூர் எஸ்.பி.யிடம் மனு அளித்துள்ளனர்",
+       "மீண்டும் நீதிமன்றத்தில் முறையிட உள்ளனர்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "அவிநாசியில் வரதட்சணை கொடுமையால் தற்கொலை செய்த ரிதன்யாவின் நகைகளை மீட்பதில் போலீசார் அலட்சியம் காட்டியதாக பெற்றோர் குற்றம் சாட்டியுள்ளனர். ஐகோர்ட் உத்தரவிட்டும் 98 சவரன் தங்க நகைகள் உள்ளிட்ட பல பொருட்கள் இன்னும் மீட்கப்படவில்லை. ரிதன்யாவின் கணவர் கவின் வீட்டில் அக்டோபர் 3ஆம் தேதி விசாரணை அதிகாரிகள் சோதனை நடத்தினர். அப்போது மீட்கப்பட்ட கார் மற்றும் பொருட்கள், அவிநாசி ஜே எம் நீதிமன்ற மாஜிஸ்திரேட் முன்னிலையில் ரிதன்யாவின் தந்தை அண்ணாதுரையிடம் ஒப்படைக்கப்பட்டன. 100 சவரன் நகைகள், பொருட்கள் மற்றும் 70 லட்சம் ரூபாய் மதிப்புள்ள வால்வோ கார் ஒப்படைக்க வேண்டும் என்று கடந்த அக்டோபர் மாதம் ஐகோர்ட் உத்தரவிட்டிருந்தது. ஆனால் காவல் துணை கண்காணிப்பாளர் பொருட்களை மீட்டுத் தருவதில் காலதாமதம் செய்ததாக பெற்றோர் கூறுகின்றனர். அவரை நேரில் சந்திக்க முயன்றும் முடியவில்லை என்றும், மொபைல் போனில் அழைத்தபோதும் பதிலளிக்கவில்லை என்றும் தெரிவித்தனர். திருப்பூர் காவல் கண்காணிப்பாளர்யிடம் மனு அளித்துள்ளதாகவும், மீண்டும் நீதிமன்றத்தில் முறையிட உள்ளதாகவும் பெற்றோர் தெரிவித்துள்ளனர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 அவிநாசியில் ரிதன்யா நகைகள் மீட்பதில் அலட்சியம்: பெற்றோர் குற்றச்சாட்டு\n\n📰 முழு விவரம்:\nவரதட்சணை கொடுமையால் தற்கொலை செய்துகொண்ட ரிதன்யாவின் வழக்கில், நகை, பொருட்களை பெற்றோரிடம் ஒப்படைக்க ஐகோர்ட் கடந்த அக்டோபர் மாதம் உத்தரவிட்டது. கணவர் கவின் வீட்டில் அக். 3ஆம் தேதி சோதனை நடத்தப்பட்டு கார், பொருட்கள் மீட்கப்பட்டு தந்தை அண்ணாதுரையிடம் ஒப்படைக்கப்பட்டன.\nஆனால் 98 சவரன் தங்க நகைகள் உள்ளிட்ட பல பொருட்கள் மீட்கப்படவில்லை என பெற்றோர் குற்றம் சாட்டியுள்ளனர். டி.எஸ்.பி. காலதாமதம் செய்ததாகவும், நேரில் சந்திக்க முயன்றும் முடியவில்லை என்றும், மொபைல் அழைப்புக்கும் பதில் இல்லை என்றும் தெரிவித்துள்ளனர்.\n📍 இடம்: அவிநாசி, திருப்பூர் மாவட்டம்\n👮 நடவடிக்கை: திருப்பூர் எஸ்.பி.யிடம் மனு அளிக்கப்பட்டுள்ளது\nℹ️ மக்கள் கவனத்திற்கு: மீண்டும் நீதிமன்றத்தில் முறையிட பெற்றோர் முடிவு\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\n\nRidhanya case jewellery not recovered, Avinashi | Tiruppur news\n📍 அவிநாசி, திருப்பூர் மாவட்டம் | 11 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Avinashi #TiruppurNews #திருப்பூர்",
+   "prompts": "A grieving elderly couple stands in front of the Avinashi court building, seen from behind, as a court official hands over a cloth-wrapped bundle of gold jewellery and household goods beside a white Volvo sedan parked on the court compound. The setting is the old two-storey Avinashi judicial court block in Tirupur district, with a plain front veranda, ceiling fans visible through open doors, and a few Tamil Nadu police constables in khaki standing at a distance. Daylight through a hazy sky, the courtyard swept clean. Eye level, 35 mm lens, wide enough to show the court building and the car. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up detail of a wooden table in a court room with a small pile of gold jewellery, gold bangles and a gold chain laid out on a red cloth, next to a sealed inventory bundle of household goods and a stack of files. In the blurred background, a police officer in khaki uniform sits at a distance, seen from behind. Warm ceiling light and daylight from a barred window, Avinashi court hall setting. Camera slightly high, 35 mm, shallow focus on the gold items. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-news/ritanya-s-parents-are-worried-about-the-negligence-of-the-police-in-recovering-the-jewellery-despite-the-court-order/4400868",
+   "published": "2026-12-11T19:56:38+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences; caption misses facts of the article (put every one in 📰 முழு விவரம்): 100 ('திருப்பூர் மாவட்டம், அவிநாசியில் வரதட்சணை கொடுமையால், தற்கொல'); 70 ('திருப்பூர் மாவட்டம், அவிநாசியில் வரதட்சணை கொடுமையால், தற்கொல')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 2 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://res.cloudinary.com/pwybfhuf/image/upload/v1797030391/tirupur360/utwkimb8mnzacdqsuwwk.jpg#ai",
+    "https://res.cloudinary.com/pwybfhuf/image/upload/v1797030395/tirupur360/qj5ewywzk22g5wbbfb4u.jpg#ai"
    ]
   }
  ]
