@@ -1,11 +1,9 @@
-writing [N]: கோழிப் பண்ணையில் தொழிலாளி திடீா் மரணம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-writing [N]: நல்லாற்றின் குறுக்கே பாலம் :பொங்கலுக்கு முன் திறப்பு
-writing [N]: மனித உரிமை தினம் உறுதிமொழியேற்பு
+writing [N]: கோவை அவிநாசி சாலை மேம்பாலம் நீட்டிப்பு திட்டத்தில் மாற்றம்..
+writing [N]: சேவூா் அருகே நிறுத்தத்தில் நிற்காமல் சென்ற
+தனியாா் பேருந்து 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
@@ -32,146 +30,190 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-ok gemini/gemini-3-flash-preview (7s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/openai/gpt-oss-120b (3s)
-factcheck by groq/openai/gpt-oss-120b: 0 problems
-attempt 1 gemini/gemini-3-flash-preview: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-ok gemini/gemini-3.6-flash (15s)
-attempt 1 gemini/gemini-3.6-flash: 1 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+writing [N]: கடல்போல் சந்தை... கரையில்தான் நாம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 1 problems
-  Caption states 'பாலம் திறந்ததும்' (Once the bridge is opened) which implies the bridge is already open or will be opened in the past tense context, whereas the article states it is scheduled to open before Pongal ('திறக்கப்பட உள்ளது'). This is a tense/status mismatch.
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: Caption states 'பாலம் திறந்ததும்' (Once the bridge is opened) which implies the bridge is already open or will be opened in the past tense context, whereas the article states it is scheduled to open before Pongal ('திறக்கப்பட உள்ளது'). This is a tense/status mismatch.
-ok groq/qwen/qwen3.8-27b (11s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  letters of another script inside Tamil words: ् - write every word only in Tamil letters
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 55 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  slide 1 line 2 longer than 60 characters
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('இவருக்கு மனைவி மோன்கி, 2 மகள்கள் உள்ளனா்.')
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'திருப்பூரில் பாலம் பொங்கலுக்கு முன் திறப்பு' -> 'திருப்பூரில் பாலம் முன் திறப்பு'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 7 problems
-  reel_script says the oath was taken at all government offices in the district ('மாவட்டத்தில் உள்ள பல்வேறு அரசு அலுவலகங்களிலும்'), but the article only says the oath was taken at government offices generally in the context of the day, with the Tiruppur Corporation event as the reported instance; the district-wide claim is an overstatement
-  reel_script says 'இன்று டிசம்பர் 10ஆம் தேதி அனைத்து அரசு அலுவலகங்களிலும் உறுதிமொழி ஏற்பு நிகழ்ச்சி நடைபெற்றது' and caption says 'மாவட்டத்தில் உள்ள அனைத்து அரசு அலுவலகங்களிலும்', turning the article's general statement about all government offices into a confirmed event in the district
-  reel_script states 'மாநகராட்சி ஊழியர்கள் அனைவரும் மனித உரிமைகளை மதித்து நடப்பதாக உறுதி பூண்டனர்' ('all corporation employees pledged to respect human rights'), which goes beyond the article's statement that officers and staff took the pledge
-  reel_script says 'அலுவலர்கள் மற்றும் ஊழியர்கள் திரளாகப் பங்கேற்றனர்' with 'திரளாக' (in large numbers), an embellishment not stated in the article
-  slides_spec headline says 'அரசு ஊழியர்கள் பங்கேற்பு' and slide 2 says 'மாநகராட்சி ஊழியர்கள் உறுதிமொழி ஏற்றனர' as the participants list, while the article's key participants are the Assistant Commissioners who presided; the slide 2 title 'யார் பங்கேற்பு?' lists the commissioners as participants rather than presiding officials, a mild mischaracterization of roles
-  caption says the oath was taken by officers and staff 'முன்னிலையில்' under the Assistant Commissioners, but the caption attributes the oath-taking to 'ஊழியர்கள்' and 'அரசு அலுவலர்கள் மற்றும் ஊழியர்கள்' in a way that partially differs from the article's account of the head office staff
-  reel_script does not mention that the article describes the 'மைய அலுவலக' event specifically as the Tiruppur Corporation central office event with staff participation as the main reported event; the article's core fact is missing its explicit framing as the corporation central office event (the reel opening does say 'மாநகராட்சி அலுவலகத்தில', so this is minor) - no further issue
-proofread rejected (7 problems)
-  fact-check: reel_script says the oath was taken at all government offices in the district ('மாவட்டத்தில் உள்ள பல்வேறு அரசு அலுவலகங்களிலும்'), but the article only says the oath was taken at government offices generally in the context of the day, with the Tiruppur Corporation event as the reported instance; the district-wide claim is an overstatement
-  fact-check: reel_script says 'இன்று டிசம்பர் 10ஆம் தேதி அனைத்து அரசு அலுவலகங்களிலும் உறுதிமொழி ஏற்பு நிகழ்ச்சி நடைபெற்றது' and caption says 'மாவட்டத்தில் உள்ள அனைத்து அரசு அலுவலகங்களிலும்', turning the article's general statement about all government offices into a confirmed event in the district
-  fact-check: reel_script states 'மாநகராட்சி ஊழியர்கள் அனைவரும் மனித உரிமைகளை மதித்து நடப்பதாக உறுதி பூண்டனர்' ('all corporation employees pledged to respect human rights'), which goes beyond the article's statement that officers and staff took the pledge
-  fact-check: reel_script says 'அலுவலர்கள் மற்றும் ஊழியர்கள் திரளாகப் பங்கேற்றனர்' with 'திரளாக' (in large numbers), an embellishment not stated in the article
-  fact-check: slides_spec headline says 'அரசு ஊழியர்கள் பங்கேற்பு' and slide 2 says 'மாநகராட்சி ஊழியர்கள் உறுதிமொழி ஏற்றனர' as the participants list, while the article's key participants are the Assistant Commissioners who presided; the slide 2 title 'யார் பங்கேற்பு?' lists the commissioners as participants rather than presiding officials, a mild mischaracterization of roles
-  fact-check: caption says the oath was taken by officers and staff 'முன்னிலையில்' under the Assistant Commissioners, but the caption attributes the oath-taking to 'ஊழியர்கள்' and 'அரசு அலுவலர்கள் மற்றும் ஊழியர்கள்' in a way that partially differs from the article's account of the head office staff
-  fact-check: reel_script does not mention that the article describes the 'மைய அலுவலக' event specifically as the Tiruppur Corporation central office event with staff participation as the main reported event; the article's core fact is missing its explicit framing as the corporation central office event (the reel opening does say 'மாநகராட்சி அலுவலகத்தில', so this is minor) - no further issue
-ok groq/qwen/qwen3.8-27b (5s)
-proofread rejected (2 problems)
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl1 (the first headline on screen) must name the place 'திருப்பூர் மாநகரம்', e.g. 'திருப்பூர் மாநகரம்: ...' or 'திருப்பூர் மாநகரம்-இல் ...' - viewers share news of their own area
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): நல்லூர் ('அதிமுக ஆட்சியில் சரவணம்பட்டி, சிங்காநல்லூர், லாலிரோடு, சுந்த'); 10 ('குறிச்சி முதல் சுந்தராபுரம், சிங்காநல்லூர், லாலிரோடு பகுதிகள'); நல்லூர் ('குறிச்சி முதல் சுந்தராபுரம், சிங்காநல்லூர், லாலிரோடு பகுதிகள')
 ok groq/qwen/qwen3.8-27b (0s)
 factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-ok groq/qwen/qwen3.8-27b (4s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  caption talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
+  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 27 ('இந்தியா + ஐரோப்பிய ஒன்றியம் (27 நாடுகள்) = 200 கோடி மக்கள்'); 200 ('இந்தியா + ஐரோப்பிய ஒன்றியம் (27 நாடுகள்) = 200 கோடி மக்கள்')
+  known issue meta_article: caption talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
+ok groq/qwen/qwen3.8-27b (5s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  hl1 (the first headline on screen) must name the place 'கோவை', e.g. 'கோவை: ...' or 'கோவை-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): நல்லூர் ('அதிமுக ஆட்சியில் சரவணம்பட்டி, சிங்காநல்லூர், லாலிரோடு, சுந்த'); நல்லூர் ('குறிச்சி முதல் சுந்தராபுரம், சிங்காநல்லூர், லாலிரோடு பகுதிகள')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 49 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('குறிச்சி முதல் சுந்தராபுரம், சிங்காநல்லூர், லாலிரோடு பகுதிகள')
+hl1 shortened at a natural break: 'கோவை: அவிநாசி சாலை மேம்பாலம் நீட்டிப்பில் மாற்றம்' -> 'கோவை: அவிநாசி சாலை நீட்டிப்பில் மாற்றம்'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2v9kzesta80vz1eq9kyc0` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1636. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  slides_spec 'hl1' and 'loc' state the death was at a poultry farm in Muthur, which the article supports, but the 'cat' field and slides_spec 'hl2' say police investigation is ongoing with no cause yet; this is consistent, so no issue there
-  slides_spec first slide says 'வேலம்பாளையம் கோழிப் பண்ணையில் தொழிலாளி உயிரிழப்பு' and the 'எப்படி நடந்தது?' slide says 'நவம்பர் 7 ஆம் தேதி பணிக்கு வந்தார்' - this is accurate, but the slide 'அடுத்து என்ன?' merges the hospital route and the doctors' finding with the police case into one sentence ('முத்தூர் அரசு ஆரம்ப சுகாதார நிலையம், காங்கயம் அரசு'), mixing two facts into one line that is ungrammatical and unclear
-  caption and reel_script state the worker 'பணியாற்றிய' / 'வேலை செய்த' and that he went to eat when he collapsed, which is supported; however the article says he had been resting in the residential quarters because of the leg swelling, and the reel_script and caption omit that he was resting at the time of the collapse, making the sequence slightly inaccurate
-proofread rejected (3 problems)
-  fact-check: slides_spec 'hl1' and 'loc' state the death was at a poultry farm in Muthur, which the article supports, but the 'cat' field and slides_spec 'hl2' say police investigation is ongoing with no cause yet; this is consistent, so no issue there
-  fact-check: slides_spec first slide says 'வேலம்பாளையம் கோழிப் பண்ணையில் தொழிலாளி உயிரிழப்பு' and the 'எப்படி நடந்தது?' slide says 'நவம்பர் 7 ஆம் தேதி பணிக்கு வந்தார்' - this is accurate, but the slide 'அடுத்து என்ன?' merges the hospital route and the doctors' finding with the police case into one sentence ('முத்தூர் அரசு ஆரம்ப சுகாதார நிலையம், காங்கயம் அரசு'), mixing two facts into one line that is ungrammatical and unclear
-  fact-check: caption and reel_script state the worker 'பணியாற்றிய' / 'வேலை செய்த' and that he went to eat when he collapsed, which is supported; however the article says he had been resting in the residential quarters because of the leg swelling, and the reel_script and caption omit that he was resting at the time of the collapse, making the sequence slightly inaccurate
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 27 ('இந்தியா + ஐரோப்பிய ஒன்றியம் (27 நாடுகள்) = 200 கோடி மக்கள்'); 200 ('இந்தியா + ஐரோப்பிய ஒன்றியம் (27 நாடுகள்) = 200 கோடி மக்கள்')
+hl1 shortened at a natural break: 'ஐரோப்பிய ஒப்பந்தம்: திருப்பூருக்கு வாய்ப்பு' -> 'ஐரோப்பிய திருப்பூருக்கு வாய்ப்பு'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  reel_script says the buses 'நிறுத்தத்தில் நிற்பதில்லை' (do not stop at the stop at all), while the article says most buses 'நிறுத்தத்தில் நிற்காமல் செல்கின்றனர்' - this is a stronger claim than the article supports, and the caption uses the article's wording correctly
+  reel_script says 'சூரியபாளையத்தில் 500-க்கும் மேற்பட்ட மக்கள் வசித்து வருகின்றனர்' - the article says the Suriyapalayam area (பகுதி) has 500+ residents, roughly consistent but the reel_script omits the 'புளியம்பட்டி சாலை' location context; minor, but the caption and slides differ from the reel on this point
+  slides_spec 'ஏன் கோபம்?' slide states '500-க்கும் மேற்பட்ட மக்கள் வசிக்கின்றனர்' as the reason for anger, which is a misattribution: the article does not say the residents' number caused the anger
+  slides_spec 'போலீஸ்' slide states the bus was held up and then released, but the reel_script and slide 1 frame the bus being stopped by a 'மக்கள்' group while the caption says 'ஆத்திரமடைந்து' - the anger cause is stated in the reel as 'ஆத்திரமடைந்த மக்கள்' which matches the article; no issue there, but the slide 'என்ன நடந்தது?' line 'பொதுமக்கள் வியாழக்கிழமை பேருந்தை சிறைபிடித்தனர்' omits that the bus was heading to Tiruppur from Puliyampatti and missed the stop, which is in another line - acceptable
+  caption states 'மக்கள் ஆத்திரமடைந்து பேருந்தை சிறைபிடித்தனர்' correctly, but the caption's first paragraph uses 'சேவூர் அருகே சூரியபாளையத்தில்' while the article says 'சேவூர் அருகே சூரியபாளையத்தில்' - consistent; no problem
+  reel_script omits that the bus stopping demand was made to the driver and conductor only after police talks ended with the bus being released - reel does mention the instruction and release, so no omission
+proofread rejected (6 problems)
+  fact-check: reel_script says the buses 'நிறுத்தத்தில் நிற்பதில்லை' (do not stop at the stop at all), while the article says most buses 'நிறுத்தத்தில் நிற்காமல் செல்கின்றனர்' - this is a stronger claim than the article supports, and the caption uses the article's wording correctly
+  fact-check: reel_script says 'சூரியபாளையத்தில் 500-க்கும் மேற்பட்ட மக்கள் வசித்து வருகின்றனர்' - the article says the Suriyapalayam area (பகுதி) has 500+ residents, roughly consistent but the reel_script omits the 'புளியம்பட்டி சாலை' location context; minor, but the caption and slides differ from the reel on this point
+  fact-check: slides_spec 'ஏன் கோபம்?' slide states '500-க்கும் மேற்பட்ட மக்கள் வசிக்கின்றனர்' as the reason for anger, which is a misattribution: the article does not say the residents' number caused the anger
+  fact-check: slides_spec 'போலீஸ்' slide states the bus was held up and then released, but the reel_script and slide 1 frame the bus being stopped by a 'மக்கள்' group while the caption says 'ஆத்திரமடைந்து' - the anger cause is stated in the reel as 'ஆத்திரமடைந்த மக்கள்' which matches the article; no issue there, but the slide 'என்ன நடந்தது?' line 'பொதுமக்கள் வியாழக்கிழமை பேருந்தை சிறைபிடித்தனர்' omits that the bus was heading to Tiruppur from Puliyampatti and missed the stop, which is in another line - acceptable
+  fact-check: caption states 'மக்கள் ஆத்திரமடைந்து பேருந்தை சிறைபிடித்தனர்' correctly, but the caption's first paragraph uses 'சேவூர் அருகே சூரியபாளையத்தில்' while the article says 'சேவூர் அருகே சூரியபாளையத்தில்' - consistent; no problem
+  fact-check: reel_script omits that the bus stopping demand was made to the driver and conductor only after police talks ended with the bus being released - reel does mention the instruction and release, so no omission
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7a2v9kzesta80vz1eq9kyc0` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1636. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Human Rights Day pledge taken at Tirupur'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1032","first":"RN-698"}
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok groq/qwen/qwen3.8-27b (1s)
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Coimbatore Avinashi Road flyover extensi'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1201","first":"RN-701"}
 posting job started at once
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Bridge over Nallaru river in Tirupur nea'
-ok groq/qwen/qwen3.8-27b (4s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1032","first":"RN-699"}
+images made: 2 for 'India-EU trade deal nearing final stage:'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1201","first":"RN-702"}
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 40 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Migrant worker dies suddenly at Muthur p'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1032","first":"RN-700"}
+images made: 2 for 'Private bus that skipped Suriyapalayam s'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261211-1202","first":"RN-703"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/bridge-across-nallar-opens-before-pongal/4399840
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/pledge-of-allegiance-for-human-rights-day/4399907
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/10/கோழிப்-பண்ணையில்-தொழிலாளி-திடீா்-மரணம்
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/10/சேவூா்-அருகே-நிறுத்தத்தில்-நிற்காமல்-சென்றதனியாா்-பேருந்து-சிறைபிடிப்பு
+manual link added: https://tamil.oneindia.com/news/coimbatore/coimbatore-avinashi-road-flyover-extension-plan-revised-new-entry-and-exit-points-proposed-near-air-852427.html
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/market-like-the-sea-we-are-on-the-shore/4399734
 candidate filter: collected=3
 to write: 3 Tirupur district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Tirupur; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+try (N) manual=True: https://tamil.oneindia.com/news/coimbatore/coimbatore-avinas
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 6})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
 filed: 3 Tirupur district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
