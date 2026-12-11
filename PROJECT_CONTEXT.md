@@ -87,6 +87,18 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `c7da50c` | GitHub safety: with the posting timer on, a pick round no longer waits up to 2.5 h on a GitHub machine (the next round checks it and fails loudly); backup timer role |
+| 2026-12-11 | `0217fe5` | stories shared / Instagram pause |
+| 2026-12-11 | `e5f156a` | stories shared / Instagram pause |
+| 2026-12-11 | `823fd2d` | stories shared / Instagram pause |
+| 2026-12-11 | `0b5b1ed` | stories shared / Instagram pause |
+| 2026-12-11 | `4fa37a9` | powercut: notices written |
+| 2026-12-11 | `fd7e767` | stories shared / Instagram pause |
+| 2026-12-11 | `e7c7acd` | stories shared / Instagram pause |
+| 2026-12-11 | `ccc312f` | stories shared / Instagram pause |
+| 2026-12-11 | `3e3f674` | stories shared / Instagram pause |
+| 2026-12-11 | `82963aa` | facebook RN-715 |
+| 2026-12-11 | `7e60748` | posted RN-715 |
 | 2026-12-11 | `e6c6bdc` | Timer test: read post.yml as text (the GitHub test machine has no yaml module) |
 | 2026-12-11 | `44366ea` | stories shared / Instagram pause |
 | 2026-12-11 | `6398122` | Watchdog starts the 09:00 / 18:00 news carousel (GitHub started neither schedule today) |
@@ -105,16 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `39fd848` | stories shared / Instagram pause |
 | 2026-12-11 | `3344cdc` | stories shared / Instagram pause |
 | 2026-12-11 | `e1032c8` | powercut: notices written |
-| 2026-12-11 | `a2aa58f` | stories shared / Instagram pause |
-| 2026-12-11 | `ca83e51` | stories shared / Instagram pause |
-| 2026-12-11 | `cf22e4c` | stories shared / Instagram pause |
-| 2026-12-11 | `f7bf7a4` | facebook RN-710 |
-| 2026-12-11 | `f05d8a6` | posted RN-710 |
-| 2026-12-11 | `cfd3780` | autofix: corrected held news |
-| 2026-12-11 | `fbdeb18` | stories shared / Instagram pause |
-| 2026-12-11 | `7bb80ed` | stories shared / Instagram pause |
-| 2026-12-11 | `79e85f6` | stories shared / Instagram pause |
-| 2026-12-11 | `11e3499` | stories shared / Instagram pause |
-| 2026-12-11 | `90f19b9` | stories shared / Instagram pause |
-| 2026-12-11 | `d362816` | powercut: notices written |
 <!-- recent-changes:end -->
