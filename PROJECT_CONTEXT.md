@@ -87,6 +87,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-11 | `04786b4` | Reels: small 'AI Illustration' label on AI-made news pictures |
+| 2026-12-11 | `2d04dff` | stories shared / Instagram pause |
+| 2026-12-11 | `660afef` | stories shared / Instagram pause |
+| 2026-12-11 | `5293d96` | stories shared / Instagram pause |
+| 2026-12-11 | `f61b4c4` | stories shared / Instagram pause |
+| 2026-12-11 | `484f009` | stories shared / Instagram pause |
+| 2026-12-11 | `4aa5505` | facebook RN-714 |
+| 2026-12-11 | `2cd6bc1` | posted RN-714 |
+| 2026-12-11 | `169c5cd` | stories shared / Instagram pause |
+| 2026-12-11 | `3b30fe2` | stories shared / Instagram pause |
+| 2026-12-11 | `9589c35` | stories shared / Instagram pause |
 | 2026-12-11 | `c7da50c` | GitHub safety: with the posting timer on, a pick round no longer waits up to 2.5 h on a GitHub machine (the next round checks it and fails loudly); backup timer role |
 | 2026-12-11 | `0217fe5` | stories shared / Instagram pause |
 | 2026-12-11 | `e5f156a` | stories shared / Instagram pause |
@@ -106,15 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-11 | `2a07629` | stories shared / Instagram pause |
 | 2026-12-11 | `ca512a2` | stories shared / Instagram pause |
 | 2026-12-11 | `ea412de` | pick: picked news saved |
-| 2026-12-11 | `20620a8` | pick: list sent |
-| 2026-12-11 | `0e59615` | stories shared / Instagram pause |
-| 2026-12-11 | `e2dcc4c` | pick: written and posted |
-| 2026-12-11 | `d10bb77` | stories shared / Instagram pause |
-| 2026-12-11 | `8955f50` | stories shared / Instagram pause |
-| 2026-12-11 | `3687852` | facebook RN-711 |
-| 2026-12-11 | `7198b1b` | posted RN-711 |
-| 2026-12-11 | `298453a` | stories shared / Instagram pause |
-| 2026-12-11 | `39fd848` | stories shared / Instagram pause |
-| 2026-12-11 | `3344cdc` | stories shared / Instagram pause |
-| 2026-12-11 | `e1032c8` | powercut: notices written |
 <!-- recent-changes:end -->
