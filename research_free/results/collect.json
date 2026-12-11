@@ -3,9 +3,9 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/problem-with-narrow-road-request-for-extension/4400382",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/patta-for-other-persons-at-the-place-where-the-patta-is-issued/4400479",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/4-vacancies-in-siddha-medical-department/4400429",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/abandoned-monsoon-drought-waiting-will-the-government-save/4400460",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/the-camp-is-being-held-on-private-sector-job-18/4400430",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/degree-magazine-launches-information-mining-knowledge-tour/4400428",
   "candidate filter: collected=3",
   "to write: 3 Tirupur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -15,9 +15,9 @@
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
   "filed: 3 Tirupur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
@@ -25,8 +25,6 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
@@ -35,56 +33,42 @@
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "ok gemini/gemini-3-flash-preview (12s)",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok gemini/gemini-3.6-flash (16s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
-  "ok gemini/gemini-3.5-flash (16s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok gemini/gemini-3-flash-preview (10s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3-flash-preview (13s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
-  "switching away from gemini/gemini-3-flash-preview for 10 min",
+  "ok anthropic/claude-haiku-5-5",
+  "ok gemini/gemini-3-flash-preview (12s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok groq/qwen/qwen3.8-27b (4s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3-flash-preview (32s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "ok groq/openai/gpt-oss-120b (3s)",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing ",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok groq/openai/gpt-oss-120b (6s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (1s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok groq/qwen/qwen3.8-27b (1s)",
-  "ok gemini/gemini-3-flash-preview (15s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
@@ -92,191 +76,199 @@
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
   "ok anthropic/claude-haiku-5-5",
-  "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "ok groq/qwen/qwen3.8-27b (2s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "உடுமலை அந்தியூர் ரோடு குறுகலாக இருப்பதால் விபத்துகள், விரிவுபடுத்த கோரிக்கை",
-   "english_headline": "Narrow Udumalai-Anthiyur road causing night accidents; villagers demand widening and more buses",
-   "category": "Roads & Transport",
-   "location": "Kongalnagaram-Anthiyur road, Udumalaipettai, Tirupur district",
+   "tamil_headline": "திருப்பூரில் 86 மாணவர்கள் பங்கேற்ற வினாடி வினா போட்டி: ஷஸ்வந்த், பிரனேஷ் முதலிடம்",
+   "english_headline": "86 students take part in Tiruppur quiz; Class 9 pair Shaswanth and Pranesh win first place",
+   "category": "Education",
+   "location": "Vijayapuram, Kangayam Road, Tiruppur, Tirupur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Tirupur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "சாலை விபத்து",
-    "loc": "உடுமலை",
-    "hl1": "உடுமலையில் குறுகலான ரோட்டால் விபத்து",
-    "hl2": "விரிவுபடுத்த கோரிக்கை",
+    "cat": "கல்வி",
+    "loc": "விஜயாபுரம், திருப்பூர்",
+    "hl1": "திருப்பூரில் வினாடி வினா போட்டி முடிவு",
+    "hl2": "86 மாணவர்கள் பங்கேற்பு",
     "slides": [
      {
-      "title": "என்ன பிரச்சினை?",
+      "title": "போட்டி எங்கே?",
       "lines": [
-       "கொங்கல்நகரம்–அந்தியூர் ரோடு மிகக் குறுகலாக உள்ளது",
-       "அபாய வளைவுகள் அதிகம் உள்ளன",
-       "இரவு நேரங்களில் விபத்துகள் ஏற்படுகின்றன"
+       "திருப்பூர், காங்கயம் ரோடு, விஜயாபுரம் பிரிவு",
+       "பிரைட் பப்ளிக் பள்ளியில் போட்டி நடந்தது",
+       "<b>86</b> மாணவ, மாணவியர் பங்கேற்றனர்"
       ]
      },
      {
-      "title": "ஏன் ஆபத்து?",
+      "title": "வெற்றியாளர்கள்",
       "lines": [
-       "கனரக வாகனங்கள் வரும்போது விலகிச்செல்ல இடமில்லை",
-       "ரோட்டோரத்தில் மண் அரிப்பு ஏற்பட்டுள்ளது",
-       "இருசக்கர வாகன ஓட்டுநர்கள் விபத்துக்குள்ளாகின்றனர்"
+       "<b>ஜி</b> அணியின் 9ஆம் வகுப்பு மாணவர்கள்",
+       "ஷஸ்வந்த், பிரனேஷ் முதலிடம்",
+       "பங்கேற்ற அனைவருக்கும் பதக்கம், சான்றிதழ்"
       ]
      },
      {
-      "title": "மக்களின் கோரிக்கை",
+      "title": "போட்டி பற்றி",
       "lines": [
-       "ரோட்டை விரிவுபடுத்த வேண்டும்",
-       "கூடுதலாக பஸ்களும் இயக்க வேண்டும்",
-       "உடுமலையில் இருந்து ஒரே ஒரு அரசு பஸ் மட்டுமே இயக்கப்படுகிறது"
+       "<b>170</b>க்கும் மேற்பட்ட பள்ளிகள் பங்கேற்பு",
+       "கோவை, நீலகிரி, திருப்பூர் மாவட்டங்களில் இருந்து",
+       "3 சுற்றுகளாக போட்டி நடத்தப்பட்டது"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "உடுமலையில் குறுகலான ரோட்டால் விபத்துகள் அதிகரிப்பதாக மக்கள் புகார் தெரிவித்துள்ளனர். கொங்கல்நகரம்–அந்தியூர் ரோட்டை விரிவுபடுத்த வேண்டும் என கிராம மக்கள் வலியுறுத்தியுள்ளனர். பொள்ளாச்சி–தாராபுரம் மாநில நெடுஞ்சாலையில் இருந்து பிரிந்து, அந்தியூரில் தேசிய நெடுஞ்சாலையுடன் இணையும் இந்த ரோடு பல ஆண்டுகளாக விரிவுபடுத்தப்படவில்லை. பண்ணைக்கிணறு, முக்கூடு ஜல்லிபட்டி, பீக்கல்பட்டி, அந்தியூர் உள்ளிட்ட கிராமங்கள் இந்த ரோட்டில் அமைந்துள்ளன. இப்பகுதியில் காற்றாலைகள், துணை மின் நிலையம், தனியார் கல்லூரி மற்றும் கால்நடை மருத்துவக் கல்லூரி உள்ளன. விவசாயம் சார்ந்த தொழிற்சாலைகளும் அதிகரித்து வருகின்றன. இதனால் போக்குவரத்து பல மடங்கு அதிகரித்துள்ளது. ஆனால் ரோடு கிராம இணைப்பு ரோடு அளவுக்கு மிகக் குறுகலாக உள்ளது. கனரக வாகனங்கள் வரும்போது மற்ற வாகனங்கள் விலகிச்செல்ல முடியாத நிலை உள்ளது. ரோட்டோரத்தில் மண் அரிப்பு ஏற்பட்டுள்ளதால், இரவு நேரத்தில் இருசக்கர வாகன ஓட்டுநர்கள் விபத்துக்குள்ளாகின்றனர். இவ்வழித்தடத்தில் உடுமலையில் இருந்து ஒரே ஒரு அரசு பஸ் மட்டுமே இயக்கப்படுகிறது. ரோட்டை விரிவுபடுத்தி விபத்துகளைத் தவிர்க்கவும், கூடுதல் பஸ்களை இயக்கவும் வேண்டும் என அப்பகுதி மக்கள் எதிர்பார்க்கின்றனர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 உடுமலையில் குறுகலான ரோட்டால் இரவில் விபத்துகள்: விரிவுபடுத்த கோரிக்கை\n\n📰 முழு விவரம்:\nகொங்கல்நகரம்–அந்தியூர் ரோடு பல ஆண்டுகளாக விரிவுபடுத்தப்படவில்லை என கிராம மக்கள் புகார் தெரிவித்துள்ளனர். போக்குவரத்து பல மடங்கு அதிகரித்துள்ள நிலையில், ரோடு மிகக் குறுகலாகவும் அபாய வளைவுகளுடனும் உள்ளது. கனரக வாகனங்கள் வரும்போது மற்ற வாகனங்கள் விலகிச்செல்ல முடியாததால் இரவு நேரங்களில் விபத்துகள் ஏற்படுகின்றன. ரோட்டோரத்தில் மண் அரிப்பு ஏற்பட்டுள்ளதால் இருசக்கர வாகன ஓட்டுநர்கள் பாதிக்கப்படுகின்றனர்.\n📍 இடம்: கொங்கல்நகரம்–அந்தியூர் ரோடு, உடுமலை\n🚌 பஸ் வசதி: உடுமலையில் இருந்து ஒரே ஒரு அரசு பஸ் மட்டுமே இயக்கப்படுகிறது\nரோட்டை விரிவுபடுத்தி விபத்துகளைத் தவிர்க்கவும், கூடுதல் பஸ்களை இயக்கவும் வேண்டும் என மக்கள் எதிர்பார்க்கின்றனர். வாகன ஓட்டிகள் இரவு நேரங்களில் கவனமாகச் செல்லுங்கள்.\n\nUdumalai narrow road accidents, widening demand | Tiruppur news\n📍 உடுமலை, திருப்பூர் மாவட்டம் | 11 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Udumalaipettai #TiruppurNews #திருப்பூர்",
-   "prompts": "A narrow, single-lane paved road winds through a rural landscape, illustrating the congestion and danger described by locals. The road is flanked by open agricultural fields and a line of tall white wind turbines standing against the sky. In the distance, a heavy lorry and a two-wheeler are seen struggling to pass each other on the tight curve, highlighting the lack of space. The road surface shows signs of wear and minor soil erosion on the edges. The scene captures the essence of the complaint: a vital transport link that is too narrow for the increasing traffic volume. The atmosphere is tense, reflecting the risk of accidents, especially at night, though this shot is taken in daylight. The focus is on the physical constraint of the road itself, showing how vehicles are forced close together. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of the road surface showing significant soil erosion and crumbling edges where the asphalt meets the dirt shoulder. The texture of the damaged road is clear, with loose gravel and eroded soil visible, indicating the hazard for two-wheeler riders mentioned in the article. In the blurred background, the rear of a government bus is visible, emphasizing the limited public transport options on this route. The lighting is bright daylight, casting sharp shadows that accentuate the unevenness and damage of the road surface. This detail shot focuses on the specific infrastructure failure that contributes to the accidents, providing a tangible visual of the problem villagers are demanding be fixed. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/problem-with-narrow-road-request-for-extension/4400382",
-   "published": "2026-12-11T15:42:40+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): தாராபுரம் ('பொள்ளாச்சி–தாராபுரம் மாநில நெடுஞ்சாலையில் இருந்து பிரிந்து, ')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "திருப்பூர் விஜயாபுரத்தில் வினாடி வினா போட்டியில் 9ஆம் வகுப்பு மாணவர்கள் முதலிடம் பிடித்தனர். திருப்பூர், காங்கயம் ரோடு, விஜயாபுரம் பிரிவில் உள்ள பிரைட் பப்ளிக் பள்ளியில் இந்தப் போட்டி நடந்தது. 86 மாணவ, மாணவியர் பங்கேற்றனர். அதிக மதிப்பெண் பெற்ற 16 பேர் எட்டு அணிகளாகப் பிரிக்கப்பட்டனர். மூன்று சுற்றுகளாகப் போட்டி நடத்தப்பட்டது. ‘ஜி’ அணியைச் சேர்ந்த ஒன்பதாம் வகுப்பு மாணவர்கள் ஷஸ்வந்த், பிரனேஷ் முதலிடம் பிடித்தனர். பங்கேற்ற அனைவருக்கும் பள்ளி முதல்வர் திலகவதி பதக்கமும் சான்றிதழும் வழங்கினார். கோவை, நீலகிரி, திருப்பூர் மாவட்டங்களைச் சேர்ந்த 170க்கும் மேற்பட்ட பள்ளிகள் இந்தப் போட்டியில் பங்கேற்றுள்ளன. மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏆 திருப்பூர் வினாடி வினா போட்டியில் 9ஆம் வகுப்பு மாணவர்கள் முதலிடம்\n\n📰 முழு விவரம்:\n‘பட்டம்’ இதழும் ஸ்ரீ ஈஸ்வர் பொறியியல் கல்லூரியும் இணைந்து நடத்தும் ‘பதில் சொல்; பரிசை வெல்’ மெகா வினாடி வினா போட்டி நடந்தது. கோவை, நீலகிரி, திருப்பூர் மாவட்டங்களைச் சேர்ந்த 170க்கும் மேற்பட்ட பள்ளிகள் இதில் பங்கேற்றுள்ளன. திருப்பூர், விஜயாபுரம் பிரிவில் உள்ள பிரைட் பப்ளிக் பள்ளியில் நடந்த போட்டியில் 86 மாணவ, மாணவியர் பங்கேற்றனர். அதிக மதிப்பெண் பெற்ற 16 பேர் எட்டு அணிகளாகப் பிரிக்கப்பட்டு மூன்று சுற்றுகளாகப் போட்டி நடத்தப்பட்டது. ‘ஜி’ அணியைச் சேர்ந்த ஒன்பதாம் வகுப்பு மாணவர்கள் ஷஸ்வந்த், பிரனேஷ் முதலிடம் பிடித்தனர். பங்கேற்ற அனைவருக்கும் பள்ளி முதல்வர் திலகவதி பதக்கமும் சான்றிதழும் வழங்கினார். சத்யா ஏஜென்சீஸ், ஸ்போர்ட்ஸ் ஹப் நிறுவனங்கள் பரிசுப் பொருட்களை வழங்குகின்றன.\n📍 இடம்: விஜயாபுரம் பிரிவு, பிரைட் பப்ளிக் பள்ளி, திருப்பூர்\n🗓️ நாள்: 11 டிசம்பர் 2026\n🏆 முதலிடம்: ஷஸ்வந்த், பிரனேஷ் (‘ஜி’ அணி, 9ஆம் வகுப்பு)\nமாணவர்கள் பொது அறிவையும் வாசிப்புப் பழக்கத்தையும் வளர்த்துக்கொள்ள இந்தப் போட்டி உதவுகிறது என்று பள்ளி முதல்வர் கூறினார்.\n\nTiruppur quiz competition, 86 students, Class 9 winners | Tiruppur news\n📍 திருப்பூர் மாவட்டம் | 11 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #கல்வி #திருப்பூர்",
+   "prompts": "A group of Tamil Nadu school students in uniform, seen from behind, sit in rows in a school assembly hall during an inter-school quiz competition in Tiruppur. Two students in the front row are stepping up to a small stage to receive medals and certificates from a school principal in a saree, while teachers stand beside the stage. The hall is a modern two-storey government-style school block with a tiled floor, plain walls and a long window letting in daylight. Quiz boards and a table with trophies, medals and wrapped prize items sit at the front. The shot is taken at eye level from the back of the hall, 35 mm lens, wide enough to show the full room, rows of seated students and the stage. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a table in a school hall with a wooden table top, showing a stack of certificates, a row of gold-coloured medals on ribbons, and a few wrapped prize packets with plain paper wrapping, placed next to a quiz answer board with blank sections and a small bell. In the soft background, two students in Tamil Nadu school uniform stand from behind, slightly blurred, with a teacher beside them. Natural daylight from a side window lights the scene. Camera is slightly high and close, 35 mm lens, shallow depth of field, focus on the medals and certificates. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/degree-magazine-launches-information-mining-knowledge-tour/4400428",
+   "published": "2026-12-11T16:38:20+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 74 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796989505/tirupur360/j0xswlka26bwn1fvapwt.jpg",
-    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796989508/tirupur360/estdzwqlndmy5vkm6fis.jpg"
+    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796995362/tirupur360/q95xgepvt8wmen69latv.jpg",
+    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796995371/tirupur360/jb7daypofs4qjoozbsd3.jpg"
    ]
   },
   {
-   "tamil_headline": "திருப்பூர் படியூரில் நிலப் பட்டா குழப்பம்: ஏற்கனவே வழங்கிய இடத்தில் வேறு நபர்களுக்கு பட்டா",
-   "english_headline": "Land patta dispute in Tirupur: Already allotted plots in Padiyur given to new persons, victims to meet Collector",
-   "category": "Government & Services",
-   "location": "Padiyur, Tirupur district",
+   "tamil_headline": "உடுமலை: மழை பொய்த்ததால் குளங்களுக்கு நீர் நிரப்ப விவசாயிகள் கோரிக்கை",
+   "english_headline": "Udumalaipettai farmers seek water for village ponds as northeast monsoon fails and groundwater falls",
+   "category": "Weather & Agriculture",
+   "location": "Kudimangalam block, Udumalaipettai, Tirupur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Tirupur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "பட்டா குழப்பம்",
-    "loc": "படியூர், திருப்பூர்",
-    "hl1": "படியூரில் நிலப் பட்டா குழப்பம்",
-    "hl2": "ஒரே இடத்திற்கு 2 பட்டாக்கள்",
+    "cat": "விவசாயம்",
+    "loc": "குடிமங்கலம், உடுமலை",
+    "hl1": "உடுமலையில் மழை பொய்த்தது",
+    "hl2": "குளங்களுக்கு நீர் கோரிக்கை",
     "slides": [
      {
-      "title": "2014-ல் பட்டா",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "படியூர் பகுதியில் <b>வீட்டுமனைகள்</b> ஒதுக்கீடு",
-       "பட்டியல் இன மக்களுக்கு 2014-ல் பட்டா வழங்கப்பட்டது",
-       "ஜம்மனை ஓடைக்கரை மக்கள் இதில் பயனடைந்தனர்"
+       "வடகிழக்கு பருவமழை கைவிட்டதால் நிலத்தடி நீர் சரிகிறது",
+       "குடிமங்கலம் வட்டார விவசாயிகள் அரசுக்கு மனு அனுப்பினர்",
+       "குளங்களுக்கு நீர் நிரப்ப வேண்டும் என கோரிக்கை"
       ]
      },
      {
-      "title": "தற்போது என்ன?",
+      "title": "ஏன் கவலை?",
       "lines": [
-       "அதே இடத்திற்கு <b>வேறு நபர்களுக்கு</b> பட்டா",
-       "வருவாய்த் துறையினர் பட்டா வழங்கியதாகப் புகார்",
-       "ஏற்கனவே பட்டா பெற்ற மக்கள் அதிர்ச்சி"
+       "சராசரி மழை <b>681 மி.மீ.</b>, இந்த ஆண்டு குறைவு",
+       "கோடை மழையும், தென்மேற்கு பருவமழையும் பெய்யவில்லை",
+       "பனிப்பொழிவு முன்னதாகவே தொடங்கியது"
       ]
      },
      {
-      "title": "அடுத்த நடவடிக்கை",
+      "title": "பாசனத்தில் மாற்றம்",
       "lines": [
-       "டிசம்பர் 15-ல் <b>கலெக்டரிடம்</b> மனு அளிக்க முடிவு",
-       "பாதிக்கப்பட்ட மக்கள் நேரில் சந்திப்பு",
-       "பா.ஜ.க. நிர்வாகிகள் மக்களைச் சந்தித்து ஆலோசனை"
+       "பாசன சுற்றுகள் <b>5</b>-லிருந்து <b>1.5</b> ஆகக் குறைப்பு",
+       "இதனால் நிலத்தடி நீர்மட்டம் உயர வாய்ப்பில்லை",
+       "தென்னை மரங்கள் அழியும் என விவசாயிகள் அச்சம்"
+      ]
+     },
+     {
+      "title": "கோரிக்கை",
+      "lines": [
+       "பி.ஏ.பி. கால்வாய் வழியாக கிராம குளங்களுக்கு நீர்",
+       "திருப்பூர் மாவட்ட பொறுப்பு அமைச்சர் நடவடிக்கை கோரிக்கை",
+       "தமிழக அரசுக்கும் மனு அனுப்பப்பட்டுள்ளது"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "திருப்பூர் படியூரில் ஒரே நிலத்திற்கு இரண்டு முறை பட்டா வழங்கப்பட்டதாகப் புகார் எழுந்துள்ளது. திருப்பூர் மாநகராட்சிக்கு உட்பட்ட ஜம்மனை ஓடைக்கரை மற்றும் சூசையாபுரம் காலனி பகுதிகளில் வசித்த மக்களுக்கு 2014-ஆம் ஆண்டு பட்டா வழங்கப்பட்டது. பட்டியல் இனத்தைச் சேர்ந்த தகுதியான பயனாளிகளுக்குப் படியூர் பகுதியில் வீட்டுமனைகள் ஒதுக்கப்பட்டன. இந்நிலையில், அதே இடங்களுக்கு வருவாய்த் துறையினர் வேறு நபர்கள் பெயரில் பட்டா வழங்கியுள்ளதாகக் கூறப்படுகிறது. இதனால் ஏற்கனவே பட்டா பெற்ற மக்கள் பெரும் அதிர்ச்சியடைந்துள்ளனர். இது குறித்துப் பாதிக்கப்பட்ட மக்கள் பா.ஜ.க. வடக்கு மாவட்ட நிர்வாகிகளிடம் புகார் தெரிவித்தனர். மாவட்டத் தலைவர் சீனிவாசன் மற்றும் நிர்வாகிகள் நேற்று ஜம்மனை ஓடை பகுதிக்குச் சென்று மக்களைச் சந்தித்து விவரங்களைக் கேட்டறிந்தனர். இதையடுத்து, வரும் டிசம்பர் 15-ஆம் தேதி உரிய ஆவணங்களுடன் மாவட்ட கலெக்டரைச் சந்திக்க மக்கள் முடிவு செய்துள்ளனர். கலெக்டரிடம் நேரில் மனு அளித்து இந்தப் பிரச்சினைக்குத் தீர்வு காணத் திட்டமிடப்பட்டுள்ளது. மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "📍 திருப்பூரில் நிலப் பட்டா குழப்பம்: ஏற்கனவே வழங்கிய இடத்தில் வேறு நபர்களுக்கு பட்டா 📄\n\n📰 முழு விவரம்:\nதிருப்பூர் மாநகராட்சிக்கு உட்பட்ட ஜம்மனை ஓடைக்கரை மற்றும் சூசையாபுரம் காலனி பகுதிகளில் வசித்த பட்டியல் இன மக்களுக்கு, கடந்த 2014-ஆம் ஆண்டு படியூர் பகுதியில் வீட்டுமனைகள் ஒதுக்கப்பட்டு பட்டா வழங்கப்பட்டது. இந்நிலையில், அதே இடங்களுக்கு தற்போது வருவாய்த் துறையினர் வேறு நபர்கள் பெயரில் பட்டா வழங்கியுள்ளதாகப் புகார் எழுந்துள்ளது. இதனால் ஏற்கனவே பட்டா பெற்ற மக்கள் அதிர்ச்சியடைந்துள்ளனர். இது குறித்து பா.ஜ.க. நிர்வாகிகள் ஜம்மனை ஓடை பகுதிக்குச் சென்று மக்களிடம் குறைகளைக் கேட்டறிந்தனர். வரும் டிசம்பர் 15-ஆம் தேதி மாவட்ட கலெக்டரை நேரில் சந்தித்து ஆவணங்களுடன் மனு அளிக்க மக்கள் முடிவு செய்துள்ளனர்.\n\n📍 இடம்: படியூர், திருப்பூர் மாவட்டம்\n🗓️ நாள்: டிசம்பர் 15 (கலெக்டர் சந்திப்பு)\n👮 நடவடிக்கை: கலெக்டரிடம் மனு அளிக்க முடிவு\n\nTirupur Padiyur land patta dispute issue | Tiruppur news\n📍 Padiyur, Tirupur | 11 December 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Padiyur #TiruppurNews #திருப்பூர்",
-   "prompts": "A small group of Tamil residents, mostly women and older men, sit on plastic chairs in a open courtyard in front of a row of old tiled-roof huts and a few concrete houses along a dry stream bank in Jammanai Odaikarai, Tirupur city, while three BJP office-bearers in white shirts and dhotis stand listening with folded papers in hand. Behind them a dusty lane runs past a low stone wall, a two-wheeler is parked by a cement doorstep, and a bundle of land documents lies on a plastic chair. The stream bank has dry reeds and a cement drain. Daylight, mid-morning, soft sun. Shot from eye level at 35 mm, wide enough to show the huts, the lane and the group, with people seen from behind or at a distance. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a stack of old land patta documents and a printed application form on a wooden table in a plain hut, held down by a steel tumbler and a pen, with a hand in a blue shirt sleeve resting beside them. Behind the table, out of focus, a clay water pot stands on a cement floor by a doorway with a faded green curtain. Natural daylight from a window on the left, warm and even. Eye-level macro-style shot at 35 mm focused on the papers, showing their folded edges and stamped corners without any readable text. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/patta-for-other-persons-at-the-place-where-the-patta-is-issued/4400479",
-   "published": "2026-12-11T16:50:28+05:30",
-   "verification": "DRAFT (gemini/gemini-3-flash-preview + proofread groq/qwen/qwen3.8-27b) - fact-check: no problems found",
-   "note": "free-model draft gemini/gemini-3-flash-preview + proofread groq/qwen/qwen3.8-27b, 2 attempt(s), 0 validator problem(s)",
+   "reel_script": "உடுமலை அருகே குடிமங்கலம் வட்டாரத்தில் மழை பொய்த்ததால் விவசாயிகள் அதிர்ச்சியில் உள்ளனர். வடகிழக்கு பருவமழை கைவிட்டதால் நிலத்தடி நீர்மட்டம் சரிந்து வருகிறது. இந்த ஆண்டு கோடை மழையும், தென்மேற்கு பருவமழையும் பெய்யவில்லை. வடகிழக்கு பருவமழையும் சராசரியை விடக் குறைந்துள்ளது. பனிப்பொழிவும் முன்னதாகவே தொடங்கிவிட்டது. வழக்கமாக பி ஏ பி மண்டல பாசன காலத்தில் நிலத்தடி நீர்மட்டம் உயரும். ஆனால் இந்த ஆண்டு இரண்டாம் மண்டல பாசனத்தில் பாசன சுற்றுகள் ஐந்திலிருந்து ஒன்றரை சுற்றாகக் குறைக்கப்பட்டுள்ளன. இதனால் நிலத்தடி நீர்மட்டம் உயர வாய்ப்பில்லை. வரும் கோடையில் வறட்சி ஏற்பட்டு தென்னை மரங்களை இழக்க நேரிடும் என விவசாயிகள் அச்சம் தெரிவித்துள்ளனர். கிராமக் குளங்களுக்கு பி ஏ பி கால்வாய் வழியாக தண்ணீர் வழங்குவதே ஒரே தீர்வு என அவர்கள் கூறுகின்றனர். திருப்பூர் மாவட்ட பொறுப்பு அமைச்சர் நடவடிக்கை எடுக்க வேண்டும் என்றும், இது குறித்து தமிழக அரசுக்கும் மனு அனுப்பியுள்ளதாகவும் விவசாயிகள் தெரிவித்துள்ளனர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌾 உடுமலை: மழை பொய்த்ததால் குளங்களுக்கு நீர் நிரப்ப விவசாயிகள் கோரிக்கை\n\n📰 முழு விவரம்:\nகுடிமங்கலம் வட்டாரத்தில் வடகிழக்கு பருவமழை கைவிட்டதால் நிலத்தடி நீர்மட்டம் சரிந்து வருகிறது. இந்த ஆண்டு கோடை மழையும், தென்மேற்கு பருவமழையும் பெய்யவில்லை. வடகிழக்கு பருவமழையும் சராசரியை விடக் குறைந்துள்ளது; பனிப்பொழிவு முன்னதாகவே தொடங்கியது.\nஇரண்டாம் மண்டல பாசனத்தில் பாசன சுற்றுகள் ஐந்திலிருந்து ஒன்றரை சுற்றாகக் குறைக்கப்பட்டுள்ளதால் நிலத்தடி நீர்மட்டம் உயர வாய்ப்பில்லை என விவசாயிகள் அச்சப்படுகின்றனர்.\nகிராமக் குளங்களுக்கு பி.ஏ.பி. கால்வாய் வழியாக தண்ணீர் வழங்கக் கோரி, குடிமங்கலம் வட்டார விவசாயிகள் அரசுக்கு மனு அனுப்பியுள்ளனர்.\n📍 இடம்: குடிமங்கலம் வட்டாரம், உடுமலை, திருப்பூர் மாவட்டம்\nℹ️ மக்கள் கவனத்திற்கு: திருப்பூர் மாவட்ட பொறுப்பு அமைச்சர் நடவடிக்கை எடுக்க விவசாயிகள் கோரிக்கை விடுத்துள்ளனர்.\n\nUdumalaipettai farmers seek water for ponds | Tiruppur news\n📍 குடிமங்கலம், உடுமலை, திருப்பூர் மாவட்டம் | 11 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Udumalaipettai #TiruppurNews #திருப்பூர்",
+   "prompts": "A group of Kudimangalam farmers in simple shirts and lungis stands at the edge of a village pond (kulam) in Udumalaipettai, looking at its low, cracked water level as they discuss the water shortage. The pond sits in flat rural farmland of Kudimangalam block, Tirupur district, with a line of tall coconut palms behind it and the grey-brown soil of the bank exposed where the water has dropped. Beyond the pond, green vegetable fields and a few distant farm houses show the agricultural village look. The farmers are seen from behind or far away, some holding a folded paper, as if carrying their petition. The light is soft early-morning winter daylight with a slight haze and a pale, dry sky, suggesting a late-season chill after a poor monsoon. Camera at eye level, 35 mm, wide enough to show the pond, palms and fields together. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up detail of a dry, cracked earth bank beside a village pond in Udumalaipettai, with a thin line of muddy water at the bottom and the dark, shrivelled trunk base of a coconut palm at the edge of the frame. Small patches of parched soil and a few dry leaves lie on the ground, showing the falling groundwater and the threat to the coconut trees. In the background, slightly blurred, a farmer's bare feet and a steel water pot rest on the bank, hinting at the people who depend on the pond. Soft daytime light with a pale winter haze, no people's faces visible. Camera low and close, 50 mm macro-style lens, shallow depth of field. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/abandoned-monsoon-drought-waiting-will-the-government-save/4400460",
+   "published": "2026-12-11T16:44:20+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 15 ('குடிமங்கலம் வட்டாரத்தில், 15 ஆயிரம் ெஹக்டேர் வரை தென்னை சாகு'); 70 ('இதில், 70 சதவீதம் (477 மி.மீ,), வடகிழக்கு பருவமழை வாயிலாகவும'); 477 ('இதில், 70 சதவீதம் (477 மி.மீ,), வடகிழக்கு பருவமழை வாயிலாகவும'); 18 ('இதில், 70 சதவீதம் (477 மி.மீ,), வடகிழக்கு பருவமழை வாயிலாகவும'); 123 ('இதில், 70 சதவீதம் (477 மி.மீ,), வடகிழக்கு பருவமழை வாயிலாகவும'); 12 ('இதில், 70 சதவீதம் (477 மி.மீ,), வடகிழக்கு பருவமழை வாயிலாகவும')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796989561/tirupur360/dyhnzfuj61suoajdeqxc.jpg",
-    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796989573/tirupur360/vzmbdtbsxjieh5loj0kd.jpg"
+    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796995383/tirupur360/qwdur2qtwjgpxdnftwom.jpg",
+    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796995390/tirupur360/jznzwsngbnymgr04onah.jpg"
    ]
   },
   {
-   "tamil_headline": "திருப்பூரில் சித்த மருத்துவப் பிரிவில் 4 காலி பணியிடங்கள்: ஒப்பந்த அடிப்படையில் நிரப்பப்படும்",
-   "english_headline": "Tiruppur district Siddha medical unit to fill 4 temporary contract posts; applications by 21 December",
+   "tamil_headline": "திருப்பூர் மாவட்டத்தில் 18ஆம் தேதி தனியார் துறை வேலைவாய்ப்பு முகாம்",
+   "english_headline": "Private sector job camp on 18 December at Tirupur district employment office",
    "category": "Government & Services",
-   "location": "நெருப்பெரிச்சல், Tiruppur district",
+   "location": "Tirupur district employment office, Collectorate campus, Tirupur district",
    "importance": "High",
    "scope": "district",
    "post_to": "Tirupur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "அரசு வேலைவாய்ப்பு",
+    "cat": "வேலைவாய்ப்பு",
     "loc": "திருப்பூர் மாவட்டம்",
-    "hl1": "சித்த மருத்துவப் பிரிவில் 4 பணியிடங்கள்",
-    "hl2": "<b>21 டிசம்பர்</b> கடைசி",
+    "hl1": "18ஆம் தேதி வேலைவாய்ப்பு முகாம்",
+    "hl2": "காலை 10 – மதியம் 2 வரை",
     "slides": [
      {
-      "title": "என்ன பணியிடங்கள்?",
+      "title": "எப்போது?",
       "lines": [
-       "சித்த மருத்துவ அலுவலர் <b>1</b> பணியிடம்",
-       "யோகா மற்றும் இயற்கை மருத்துவ அலுவலர் <b>3</b> பணியிடங்கள்",
-       "அனைத்தும் ஒப்பந்த அடிப்படையிலான தற்காலிகப் பணியிடங்கள்"
+       "வரும் <b>18ஆம் தேதி</b> தனியார் துறை வேலைவாய்ப்பு முகாம்",
+       "காலை <b>10 மணி</b> முதல் மதியம் <b>2 மணி</b> வரை",
+       "இடம்: கலெக்டர் அலுவலக வளாகத்தில் உள்ள மாவட்ட வேலைவாய்ப்பு"
       ]
      },
      {
-      "title": "விண்ணப்பிக்கும்",
+      "title": "யார் பங்கேற்கலாம்?",
       "lines": [
-       "விண்ணப்பத்தை tiruppur.nic.in இணையதளத்தில் பதிவிறக்கம்",
-       "பூர்த்தி செய்த விண்ணப்பத்துடன் ஆவணங்களை இணைக்கவும்",
-       "நேரிலோ தபாலிலோ அனுப்பலாம்"
+       "பத்தாம் வகுப்பு, பிளஸ் 1 படித்தவர்கள்",
+       "ஐ.டி.ஐ., டிப்ளமோ, பட்டப்படிப்பு படித்தவர்கள்",
+       "முன்னணி தனியார் நிறுவனங்கள் தகுதியானவர்களைத் தேர்வு செய்யும்"
       ]
      },
      {
-      "title": "எங்கு அனுப்புவது?",
+      "title": "முன்பதிவு செய்ய",
       "lines": [
-       "நிர்வாகச் செயலர், மாவட்ட சுகாதார அலுவலர் அலுவலகம்",
-       "147, பூலுவப்பட்டி பிரிவு, நெருப்பெரிச்சல் ரோடு, திருப்பூர்",
-       "<b>21 டிசம்பர்</b>க்குள் கிடைக்கும்படி அனுப்ப வேண்டும்"
+       "வேலை தேடுவோரும், நிறுவனங்களும் முன்பதிவு செய்ய வேண்டும்",
+       "முன்பதிவு இணையதளம்: டாட் ஜிஓவி டாட் ஐஎன் வழியாக",
+       "கூடுதல் விவரங்களுக்கு <b>94990 55944</b> என்ற எண்ணில்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "திருப்பூர் மாவட்டத்தில் சித்த மருத்துவப் பிரிவில் நான்கு காலிப் பணியிடங்கள் நிரப்பப்பட உள்ளன. ஒரு சித்த மருத்துவ அலுவலர் மற்றும் மூன்று யோகா மற்றும் இயற்கை மருத்துவ அலுவலர்கள் பணியிடங்கள் உள்ளன. இவை ஒப்பந்த அடிப்படையிலான முழுவதும் தற்காலிகப் பணியிடங்கள் ஆகும். விண்ணப்பங்களை தமிழ்நாடு அரசின் திருப்பூர் மாவட்ட இணையதளத்தில் பதிவிறக்கம் செய்யலாம். பூர்த்தி செய்த விண்ணப்பத்துடன் உரிய ஆவணங்களை இணைக்க வேண்டும். விண்ணப்பத்தை நேரிலோ தபாலிலோ அனுப்பலாம். டிசம்பர் 21ஆம் தேதிக்குள் கிடைக்கும்படி அனுப்ப வேண்டும். முகவரி: நிர்வாகச் செயலர், மாவட்ட சுகாதார அலுவலர் அலுவலகம், 147, பூலுவப்பட்டி பிரிவு, நெருப்பெரிச்சல் ரோடு, திருப்பூர் 641602. மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "💼 திருப்பூரில் சித்த மருத்துவப் பிரிவில் 4 காலிப் பணியிடங்கள்: டிசம்பர் 21 கடைசி நாள்\n\n📰 முழு விவரம்:\nதிருப்பூர் மாவட்ட சித்த மருத்துவப் பிரிவில் ஒரு சித்த மருத்துவ அலுவலர் மற்றும் மூன்று யோகா மற்றும் இயற்கை மருத்துவ அலுவலர்கள் என மொத்தம் நான்கு பணியிடங்கள் நிரப்பப்பட உள்ளன.\nஇவை முற்றிலும் ஒப்பந்த அடிப்படையிலான தற்காலிகப் பணியிடங்கள்.\nவிண்ணப்பங்களை tiruppur.nic.in இணையதளத்தில் பதிவிறக்கம் செய்யலாம்.\nபூர்த்தி செய்த விண்ணப்பத்துடன் ஆவணங்களை இணைத்து, டிசம்பர் 21ஆம் தேதிக்குள் கிடைக்கும்படி அனுப்ப வேண்டும்.\n\n📍 இடம்: நிர்வாகச் செயலர், மாவட்ட சுகாதார அலுவலர் அலுவலகம், 147, பூலுவப்பட்டி பிரிவு, நெருப்பெரிச்சல் ரோடு, திருப்பூர் 641602\n🗓️ கடைசி நாள்: டிசம்பர் 21\n📮 நேரிலோ தபாலிலோ அனுப்பலாம்\n\nTiruppur Siddha medical posts 4 contract jobs, apply by 21 December | Tiruppur news\n📍 திருப்பூர் மாவட்டம் | 11 டிசம்பர் 2026\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர் #Recruitment",
-   "prompts": "Job applicants stand in a short queue outside a government health office building in Tiruppur town, holding brown envelopes and printed application forms in their hands. The office is a plain two-storey concrete block with a flat roof, tall windows and a simple entrance porch, typical of a district health department. Several men and women in ordinary shirts, sarees and salwar kameez are seen from behind, waiting to submit their applications, with a few workers in the background walking past. Some have folders tucked under their arms and documents clipped together. Early afternoon daylight with soft clear sky. Camera at eye level, 35 mm lens, wide enough to show the full building entrance and the queue. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a neat stack of completed application forms and supporting documents on a government office desk, bound with a paper clip and a brown manila envelope placed beside them. A wooden desk with a government office file open, a black rubber stamp and an ink pad at one edge, and a blurred office background of a filing cabinet. Soft daylight from a window falls across the papers. Camera slightly high, 50 mm lens, shallow depth of field focusing on the documents and the stamp. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/4-vacancies-in-siddha-medical-department/4400429",
-   "published": "2026-12-11T16:38:23+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has numbers without their meaning (147); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'; slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 2 validator problem(s)",
+   "reel_script": "திருப்பூர் மாவட்டத்தில் வரும் 18ஆம் தேதி தனியார் துறை வேலைவாய்ப்பு முகாம் நடைபெறுகிறது. மாவட்ட வேலைவாய்ப்பு அலுவலகம் மற்றும் ஊரக வாழ்வாதார இயக்கம் சார்பில் இந்த முகாம் ஏற்பாடு செய்யப்படுகிறது. இந்நிலையில், கலெக்டர் அலுவலக வளாகத்தில் உள்ள மாவட்ட வேலைவாய்ப்பு அலுவலகத்தில் காலை 10 மணி முதல் மதியம் 2 மணி வரை முகாம் நடைபெறும். மேலும், முன்னணி தனியார் நிறுவனங்கள் பங்கேற்று தகுதியானவர்களைத் தேர்வு செய்ய உள்ளன. இதனால், பத்தாம் வகுப்பு, பிளஸ் 1, ஐ.டி.ஐ., டிப்ளமோ மற்றும் பட்டப்படிப்பு படித்தவர்கள் பங்கேற்கலாம். வேலை தேடுவோரும், பங்கேற்கும் நிறுவனங்களும் டாட் ஜிஓவி டாட் ஐஎன் வழியாக, டிஎன் பிரைவேட் ஜாப்ஸ் இணையதளத்தில் முன்பதிவு செய்ய வேண்டும். கூடுதல் விவரங்களுக்கு 94990 55944 என்ற எண்ணில் தொடர்பு கொள்ளலாம் என்று மாவட்ட நிர்வாகம் தெரிவித்துள்ளது. மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "💼 திருப்பூர் மாவட்டத்தில் 18ஆம் தேதி தனியார் துறை வேலைவாய்ப்பு முகாம்\n\n📰 முழு விவரம்:\nதிருப்பூர் மாவட்ட வேலைவாய்ப்பு அலுவலகம், ஊரக வாழ்வாதார இயக்கம் சார்பில் வரும் 18ஆம் தேதி தனியார் துறை வேலைவாய்ப்பு முகாம் நடத்தப்படுகிறது.\nகலெக்டர் அலுவலக வளாகத்திலுள்ள மாவட்ட வேலைவாய்ப்பு அலுவலகத்தில் காலை 10 மணி முதல் மதியம் 2 மணி வரை முகாம் நடைபெறும். முன்னணி தனியார் நிறுவனங்கள் பங்கேற்று தகுதியானவர்களைத் தேர்வு செய்ய உள்ளன.\nபத்தாம் வகுப்பு, பிளஸ் 1, ஐ.டி.ஐ., டிப்ளமோ, பட்டப்படிப்பு படித்தவர்கள் பங்கேற்கலாம்.\n📍 இடம்: கலெக்டர் அலுவலக வளாகம், திருப்பூர்\n🗓️ நாள்: 18ஆம் தேதி\n🕘 நேரம்: காலை 10 மணி முதல் மதியம் 2 மணி வரை\nℹ️ மக்கள் கவனத்திற்கு: வேலை தேடுவோரும், பங்கேற்கும் நிறுவனங்களும் tnprivatejobs இணையதளத்தில் முன்பதிவு செய்ய வேண்டும்.\n📞 தொடர்புக்கு: 94990 55944\nதேவைப்படுவோருக்கு Share செய்யுங்கள்.\n\nPrivate job camp on 18th at Tirupur Collectorate | Tiruppur news\n📍 திருப்பூர் மாவட்டம் | 11 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர்",
+   "prompts": "A queue of job seekers stands outside the government employment office building in the Collectorate campus in Tirupur, a two-storey government block with a tiled roof, columns and an open verandah. Young men and women in plain shirts, sarees and salwar kameez, carrying folders and files, wait in line from behind, far from the camera. Inside the verandah a few company representatives sit at a long table covered with a white cloth, with registration papers stacked on it. Bright daytime sunlight falls on the pale yellow walls of the building and the campus pathway. Tamil Nadu government office atmosphere, morning hours around 10 am. Camera at eye level, 35 mm, wide enough to show the whole building and the queue. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a registration table at the job camp inside the Tirupur district employment office: a stack of application forms, a few printed resumes in folders and a row of ballpoint pens laid on a wooden table with a white cloth. In the soft background a job seeker's back, slightly blurred, is visible as they fill in a form. Daylight from the office window falls across the papers. No readable text or logos. Camera slightly high, 35 mm, shallow depth of field. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/the-camp-is-being-held-on-private-sector-job-18/4400430",
+   "published": "2026-12-11T16:38:25+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: reel_script has numbers without their meaning (1); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'; slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
+   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 13 attempt(s), 2 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796989580/tirupur360/hebpsf5ryxkyhgdrv1je.jpg",
-    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796989583/tirupur360/pdvgf3hu9zflyrucv4vf.jpg"
+    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796995400/tirupur360/xttneaohwzltgc3md6vq.jpg",
+    "https://res.cloudinary.com/pwybfhuf/image/upload/v1796995408/tirupur360/fegshxwn4hdccqcdwvzi.jpg"
    ]
   }
  ]
