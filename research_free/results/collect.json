@@ -3,16 +3,16 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/news-in-a-few-lines/4401178",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/farmers-rejoice/4400948",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/abortion-pill-doctor-s-prescription-is-required/4401117",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/new-gateway-railway-station-to-be-inaugurated-in-new-year/4400758",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/consumer-protests-officials-in-a-quandary/4400724",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-news/sudden-discontinuation-of-agricultural-subsidy-schemes/4400743",
   "candidate filter: collected=3",
   "to write: 3 Tirupur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
   "candidates waiting: 3 Tirupur; time left 79 min",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/sudden-discon",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/news-in-a-few",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
@@ -24,26 +24,30 @@
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok groq/openai/gpt-oss-120b (7s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
@@ -54,22 +58,33 @@
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (8s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "ok groq/qwen/qwen3.8-27b (3s)",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok groq/qwen/qwen3.8-27b (1s)",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "ok groq/qwen/qwen3.8-27b (1s)",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "ok anthropic/claude-haiku-5-5",
-  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "ok gemini/gemini-3-flash-preview (52s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
@@ -80,181 +95,174 @@
  ],
  "stories": [
   {
-   "tamil_headline": "பொங்கலூர்: தடுப்பணையில் சீமைக்கருவேல மரங்கள் அகற்றம், விவசாயிகள் மகிழ்ச்சி",
-   "english_headline": "Pongalur: Seemai karuvelam trees cleared from Vadamalaipalayam check dam, farmers happy",
-   "category": "Weather & Agriculture",
-   "location": "Vadamalaipalayam, Pongalur, Palladam taluk, Tirupur district",
+   "tamil_headline": "திருப்பூர் நுகர்வோர் பாதுகாப்புக் கூட்டத்தில் ஆக்கிரமிப்பு, ரேஷன் அரிசி முறைகேடு புகார்கள்",
+   "english_headline": "Tiruppur consumer protection meeting: complaints on encroachment, ration rice irregularity and private bus route raised",
+   "category": "Government & Services",
+   "location": "Tiruppur city, Tiruppur district",
    "importance": "Medium",
-   "scope": "",
+   "scope": "district",
    "post_to": "Tirupur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "விவசாயம்",
-    "loc": "பொங்கலூர்",
-    "hl1": "பொங்கலூர்: தடுப்பணை தூய்மையானது",
-    "hl2": "விவசாயிகள் மகிழ்ச்சி",
+    "cat": "நுகர்வோர் குறைகள்",
+    "loc": "திருப்பூர்",
+    "hl1": "திருப்பூரில் நுகர்வோர் குறைகள் கூட்டம்",
+    "hl2": "ரேஷன் அரிசி முறைகேடு புகார்",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "கூட்டம் எங்கே?",
       "lines": [
-       "வடமலைபாளையத்தில் காம்பிளி நதி தடுப்பணையில் மரங்கள் அகற்றம்",
-       "தடுப்பணை முழுவதும் சீமைக்கருவேல மரங்கள் அகற்றப்பட்டன",
-       "தற்போது தடுப்பணை பளிச்செனக் காட்சியளிக்கிறது"
+       "திருப்பூர் கலெக்டர் அலுவலகத்தில் மாவட்ட நுகர்வோர்",
+       "டி.ஆர்.ஓ. ஆனந்தி, வழங்கல் அலுவலர் சரவணன் பங்கேற்பு",
+       "நுகர்வோர் சங்கப் பிரதிநிதிகள் பல புகார்கள் தெரிவித்தனர்"
       ]
      },
      {
-      "title": "யார் செய்தது?",
+      "title": "ஆக்கிரமிப்பு",
       "lines": [
-       "'வீ த லீடர்ஸ்' அமைப்பு சார்பில் பணி தொடங்கியது",
-       "கடந்த மாதம் மரங்களை அகற்றும் பணி தொடங்கப்பட்டது",
-       "அரசு நடவடிக்கை எடுக்காததால் அமைப்பு முன்வந்தது"
+       "பி.என். ரோடு ஆக்கிரமிப்பு நீக்கம் தொடர்வதாக புகார்",
+       "ஆக்கிரமிப்புகளை தொடர்ந்து கண்காணிக்க கலெக்டர் உத்தரவு",
+       "அங்கேரிபாளையம் – கலெக்டர் அலுவலக தனியார் பேருந்து வழித்தட"
       ]
      },
      {
-      "title": "ஏன் முக்கியம்?",
+      "title": "ரேஷன் அரிசி",
       "lines": [
-       "தடுப்பணை நிரம்புவதால் நிலத்தடி நீர்மட்டம் உயர்கிறது",
-       "சுற்றுவட்டாரக் கிணறுகளில் நீர்வளம் பெருகுகிறது",
-       "விவசாயமும் செழிக்கிறது"
+       "தாராபுரம் ரேஷன் கடைகளில் அரிசி கடத்தல்: அரிசி, வாகனங்கள்",
+       "<b>12 கிலோ</b> வழங்கி <b>15 கிலோ</b> என குறுஞ்செய்தி",
+       "ஊழியர் ஒருவர் சஸ்பெண்ட் செய்யப்பட்டுள்ளார்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "பொங்கலூர் வடமலைபாளையத்தில் தடுப்பணையில் இருந்த சீமைக்கருவேல மரங்கள் முழுமையாக அகற்றப்பட்டுள்ளன. பல்லடம் அருகே அனுப்பட்டியில் உருவாகும் காம்பிளி நதியின் குறுக்கே இந்தத் தடுப்பணை கட்டப்பட்டுள்ளது. பருவமழை மற்றும் பி ஏ பி நீராதாரங்கள் மூலம் இந்தத் தடுப்பணை நிரம்புகிறது. இதனால் நிலத்தடி நீர்மட்டம் உயர்ந்து, சுற்றுவட்டாரக் கிணறுகளில் நீர்வளம் பெருகுகிறது. விவசாயமும் செழிக்கிறது. தடுப்பணை மற்றும் அதைச் சுற்றியுள்ள பகுதிகளில் ஏராளமான சீமைக்கருவேல மரங்கள் வளர்ந்து ஆக்கிரமித்திருந்தன. அரசு மரங்களை அகற்றும் என விவசாயிகள் எதிர்பார்த்திருந்தனர். ஆனால் நடவடிக்கை எடுக்கப்படவில்லை. இதையடுத்து கடந்த மாதம் 'வீ த லீடர்ஸ்' அமைப்பு சார்பில் மரங்களை அகற்றும் பணி தொடங்கியது. தற்போது தடுப்பணை முழுவதும் மரங்கள் அகற்றப்பட்டு பளிச்செனக் காட்சியளிக்கிறது. இதனால் விவசாயிகள் மகிழ்ச்சி அடைந்துள்ளனர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌾 பொங்கலூர்: வடமலைபாளையம் தடுப்பணை தூய்மையானது, விவசாயிகள் மகிழ்ச்சி\n\n📰 முழு விவரம்:\nபல்லடம் அருகே அனுப்பட்டியில் உருவாகும் காம்பிளி நதியின் குறுக்கே வடமலைபாளையத்தில் கட்டப்பட்ட தடுப்பணையில் சீமைக்கருவேல மரங்கள் வளர்ந்து ஆக்கிரமித்திருந்தன. அரசு நடவடிக்கை எடுக்காததால், கடந்த மாதம் 'வீ த லீடர்ஸ்' அமைப்பு மரங்களை அகற்றும் பணியைத் தொடங்கியது. தற்போது தடுப்பணை முழுவதும் மரங்கள் அகற்றப்பட்டு பளிச்செனக் காட்சியளிக்கிறது.\n📍 இடம்: வடமலைபாளையம், பொங்கலூர், பல்லடம் வட்டம்\n🌊 பயன்: தடுப்பணை நிரம்புவதால் நிலத்தடி நீர்மட்டம் உயர்ந்து, சுற்றுவட்டாரக் கிணறுகளில் நீர்வளம் பெருகும்.\n🌾 விவசாயிகள் மகிழ்ச்சி அடைந்துள்ளனர்.\n\nPongalur check dam cleared of Seemai karuvelam trees | Tiruppur news\n📍 பொங்கலூர், திருப்பூர் மாவட்டம் | 11 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Palladam #விவசாயம் #TiruppurNews",
-   "prompts": "Volunteers from the 'We Leaders' organization stand on the stone embankment of the Vadamalaipalayam check dam, looking out over the cleared riverbed. The location is a rural stretch in Pongalur, Palladam taluk, where the Kambili forest stream flows. The check dam structure is visible as a low stone wall across the water channel. A group of farmers, dressed in simple cotton shirts and dhotis, stand at a distance on the grassy bank, observing the work. The area is lush with green vegetation typical of the post-monsoon season. No large machinery is present, indicating manual labor. The sky is bright with daylight, casting clear shadows on the ground. The camera is positioned at eye level, 35 mm, capturing the width of the dam and the surrounding agricultural fields. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of the cleared riverbed of the Vadamalaipalayam check dam, showing the removal of dense Seemai karuvelam shrubs. The ground is now open, revealing the stone and earth structure of the dam and the flowing water of the Kambili stream. Piles of cut green branches and leaves are stacked on the side, indicating recent manual clearing work. The water in the stream is clear and shallow, reflecting the daylight. The surrounding area shows the edge of the check dam structure, now free of invasive vegetation. The scene highlights the contrast between the previously overgrown area and the now clean, functional water body. The camera is slightly high, 35 mm, focusing on the texture of the cleared ground and the water flow. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/farmers-rejoice/4400948",
-   "published": "2026-12-11T20:24:47+05:30",
+   "reel_script": "திருப்பூரில் ரேஷன் கடையில் 12 கிலோ அரிசி வழங்கி 15 கிலோ என குறுஞ்செய்தி அனுப்பப்படுவதாக நுகர்வோர் புகார் தெரிவித்தனர். திருப்பூர் கலெக்டர் அலுவலகத்தில் மாவட்ட நுகர்வோர் பாதுகாப்புக் கூட்டம் நேற்று நடைபெற்றது. இதில் மாவட்ட வருவாய் அலுவலர் ஆனந்தி, மாவட்ட வழங்கல் அலுவலர் சரவணன் உள்ளிட்ட அதிகாரிகள் பங்கேற்றனர். தாராபுரம் ரேஷன் கடைகளில் அரிசி கடத்தல் புகார் குறித்து, ரேஷன் அரிசியும், கடத்தலுக்குப் பயன்படுத்திய வாகனங்களும் பறிமுதல் செய்யப்பட்டதாக வழங்கல் அலுவலர் சரவணன் தெரிவித்தார். மூன்று கடைகளில் நடந்த முறைகேட்டுக்கு பில் ஆதாரங்களுடன் புகார் அளித்ததாக நுகர்வோர் அமைப்பினர் கூறினர். இதுதொடர்பாக ஊழியர் ஒருவர் சஸ்பெண்ட் செய்யப்பட்டுள்ளார். பி என் ரோட்டின் இருபுறமும் உள்ள ஆக்கிரமிப்புகளை அகற்றக் கோரிய மனு மீது நடவடிக்கை எடுத்ததாக மாநகராட்சி அதிகாரிகள் தெரிவித்தனர். ஆனால் ஆக்கிரமிப்புகள் தொடர்வதாக நுகர்வோர் அமைப்பினர் கூறினர். ஆக்கிரமிப்புகளைத் தொடர்ந்து கண்காணித்து அகற்ற வேண்டும் என கலெக்டர் அறிவுறுத்தினார். அங்கேரிபாளையம் முதல் கலெக்டர் அலுவலகம் வரை அதிகாலை 4 மணி 30 நிமிடத்துக்கு இயக்கப்பட வேண்டிய தனியார் பேருந்து முறையாக இயங்குவதில்லை என்ற புகாரைத் தொடர்ந்து, அதன் வழித்தட அனுமதியை ரத்து செய்ய கலெக்டர் அறிவுறுத்தினார். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 திருப்பூரில் ரேஷன் அரிசி முறைகேடு: 12 கிலோ வழங்கி 15 கிலோ என குறுஞ்செய்தி\n\n📰 முழு விவரம்:\nதிருப்பூர் கலெக்டர் அலுவலகத்தில் நேற்று மாவட்ட நுகர்வோர் பாதுகாப்புக் கூட்டம் நடைபெற்றது. டி.ஆர்.ஓ. ஆனந்தி, மாவட்ட வழங்கல் அலுவலர் சரவணன் உள்ளிட்ட அதிகாரிகள் பங்கேற்றனர். தாராபுரம் ரேஷன் கடைகளில் அரிசி கடத்தல் புகார் குறித்து ரேஷன் அரிசியும், கடத்தலுக்குப் பயன்படுத்திய வாகனங்களும் பறிமுதல் செய்யப்பட்டன. மூன்று கடைகளில் முறைகேடு நடந்ததாக பில் ஆதாரங்களுடன் நுகர்வோர் அமைப்பினர் புகார் அளித்தனர். ஊழியர் ஒருவர் சஸ்பெண்ட் செய்யப்பட்டுள்ளார்.\n📍 இடம்: தாராபுரம் ரேஷன் கடைகள்; திருப்பூர் கலெக்டர் அலுவலகம்\n👮 நடவடிக்கை: ரேஷன் அரிசி, வாகனங்கள் பறிமுதல்; ஊழியர் சஸ்பெண்ட்\nℹ️ மக்கள் கவனத்திற்கு: ஆக்கிரமிப்புகளை அகற்ற கலெக்டர் கண்காணிப்பு உத்தரவு; அங்கேரிபாளையம் – கலெக்டர் அலுவலக தனியார் பேருந்து வழித்தட அனுமதி ரத்து செய்ய அறிவுறுத்தல்.\nதேவைப்படுவோருக்கு Share செய்யுங்கள்.\n\nTiruppur consumer meeting ration rice complaints | Tiruppur news\n📍 திருப்பூர், திருப்பூர் மாவட்டம் | 11 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர் #Tirupur",
+   "prompts": "A district consumer protection meeting takes place in a government hall of the Tiruppur Collectorate, a two-storey government office building in Tiruppur city with plain cream walls, tube lights and ceiling fans. Seated at a long wooden table covered with white cloth, several officials in formal wear and a few men in shirts from consumer associations hold files and papers, with a microphone in front. A senior official stands near the table, mid-speech, while people in the rows of chairs face the table, seen from behind and slightly blurred. Papers, water bottles and a file stack lie on the table. Daylight comes through tall windows at the side. Camera at eye level, 35 mm, wide enough to show the whole hall and table. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a stack of official complaint files and loose papers on a government office table, with a pen, a steel water glass and a small microphone beside them. In the soft background, a blurred official in khaki-free formal shirt sits with his hands clasped, out of focus, while a government office window with grey grille lets in daylight. The papers show only blank form layouts with no readable text. Camera slightly high, 35 mm, shallow depth of field, the files in sharp focus. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/consumer-protests-officials-in-a-quandary/4400724",
+   "published": "2026-12-11T19:00:23+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences; caption misses facts of the article (put every one in 📰 முழு விவரம்): 4 ('அங்கேரிபாளையம் முதல் கலெக்டர் அலுவலகம் வரை அதிகாலை 4:30 மணிக'); 30 ('அங்கேரிபாளையம் முதல் கலெக்டர் அலுவலகம் வரை அதிகாலை 4:30 மணிக')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 2 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/309db765fa7d4092.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/f079f61a770e6e49.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "பல்லடத்தில் வேளாண் மானியத் திட்டங்கள் நிறுத்தம்: விவசாயிகள் சங்கம் கண்டனம்",
+   "english_headline": "Palladam farmers' union condemns sudden halt of agriculture subsidy schemes; agriculture department says only work orders paused",
+   "category": "Weather & Agriculture",
+   "location": "Palladam, Tirupur district",
+   "importance": "High",
+   "scope": "local",
+   "post_to": "Tirupur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "விவசாயம்",
+    "loc": "பல்லடம்",
+    "hl1": "பல்லடத்தில் மானியத் திட்டங்கள் நிறுத்தம்",
+    "hl2": "சொட்டுநீர், நீர்த்தொட்டி",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "வேளாண் மானியத் திட்டங்கள் திடீரென நிறுத்தம்",
+       "கட்சி சார்பற்ற தமிழக விவசாயிகள் சங்கம் குற்றச்சாட்டு",
+       "திருப்பூர் மாவட்டத் தலைவர் ஈஸ்வரன் கருத்து"
+      ]
+     },
+     {
+      "title": "எந்தத் திட்டங்கள்?",
+      "lines": [
+       "சொட்டுநீர் பாசனத்துக்கு <b>100 சதவீத</b> மானியம்",
+       "விளை நிலங்களில் தொட்டி கட்டும் மானியம்",
+       "குறு, சிறு விவசாயிகளுக்கு பெரிதும் உதவி"
+      ]
+     },
+     {
+      "title": "அதிகாரிகள்",
+      "lines": [
+       "நிதி இல்லை என்பதால் நிறுத்தம் என சங்கம் கூறுகிறது",
+       "பணி ஆணை வழங்குவது மட்டும் தற்காலிக நிறுத்தம்",
+       "பதிவு செய்யலாம், உத்தரவு வந்ததும் ஆணை வழங்கப்படும்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "பல்லடத்தில் வேளாண் மானியத் திட்டங்கள் திடீரென நிறுத்தப்பட்டுள்ளதாக விவசாயிகள் சங்கம் குற்றம் சாட்டியுள்ளது. கட்சி சார்பற்ற தமிழக விவசாயிகள் சங்கத்தின் திருப்பூர் மாவட்டத் தலைவர் ஈஸ்வரன் இந்தக் குற்றச்சாட்டை முன்வைத்தார். குறு, சிறு விவசாயிகளுக்கு சொட்டுநீர் பாசனத்துக்கு 100 சதவீத மானியம் வழங்கப்பட்டு வந்தது. விளை நிலங்களில் தண்ணீரைச் சேகரிக்கத் தொட்டி கட்டவும் மானியம் வழங்கப்பட்டு வந்தது. அரசிடம் நிதி இல்லை எனக்கூறி இந்தத் திட்டங்கள் நிறுத்தப்பட்டதாக வேளாண் அதிகாரிகள் தெரிவித்ததாக சங்கம் கூறுகிறது. வேளாண் துறைத் திட்டங்கள் முடங்கினால் உணவு உற்பத்தியும் விவசாயிகளின் வாழ்வாதாரமும் பாதிக்கப்படும் என்று சங்கம் எச்சரிக்கிறது. இத்திட்டங்களை மீண்டும் தொடர தமிழக அரசு நடவடிக்கை எடுக்க வேண்டும் என சங்கம் வலியுறுத்துகிறது. பல்லடம் வேளாண் உதவி இயக்குனர் கணேசனின் விளக்கம் வேறுபடுகிறது. அரசு திட்டங்கள் எதுவும் நிறுத்தப்படவில்லை என்றும், பணி ஆணை வழங்குவது மட்டும் தற்காலிகமாக நிறுத்தப்பட்டுள்ளது என்றும் அவர் கூறினார். பொருட்களின் விலை உயர்ந்ததே இதற்குக் காரணம் என்றார். விவசாயிகள் வழக்கம்போல் பதிவு செய்யலாம் என்றும், அரசு உத்தரவு வந்ததும் பணி ஆணை மீண்டும் வழங்கப்படும் என்றும் தெரிவித்தார். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌾 பல்லடத்தில் வேளாண் மானியத் திட்டங்கள் திடீர் நிறுத்தம்?\n\n📰 முழு விவரம்:\nபல்லடத்தில் வேளாண் துறை சார்பில் நடைமுறையில் இருந்த மானியத் திட்டங்கள் திடீரென நிறுத்தப்பட்டுள்ளதாக கட்சி சார்பற்ற தமிழக விவசாயிகள் சங்கம் குற்றம் சாட்டியுள்ளது.\nசொட்டுநீர் பாசனத்துக்கு குறு, சிறு விவசாயிகளுக்கு 100 சதவீத மானியம் வழங்கப்பட்டு வந்தது. விளை நிலங்களில் தொட்டி கட்டி நீர் சேகரிக்கவும் மானியம் வழங்கப்பட்டு வந்தது.\nநிதி இல்லை எனக் கூறி இத்திட்டங்கள் நிறுத்தப்பட்டதாக வேளாண் அதிகாரிகள் கூறுவதாக சங்கம் தெரிவித்துள்ளது. வேளாண் திட்டங்கள் முடங்குவதால் உணவு உற்பத்தியும் விவசாயிகளின் வாழ்வாதாரமும் பாதிக்கப்படும் என சங்கம் எச்சரித்துள்ளது.\nஇதற்கு பதிலளித்த பல்லடம் வேளாண் உதவி இயக்குனர் (பொறுப்பு) கணேசன், அரசுத் திட்டங்கள் எதுவும் நிறுத்தப்படவில்லை என்றும், பணி ஆணை வழங்குவது மட்டும் தற்காலிகமாக நிறுத்தப்பட்டுள்ளது என்றும் தெரிவித்தார். பொருட்களின் விலை உயர்ந்ததே காரணம் என்றும், விவசாயிகள் வழக்கம்போல் பதிவு செய்யலாம் என்றும், அரசு உத்தரவு வந்ததும் பணி ஆணை வழங்கப்படும் என்றும் அவர் கூறினார்.\n\nPalladam farm subsidy schemes halted | Tiruppur news\n📍 பல்லடம், திருப்பூர் மாவட்டம் | 11 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Palladam #விவசாயம் #TiruppurNews",
+   "prompts": "A group of small farmers in dhotis and shirts stands at the edge of a dry farm field in the Palladam countryside, seen from behind and slightly to the side, as they look over rows of crops toward a concrete water storage tank built on the land. Coconut palms and a low brick farm shed line the field, and a black drip irrigation pipe runs along the furrows. The light is bright daylight with a dusty sky. Some farmers hold folded papers, suggesting protest or paperwork. Shot at eye level with a 35 mm lens, wide enough to show the field, the tank, and the group together. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of black drip irrigation pipes and small emitters laid across dry red soil in a Palladam farm field, with a few green crop shoots beside the lines. In the soft background, a concrete water storage tank stands out of focus. A farmer's bare feet and the edge of a dhoti are visible at the frame's lower edge, seen from behind. Bright daylight, shallow depth of field, 35 mm lens. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-news/sudden-discontinuation-of-agricultural-subsidy-schemes/4400743",
+   "published": "2026-12-11T19:06:32+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/4d3bd769d23d6460.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/5d07f9094133d84c.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "திருப்பூர் ரயில்வே ஸ்டேஷனில் இரண்டாவது நுழைவாயில் புத்தாண்டுக்குள் திறப்பு",
+   "english_headline": "Tirupur railway station second entrance targeted to open by New Year; work 70% done",
+   "category": "Roads & Transport",
+   "location": "Tirupur railway station, Tirupur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Tirupur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "ரயில் நிலையம்",
+    "loc": "திருப்பூர் ரயில் நிலையம்",
+    "hl1": "திருப்பூர் ரயில் புதிய நுழைவாயில்",
+    "hl2": "புத்தாண்டுக்குள் திறப்பு",
+    "slides": [
+     {
+      "title": "என்ன பணி?",
+      "lines": [
+       "இரண்டாவது பிளாட்பார்ம் நுழைவாயில் விரிவாக்கப் பணி",
+       "புஷ்பா ரவுண்டானா, பத்ரகாளியம்மன் கோவில் சந்திப்பு பகுதி",
+       "<b>70 சதவீத</b> பணிகள் முடிந்துள்ளன"
+      ]
+     },
+     {
+      "title": "என்ன வசதிகள்?",
+      "lines": [
+       "கூடுதல் டிக்கெட் கவுன்டர், ஓய்வறை",
+       "ரயில் தகவல் அறை, விரிவுபடுத்தப்பட்ட கழிப்பிடம்",
+       "<b>700 மீட்டர்</b> புதிய கான்கிரீட் சாலை"
+      ]
+     },
+     {
+      "title": "பயணிகளுக்கு நன்மை",
+      "lines": [
+       "அவிநாசி ரோட்டிலிருந்து பஸ்கள் வந்து செல்லும்",
+       "வாகனம், பயணிகளுக்கு தனித்தனி சாலைகள்",
+       "சிறிய நுழைவாயில் தொடர்ந்து திறந்திருக்கும்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "திருப்பூர் ரயில் நிலையத்தின் இரண்டாவது நுழைவாயில் புத்தாண்டுக்குள் திறக்கப்படும் என இலக்கு நிர்ணயிக்கப்பட்டுள்ளது. பத்ரகாளியம்மன் கோவில் சந்திப்பு, புஷ்பா ரவுண்டானா பகுதியில் இரண்டாவது பிளாட்பார்ம் நுழைவாயிலை விரிவுபடுத்தும் பணி நடைபெறுகிறது. அம்ரூத் பாரத் திட்டத்தின் கீழ் ரயில் நிலையம் மேம்படுத்தப்பட்டு வருகிறது. முதல் பிளாட்பார்ம் ஒரு மாதத்துக்கு முன்பு பயன்பாட்டுக்கு வந்தது. கூடுதல் டிக்கெட் கவுன்டர், ஓய்வறை, ரயில் தகவல் அறை, விரிவுபடுத்தப்பட்ட கழிப்பிடம் ஆகியவை அமைக்கப்பட்டு வருகின்றன. அவிநாசி ரோட்டிலிருந்து பஸ்கள் வந்து செல்ல 700 மீட்டர் தூரத்துக்குப் புதிய கான்கிரீட் சாலை அமைக்கப்பட்டுள்ளது. சிமென்ட் பூச்சுப் பணிகள் முடிந்துள்ளன. மின் இணைப்பு வழங்கும் பணிகள் தீவிரமாக நடைபெறுகின்றன. இரண்டாவது நுழைவாயில் பணிகள் 70 சதவீதம் முடிந்துள்ளன. வாகனங்களுக்கும் பயணிகளுக்கும் தனித்தனி சாலைகள் அமைக்கப்படுகின்றன. ஏற்கனவே உள்ள சிறிய நுழைவாயில் தொடர்ந்து திறந்திருக்கும். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚆 திருப்பூர் ரயில் நிலையத்தில் புத்தாண்டுக்குள் புதிய நுழைவாயில் திறப்பு இலக்கு\n\n📰 முழு விவரம்:\nதிருப்பூர் ரயில் நிலையத்தின் இரண்டாவது பிளாட்பார்ம் நுழைவாயில் விரிவாக்கப் பணி புத்தாண்டுக்குள் முடித்து திறக்க இலக்கு நிர்ணயிக்கப்பட்டுள்ளது. அம்ரூத் பாரத் திட்டத்தின் கீழ் ரயில் நிலையம் மேம்படுத்தப்பட்டு வருகிறது. முதல் பிளாட்பார்ம் ஒரு மாதத்துக்கு முன் பயன்பாட்டுக்கு வந்தது.\n🛤️ கூடுதல் டிக்கெட் கவுன்டர், ஓய்வறை, ரயில் தகவல் அறை, விரிவுபடுத்தப்பட்ட கழிப்பிடம் ஆகியவை அமைக்கப்பட்டு வருகின்றன.\n🛣️ பஸ் ஸ்டாப் செல்ல சிரமம் குறைய, அவிநாசி ரோட்டிலிருந்து 700 மீட்டர் புதிய கான்கிரீட் சாலை அமைக்கப்பட்டுள்ளது.\n⚡ சிமென்ட் பூச்சுப் பணிகள் முடிந்துள்ளன; மின் இணைப்புப் பணிகள் தீவிரமாக நடைபெறுகின்றன.\n📍 இரண்டாவது நுழைவாயில் பணிகள் 70 சதவீதம் முடிந்துள்ளன. வாகனங்கள், பயணிகளுக்குத் தனித்தனி சாலைகள் அமைக்கப்படுகின்றன.\nஏற்கனவே உள்ள சிறிய நுழைவாயில் தொடர்ந்து திறந்திருக்கும்.\n\nTirupur railway station second entrance by New Year | Tiruppur news\n📍 திருப்பூர் ரயில் நிலையம், திருப்பூர் மாவட்டம் | 12 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர் #Tirupur",
+   "prompts": "A group of railway workers in plain shirts and lungis stands near the newly built second entrance of Tirupur railway station, where the cement-finished arch and walls rise beside a concrete approach road. Behind them, a TNSTC-style town bus and a few autorickshaws wait on the new 700-metre concrete road that runs toward Avinashi Road. The station side is a busy Tirupur junction with a small roundabout and a temple gopuram visible in the distance. Some workers hold a coil of electrical cable while others check the entrance with a clipboard, and a few passengers with trolley bags walk past toward the bus stop. Daylight with a clear sky and warm late-morning light. Shot from eye level or slightly high, 35 mm, wide enough to show the station entrance, the road and the temple tower. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the new entrance pillar and freshly plastered wall at Tirupur railway station, with raw electrical conduit and a loose cable coil resting against the unpainted concrete. Behind it, the newly laid concrete approach road and the edge of a marked parking area lead toward the station doorway. A worker in a half-sleeve shirt is seen from behind, bending to fit wiring near the base of the wall. Dust and cement marks on the ground show the work is near completion. Daylight, soft and even. Shot at eye level, 35 mm, slightly shallow focus on the wall and cable. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/new-gateway-railway-station-to-be-inaugurated-in-new-year/4400758",
+   "published": "2026-12-11T19:12:44+05:30",
    "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/fd4e27ba698f90ed.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/a80bd49ed2a3a691.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "கருக்கலைப்பு மாத்திரை: மருத்துவர் பரிந்துரை அவசியம்",
-   "english_headline": "Abortion pills need a doctor's prescription, warns Tiruppur district health department",
-   "category": "Health",
-   "location": "Tirupur district",
-   "importance": "Medium",
-   "scope": "district",
-   "post_to": "Tirupur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "சுகாதார விழிப்புணர்வு",
-    "loc": "திருப்பூர் மாவட்டம்",
-    "hl1": "கருக்கலைப்பு மாத்திரை விற்றால் நடவடிக்கை",
-    "hl2": "மருத்துவர் பரிந்துரை அவசியம்",
-    "slides": [
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "குடும்ப நலத்துறை சார்பில் விழிப்புணர்வுக் கூட்டம்",
-       "காங்கயம் ரோடு காயத்ரி மஹாலில் நடைபெற்றது",
-       "பாதுகாப்பற்ற கருக்கலைப்பால் உயிரிழப்பைத் தடுப்பதே நோக்கம்"
-      ]
-     },
-     {
-      "title": "எச்சரிக்கை",
-      "lines": [
-       "மருத்துவர் பரிந்துரை இல்லாமல் மாத்திரை விற்றால் நடவடிக்கை",
-       "கடை உரிமையாளர்களுக்கு <b>அபராதம், சிறைத் தண்டனை</b>",
-       "மருத்துவர் ஆலோசனையின்றி மாத்திரை உயிருக்கு ஆபத்து"
-      ]
-     },
-     {
-      "title": "என்ன செய்ய",
-      "lines": [
-       "அனுமதி பெற்ற மருத்துவமனைகளில் மட்டும் கருக்கலைப்பு",
-       "அரசு மருத்துவமனைகளில் பயிற்சி பெற்ற டாக்டர்கள்",
-       "அவசரகால கருத்தடை மாத்திரைகள் அரசு மருத்துவமனைகளில் இலவசம்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "திருப்பூர் மாவட்டத்தில் மருத்துவர் பரிந்துரை இல்லாமல் கருக்கலைப்பு மாத்திரை விற்கும் மருந்தகங்கள் மீது கடும் நடவடிக்கை எடுக்கப்படும் என்று எச்சரிக்கை விடுக்கப்பட்டுள்ளது. இதையடுத்து, குடும்ப நலத்துறை மற்றும் மருந்து கட்டுப்பாட்டுத் துறை சார்பில் விழிப்புணர்வுக் கூட்டம் காங்கயம் ரோடு காயத்ரி மஹாலில் நடைபெற்றது. பாதுகாப்பற்ற கருக்கலைப்பால் ஏற்படும் உயிரிழப்புகளைத் தடுப்பதே இதன் நோக்கம். மருத்துவம் மற்றும் ஊரக நலப்பணிகள் துணை இயக்குனர் கவுரி இக்கூட்டத்தில் பேசினார். டாக்டர் பரிந்துரை இல்லாமல் மாத்திரை விற்கும் கடை உரிமையாளர்கள் மீது நீதிமன்றத்தில் வழக்குத் தொடரப்பட்டால் அபராதம், சிறைத் தண்டனை விதிக்கப்படும். மேலும், அரசு மருத்துவமனைகளில் பயிற்சி பெற்ற டாக்டர்கள் மூலம் இலவசமாக கருக்கலைப்பு செய்யப்படுகிறது. டாக்டர் ஆலோசனையின்றி மாத்திரைகளை உட்கொள்வது உயிருக்கு ஆபத்தை ஏற்படுத்தும். எனவே, உரிய அனுமதி பெற்ற மருத்துவமனைகளில் மட்டுமே கருக்கலைப்பு செய்துகொள்ள வேண்டும். அவசரகால கருத்தடை மாத்திரைகள் அரசு மருத்துவமனைகளில் சுயபராமரிப்புப் பெட்டகம் மூலம் இலவசமாக வழங்கப்படுகின்றன. மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 திருப்பூரில் டாக்டர் பரிந்துரை இல்லாமல் கருக்கலைப்பு மாத்திரை விற்றால் நடவடிக்கை\n\n📰 முழு விவரம்:\nதிருப்பூர் மாவட்ட குடும்ப நலத்துறை மற்றும் மருந்து கட்டுப்பாட்டுத் துறை சார்பில், பாதுகாப்பற்ற கருக்கலைப்பால் ஏற்படும் உயிரிழப்புகளைத் தடுக்கும் விழிப்புணர்வுக் கூட்டம் நடைபெற்றது. காங்கயம் ரோடு காயத்ரி மஹாலில் நடந்த இந்தக் கூட்டத்தில் மருத்துவம் மற்றும் ஊரக நலப்பணிகள் துணை இயக்குனர் கவுரி பேசினார். டாக்டர் பரிந்துரை இல்லாமல் கருக்கலைப்பு மாத்திரைகளை விற்கும் மருந்தகங்கள் மீது கடும் நடவடிக்கை எடுக்கப்படும். நீதிமன்றத்தில் வழக்குத் தொடரப்பட்டால் அபராதம், சிறைத் தண்டனை விதிக்கப்படும்.\n📍 இடம்: காங்கயம் ரோடு, காயத்ரி மஹால், திருப்பூர்\n🗓️ நாள்: டிசம்பர் 11, 2026\n👮 நடவடிக்கை: மருந்தகங்கள் மீது கடும் நடவடிக்கை\nℹ️ மக்கள் கவனத்திற்கு: கருக்கலைப்பு உரிய அனுமதி பெற்ற மருத்துவமனைகளில் மட்டுமே செய்யுங்கள். அரசு மருத்துவமனைகளில் இலவசம்.\n\nTiruppur abortion pills need doctor prescription | Tiruppur news\n📍 திருப்பூர் மாவட்டம் | 12 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர் #Tiruppur District",
-   "prompts": "A row of seated officials and medicine-trade association members listens to a senior woman health officer speaking at a microphone on a stage in a large indoor function hall in Tiruppur city, with white chairs, a long table draped in cloth and a stage backdrop, seen from the back of the hall at eye level. Several officials in formal Tamil Nadu government attire sit at the table while medicine shop owners in shirts and sarees fill the front rows, all seen from behind or at a distance. Along the side of the hall a few upright mounted lights and a wall with a plain pattern show the typical look of a Kangayam Road marriage hall. Daylight from high windows and tube lights gives an even, neutral indoor light. Shot on a 35 mm lens from slightly high eye level, wide enough to show the whole hall and the stage. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up on a wooden table covered by a white cloth, with a stack of folded prescription pads, a pen and a small pile of strip-packed tablets in plain unbranded white and blue packets, placed beside a glass of water and a microphone base, with out-of-focus chairs and the blurred silhouettes of officials seated behind in the background of a Tiruppur function hall. No text or labels are visible on any packet. Soft overhead indoor light, neutral tones. Shot on a 35 mm lens at close range from slightly high eye level. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/abortion-pill-doctor-s-prescription-is-required/4401117",
-   "published": "2026-12-11T22:32:19+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences; slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
-   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 13 attempt(s), 2 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/733d0bea5190b2fa.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/925a4983f708ef46.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "வேலூர், கோவை, ஈரோடு, திருவண்ணாமலை, திருநெல்வேலி, தர்மபுரி: செய்திகள் சில வரிகளில்",
-   "english_headline": "Quick news roundup: Vellore house robbery, Coimbatore gutka seizure, Erode poultry deaths, Tiruvannamalai road accident, Tirunelveli fire, Dharmapuri drowning",
-   "category": "Crime & Safety",
-   "location": "Vellore, Coimbatore, Erode, Tiruvannamalai, Tirunelveli, Dharmapuri (state news roundup)",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Tirupur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "செய்திகள் சில வரிகளில்",
-    "loc": "தமிழ்நாடு",
-    "hl1": "பல மாவட்டங்களில் இன்றைய செய்திகள்",
-    "hl2": "விபத்து, திருட்டு, தீ",
-    "slides": [
-     {
-      "title": "வேலூர் திருட்டு",
-      "lines": [
-       "காட்பாடி ஸ்ரீசைலம் நகரில் வீட்டில் கொள்ளை",
-       "<b>38 சவரன்</b> நகைகள், <b>ரூ.3 லட்சம்</b> திருட்டு",
-       "விருதம்பட்டு போலீசார் விசாரணை"
-      ]
-     },
-     {
-      "title": "கோவை, ஈரோடு",
-      "lines": [
-       "சிங்காநல்லூரில் <b>310 கிலோ</b> குட்கா பறிமுதல், ஒருவர் கைது",
-       "ஈரோடு குச்சனூரில் நாட்டுக்கோழிகள் சாவு",
-       "இரு நாட்களில் <b>500க்கும் மேற்பட்ட</b> கோழிகள் இறந்தன"
-      ]
-     },
-     {
-      "title": "திருவண்ணாமலை",
-      "lines": [
-       "வெள்ளூர் கூட்ரோடு அருகே மினி லாரி மோதி இருவர் பலி",
-       "மணிமூர்த்தீஸ்வரத்தில் ஐஸ்கிரீம் தொழிற்சாலையில் தீ விபத்து",
-       "இரண்டு ஆட்டோக்கள் எரிந்து நாசம்"
-      ]
-     },
-     {
-      "title": "தர்மபுரி",
-      "lines": [
-       "ஒகேனக்கல் காவிரியில் குளித்த சட்ட கல்லூரி மாணவர் நீரில்",
-       "சடலம் மீட்கப்பட்டு ஒகேனக்கல் போலீசார் விசாரணை"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "வேலூரில் பட்டப்பகலில் வீட்டில் கொள்ளை, 38 சவரன் நகை பறிபோனது. காட்பாடி ஸ்ரீசைலம் நகரில் ஓய்வுபெற்ற உடற்கல்வி ஆசிரியர் ஜான் (63 வயது), வீட்டில் நேற்று முன்தினம் பட்டப்பகலில் மர்ம நபர்கள் நுழைந்தனர். பீரோவில் இருந்த 38 சவரன் நகைகள், மூன்று லட்சம் ரூபாயைக் கொள்ளையடித்து தப்பினர். விருதம்பட்டு போலீசார் விசாரித்து வருகின்றனர். கோவை சிங்காநல்லூரில் போலீசார் சோதனையின்போது வேகமாக வந்த காரை மடக்கினர். பெங்களூரில் இருந்து கடத்தி வரப்பட்ட 310 கிலோ குட்காவை பறிமுதல் செய்தனர். திருவாடானையைச் சேர்ந்த ஜோ அனஸ், கைது செய்யப்பட்டார். ஈரோடு குச்சனூரில் பொம்முசாமியின் நாட்டுக்கோழி பண்ணையில் கோழிகள் இறந்தன. இரு நாட்களில் மட்டும் 500க்கும் மேற்பட்ட கோழிகள் இறந்தன. மாதிரிகள் பெங்களூரு ஆராய்ச்சி கூடத்துக்கு அனுப்பப்பட்டுள்ளன. திருவண்ணாமலை வெள்ளூர் கூட்ரோடு அருகே ஆட்டு வியாபாரிகள் பன்னீர், முருகேசன், மினி லாரி மோதியதில் பலியாகினர். திருநெல்வேலி மணிமூர்த்தீஸ்வரத்தில் ஐஸ்கிரீம் தொழிற்சாலை கிடங்கில் நேற்று அதிகாலை மின்கசிவால் தீ விபத்து ஏற்பட்டது. இரண்டு ஆட்டோக்களும் ஏராளமான அட்டைப்பெட்டிகளும் எரிந்து நாசமாகின. தர்மபுரி ஒகேனக்கல் காவிரி ஆற்றில் பெங்களூரைச் சேர்ந்த சட்ட கல்லூரி மாணவர் சரத், நண்பர்களுடன் குளித்தபோது நீரில் மூழ்கி பலியானார். சடலத்தை மீட்ட ஒகேனக்கல் போலீசார் விசாரித்து வருகின்றனர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 வேலூரில் பட்டப்பகல் கொள்ளை: 38 சவரன் நகை, ரூ.3 லட்சம் திருட்டு\n\n📰 முழு விவரம்:\nவேலூர் காட்பாடி ஸ்ரீசைலம் நகரில் ஓய்வுபெற்ற உடற்கல்வி ஆசிரியர் ஜான் (63 வயது), வீட்டில் நேற்று முன்தினம் பட்டப்பகலில் மர்ம நபர்கள் நுழைந்தனர். பீரோவில் இருந்த 38 சவரன் நகைகள், மூன்று லட்சம் ரூபாயைக் கொள்ளையடித்து தப்பினர். விருதம்பட்டு போலீசார் விசாரித்து வருகின்றனர்.\nகோவை சிங்காநல்லூர் போலீசார் எஸ்.ஐ.ஹெச்.எஸ். காலனி பகுதியில் சோதனையின்போது வேகமாக வந்த காரை மடக்கி, பெங்களூரில் இருந்து கடத்தி வரப்பட்ட 310 கிலோ குட்காவை பறிமுதல் செய்தனர். திருவாடானையைச் சேர்ந்த ஜோ அனஸ், கைது.\nஈரோடு குச்சனூரில் பொம்முசாமியின் நாட்டுக்கோழி பண்ணையில் கோழிகள் உடல் நலக்குறைவால் இறந்தன; இரு நாட்களில் மட்டும் 500க்கும் மேற்பட்டவை. மாதிரிகள் பெங்களூரு ஆராய்ச்சி கூடத்துக்கு அனுப்பப்பட்டுள்ளன.\nதிருவண்ணாமலை கீழ்பட்டு ஆட்டு வியாபாரிகள் பன்னீர், முருகேசன், நேற்று முன்தினம் மாலை வண்ணாங்குளத்துக்குச் சென்றபோது, வெள்ளூர் கூட்ரோடு அருகே மினி லாரி மோதி பலியாகினர்.\nதிருநெல்வேலி மணிமூர்த்தீஸ்வரத்தில் தினேஷ், என்பவருக்குச் சொந்தமான ஐஸ்கிரீம் தொழிற்சாலையில் 100-க்கும் மேற்பட்டோர் பணிபுரிகின்றனர். நேற்று அதிகாலை கிடங்கில் மின்கசிவால் தீ விபத்து; இரண்டு ஆட்டோக்கள், ஏராளமான அட்டைப்பெட்டிகள் எரிந்தன.\nதர்மபுரி ஒகேனக்கல் காவிரி ஆற்றில் பெங்களூரைச் சேர்ந்த சட்ட கல்லூரி மாணவர் சரத், நண்பர்கள் ஏழு பேருடன் நேற்று முன்தினம் குளித்தபோது நீரில் மூழ்கி பலியானார். சடலம் மீட்கப்பட்டு ஒகேனக்கல் போலீசார் விசாரிக்கின்றனர்.\n\nVellore house robbery, Coimbatore gutka seizure, Tiruvannamalai accident | Tiruppur news\n📍 தமிழ்நாடு | 12 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர் #செய்தி",
-   "prompts": "A Tamil Nadu police constable in khaki stands beside a white car stopped on a dusty road in an industrial area of Coimbatore, its boot open and stacked with white gutka sacks, while a young man in a checked shirt is seen from behind with his hands held beside him. Around them are low roadside shops and a row of sewing machine units, with lorries and a two-wheeler parked nearby. The scene is in daylight under a clear sky, shot from eye level in a wide frame at about 35 mm so the road, the car and the surroundings all show clearly. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a steel almirah in a plain Tamil Nadu house interior with its door hanging open and its inner shelves emptied, a few folded cotton sarees scattered on the floor beside it. Nearby on a wooden table lies a small cloth bundle loosened by hurried searching. Soft daylight comes through a barred window, and a corner of a plastic water pot and a wall calendar are visible at the edge of the frame. Shot at eye level, 35 mm, close enough to show the open cupboard and empty shelves clearly. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-news/news-in-a-few-lines/4401178",
-   "published": "2026-12-12T05:14:02+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: not grounded: location 'தமிழ்நாடு' is not in the article; hl1 (the first headline on screen) must name the place 'தமிழ்நாடு', e.g. 'தமிழ்நாடு: ...' or 'தமிழ்நாடு-இல் ...' - viewers share news of their own area; caption misses facts of the article (put every one in 📰 முழு விவரம்): 45, ('திருநெல்வேலி: மணிமூர்த்தீஸ்வரத்தில், தினேஷ் 45, என்பவருக்குச')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 3 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/ef47ade37d3349af.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/dd5678aeefbe95d7.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/816d195b192cf4e8.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/250b9e4080b265de.jpg#ai"
    ]
   }
  ]
