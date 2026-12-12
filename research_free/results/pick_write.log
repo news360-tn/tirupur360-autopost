@@ -1,9 +1,11 @@
-writing [N]: மனித சங்கிலி; போலீஸ் அனுமதி மறுப்பு
-writing [N]: பொங்கலூரில் நாளை ரத்த தான முகாம்
+writing [N]: கே.எம்.சி பள்ளியில் சகோதயா போட்டிகள்
+writing [N]: கருவலூர் மாரியம்மன் கோவில் டிச.14 ல் மஹா கும்பாபிஷேகம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: டீ பப்ளிக் பள்ளி விளையாட்டு விழா
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -14,6 +16,12 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -29,101 +37,256 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok gemini/gemini-3-flash-preview (11s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
+ok gemini/gemini-3-flash-preview (9s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/openai/gpt-oss-120b (5s)
-factcheck by groq/openai/gpt-oss-120b: 1 problems
-  Slide titled “யார் பங்கேற்றனர்?” lists only Dr. சுந்தரவேல், Dr. சரவணன் மூர்த்தி, ஜெயபாலன் and சிவக்குமார், but omits the former students (வசந்த், ஸ்ரீதர், தங்கமுத்து, அருண்) mentioned in the article, so the claim about participants is incomplete
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: Slide titled “யார் பங்கேற்றனர்?” lists only Dr. சுந்தரவேல், Dr. சரவணன் மூர்த்தி, ஜெயபாலன் and சிவக்குமார், but omits the former students (வசந்த், ஸ்ரீதர், தங்கமுத்து, அருண்) mentioned in the article, so the claim about participants is incomplete
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+  reel_script has 63 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (3s)
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The draft says the ceremony is on Monday (திங்கட்கிழமை); the article gives only 'நாளை மறுதினம் (14ம் தேதி)' and does not mention the weekday, so 'திங்கட்கிழமை' is an invented detail (in reel_script and in the caption).
+  The draft says the 'ஏழாம் கால யாக பூஜைகள்' are part of the pooja sequence with 'கோ பூஜை, கஜ பூஜை' placed after the ceremony pooja; the article places the 'ஏழாம் கால யாக பூஜைகள்' after the Tirumurai recitation, Vigneshwara pooja, sankalpam, cow and elephant pooja, which the draft's order does not match.
+  The reel_script says 'விநாயகர், கொடிமரம் மற்றும் பரிவார மூர்த்திகளுக்குத் திருக்குட நன்னீராட்டு' is done on the day before, but the sentence mixes this with the list of deities and the 'ஏழாம் கால யாக பூஜை' is described as occurring after the cow/elephant pooja, mixing two sequences into one sentence.
+  The reel_script says 'டிசம்பர் 14ஆம் தேதி காலை மூலவர் விமானம் மற்றும் ராஜகோபுரத்திற்குப் புனித நீர் ஊற்றப்படும்' while the article says 'கும்பாபிஷேகம்', which is acceptable, but the caption says the ceremony 'மஹா கும்பாபிஷேகம்' applies to the 'மூலவர் விமானம் மற்றும் ராஜகோபுரத்திற்கு' which is consistent; however the reel omits the key result that the Kumbabhishekam ceremony is a 'Maha' ceremony for the whole temple event, which is minor.
+  The reel_script states 'அவிநாசி அருகே கருவலூர் மாரியம்மன் கோவிலில் டிசம்பர் 14ஆம் தேதி மஹா கும்பாபிஷேகம்' correctly, but the slides_spec 'hl2' and slide 'எப்போது?' state 'திங்கட்கிழமை' again, repeating the invented weekday detail.
+attempt 1 gemini/gemini-3-flash-preview: 5 problems
+  fact-check: The draft says the ceremony is on Monday (திங்கட்கிழமை); the article gives only 'நாளை மறுதினம் (14ம் தேதி)' and does not mention the weekday, so 'திங்கட்கிழமை' is an invented detail (in reel_script and in the caption).
+  fact-check: The draft says the 'ஏழாம் கால யாக பூஜைகள்' are part of the pooja sequence with 'கோ பூஜை, கஜ பூஜை' placed after the ceremony pooja; the article places the 'ஏழாம் கால யாக பூஜைகள்' after the Tirumurai recitation, Vigneshwara pooja, sankalpam, cow and elephant pooja, which the draft's order does not match.
+  fact-check: The reel_script says 'விநாயகர், கொடிமரம் மற்றும் பரிவார மூர்த்திகளுக்குத் திருக்குட நன்னீராட்டு' is done on the day before, but the sentence mixes this with the list of deities and the 'ஏழாம் கால யாக பூஜை' is described as occurring after the cow/elephant pooja, mixing two sequences into one sentence.
+  fact-check: The reel_script says 'டிசம்பர் 14ஆம் தேதி காலை மூலவர் விமானம் மற்றும் ராஜகோபுரத்திற்குப் புனித நீர் ஊற்றப்படும்' while the article says 'கும்பாபிஷேகம்', which is acceptable, but the caption says the ceremony 'மஹா கும்பாபிஷேகம்' applies to the 'மூலவர் விமானம் மற்றும் ராஜகோபுரத்திற்கு' which is consistent; however the reel omits the key result that the Kumbabhishekam ceremony is a 'Maha' ceremony for the whole temple event, which is minor.
+  fact-check: The reel_script states 'அவிநாசி அருகே கருவலூர் மாரியம்மன் கோவிலில் டிசம்பர் 14ஆம் தேதி மஹா கும்பாபிஷேகம்' correctly, but the slides_spec 'hl2' and slide 'எப்போது?' state 'திங்கட்கிழமை' again, repeating the invented weekday detail.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 13 ('இதனால் சுகாதாரச் சீர்கேடும், சுற்றுச்சூழல் பாதிப்பும் ஏற்படு')
+factcheck by anthropic/claude-haiku-5-5: 1 problems
+  The reel_script says 'சிவப்பு அணி' (red team) won overall champion, but the article only says 'சிவப்பு வண்ண அணி' won the overall championship; the draft's reel_script and slides_spec headline are consistent with this, so no error here. However, the draft's reel_script omits the detail that the Tea Public Matric school principal and CBSE principal led the event alongside the chairman Chandran and director Dorothy Rajendran; this is not a required fact, so no issue. The actual problem: the article describes the event as a sports festival held in Pazhangarai, while the reel_script's claim that the Principal 'மெட்ரிக் பள்ளி முதல்வர்' is not mentioned — this is not an error either. Re-checking the claims: the reel_script says 'மாவட்ட விளையாட்டு அலுவலர் கண்மணி தேவி விழாவைத் தொடங்கி வைத்தார்' which matches; the caption's 'தாளாளர் சந்திரன் தலைமையில்' is a mild misstatement because the article says 'முன்னிலையில்' (in the presence of), not 'தலைமையில்' (under the leadership of).
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: The reel_script says 'சிவப்பு அணி' (red team) won overall champion, but the article only says 'சிவப்பு வண்ண அணி' won the overall championship; the draft's reel_script and slides_spec headline are consistent with this, so no error here. However, the draft's reel_script omits the detail that the Tea Public Matric school principal and CBSE principal led the event alongside the chairman Chandran and director Dorothy Rajendran; this is not a required fact, so no issue. The actual problem: the article describes the event as a sports festival held in Pazhangarai, while the reel_script's claim that the Principal 'மெட்ரிக் பள்ளி முதல்வர்' is not mentioned — this is not an error either. Re-checking the claims: the reel_script says 'மாவட்ட விளையாட்டு அலுவலர் கண்மணி தேவி விழாவைத் தொடங்கி வைத்தார்' which matches; the caption's 'தாளாளர் சந்திரன் தலைமையில்' is a mild misstatement because the article says 'முன்னிலையில்' (in the presence of), not 'தலைமையில்' (under the leadership of).
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 13 ('இதனால் சுகாதாரச் சீர்கேடும், சுற்றுச்சூழல் பாதிப்பும் ஏற்படு')
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-proofread by groq/qwen/qwen3.8-27b: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says the competition was organised by 'திருப்பூர் சகோதயா பள்ளிகள் கூட்டமைப்பு' - article supports this, fine; but reel_script/slides identify Sangavi as 'அவிநாசி காவல் துணை கண்காணிப்பாளர்' whereas article says 'அவிநாசி டி.எஸ்.பி.' (DSP) - the role description is a paraphrase that is acceptable, no problem there
+  reel_script omits that the school headmistress Premalatha gave thanks (minor), but the key facts are present
+  caption says 'பெருமாநல்லூர்' correctly; however the caption's 'முழு விவரம்' paragraph states the principal Lathaa and school head Lokanayaki-related details accurately, and the headline's '400க்கும் மேற்பட்ட மாணவர்கள்' is supported by the article's 400+ students (மாணவ, மாணவியர்)
+  slides_spec 'எத்தனை பேர்?' slide says 'மாவட்டத்தின் பல்வேறு பள்ளிகளிலிருந்து வந்தனர்' - accurate to article
+  reel_script says 'மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்' - this is the fixed closing and is not a problem
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script says the competition was organised by 'திருப்பூர் சகோதயா பள்ளிகள் கூட்டமைப்பு' - article supports this, fine; but reel_script/slides identify Sangavi as 'அவிநாசி காவல் துணை கண்காணிப்பாளர்' whereas article says 'அவிநாசி டி.எஸ்.பி.' (DSP) - the role description is a paraphrase that is acceptable, no problem there
+  fact-check: reel_script omits that the school headmistress Premalatha gave thanks (minor), but the key facts are present
+  fact-check: caption says 'பெருமாநல்லூர்' correctly; however the caption's 'முழு விவரம்' paragraph states the principal Lathaa and school head Lokanayaki-related details accurately, and the headline's '400க்கும் மேற்பட்ட மாணவர்கள்' is supported by the article's 400+ students (மாணவ, மாணவியர்)
+  fact-check: slides_spec 'எத்தனை பேர்?' slide says 'மாவட்டத்தின் பல்வேறு பள்ளிகளிலிருந்து வந்தனர்' - accurate to article
+  fact-check: reel_script says 'மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்' - this is the fixed closing and is not a problem
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 52 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 13 ('இதனால் சுகாதாரச் சீர்கேடும், சுற்றுச்சூழல் பாதிப்பும் ஏற்படு')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script says the 4 AM sixth-day yaga pooja and the 5:30–6:30 AM kumbabhishekam happen on the same schedule as stated, but it omits the seventh-day yaga pooja timing context; however, the more important issue: the reel_script states the Mula Vinayagar, Kodimaram etc. receive thirukkudam nannීratu before the kumbabhishekam, which the article says happens on the same day as the 4 AM pooja, so the sequencing is not clearly supported.
+  The reel_script omits Mariappa Swamy, Pandara Moorthigal, and Nuzhaivaayil Vinayagar from the list of parivara moorthis, which is acceptable as a summary, but the reel_script's 'பட்டி விநாயகர்' wording and listing are incomplete relative to the article.
+  The caption and reel_script say the mahā abhishekam and 'தீபாராதனை' follow the kumbabhishekam, but the caption also adds 'தசதானம், தச தரிசனம' which are in the article; no invented facts found in the caption, yet the reel_script describes the seventh-day yaga pooja without its timing, which is not a factual error.
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script says the 4 AM sixth-day yaga pooja and the 5:30–6:30 AM kumbabhishekam happen on the same schedule as stated, but it omits the seventh-day yaga pooja timing context; however, the more important issue: the reel_script states the Mula Vinayagar, Kodimaram etc. receive thirukkudam nannීratu before the kumbabhishekam, which the article says happens on the same day as the 4 AM pooja, so the sequencing is not clearly supported.
+  fact-check: The reel_script omits Mariappa Swamy, Pandara Moorthigal, and Nuzhaivaayil Vinayagar from the list of parivara moorthis, which is acceptable as a summary, but the reel_script's 'பட்டி விநாயகர்' wording and listing are incomplete relative to the article.
+  fact-check: The caption and reel_script say the mahā abhishekam and 'தீபாராதனை' follow the kumbabhishekam, but the caption also adds 'தசதானம், தச தரிசனம' which are in the article; no invented facts found in the caption, yet the reel_script describes the seventh-day yaga pooja without its timing, which is not a factual error.
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  Reel_script says 'பள்ளி ஒலிம்பிக் தீபம் ஏற்றப்பட்டது' without the article's detail that it was lit by state- and national-level achievers (minor omission, not a factual error)
+  Caption's 'வெற்றி அணிக்குக் கோப்பை வழங்கப்பட்டது' and the slides both say the cup went to the winning team, which the article states, so no error there; however the caption's Tamil description says 'சிவப்பு வண்ண அணி ... பெற்றது' which is consistent with the article
+  Reel_script omits that the Tiruppur-district sports officer's presence was 'in the presence of the principal/secretary' details such as principals Bhuvaneswari and Lalitha (not a required fact, so not a problem)
+  Slides and reel_script say 'இயக்குனர் டோரத்தி ராஜேந்திரன் உள்ளிட்டோர் விழாவை வழிநடத்தினர்' while the article says the leaders led the event under the chairman's presence; the chairman 'தாளாளர் சந்திரன்' is presented as presiding, which matches the article
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: Reel_script says 'பள்ளி ஒலிம்பிக் தீபம் ஏற்றப்பட்டது' without the article's detail that it was lit by state- and national-level achievers (minor omission, not a factual error)
+  fact-check: Caption's 'வெற்றி அணிக்குக் கோப்பை வழங்கப்பட்டது' and the slides both say the cup went to the winning team, which the article states, so no error there; however the caption's Tamil description says 'சிவப்பு வண்ண அணி ... பெற்றது' which is consistent with the article
+  fact-check: Reel_script omits that the Tiruppur-district sports officer's presence was 'in the presence of the principal/secretary' details such as principals Bhuvaneswari and Lalitha (not a required fact, so not a problem)
+  fact-check: Slides and reel_script say 'இயக்குனர் டோரத்தி ராஜேந்திரன் உள்ளிட்டோர் விழாவை வழிநடத்தினர்' while the article says the leaders led the event under the chairman's presence; the chairman 'தாளாளர் சந்திரன்' is presented as presiding, which matches the article
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 12 problems
+  The draft calls Sankavi 'காவல் துணை கண்காணிப்பாளர்' (Police Deputy Superintendent) in reel_script; the article only says 'அவிநாசி டி.எஸ்.பி.', which is consistent, so this is fine, but the reel_script states that he is a 'தலைமை செயல் அதிகாரி' who praised students; the article attributes praise to 'தலைமை செயல் அதிகாரி சுவஸ்திகா' — this matches. No issue there.
+  The reel_script says the competitions were organised by 'திருப்பூர் சகோதயா பள்ளிகள் கூட்டமைப்பு' — the article supports this, so not a problem.
+  The reel_script omits the teacher thanks by headmistress Premalatha, which is a minor detail, not an important fact, so not a problem.
+  The slides_spec line 'போட்டிகளை பள்ளித் தலைவர் சண்முகம் உள்ளிட்டோர் துவக்கினர்' is accurate.
+  The caption says 'மாணவர்களை வாழ்த்தினர்' for the starters; the article says they 'வாழ்த்து தெரிவித்தனர்' to competitors — consistent.
+  The caption adds 'பள்ளித் தலைவர் சண்முகம், லோகநாயகி...' — accurate per article.
+  The headline and reel_script state 'மாவட்டத்தின் பல்வேறு பள்ளிகளில் இருந்து' — accurate.
+  The reel_script's phrase 'அவிநாசி காவல் துணை கண்காணிப்பாளர் சங்கவி' is accurate to the article's 'அவிநாசி டி.எஸ்.பி. சங்கவி'.
+  Reel_script says the students 'யோகாசனப் போட்டியில் பங்கேற்றனர்' — article confirms yoga competitions.
+  Slide 'வெற்றி பெற்ற மாணவர்களுக்கு சான்றிதழ்களும் வழங்கப்பட்டன' — accurate.
+  The caption says 'Children yoga competition' hashtag-style text in English; not a factual problem.
+  The headline and caption do not mention the number of students exceeding 400 incorrectly; article says 400க்கும் மேற்பட்ட, matching.
+claude rewrite 3 anthropic/claude-haiku-5-5: 12 problems
+  fact-check: The draft calls Sankavi 'காவல் துணை கண்காணிப்பாளர்' (Police Deputy Superintendent) in reel_script; the article only says 'அவிநாசி டி.எஸ்.பி.', which is consistent, so this is fine, but the reel_script states that he is a 'தலைமை செயல் அதிகாரி' who praised students; the article attributes praise to 'தலைமை செயல் அதிகாரி சுவஸ்திகா' — this matches. No issue there.
+  fact-check: The reel_script says the competitions were organised by 'திருப்பூர் சகோதயா பள்ளிகள் கூட்டமைப்பு' — the article supports this, so not a problem.
+  fact-check: The reel_script omits the teacher thanks by headmistress Premalatha, which is a minor detail, not an important fact, so not a problem.
+  fact-check: The slides_spec line 'போட்டிகளை பள்ளித் தலைவர் சண்முகம் உள்ளிட்டோர் துவக்கினர்' is accurate.
+  fact-check: The caption says 'மாணவர்களை வாழ்த்தினர்' for the starters; the article says they 'வாழ்த்து தெரிவித்தனர்' to competitors — consistent.
+  fact-check: The caption adds 'பள்ளித் தலைவர் சண்முகம், லோகநாயகி...' — accurate per article.
+  fact-check: The headline and reel_script state 'மாவட்டத்தின் பல்வேறு பள்ளிகளில் இருந்து' — accurate.
+  fact-check: The reel_script's phrase 'அவிநாசி காவல் துணை கண்காணிப்பாளர் சங்கவி' is accurate to the article's 'அவிநாசி டி.எஸ்.பி. சங்கவி'.
+  fact-check: Reel_script says the students 'யோகாசனப் போட்டியில் பங்கேற்றனர்' — article confirms yoga competitions.
+  fact-check: Slide 'வெற்றி பெற்ற மாணவர்களுக்கு சான்றிதழ்களும் வழங்கப்பட்டன' — accurate.
+  fact-check: The caption says 'Children yoga competition' hashtag-style text in English; not a factual problem.
+  fact-check: The headline and caption do not mention the number of students exceeding 400 incorrectly; article says 400க்கும் மேற்பட்ட, matching.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script says the kumbabhishekam is 'நாளை மறுதினம்' (the day after tomorrow), which matches the article, but the article's publication date is 12-12-2026 so 'நாளை மறுதினம்' = 14 Dec is consistent; however the reel_script states 'ஏழாம் கால யாக பூஜைகள் நடைபெறுகின்றன' and places it after the 4:00 am sixth-kaala event without the article's sequencing of the 'Thiru Murai' and 'Vigneshwara pooja' steps, which is acceptable; the key issue is the reel_script omits 'தசதானம், தச தரிசனம்' which were part of the main deity rites (minor omission).
+  The slides_spec hl1 and cat/loc text is fine, but the slide 'முன்னேற்பாடுகள்' lists 'பரிவார மூர்த்திகளுக்கு திருக்குட நன்னீராட்டு' under 4:00 am preparations, whereas the article places the parivara deities' nanneeratu after the 4:00 am events as a separate step; this is a sequencing blur, not a factual error.
+  The reel_script says 'மூலவர் விமானம் மற்றும் ராஜகோபுரத்துக்கு கும்பாபிஷேகம் நடைபெறும்' without the 5:30–6:30 window attached to that step, but the time window is stated earlier, so no factual conflict.
+  The caption's headline and the caption use 'டிச. 14' consistently; no invented places, numbers, or people were found in the draft.
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script says the kumbabhishekam is 'நாளை மறுதினம்' (the day after tomorrow), which matches the article, but the article's publication date is 12-12-2026 so 'நாளை மறுதினம்' = 14 Dec is consistent; however the reel_script states 'ஏழாம் கால யாக பூஜைகள் நடைபெறுகின்றன' and places it after the 4:00 am sixth-kaala event without the article's sequencing of the 'Thiru Murai' and 'Vigneshwara pooja' steps, which is acceptable; the key issue is the reel_script omits 'தசதானம், தச தரிசனம்' which were part of the main deity rites (minor omission).
+  fact-check: The slides_spec hl1 and cat/loc text is fine, but the slide 'முன்னேற்பாடுகள்' lists 'பரிவார மூர்த்திகளுக்கு திருக்குட நன்னீராட்டு' under 4:00 am preparations, whereas the article places the parivara deities' nanneeratu after the 4:00 am events as a separate step; this is a sequencing blur, not a factual error.
+  fact-check: The reel_script says 'மூலவர் விமானம் மற்றும் ராஜகோபுரத்துக்கு கும்பாபிஷேகம் நடைபெறும்' without the 5:30–6:30 window attached to that step, but the time window is stated earlier, so no factual conflict.
+  fact-check: The caption's headline and the caption use 'டிச. 14' consistently; no invented places, numbers, or people were found in the draft.
+ok anthropic/claude-haiku-5-5
+imagegen (wide): cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen (wide): pollinations 402
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  reel_script says the festival was 'துவக்கி வைத்தார்' (inaugurated) by the district sports officer, which matches; but slides_spec 'யார் தொடங்கினார்?' slide line 'இயக்குனர் டோரத்தி ராஜேந்திரன், முதல்வர்கள் விழாவை' is an incomplete/ungrammatical sentence with no clear meaning in Tamil
+  reel_script omits the principal names are not required, but the 'Red team overall champion' claim in slides_spec and caption ('வெற்றி வாகை சூடியது') is supported; however the slide 'சிவப்பு அணி சாம்பியன்' is fine
+  slides_spec slide 'விழா எங்கே?' line 'பழங்கரையில் டீ பப்ளிக் மெட்ரிக் பள்ளி விளையாட்டு விழா' omits the 'Avinashi' location in that line, which is only partly covered by the header loc field - minor ambiguity, not a factual error
+  reel_script states the Olympic flame was lit 'by achievers' ('சாதனையாளர்களால்') - the article says this, so no problem; but reel_script omits that the drill event 'உற்சாகப்படுத்தியது' was for the audience, which is a rewording not a factual error
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: reel_script says the festival was 'துவக்கி வைத்தார்' (inaugurated) by the district sports officer, which matches; but slides_spec 'யார் தொடங்கினார்?' slide line 'இயக்குனர் டோரத்தி ராஜேந்திரன், முதல்வர்கள் விழாவை' is an incomplete/ungrammatical sentence with no clear meaning in Tamil
+  fact-check: reel_script omits the principal names are not required, but the 'Red team overall champion' claim in slides_spec and caption ('வெற்றி வாகை சூடியது') is supported; however the slide 'சிவப்பு அணி சாம்பியன்' is fine
+  fact-check: slides_spec slide 'விழா எங்கே?' line 'பழங்கரையில் டீ பப்ளிக் மெட்ரிக் பள்ளி விளையாட்டு விழா' omits the 'Avinashi' location in that line, which is only partly covered by the header loc field - minor ambiguity, not a factual error
+  fact-check: reel_script states the Olympic flame was lit 'by achievers' ('சாதனையாளர்களால்') - the article says this, so no problem; but reel_script omits that the drill event 'உற்சாகப்படுத்தியது' was for the audience, which is a rewording not a factual error
+imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 62 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-ok groq/qwen/qwen3.8-27b (5s)
-proofread rejected (3 problems)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'திருமுருகன்பூண்டி', e.g. 'திருமுருகன்பூண்டி: ...' or 'திருமுருகன்பூண்டி-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 13 ('இதனால் சுகாதாரச் சீர்கேடும், சுற்றுச்சூழல் பாதிப்பும் ஏற்படு')
+carousel news: one wide picture made for 'Yoga competitions held at KMC school in '
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'கருவலூரில் மாரியம்மன் கோவில் கும்பாபிஷேகம்' -> 'கருவலூரில் கோவில் கும்பாபிஷேகம்'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-0036","first":"RN-749"}
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 62 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Blood donation camp at Pongalur governme'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-2235","first":"RN-747"}
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
 posting job started at once
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+imagegen (wide): pollinations 402
+imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 62 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 ok anthropic/claude-haiku-5-5
+carousel news: one wide picture made for 'Sports festival 'Tea Sports Spectra 2026'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-0037","first":"RN-750"}
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 62 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 62 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
-images made: 2 for 'Human chain protest against garbage dump'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-2235","first":"RN-748"}
+images made: 2 for 'Maha Kumbabhishekam at Karuvalur Mariamm'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-0037","first":"RN-751"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/human-chain-police-deny-permission/4401696
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/blood-donation-camp-in-pongal-today/4401661
-candidate filter: collected=2
-to write: 2 Tirupur district candidates (max 2 stories)
-round: top 2 of 2 candidates
-daily maximum 30: 29 written today - this round writes at most 1
-candidates waiting: 2 Tirupur; time left 79 min
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/tea-public-school-sports-festival/4401698
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/sisterhood-competitions-at-kmc-school/4401694
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/karuvallur-mariamman-temple-tomorrow-maha-kumbhabhishekam/4401700
+candidate filter: collected=3
+to write: 3 Tirupur district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+carousel news (low-interest): wide picture for 'Yoga competitions held at KMC school in '
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 1})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min
-filed: 2 Tirupur district stories (target 2), reels only
+carousel news (low-interest): wide picture for 'Sports festival 'Tea Sports Spectra 2026'
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Tirupur district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
-stories: 2
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 3
