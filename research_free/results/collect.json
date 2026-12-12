@@ -3,9 +3,9 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/garbage-segregation-centre-under-construction/4400949",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/road-construction-at-pichampalayam/4400976",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/special-bus-operation-today-and-tomorrow/4400548",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/police-probe-into-plus-1-student-s-death/4400909",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/market-traders-meet-commissioner/4400911",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/toilet-closures-cause-inconvenience-to-public/4400968",
   "candidate filter: collected=3",
   "to write: 3 Tirupur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -13,22 +13,23 @@
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})",
+  "carousel news (low-interest): wide picture for 'Tirupur market shops closed for 3 years;'",
+  "auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 1})",
   "posting job started at once",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})",
-  "NOT filed (N) இன்றும், நாளையும் சிறப்பு பஸ் இயக்கம்: stale: says 'today' but was published 11 Dec",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min",
-  "filed: 2 Tirupur district stories (target 3), reels only",
+  "auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})",
+  "auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 5})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min",
+  "filed: 3 Tirupur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
@@ -45,170 +46,235 @@
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "ok groq/openai/gpt-oss-120b (6s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "dead for this round: groq/openai/gpt-oss-120b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "ok gemini/gemini-3-flash-preview (10s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok groq/qwen/qwen3.8-27b (0s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "ok anthropic/claude-haiku-5-5",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "dead for this round: groq/openai/gpt-oss-120b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "ok groq/qwen/qwen3.8-27b (0s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok groq/qwen/qwen3.8-27b (0s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "அனுப்பர்பாளையத்தில் ரூ.7 லட்சத்தில் தார் சாலை பணி",
-   "english_headline": "Road work worth Rs 7 lakh underway at Pichampalayam in Anuppapalayam, Tiruppur Corporation",
-   "category": "Roads & Transport",
-   "location": "Pichampalayam, Anuppapalayam, Tiruppur Corporation, Tirupur district",
+   "tamil_headline": "திருப்பூரில் 3 ஆண்டுகளாக மூடிக்கிடக்கும் மார்க்கெட் கடைகள்: வியாபாரிகள் கோரிக்கை",
+   "english_headline": "Tirupur market shops closed for 3 years; traders meet deputy mayor and commissioner to demand early opening",
+   "category": "Business & Prices",
+   "location": "Kamarajar Road, Tirupur city, Tirupur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Tirupur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "சாலை பணி",
-    "loc": "பிச்சம்பாளையம், அனுப்பர்பாளையம்",
-    "hl1": "பிச்சம்பாளையத்தில் தார் சாலை பணி",
-    "hl2": "ரூ.7 லட்சம் மதிப்பில்",
+    "cat": "வியாபாரிகள் கோரிக்கை",
+    "loc": "திருப்பூர்",
+    "hl1": "3 ஆண்டுகளாக மூடிய மார்க்கெட் கடைகள்",
+    "hl2": "விரைவில் திறக்க கோரிக்கை",
     "slides": [
      {
-      "title": "எங்கே பணி?",
+      "title": "என்ன பிரச்னை?",
       "lines": [
-       "திருப்பூர் மாநகராட்சி, 22வது வார்டு",
-       "பிச்சம்பாளையம் மூன்றாவது வீதி",
-       "<b>ரூ.7 லட்சம்</b> மதிப்பில் தார் சாலை அமைக்கும் பணி நடக்கிறது"
+       "காமராஜர் ரோட்டில் தினசரி மார்க்கெட் கடைகள் 3",
+       "பல கோடி ரூபாய் மதிப்பில் கட்டப்பட்ட வளாகம் பயனின்றி உள்ளது"
       ]
      },
      {
-      "title": "வார்டில் வேறு பணி",
+      "title": "யார் கோரிக்கை?",
       "lines": [
-       "பழுதடைந்த சாலைகளைச் சீரமைக்க <b>ரூ.9.30 லட்சம்</b> ஒதுக்கீடு",
-       "பேட்ஜ் ஒர்க் பணிகள் மேற்கொள்ளப்பட்டு வருகின்றன"
+       "வியாபாரிகள் சங்க நிர்வாகிகள் மாநகராட்சி துணை மேயர்",
+       "கடைகளை விரைவில் திறக்க வலியுறுத்தினர்"
       ]
      },
      {
-      "title": "யார்",
+      "title": "அதிகாரிகள்",
       "lines": [
-       "கவுன்சிலர் ராதாகிருஷ்ணன் பணிகளைப் பார்வையிட்டார்",
-       "அதிகாரிகளும் உடன் பார்வையிட்டனர்"
+       "காட்டன் மார்க்கெட்டில் கடை நடத்தும் வியாபாரிகளின் பட்டியல்",
+       "ஆதார் விவரங்களும் கோரப்பட்டுள்ளன",
+       "வாடகை நிலுவை உள்ளவர்கள் உடனடியாகச் செலுத்த"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "அனுப்பர்பாளையம் பிச்சம்பாளையத்தில் ரூ.7 லட்சம் மதிப்பில் தார் சாலை அமைக்கும் பணி நடந்து வருகிறது. திருப்பூர் மாநகராட்சி 1வது மண்டலம், 22வது வார்டு பிச்சம்பாளையம் மூன்றாவது வீதியில் இந்தப் பணி நடைபெறுகிறது. மேலும், வார்டில் பழுதடைந்த சாலைகளைச் சீரமைக்க ரூ.9.30 லட்சம் ஒதுக்கப்பட்டுள்ளது. இதற்காக பேட்ஜ் ஒர்க் பணிகளும் மேற்கொள்ளப்பட்டு வருகின்றன. கவுன்சிலர் ராதாகிருஷ்ணன் மற்றும் அதிகாரிகள் இப்பணிகளைப் பார்வையிட்டனர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚧 பிச்சம்பாளையத்தில் ரூ.7 லட்சத்தில் தார் சாலை பணி\n\n📰 முழு விவரம்:\nஅனுப்பர்பாளையம் பிச்சம்பாளையம் மூன்றாவது வீதியில் ரூ.7 லட்சம் மதிப்பில் தார் சாலை அமைக்கும் பணி நடந்து வருகிறது. திருப்பூர் மாநகராட்சி 1வது மண்டலம், 22வது வார்டில் இப்பணி நடைபெறுகிறது.\nவார்டில் பழுதடைந்த சாலைகளைச் சீரமைக்க ரூ.9.30 லட்சம் ஒதுக்கப்பட்டு, பேட்ஜ் ஒர்க் பணிகளும் மேற்கொள்ளப்பட்டு வருகின்றன.\nஇப்பணிகளை கவுன்சிலர் ராதாகிருஷ்ணன் மற்றும் அதிகாரிகள் பார்வையிட்டனர்.\n\n📍 இடம்: பிச்சம்பாளையம் மூன்றாவது வீதி, அனுப்பர்பாளையம்\n🏛️ அமைப்பு: திருப்பூர் மாநகராட்சி, 22வது வார்டு\n\nPichampalayam road work Rs 7 lakh | Tiruppur news\n📍 அனுப்பர்பாளையம், திருப்பூர் மாவட்டம் | 11 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Anuppapalayam #TiruppurNews #திருப்பூர்",
-   "prompts": "A Tiruppur Corporation road crew lays fresh black tar on a narrow residential street in Pichampalayam, Anuppapalayam, while a road roller presses the new surface behind them. Two workers in shirts and lungis spread hot bitumen with long-handled tools from a tipper lorry parked at the kerb, and a third worker shovels gravel and metal chips onto the road. On both sides stand low concrete houses with tiled and terrace roofs, a few parked two-wheelers, and an electric pole with overhead wires. A councillor in a white shirt and two officials in shirts stand at the edge of the lane, seen from behind, watching the work. The street is a typical Tirupur city lane with a few women in sarees standing in doorways at a distance. It is bright daylight with a clear sky and warm light. The camera is at eye level, 35 mm, wide enough to show the whole street, the road roller and the houses. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the freshly laid black tar surface on a Pichampalayam street, with the edge of an old, cracked and broken section of road beside it and a pile of gravel and metal chips at the side. A worker's shovel rests on the new tar, and the warm sheen of hot bitumen shows the work in progress. Behind, slightly out of focus, a road roller and the legs of two workers in lungis and sandals are visible, and the bottom of a concrete house wall with a drain runs along the kerb. The ground is dusty and grey where the old road was damaged, and the new tar is smooth and black. It is bright daylight, with hard sunlight and soft shadows on the road surface. The camera is low, close to the ground, 35 mm, focused on the texture of the tar and the damaged road edge. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/road-construction-at-pichampalayam/4400976",
-   "published": "2026-12-11T21:38:02+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 50 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
+   "reel_script": "திருப்பூரில் 3 ஆண்டுகளாக மூடிக்கிடக்கும் மார்க்கெட் கடைகள். காமராஜர் ரோட்டில் உள்ள தினசரி மார்க்கெட் கடைகள் 3 ஆண்டுகளாகத் திறக்கப்படவில்லை. பல கோடி ரூபாய் மதிப்பில் கட்டப்பட்ட மார்க்கெட் வளாகம் பயன்பாடின்றி உள்ளது. இதையடுத்து, வியாபாரிகள் சங்க நிர்வாகிகள் மாநகராட்சி துணை மேயர் மற்றும் கமிஷனரைச் சந்தித்தனர். கடைகளை விரைவில் திறக்க வேண்டும் என்று அவர்கள் கோரிக்கை விடுத்தனர். இந்நிலையில், காட்டன் மார்க்கெட்டில் கடை நடத்தும் வியாபாரிகளின் பட்டியலும் ஆதார் விவரங்களும் கோரப்பட்டுள்ளன. வாடகை நிலுவை வைத்துள்ளவர்கள் உடனடியாகச் செலுத்தவும் அறிவுறுத்தப்பட்டுள்ளது. இப்பிரச்னைக்கு விரைவில் தீர்வு கிடைக்கும் என சங்க நிர்வாகிகள் எதிர்பார்ப்பதாகத் தெரிவித்தனர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏪 திருப்பூரில் 3 ஆண்டுகளாக மூடிக்கிடக்கும் மார்க்கெட் கடைகள்\n\n📰 முழு விவரம்:\nதிருப்பூர், காமராஜர் ரோட்டில் 3 ஆண்டுகளாகத் திறக்கப்படாத தினசரி மார்க்கெட் கடைகளை விரைவில் திறக்க வலியுறுத்தி, வியாபாரிகள் சங்க நிர்வாகிகள் மாநகராட்சி துணை மேயர், கமிஷனரைச் சந்தித்து கோரிக்கை விடுத்தனர்.\nபல கோடி ரூபாய் மதிப்பில் கட்டப்பட்ட மார்க்கெட் வளாகம் திறக்கப்படாமல் உள்ளது.\nதற்போது காட்டன் மார்க்கெட்டில் கடை நடத்தும் வியாபாரிகளின் பட்டியல் மற்றும் ஆதார் விவரங்கள் கோரப்பட்டுள்ளன.\nவாடகை நிலுவை வைத்துள்ளவர்கள் அதை உடனடியாகச் செலுத்த அறிவுறுத்தப்பட்டுள்ளது.\nவிரைவில் தீர்வு கிடைக்கும் என சங்க நிர்வாகிகள் எதிர்பார்க்கின்றனர்.\n\n📍 இடம்: காமராஜர் ரோடு, திருப்பூர்\n👮 நடவடிக்கை: வியாபாரிகள் பட்டியல், ஆதார் விவரங்கள் கோரப்பட்டுள்ளன\nℹ️ மக்கள் கவனத்திற்கு: வாடகை நிலுவை உள்ளவர்கள் உடனடியாகச் செலுத்துங்கள்\n\nTirupur market shops closed 3 years | Tiruppur news\n📍 திருப்பூர் | 11 டிசம்பர் 2026\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர்",
+   "prompts": "A group of Tirupur traders' association office-bearers stands in front of a large, newly built but shuttered municipal market complex on Kamarajar Road in Tirupur city, its rows of closed roller shutters and dusty steel shutter doors lined up along the ground floor, a few traders in shirts and dhotis gathered at the entrance, seen from behind and at a distance. The street is busy with two-wheelers, autorickshaws and a TNSTC town bus passing by, and a few corporation workers in plain uniform stand near a plastic barricade. The building is a multi-storey concrete market block with plain walls, unlit shop fronts and a faded empty signboard area with no text. Daylight, mid-morning, slightly hazy sky. Camera at eye level, 35 mm lens, wide enough to show the whole closed market block and the street. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/market-traders-meet-commissioner/4400911",
+   "published": "2026-12-11T20:12:21+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'திருப்பூர்', e.g. 'திருப்பூர்: ...' or 'திருப்பூர்-இல் ...' - viewers share news of their own area",
+   "note": "carousel news - free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/e41e0de4f7897277.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "அவிநாசியில் பிளஸ் 1 மாணவி மரணம்: போலீசார் விசாரணை",
+   "english_headline": "Plus One girl dies in Avinashi; police investigate, cause awaits post-mortem",
+   "category": "Crime & Safety",
+   "location": "Avinashi, Tirupur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Tirupur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "விசாரணை",
+    "loc": "அவிநாசி",
+    "hl1": "அவிநாசியில் மாணவி மரணம்",
+    "hl2": "போலீசார் விசாரணை",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "அவிநாசி அரசு உதவி பெறும் பள்ளியில் படித்த <b>16 வயது</b>",
+       "தலைவலி, வாந்தியால் பாதிக்கப்பட்டார்",
+       "அவிநாசி அரசு மருத்துவமனையில் மருந்து, மாத்திரைகள்"
+      ]
+     },
+     {
+      "title": "எப்படி நடந்தது?",
+      "lines": [
+       "மாலையில் உடல்நிலை மோசமானதால் தனியார் மருத்துவமனைக்கு",
+       "அங்கு திருப்பூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனைக்கு",
+       "ஆம்புலன்ஸில் அழைத்து வந்தபோது மாணவி ஏற்கனவே"
+      ]
+     },
+     {
+      "title": "அடுத்து என்ன?",
+      "lines": [
+       "இறப்புக்கான காரணம் உடற்கூறாய்வுக்குப் பின்னரே தெரியும்",
+       "அவிநாசி போலீசார் விசாரிக்கின்றனர்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "அவிநாசியில் பிளஸ் 1 மாணவி உயிரிழந்தார். அவிநாசி அரசு உதவி பெறும் பள்ளியில் படித்து வந்த 16 வயது அருணிகா, தலைவலி மற்றும் வாந்தியால் பாதிக்கப்பட்டார். பெற்றோர் அவரை அவிநாசி அரசு மருத்துவமனைக்கு அழைத்துச் சென்றனர். பரிசோதனைக்குப் பின் டாக்டர்கள் மருந்து, மாத்திரைகள் வழங்கினர். மாலையில் உடல்நிலை மோசமானதால், அவிநாசியில் உள்ள தனியார் மருத்துவமனைக்கு அழைத்துச் சென்றனர். அங்குப் பரிசோதித்த டாக்டர், திருப்பூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனைக்கு செல்ல அறிவுறுத்தினார். ஆம்புலன்ஸ் மூலம் அழைத்து வரப்பட்ட மாணவியைப் பரிசோதித்த டாக்டர்கள், அவர் ஏற்கனவே உயிரிழந்துவிட்டதாகத் தெரிவித்தனர். மாணவியின் இறப்புக்கான காரணம் உடற்கூறாய்வுக்குப் பின்னரே தெரியவரும் என மருத்துவர்கள் தெரிவித்தனர். அவிநாசி போலீசார் விசாரிக்கின்றனர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 அவிநாசியில் பிளஸ் 1 மாணவி மரணம்: போலீசார் விசாரணை\n\n📰 முழு விவரம்:\nஅவிநாசி அரசு உதவி பெறும் பள்ளியில் படித்து வந்த 16 வயது அருணிகா, தலைவலி, வாந்தியால் பாதிக்கப்பட்டார். பெற்றோர் அவரை அவிநாசி அரசு மருத்துவமனைக்கு அழைத்துச் சென்றனர். பரிசோதனைக்குப் பின் மருந்து, மாத்திரைகள் வழங்கப்பட்டன.\nமாலையில் உடல்நிலை மோசமானதால் அவிநாசியில் உள்ள தனியார் மருத்துவமனைக்கு அழைத்துச் சென்றனர். அங்கு திருப்பூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனைக்கு செல்ல அறிவுறுத்தப்பட்டது. ஆம்புலன்ஸ் மூலம் அழைத்து வரப்பட்ட மாணவியை பரிசோதித்த டாக்டர்கள், அவர் ஏற்கனவே உயிரிழந்துவிட்டதாகத் தெரிவித்தனர்.\n📍 இடம்: அவிநாசி, திருப்பூர் மாவட்டம்\n🗓️ நாள்: டிசம்பர் 11, 2026\n👮 நடவடிக்கை: அவிநாசி போலீசார் விசாரிக்கின்றனர்\nℹ️ மக்கள் கவனத்திற்கு: இறப்புக்கான காரணம் உடற்கூறாய்வுக்குப் பின்னரே தெரியவரும்.\n\nAvinashi Plus One student death, police probe | Tiruppur news\n📍 அவிநாசி, திருப்பூர் மாவட்டம் | 11 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Avinashi #TiruppurNews #திருப்பூர்",
+   "prompts": "An ambulance pulls up at the entrance of the Tirupur government medical college hospital in the evening while a grieving family member stands at the gate, seen from behind. The hospital is a large multi-storey government building with a wide porch, tiled white walls and rows of windows, typical of a Tamil Nadu government medical college in Tirupur city. Two khaki-uniformed Tamil Nadu police constables stand at a distance near the porch, and a small group of relatives in plain cotton sarees and shirts waits quietly, some with their heads bowed, all seen from behind or far away. A white ambulance with its rear doors open is parked at the porch, with a stretcher visible inside. The light is dim evening light with warm street lamps coming on, the sky greying over the building. Camera at eye level, 35 mm lens, wide enough to show the full hospital facade and the ambulance. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a white-tiled hospital corridor bench or the stretcher trolley near the emergency entrance of a government hospital, with a folded white sheet and a pair of worn school slippers placed neatly beside it, nothing readable on any surface. Behind it, a khaki-uniformed police constable's shoulder is slightly blurred at the edge of the frame, and a dim wall clock and fluorescent ceiling tube provide cool light. The scene is quiet and empty of faces, emphasising the still object. Camera slightly high, 35 mm, shallow depth of field. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/police-probe-into-plus-1-student-s-death/4400909",
+   "published": "2026-12-11T20:10:21+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/d390898c583a2932.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/eb14e4ecd33a9a36.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "அனுப்பர்பாளையம் கூத்தம்பாளையத்தில் பூட்டிக்கிடக்கும் சமுதாயக் கழிப்பிடம்: பொதுமக்கள் தவிப்பு",
+   "english_headline": "Community toilet locked and in disrepair at Koothampalayam AD Colony, Anupparpalayam; residents suffer; councillor says repair tender issued 8 months ago but work not started",
+   "category": "Civic Issues",
+   "location": "Koothampalayam AD Colony, Anupparpalayam, Tirupur Corporation Ward 1, Tirupur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Tirupur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "சமுதாயக் கழிப்பிடம்",
+    "loc": "அனுப்பர்பாளையம்",
+    "hl1": "அனுப்பர்பாளையத்தில் கழிப்பிடம் பூட்டு",
+    "hl2": "பொதுமக்கள் தவிப்பு",
+    "slides": [
+     {
+      "title": "என்ன பிரச்சனை?",
+      "lines": [
+       "கூத்தம்பாளையம் ஏ.டி. காலனியில் சமுதாயக் கழிப்பிடம்",
+       "தண்ணீர், மின்விளக்கு வசதி இல்லை",
+       "கதவுகள், உபகரணங்கள் சேதமடைந்துள்ளன"
+      ]
+     },
+     {
+      "title": "எங்கே?",
+      "lines": [
+       "திருப்பூர் மாநகராட்சி, 1வது வார்டு",
+       "அனுப்பர்பாளையம், கூத்தம்பாளையம் ஏ.டி. காலனி",
+       "<b>நூற்றுக்கும் மேற்பட்ட குடும்பங்கள்</b> வசிக்கும் பகுதி"
+      ]
+     },
+     {
+      "title": "ஏன் தாமதம்?",
+      "lines": [
+       "8 மாதங்களுக்கு முன் நிதி ஒதுக்கப்பட்டது",
+       "டெண்டரும் விடப்பட்டது",
+       "ஆனால் பணிகள் இன்னும் தொடங்கவில்லை"
+      ]
+     },
+     {
+      "title": "என்ன கோரிக்கை?",
+      "lines": [
+       "கவுன்சிலர் தனலட்சுமி புகார் தெரிவித்துள்ளார்",
+       "மாநகராட்சி அதிகாரிகள் உடனடியாக நடவடிக்கை எடுக்க வேண்டும்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "அனுப்பர்பாளையம் கூத்தம்பாளையத்தில் சமுதாயக் கழிப்பிடம் பூட்டிக்கிடப்பதால் பொதுமக்கள் தவிக்கின்றனர். திருப்பூர் மாநகராட்சி 1வது வார்டில் உள்ள கூத்தம்பாளையம் ஏ டி காலனியில் இந்தக் கழிப்பிடம் உள்ளது. தண்ணீர், மின்விளக்கு வசதி இல்லாமல் கதவுகளும் உபகரணங்களும் சேதமடைந்து பயன்படுத்த முடியாத நிலையில் உள்ளது. நூற்றுக்கும் மேற்பட்ட குடும்பங்கள் வசிக்கும் இப்பகுதியில் கழிப்பிடம் பராமரிப்பின்றி முட்புதர் மண்டிக் கிடக்கிறது. இதைப் பராமரிக்க 8 மாதங்களுக்கு முன் நிதி ஒதுக்கப்பட்டு டெண்டரும் விடப்பட்டது. ஆனால் பணிகள் இன்னும் தொடங்கவில்லை என கவுன்சிலர் தனலட்சுமி புகார் தெரிவித்துள்ளார். இனியாவது மாநகராட்சி அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என அவர் வலியுறுத்தியுள்ளார். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚻 அனுப்பர்பாளையத்தில் பூட்டிக்கிடக்கும் சமுதாயக் கழிப்பிடம்: பொதுமக்கள் தவிப்பு\n\n📰 முழு விவரம்:\nதிருப்பூர் மாநகராட்சி, 1வது வார்டு, கூத்தம்பாளையம் ஏ.டி. காலனியில் உள்ள சமுதாயக் கழிப்பிடம் தண்ணீர், மின்விளக்கு வசதியின்றி, கதவுகள், உபகரணங்கள் சேதமடைந்து பயன்படுத்த முடியாத நிலையில் உள்ளது.\nநூற்றுக்கும் மேற்பட்ட குடும்பங்கள் வசிக்கும் இப்பகுதியில், கழிப்பிடம் பராமரிப்பின்றி முட்புதர் மண்டிக் கிடக்கிறது.\nஇதைப் பராமரிக்க 8 மாதங்களுக்கு முன் நிதி ஒதுக்கி, டெண்டர் விடப்பட்டும் பணிகள் தொடங்கவில்லை என கவுன்சிலர் தனலட்சுமி புகார் தெரிவித்துள்ளார். இனியாவது மாநகராட்சி அதிகாரிகள் நடவடிக்கை எடுக்க வேண்டும் என அவர் வலியுறுத்தியுள்ளார்.\n\n📍 இடம்: அனுப்பர்பாளையம், கூத்தம்பாளையம் ஏ.டி. காலனி\n🏛️ பொறுப்பு: திருப்பூர் மாநகராட்சி, 1வது வார்டு\n\nAnupparpalayam community toilet locked, residents suffer | Tiruppur news\n📍 அனுப்பர்பாளையம், திருப்பூர் மாவட்டம் | 12 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Anupparpalayam #TiruppurNews #திருப்பூர்",
+   "prompts": "A locked, dilapidated community toilet block stands on the edge of a residential colony street in Koothampalayam AD Colony, Anupparpalayam, on the outskirts of Tirupur city. Its metal shutter door is padlocked shut and the peeling, cracked concrete walls are stained by damp and weather, with broken fittings visible through a gap. Thorny bushes and tall weeds have grown thick around the block and up to its walls, showing it has been neglected for months. Modest single-storey houses with tiled or sheet roofs line the narrow lane beside it, and a few residents stand at a distance, seen from behind, in everyday clothes, looking toward the locked toilet. There is no working electric light on the block, and the lane is plain dusty tar road with a bare electric pole. The scene is in clear daylight with a dull, overcast sky. Shot at eye level, 35 mm, wide enough to show the block, the overgrown shrubs and the colony lane. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the locked toilet door and damaged entrance of a community toilet in Koothampalayam AD Colony, Tirupur. The heavy padlock and chain hang on a rusted, dented metal door whose paint is flaking, with a cracked and broken concrete frame around it. Dry, thorny bushes and overgrown weeds press right up against the doorway and the dirty concrete step, showing the block is unused and uncared for. Behind the bars of the broken window grille, the dark interior is visible with broken fittings and no light. The lighting is soft natural daylight with no working bulb above the door. Shot close and slightly low, 50 mm, with shallow depth of field to focus on the padlock, the damaged door and the surrounding thorny growth. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/toilet-closures-cause-inconvenience-to-public/4400968",
+   "published": "2026-12-11T20:30:25+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: fact-check: Slide 4 line 2 states 'மாநகராட்சி அதிகாரிகள் உடனடியாக நடவடிக்கை எடுக்க வேண்டும்' (Municipal officers should take immediate action), but the article says 'இனியாவது' (at least/finally), not 'உடனடியாக' (immediately). This adds a specific urgency not present in the source.",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://res.cloudinary.com/pwybfhuf/image/upload/v1797033010/tirupur360/xg8k1fhnt3uyks8rew21.jpg#ai",
-    "https://res.cloudinary.com/pwybfhuf/image/upload/v1797033019/tirupur360/eldeqer7oroqd4jsxqhh.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "காலேஜ் ரோட்டில் குப்பை தரம் பிரிப்பு மையம் கட்டுமானம் மும்முரம்",
-   "english_headline": "Garbage segregation centre construction in full swing on College Road, Tiruppur",
-   "category": "Civic Issues",
-   "location": "College Road, Tirupur city, Tirupur district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Tirupur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "குப்பை மேலாண்மை",
-    "loc": "காலேஜ் ரோடு, திருப்பூர்",
-    "hl1": "காலேஜ் ரோட்டில் குப்பை மையம்",
-    "hl2": "கட்டுமானப்பணி மும்முரம்",
-    "slides": [
-     {
-      "title": "எங்கே அமைகிறது?",
-      "lines": [
-       "காலேஜ் ரோட்டில் மாநகராட்சி சார்பில் அமைக்கப்படுகிறது",
-       "ரயில்வே பாதைக்கும் நொய்யல் ஆற்றுக்கும் இடையே",
-       "வடக்கு போக்குவரத்து ஓட்டுநர் பயிற்சி மைதானம் அருகே"
-      ]
-     },
-     {
-      "title": "என்ன நோக்கம்?",
-      "lines": [
-       "சுற்றுப்பகுதி வார்டுகளின் குப்பைகள் இங்கு தரம்",
-       "பிரித்த குப்பைகள் மறுசுழற்சி செய்ய திட்டம்",
-       "முன்பு தற்காலிக மறைப்புடன் செயல்பட்ட இடம்"
-      ]
-     },
-     {
-      "title": "பணி நிலவரம்",
-      "lines": [
-       "மழைநீர் தேங்கி பாதிப்பு ஏற்பட்டது",
-       "மழைநீர் செல்ல வழி ஏற்படுத்தப்பட்டுள்ளது",
-       "மையத்தைச் சுற்றி பலமான சுற்றுச்சுவர் கட்டும் பணி நடக்கிறது"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "திருப்பூர் காலேஜ் ரோட்டில் குப்பை தரம் பிரிப்பு மையம் அமைக்கும் பணி மும்முரமாக நடைபெறுகிறது. இந்த மையத்தை மாநகராட்சி சார்பில் அமைக்கிறார்கள். ரயில்வே பாதைக்கும் நொய்யல் ஆற்றுக்கும் இடையே, வடக்கு போக்குவரத்து ஓட்டுநர் பயிற்சி மைதானம் அருகே இது அமைகிறது. சுற்றுப்பகுதி வார்டுகளில் சேகரமாகும் குப்பைகளை இங்கு தரம் பிரித்து மறுசுழற்சி செய்ய திட்டமிடப்பட்டுள்ளது. முன்பு தற்காலிக மறைப்புடன் செயல்பட்ட இப்பகுதியில் மழைநீர் தேங்கி பாதிப்பு ஏற்பட்டது. இதையடுத்து மழைநீர் செல்ல வழி ஏற்படுத்தி, மையத்தைச் சுற்றி பலமான சுற்றுச்சுவர் அமைக்கும் பணி தற்போது மேற்கொள்ளப்பட்டுள்ளது. மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🗑️ காலேஜ் ரோட்டில் குப்பை தரம் பிரிப்பு மையம் கட்டுமானப்பணி மும்முரம்\n\n📰 முழு விவரம்:\nகாலேஜ் ரோட்டில் மாநகராட்சி சார்பில் குப்பை தரம் பிரிப்பு மையம் அமைக்கும் பணி முழுவீச்சில் நடக்கிறது. ரயில்வே பாதைக்கும் நொய்யல் ஆற்றுக்கும் இடையே, வடக்கு போக்குவரத்து ஓட்டுநர் பயிற்சி மைதானம் அருகே இம்மையம் அமைக்கப்படுகிறது. சுற்றுப்பகுதி வார்டுகளில் சேகரமாகும் குப்பைகளை இங்கு தரம் பிரித்து மறுசுழற்சி செய்ய திட்டமிடப்பட்டுள்ளது. முன்பு தற்காலிக மறைப்புடன் செயல்பட்ட இப்பகுதியில் மழைநீர் தேங்கி பாதிப்பு ஏற்பட்டது. இதையடுத்து மழைநீர் செல்ல வழி ஏற்படுத்தி, மையத்தைச் சுற்றி பலமான சுற்றுச்சுவர் அமைக்கும் பணி தற்போது மேற்கொள்ளப்பட்டுள்ளது.\n📍 இடம்: காலேஜ் ரோடு, திருப்பூர்\n🏗️ பணி: குப்பை தரம் பிரிப்பு மையம், சுற்றுச்சுவர் கட்டுமானம்\n\nTirupur garbage segregation centre construction College Road | Tiruppur news\n📍 காலேஜ் ரோடு, திருப்பூர் | 12 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர்\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர்",
-   "prompts": "A group of Tirupur corporation workers in work clothes and helmets lay bricks and mix cement to raise a strong boundary wall around a garbage segregation centre on College Road, Tirupur. The site is an open plot beside a railway track embankment and the Noyyal river belt, with a driver training ground nearby. Two construction labourers stand on the half-built wall seen from behind, while a rainwater drainage channel runs along the ground. Stacks of bricks, cement bags and sand lie piled on the dusty ground, and a few rows of waste bins sit at the far side. Daylight, slightly overcast after recent rain, with puddles drying on the earth. Camera at eye level, 35 mm lens, wide enough to show the wall, the open plot and the railway line behind. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a freshly laid concrete boundary wall on the College Road garbage segregation centre site, Tirupur, with a shallow drainage channel cut into the ground beside its base to let rainwater flow away. Cement bags, a bucket of mortar and a pile of bricks sit on wet soil, with a trowel resting on the wall top. Behind the wall, out of focus, a few corporation workers in khaki clothes are working and the railway embankment is faintly visible. Daylight, damp soil reflecting the sky, slight rain-soaked texture. Camera low and close, 35 mm lens, focused on the wall and drainage channel. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/garbage-segregation-centre-under-construction/4400949",
-   "published": "2026-12-11T20:24:50+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption needs 5 hashtags (Instagram max), has 8",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://res.cloudinary.com/pwybfhuf/image/upload/v1797033027/tirupur360/nijyypaibjzx7tcklhil.jpg#ai",
-    "https://res.cloudinary.com/pwybfhuf/image/upload/v1797033030/tirupur360/n55yn9mlecamkpa9kxhk.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/37ef489d3bc307fb.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261212/091751b3b07b3fc6.jpg#ai"
    ]
   }
  ]
