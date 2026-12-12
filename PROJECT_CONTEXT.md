@@ -87,6 +87,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-12 | `3885d55` | Audit 12 Dec: held news are rewritten by Claude Haiku when the free models fail (every page, not only power cuts); a picked news that is ready and waiting its turn in the posting queue no longer turns the pick run red |
+| 2026-12-12 | `93e0a89` | stories shared / Instagram pause |
+| 2026-12-12 | `cdc8137` | stories shared / Instagram pause |
 | 2026-12-12 | `1b706f1` | First comment off (owner 12 Dec): no source comment on Instagram or Facebook; the 📰 Source line stays in the caption |
 | 2026-12-12 | `0c23b3e` | stories shared / Instagram pause |
 | 2026-12-12 | `b3704f6` | stories shared / Instagram pause |
@@ -114,7 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-12 | `0c60457` | stories shared / Instagram pause |
 | 2026-12-12 | `84b43c5` | stories shared / Instagram pause |
 | 2026-12-12 | `fcc0f3b` | stories shared / Instagram pause |
-| 2026-12-12 | `7b5ecf9` | stories shared / Instagram pause |
-| 2026-12-12 | `65e1f4a` | stories shared / Instagram pause |
-| 2026-12-12 | `9bd3344` | powercut: notices written |
 <!-- recent-changes:end -->
