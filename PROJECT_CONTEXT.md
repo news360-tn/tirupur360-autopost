@@ -87,6 +87,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-12 | `97bfff9` | Missed news (Kovai Minnal comparison, 12 Dec): Claude Haiku always writes when the free models fail (one more try after a transient error / bad JSON; no credit / wrong key stops Claude for the run, logged as an error, news kept for the next round); Groq 413 skips that model 30 min, one more Groq model; writer-busy news offered 4 times (was 2); Dinamalar own-story block read by newsid; a draft that shares no word with its article's headline is not filed; a story the paper filed on our district page is not refused for another place in its first lines |
+| 2026-12-12 | `f9d57a0` | stories shared / Instagram pause |
+| 2026-12-12 | `5fba773` | stories shared / Instagram pause |
+| 2026-12-12 | `9948633` | stories shared / Instagram pause |
+| 2026-12-12 | `ceff8cc` | stories shared / Instagram pause |
 | 2026-12-12 | `015fd3c` | Facebook only for news that did well on Instagram: 2 h after the post, the page's top 30% of views (last 3 days) go to Facebook, the rest stays Instagram only; a power cut never waits (config facebook_views, all pages) |
 | 2026-12-12 | `6ec77c6` | stories shared / Instagram pause |
 | 2026-12-12 | `fe95117` | stories shared / Instagram pause |
@@ -112,9 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-12 | `fbc5809` | stories shared / Instagram pause |
 | 2026-12-12 | `41e4a48` | Daily posted-news summary: sent once a day; the watchdog sends it from 00:40 IST when GitHub has not (11 Dec's came at 3:25 PM) |
 | 2026-12-12 | `2ef7340` | stories shared / Instagram pause |
-| 2026-12-12 | `9477db0` | Stop e-mails the owner does not need (12 Dec): no per-news POSTED e-mail, no YouTube details e-mail, no images-needed reminders; the watchdog no longer starts them |
-| 2026-12-12 | `2c9e53a` | stories shared / Instagram pause |
-| 2026-12-12 | `36523d0` | stories shared / Instagram pause |
-| 2026-12-12 | `8e09ed6` | stories shared / Instagram pause |
-| 2026-12-12 | `f89464e` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
