@@ -87,6 +87,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `0cdbfd0` | Reels 40-60 s enforced (owner 13 Dec: Erode RN-723/724, Karur RN-542, Trichy RN-465 posted at 58-64 words): a voice script short of the 40-60 s rule is held and autofix rewrites it; the 66-word minimum asks only what the article has (a short notice is never padded) |
+| 2026-12-13 | `47a289c` | stories shared / Instagram pause |
+| 2026-12-13 | `ff16a14` | Tirupur power cut கரடிவாவி 14 Dec: cleared its false 'duplicate' refusal (fixed in 55674dd) so the next power-cut check writes and posts it (owner 13 Dec: no power cut missed) |
 | 2026-12-13 | `55674dd` | Power cuts: a month / weekday / date word is never a place - two cuts on the same day in different areas are two news (owner 13 Dec: Tirupur கரடிவாவி 14 Dec was refused 3 times as a duplicate of உடுமலை 14 Dec; the only shared word was டிசம்பர்) |
 | 2026-12-13 | `4952ae3` | stories shared / Instagram pause |
 | 2026-12-13 | `18072df` | stories shared / Instagram pause |
@@ -114,7 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `a8374ee` | powercut: notices written |
 | 2026-12-13 | `a1a170a` | stories shared / Instagram pause |
 | 2026-12-13 | `4f0b41e` | stories shared / Instagram pause |
-| 2026-12-13 | `7beb2aa` | stories shared / Instagram pause |
-| 2026-12-13 | `1027a9c` | stories shared / Instagram pause |
-| 2026-12-13 | `772c8b1` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
