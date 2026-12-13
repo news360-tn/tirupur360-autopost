@@ -3658,3 +3658,100 @@ filed: 0 Tirupur district stories (target 1), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":0,"updated":1} 
 stories: 0
+writing [N]: கரடிவாவியில் நாளை மின்தடை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  reel_script says the power cut lasts '5 மணி நேரம்' (5 hours); the article gives a window of 10 AM to 3 PM, which is 5 hours, so this is consistent, but the phrase is an added figure not stated in the article and should be treated as derived rather than sourced - however it is arithmetically correct and not a factual error
+  reel_script states the power cut will be in 'ஊத்துக்குளி' and 'புளியம்பட்டி' areas as a list of affected areas, which matches the article; no discrepancy found there
+  reel_script omits some listed areas (அப்பநாயக்கன்பட்டிபுதூர், கோடங்கிபாளையம், மல்லேகவுண்டன்பாளையம், வேப்பங்குட்டைபாளையம், மத்தநாயக்கன்பாளையம) using 'உள்ளிட்ட', which is a wording choice rather than a factual error
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: reel_script says the power cut lasts '5 மணி நேரம்' (5 hours); the article gives a window of 10 AM to 3 PM, which is 5 hours, so this is consistent, but the phrase is an added figure not stated in the article and should be treated as derived rather than sourced - however it is arithmetically correct and not a factual error
+  fact-check: reel_script states the power cut will be in 'ஊத்துக்குளி' and 'புளியம்பட்டி' areas as a list of affected areas, which matches the article; no discrepancy found there
+  fact-check: reel_script omits some listed areas (அப்பநாயக்கன்பட்டிபுதூர், கோடங்கிபாளையம், மல்லேகவுண்டன்பாளையம், வேப்பங்குட்டைபாளையம், மத்தநாயக்கன்பாளையம) using 'உள்ளிட்ட', which is a wording choice rather than a factual error
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/openai/gpt-oss-20b (2s)
+factcheck by groq/openai/gpt-oss-20b: 2 problems
+  Missing full list of affected areas in reel_script
+  Missing full list of affected areas in slides_spec
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: Missing full list of affected areas in reel_script
+  fact-check: Missing full list of affected areas in slides_spec
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says 'நாளை 5 மணி நேரம் மின்தடை' (5-hour power cut) - the article gives a 10 am to 3 pm window, which is 5 hours, so this matches; no problem here after checking, but the slides_spec 'மக்கள் கவனத்திற்கு' slide and reel_script add the instruction to prepare mobile charge and drinking water, which is not in the article (invented advice)
+  reel_script says the power cut is 'நாளை' and gives the date as 'டிசம்பர் 14ஆம் தேதி' - the article says திங்கள்கிழமை (டிச.14), so the date matches
+  reel_script states 'பணி முடிந்ததும் மின் விநியோகம் வழக்கம்போல் திரும்பும்' (power returns as usual after work) - this is not stated in the article (invented detail)
+  caption and slides_spec state the affected area is 'கரடிவாவி துணை மின் நிலையத்துக்கு உட்பட்ட' with the reason 'மாதாந்திரப் பராமரிப்புப் பணிகள்' - matches the article
+  caption omits nothing material and the English line 'Karadivavi power cut tomorrow 10 AM to 3 PM' matches the article
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: reel_script says 'நாளை 5 மணி நேரம் மின்தடை' (5-hour power cut) - the article gives a 10 am to 3 pm window, which is 5 hours, so this matches; no problem here after checking, but the slides_spec 'மக்கள் கவனத்திற்கு' slide and reel_script add the instruction to prepare mobile charge and drinking water, which is not in the article (invented advice)
+  fact-check: reel_script says the power cut is 'நாளை' and gives the date as 'டிசம்பர் 14ஆம் தேதி' - the article says திங்கள்கிழமை (டிச.14), so the date matches
+  fact-check: reel_script states 'பணி முடிந்ததும் மின் விநியோகம் வழக்கம்போல் திரும்பும்' (power returns as usual after work) - this is not stated in the article (invented detail)
+  fact-check: caption and slides_spec state the affected area is 'கரடிவாவி துணை மின் நிலையத்துக்கு உட்பட்ட' with the reason 'மாதாந்திரப் பராமரிப்புப் பணிகள்' - matches the article
+  fact-check: caption omits nothing material and the English line 'Karadivavi power cut tomorrow 10 AM to 3 PM' matches the article
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Power cut in Karadivavi area tomorrow fr'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-0954","first":"RN-760"}
+posting job started at once
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/12/power-outage-in-karadivavi-tomorrow
+candidate filter: collected=1
+to write: 1 Tirupur district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Tirupur; time left 39 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+posting job started at once
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 39 min
+filed: 1 Tirupur district stories (target 1), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":0,"updated":1} 
+stories: 1
