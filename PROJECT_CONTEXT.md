@@ -87,6 +87,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `4c20d38` | Power-cut standard locked (owner 22:32): voice lists in one piece, long days split by substation, duplicates per area + day, neighbour listings / multi-district articles routed to their own page |
+| 2026-12-13 | `451c18d` | stories shared / Instagram pause |
+| 2026-12-13 | `b802d18` | stories shared / Instagram pause |
+| 2026-12-13 | `d668527` | autofix: corrected held news |
+| 2026-12-13 | `2698a4c` | stories shared / Instagram pause |
+| 2026-12-13 | `24270e0` | stories shared / Instagram pause |
 | 2026-12-13 | `e7261eb` | Remove the one-time power-cut workflows (done: RN-1182, RN-1183) |
 | 2026-12-13 | `96464ca` | Power cuts (owner 13 Dec 22:21): an article laid out by DISTRICT (Samayam 136694710: Salem, Coimbatore, Tiruppur, Pudukkottai) - each page writes only its own district's section; main area from the page's own place lists |
 | 2026-12-13 | `be39a5f` | stories shared / Instagram pause |
@@ -111,10 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `8cde81c` | facebook RN-765 |
 | 2026-12-13 | `f19da71` | posted RN-765 |
 | 2026-12-13 | `33cc6cb` | stories shared / Instagram pause |
-| 2026-12-13 | `526780e` | stories shared / Instagram pause |
-| 2026-12-13 | `af49062` | stories shared / Instagram pause |
-| 2026-12-13 | `4733b9b` | powercut: notices written |
-| 2026-12-13 | `b796f8a` | stories shared / Instagram pause |
-| 2026-12-13 | `124542c` | stories shared / Instagram pause |
-| 2026-12-13 | `d16b36e` | autofix: corrected held news |
 <!-- recent-changes:end -->
