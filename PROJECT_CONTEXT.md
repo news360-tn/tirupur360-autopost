@@ -87,6 +87,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `b187566` | Power cuts use the owner's pictures: 5 per reel, cover turning with the story (owner 13 Dec) |
+| 2026-12-13 | `a846c50` | stories shared / Instagram pause |
+| 2026-12-13 | `7bf7810` | stories shared / Instagram pause |
+| 2026-12-13 | `222ea37` | stories shared / Instagram pause |
+| 2026-12-13 | `bbb2c39` | autofix: corrected held news |
+| 2026-12-13 | `e538a9c` | stories shared / Instagram pause |
+| 2026-12-13 | `3c123ce` | stories shared / Instagram pause |
+| 2026-12-13 | `4100ca8` | powercut: notices written |
+| 2026-12-13 | `e690a55` | facebook RN-753 |
+| 2026-12-13 | `e8e570d` | posted RN-753 |
 | 2026-12-13 | `75a2d2d` | Popular place first (headline, voice sentence 1, cover hl1) + power cuts open with the district; role abbreviations inside names not expanded |
 | 2026-12-13 | `62330c3` | Sources fix 13 Dec: Dinakaran district links changed to name-ddmmyy-n (listing gave 0 links), pick logs a 0-link listing, panchangam/horoscope pages are not news |
 | 2026-12-13 | `af93c8d` | stories shared / Instagram pause |
@@ -107,14 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `d21c3cb` | stories shared / Instagram pause |
 | 2026-12-13 | `2c32748` | stories shared / Instagram pause |
 | 2026-12-13 | `90e9944` | powercut: notices written |
-| 2026-12-13 | `fe1ef2e` | stories shared / Instagram pause |
-| 2026-12-13 | `3cc3e1d` | stories shared / Instagram pause |
-| 2026-12-13 | `c3280ee` | stories shared / Instagram pause |
-| 2026-12-13 | `c6d4ebb` | stories shared / Instagram pause |
-| 2026-12-13 | `503f065` | stories shared / Instagram pause |
-| 2026-12-13 | `74a55b6` | stories shared / Instagram pause |
-| 2026-12-13 | `e8b490d` | powercut: notices written |
-| 2026-12-13 | `858cb59` | stories shared / Instagram pause |
-| 2026-12-13 | `c44e357` | stories shared / Instagram pause |
-| 2026-12-13 | `531d5a1` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
