@@ -87,6 +87,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `752b6bf` | One-time: Dinamalar 4402517 day by day for this district (owner 13 Dec) |
 | 2026-12-13 | `41fb0f4` | Power cuts (owner 13 Dec, Coimbatore RN-1181): one story per cut day and per district (a notice read substation by substation, built from the notice, no AI text); opening '<district> <main area> பகுதியில் நாளை மின்தடை'; area count, not substations; owner pictures always; cut-day date chip; both days named; never an officer's name; 5 tags; RN-1181 notice as a test fixture |
 | 2026-12-13 | `94f0215` | stories shared / Instagram pause |
 | 2026-12-13 | `aca4d74` | stories shared / Instagram pause |
@@ -116,5 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `438f6c8` | facebook RN-770 |
 | 2026-12-13 | `7c143b2` | posted RN-770 |
 | 2026-12-13 | `1ea14ad` | stories shared / Instagram pause |
-| 2026-12-13 | `99b15a7` | pick: written and posted |
 <!-- recent-changes:end -->
