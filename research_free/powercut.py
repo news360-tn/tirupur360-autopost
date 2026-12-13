@@ -151,7 +151,7 @@ def links(st=None, extra_queries=()):
         log(f"Dinamalar list failed: {str(e)[:120]}")
     try:
         for cfg in json.loads((HERE / "sources.json").read_text(encoding="utf-8")):
-            if "dinamani.com" in cfg["url"]:
+            if "dinamani.com" in cfg["url"] and not cfg.get("sibling"):      # owner 13 Dec: a neighbour district's list is for the news pick only
                 items += allnews.from_listing(dict(cfg, limit=80))
     except Exception as e:
         log(f"Dinamani list failed: {str(e)[:120]}")
