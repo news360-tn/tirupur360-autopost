@@ -1,178 +1,157 @@
-writing [N]: வரத்து அதிகரிப்பு இஞ்சி விலை சரிவு
+writing [N]: மழைநீர் கால்வாயில் விடப்படும் கழிவுநீர்: கண்டுகொள்ளாத அதிகார
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: திருப்பூர் ‘தி ஐ பவுண்டேஷன்’–ல் அதிநவீன லேசிக் ஆபரேஷன் கருவி
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: அரசு பள்ளியில் மருத்துவ முகாம்
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+writing [N]: உப்புத்தன்மை குடிநீரால் சிறுநீரக பாதிப்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
 free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 298, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 4400860 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 11 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 20 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca')
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
+writing [N]: இலவச சட்ட உதவி விழிப்புணர்வு முகாம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
 ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'கருவேப்பிலைபாளையம்', e.g. 'கருவேப்பிலைபாளையம்: ...' or 'கருவேப்பிலைபாளையம்-இல் ...' - viewers share news of their own area
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The article gives no details about the camp beyond the title and the listed events; the draft's claim that the camp was held 'on the occasion of' the late MLA's birthday is supported, but the draft's slide 3 'வார்டு மக்கள் பெருமளவில் பங்கேற்றனர்' (ward people participated in large numbers) is invented, not stated in the article.
-  Slide 3 'தகவல் வெளியீடு: அதிமுக நிகழ்வு' (information released: AIADMK event) is an invented detail not in the article.
-  The reel_script and slides say the camp was 'நடத்தப்பட்டது' organized for the birthday, but the article only says it was held in connection with the birthday; the slides' 'யார் துவக்கினார்?' also mislabels the M.L.A. references, and the slide 'யார்' mixes the act of garlanding with an unsupported claim about participation.
-  The reel_script states the events 'நடைபெற்றன' (were held) including the relief-aid function, which the article lists as events but only as an inaugurated program; this is acceptable, yet the slide line 'நல உதவி வழங்கும் விழா, கண் சிகிச்சை முகாம், பொது மருத்துவ' is cut off mid-phrase and is ungrammatical/unclear in Tamil.
-  The caption's English line 'Tiruppur medical camp at Vijayapuram govt school' is an English headline not drawn from the article's Tamil text, though it restates the same facts.
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The article gives no details about the camp beyond the title and the listed events; the draft's claim that the camp was held 'on the occasion of' the late MLA's birthday is supported, but the draft's slide 3 'வார்டு மக்கள் பெருமளவில் பங்கேற்றனர்' (ward people participated in large numbers) is invented, not stated in the article.
-  fact-check: Slide 3 'தகவல் வெளியீடு: அதிமுக நிகழ்வு' (information released: AIADMK event) is an invented detail not in the article.
-  fact-check: The reel_script and slides say the camp was 'நடத்தப்பட்டது' organized for the birthday, but the article only says it was held in connection with the birthday; the slides' 'யார் துவக்கினார்?' also mislabels the M.L.A. references, and the slide 'யார்' mixes the act of garlanding with an unsupported claim about participation.
-  fact-check: The reel_script states the events 'நடைபெற்றன' (were held) including the relief-aid function, which the article lists as events but only as an inaugurated program; this is acceptable, yet the slide line 'நல உதவி வழங்கும் விழா, கண் சிகிச்சை முகாம், பொது மருத்துவ' is cut off mid-phrase and is ungrammatical/unclear in Tamil.
-  fact-check: The caption's English line 'Tiruppur medical camp at Vijayapuram govt school' is an English headline not drawn from the article's Tamil text, though it restates the same facts.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 273, ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 4401530 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 440153020261212171955 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 17 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid'')
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): நல்லூர் ('அப்படி லாரிகள் மூலம் எடுத்துச் செல்லும் கழிவு நீரை சோழிங்கநல')
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 298, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 4400860 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 11 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 20 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca')
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 273, ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 4401530 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 440153020261212171955 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 17 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid'')
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The draft's caption says the 'Smile Clear LASIK' machine was introduced to provide four services; the article only says four main services, and the draft's reel_script omits that the machine is part of a set of new facilities and the four services framing — minor, but the caption also says the eye-foundation opening includes 'அறுவை சிகிச்சைக் கருவி உள்ளிட்ட புதிய மருத்துவ வசதிகள்' which matches the article.
-  The reel_script states the 'Smile Clear LASIK' machine was introduced at the event, and the article supports that; however the reel_script says the machine 'reduces vision defect' by a single laser without a flap — this matches the article's description, so no error there.
-  The reel_script omits that the Deputy Mayor, MLAs and other officials were present, which is not a key fact requiring inclusion; no major missing fact of who did what, where, or result is absent.
-  The reel_script says 'கண் கண்ணாடி ஸ்டுடியோவும் திறக்கப்பட்டது' and the slide says the same; the article says the studio was opened by the ministers together with the machine — consistent.
-  The reel_script says the event was 'நேற்று' (yesterday), and the article says 'நேற்று' — consistent.
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The draft's caption says the 'Smile Clear LASIK' machine was introduced to provide four services; the article only says four main services, and the draft's reel_script omits that the machine is part of a set of new facilities and the four services framing — minor, but the caption also says the eye-foundation opening includes 'அறுவை சிகிச்சைக் கருவி உள்ளிட்ட புதிய மருத்துவ வசதிகள்' which matches the article.
-  fact-check: The reel_script states the 'Smile Clear LASIK' machine was introduced at the event, and the article supports that; however the reel_script says the machine 'reduces vision defect' by a single laser without a flap — this matches the article's description, so no error there.
-  fact-check: The reel_script omits that the Deputy Mayor, MLAs and other officials were present, which is not a key fact requiring inclusion; no major missing fact of who did what, where, or result is absent.
-  fact-check: The reel_script says 'கண் கண்ணாடி ஸ்டுடியோவும் திறக்கப்பட்டது' and the slide says the same; the article says the studio was opened by the ministers together with the machine — consistent.
-  fact-check: The reel_script says the event was 'நேற்று' (yesterday), and the article says 'நேற்று' — consistent.
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 52 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'விஜயாபுரம் அரசு பள்ளியில் மருத்துவ முகாம்' -> 'விஜயாபுரம் அரசு மருத்துவ முகாம்'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 273, ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 4401530 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 440153020261212171955 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 17 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid'')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The slide 'எங்கே?' says 'கிழக்கு கடற்கரை சாலை பகுதிகளில் பாதாள சாக்கடை வசதி இல்லை' - the article says the lack of sewer facilities is in Rajiv Gandhi Salai and East Coast Road areas, which is a different location detail mixed into the location slide, and the slide wording is unclear as a fact about the incident location.
+  The reel_script states the sewage is removed by trucks 'கட்டணம் செலுத்தாமல் தவிர்க்கவே' as a fact, but the article attributes this to what trucks do to avoid payment; the reel_script also omits that the trucks park on the road and the complainants were threatened/attacked context is present, so no problem there, but the caption and slides describe the illegal dumping as established rather than alleged - minor, not a hard error.
+  The caption's first paragraph mixes two separate facts (lack of underground drainage on Rajiv Gandhi Salai/East Coast Road and the trucks' fee-avoidance dumping) into one sentence chain, and the caption's 'அதிகாரிகள் கண்டுகொள்ளவில்லை' headline phrasing is a slight overstatement relative to 'கண்டுகொள்ளாத அதிகாரிகள' - acceptable, but the location sentence mixes distinct facts.
+  The reel_script says the complaint was made to 'குடிநீர் வாரிய அதிகாரிகள்' - the article says this, so fine; however the slide 'மக்கள்' line 'குடிநீர் வாரிய அதிகாரிகளுக்குப் புகார் அளித்தும் நடவடிக்கை' is an incomplete, ungrammatical sentence with no clear meaning on its own.
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The slide 'எங்கே?' says 'கிழக்கு கடற்கரை சாலை பகுதிகளில் பாதாள சாக்கடை வசதி இல்லை' - the article says the lack of sewer facilities is in Rajiv Gandhi Salai and East Coast Road areas, which is a different location detail mixed into the location slide, and the slide wording is unclear as a fact about the incident location.
+  fact-check: The reel_script states the sewage is removed by trucks 'கட்டணம் செலுத்தாமல் தவிர்க்கவே' as a fact, but the article attributes this to what trucks do to avoid payment; the reel_script also omits that the trucks park on the road and the complainants were threatened/attacked context is present, so no problem there, but the caption and slides describe the illegal dumping as established rather than alleged - minor, not a hard error.
+  fact-check: The caption's first paragraph mixes two separate facts (lack of underground drainage on Rajiv Gandhi Salai/East Coast Road and the trucks' fee-avoidance dumping) into one sentence chain, and the caption's 'அதிகாரிகள் கண்டுகொள்ளவில்லை' headline phrasing is a slight overstatement relative to 'கண்டுகொள்ளாத அதிகாரிகள' - acceptable, but the location sentence mixes distinct facts.
+  fact-check: The reel_script says the complaint was made to 'குடிநீர் வாரிய அதிகாரிகள்' - the article says this, so fine; however the slide 'மக்கள்' line 'குடிநீர் வாரிய அதிகாரிகளுக்குப் புகார் அளித்தும் நடவடிக்கை' is an incomplete, ungrammatical sentence with no clear meaning on its own.
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The draft says 'பலர் உயிரிழந்துள்ளனர்' (many have died) in the reel_script, headline, and slides, which matches the article's claim that 'பல பேர் உயிரிழந்து உள்ளனர'; however the reel_script says the deaths are 'பலர்' while the article's cause is a kidney problem from saline drinking water — this is consistent, so no issue there.
+  The reel_script states the villagers asked the collector to conduct a medical camp, medical examinations and treatment, and clean drinking water — all match the article; no mismatch found in that sentence.
+  The reel_script sentence 'பலர் உடல்நலம் பாதிக்கப்பட்டு கடும் அவதியடைந்து வருகின்றனர்' matches the article.
+  Slide 1 line 'இதைக் குடித்த மக்களுக்கு சிறுநீரக பிரச்சினை' is accurate; but the headline and slides attribute the deaths directly to 'சிறுநீரக பாதிப்பால்' (caused by kidney damage), whereas the article only says kidney problems arose and many died, without explicitly stating the deaths were caused by kidney illness.
+  The caption says the deaths are caused by drinking salt water ('உப்பு நீர் குடித்து சிறுநீரக பாதிப்பு, பலர் உயிரிழப்பு'), which states a causal link the article only implies.
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The draft says 'பலர் உயிரிழந்துள்ளனர்' (many have died) in the reel_script, headline, and slides, which matches the article's claim that 'பல பேர் உயிரிழந்து உள்ளனர'; however the reel_script says the deaths are 'பலர்' while the article's cause is a kidney problem from saline drinking water — this is consistent, so no issue there.
+  fact-check: The reel_script states the villagers asked the collector to conduct a medical camp, medical examinations and treatment, and clean drinking water — all match the article; no mismatch found in that sentence.
+  fact-check: The reel_script sentence 'பலர் உடல்நலம் பாதிக்கப்பட்டு கடும் அவதியடைந்து வருகின்றனர்' matches the article.
+  fact-check: Slide 1 line 'இதைக் குடித்த மக்களுக்கு சிறுநீரக பிரச்சினை' is accurate; but the headline and slides attribute the deaths directly to 'சிறுநீரக பாதிப்பால்' (caused by kidney damage), whereas the article only says kidney problems arose and many died, without explicitly stating the deaths were caused by kidney illness.
+  fact-check: The caption says the deaths are caused by drinking salt water ('உப்பு நீர் குடித்து சிறுநீரக பாதிப்பு, பலர் உயிரிழப்பு'), which states a causal link the article only implies.
+hl1 shortened at a natural break: 'கருவேப்பிலைபாளையம்: உப்பு குடிநீரால் பலர் உயிரிழப்பு' -> 'கருவேப்பிலைபாளையம் பலர் உயிரிழப்பு'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 298, ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 4400860 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 11 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 20 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca'); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'திருப்பூர்', 'mainca')
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 15 ('ஆனால், கழிவுநீரை எடுத்து செல்லும் பல லாரிகள், கட்டணம் செலுத்'); 196 ('ஆனால், கழிவுநீரை எடுத்து செல்லும் பல லாரிகள், கட்டணம் செலுத்')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
+proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
+
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
 ok anthropic/claude-haiku-5-5
+fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
+switching away from groq/allam-2-7b for 10 min
+fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
+switching away from groq/allam-2-7b for 10 min
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-carousel news: one wide picture made for 'Medical camp held at Vijayapuram governm'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-1238","first":"RN-761"}
+images made: 2 for 'Salty drinking water in Karuveppilaipala'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-1319","first":"RN-764"}
 posting job started at once
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-carousel news: one wide picture made for 'Ginger prices fall in Tirupur markets by'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-1238","first":"RN-762"}
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Tirupur The Eye Foundation introduces ad'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-1238","first":"RN-763"}
+carousel news: one wide picture made for 'Free legal aid awareness camp held at Bh'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261213-1320","first":"RN-765"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/tiruppur-state-of-the-art-lasik-operation-tool-at-the-eye-foundation/4401981
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/rise-in-arrivals-fall-in-ginger-prices/4401975
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/medical-camp-at-government-school/4401999
+manual link added: https://www.dinakaran.com/news/sewage_discharged_rainwater_drains
+manual link added: https://pukaarpetti.dailythanthi.com/water/news-69228
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/free-legal-aid-awareness-camp/4401970
 candidate filter: collected=3
 to write: 3 Tirupur district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-carousel news (low-interest): wide picture for 'Medical camp held at Vijayapuram governm'
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
-posting job started at once
-carousel news (low-interest): wide picture for 'Ginger prices fall in Tirupur markets by'
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/water/news-69228
+try (N) manual=True: https://www.dinakaran.com/news/sewage_discharged_rainwater_d
+NOT filed (N) மழைநீர் கால்வாயில் விடப்படும் கழிவுநீர்: கண்டுகொள்: not Tirupur district news (the story's first lines name another place and no Tirupur place)
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Tirupur district stories (target 3), reels only
+posting job started at once
+carousel news (low-interest): wide picture for 'Free legal aid awareness camp held at Bh'
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
+filed: 2 Tirupur district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+stories: 2
