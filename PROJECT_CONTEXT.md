@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `9070a7d` | AI Illustration label (owner 13 Dec 09:34/09:36): back to its original size and look on every reel with an AI picture (the night's small style undone, same place); the carousel's slides and cover now carry it too when their picture is AI-made |
+| 2026-12-13 | `90886a1` | stories shared / Instagram pause |
 | 2026-12-13 | `0cdbfd0` | Reels 40-60 s enforced (owner 13 Dec: Erode RN-723/724, Karur RN-542, Trichy RN-465 posted at 58-64 words): a voice script short of the 40-60 s rule is held and autofix rewrites it; the 66-word minimum asks only what the article has (a short notice is never padded) |
 | 2026-12-13 | `47a289c` | stories shared / Instagram pause |
 | 2026-12-13 | `ff16a14` | Tirupur power cut கரடிவாவி 14 Dec: cleared its false 'duplicate' refusal (fixed in 55674dd) so the next power-cut check writes and posts it (owner 13 Dec: no power cut missed) |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `576266c` | stories shared / Instagram pause |
 | 2026-12-13 | `be1577e` | stories shared / Instagram pause |
 | 2026-12-13 | `a8374ee` | powercut: notices written |
-| 2026-12-13 | `a1a170a` | stories shared / Instagram pause |
-| 2026-12-13 | `4f0b41e` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
