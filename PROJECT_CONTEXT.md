@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `52b530d` | Bridge timeout/500 retried once, never crashes the run; English words in the voice written in Tamil letters (english_in_voice) |
+| 2026-12-13 | `2751ae6` | stories shared / Instagram pause |
 | 2026-12-13 | `7fb1f12` | அருகே rule: bigger place first (rules.md + validator), owner 13 Dec viewer comment |
 | 2026-12-13 | `ac8e502` | powercut: notices written |
 | 2026-12-13 | `61a990c` | stories shared / Instagram pause |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `ff16a14` | Tirupur power cut கரடிவாவி 14 Dec: cleared its false 'duplicate' refusal (fixed in 55674dd) so the next power-cut check writes and posts it (owner 13 Dec: no power cut missed) |
 | 2026-12-13 | `55674dd` | Power cuts: a month / weekday / date word is never a place - two cuts on the same day in different areas are two news (owner 13 Dec: Tirupur கரடிவாவி 14 Dec was refused 3 times as a duplicate of உடுமலை 14 Dec; the only shared word was டிசம்பர்) |
 | 2026-12-13 | `4952ae3` | stories shared / Instagram pause |
-| 2026-12-13 | `18072df` | stories shared / Instagram pause |
-| 2026-12-13 | `5755d58` | powercut: notices written |
 <!-- recent-changes:end -->
