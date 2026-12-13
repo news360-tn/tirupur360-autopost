@@ -87,6 +87,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `9e17403` | rasipalan / கிளி ஜோசியம்: starts 5:00 AM IST (owner 14 Dec) - same content, format and sources |
+| 2026-12-13 | `60e6344` | stories shared / Instagram pause |
+| 2026-12-13 | `4085c01` | stories shared / Instagram pause |
+| 2026-12-13 | `858b4ac` | stories shared / Instagram pause |
+| 2026-12-13 | `1b87625` | stories shared / Instagram pause |
+| 2026-12-13 | `58834df` | stories shared / Instagram pause |
+| 2026-12-13 | `b746894` | stories shared / Instagram pause |
+| 2026-12-13 | `bf8b5d3` | stories shared / Instagram pause |
+| 2026-12-13 | `2787701` | stories shared / Instagram pause |
+| 2026-12-13 | `0c138ca` | stories shared / Instagram pause |
+| 2026-12-13 | `9fba9a9` | stories shared / Instagram pause |
 | 2026-12-13 | `e647bfc` | Remove one-time Tirupur cut workflow |
 | 2026-12-13 | `538dcd0` | stories shared / Instagram pause |
 | 2026-12-13 | `3535a32` | facebook RN-771 |
@@ -106,15 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `be39a5f` | stories shared / Instagram pause |
 | 2026-12-13 | `c212806` | Source links without their #fragment in captions, the Facebook text and the source comment (owner 13 Dec: '#district-section' showed as a hashtag) |
 | 2026-12-13 | `2b15981` | stories shared / Instagram pause |
-| 2026-12-13 | `06a2e47` | stories shared / Instagram pause |
-| 2026-12-13 | `c9999e7` | stories shared / Instagram pause |
-| 2026-12-13 | `4ee5d24` | stories shared / Instagram pause |
-| 2026-12-13 | `4b06c93` | facebook RN-762 |
-| 2026-12-13 | `5eecc35` | posted RN-762 |
-| 2026-12-13 | `752b6bf` | One-time: Dinamalar 4402517 day by day for this district (owner 13 Dec) |
-| 2026-12-13 | `41fb0f4` | Power cuts (owner 13 Dec, Coimbatore RN-1181): one story per cut day and per district (a notice read substation by substation, built from the notice, no AI text); opening '<district> <main area> பகுதியில் நாளை மின்தடை'; area count, not substations; owner pictures always; cut-day date chip; both days named; never an officer's name; 5 tags; RN-1181 notice as a test fixture |
-| 2026-12-13 | `94f0215` | stories shared / Instagram pause |
-| 2026-12-13 | `aca4d74` | stories shared / Instagram pause |
-| 2026-12-13 | `695d594` | powercut: notices written |
-| 2026-12-13 | `5441869` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
