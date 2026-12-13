@@ -513,8 +513,8 @@ def sub_covered(day, sub, rows):
 
 def fresh_subs(day, subs, recent, today=None):
     """the substations of `day` that are not filed yet (any paper, any source)"""
-    if not recent:
-        return list(subs)
+    if not recent or forced():
+        return list(subs)      # owner 13 Dec 22:58: the owner's one-time manual run (CUT_SPLIT_FORCE=1) posts it though an older reel (wrong time) is filed
     rows = _filed_rows(recent, today)
     return [s for s in subs if not sub_covered(day, s, rows)]
 
