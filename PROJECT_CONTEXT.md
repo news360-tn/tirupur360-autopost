@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `4729ec3` | Viral news pattern (owner 13 Dec): specific headline (soft check), targeted send line in voice + caption, caption key lines first, save / follow-up lines, 5 tags page-city-topic-area-Tamil, sends per reach in the learning engine |
+| 2026-12-13 | `5b3068f` | stories shared / Instagram pause |
 | 2026-12-13 | `ff157ac` | Evening reserve (before 17:00 at most 20 - reserve normal reels; the rest posts 17:00-23:30, reserve from this page's views) + power-cut check at :15 / :45 IST (owner 13 Dec) |
 | 2026-12-13 | `af37457` | autofix: corrected held news |
 | 2026-12-13 | `7f80f11` | stories shared / Instagram pause |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `234bd1d` | stories shared / Instagram pause |
 | 2026-12-13 | `8085547` | stories shared / Instagram pause |
 | 2026-12-13 | `eaa1eee` | powercut: notices written |
-| 2026-12-13 | `ae1b2f8` | stories shared / Instagram pause |
-| 2026-12-13 | `72e7d4a` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
