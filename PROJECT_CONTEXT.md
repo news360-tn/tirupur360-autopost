@@ -87,6 +87,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `e87322d` | Power cuts written for shares: area count, மாநகரம், district cover, share line, one story per cut day, late today-cut fix (owner 13 Dec) |
+| 2026-12-13 | `234bd1d` | stories shared / Instagram pause |
+| 2026-12-13 | `8085547` | stories shared / Instagram pause |
+| 2026-12-13 | `eaa1eee` | powercut: notices written |
+| 2026-12-13 | `ae1b2f8` | stories shared / Instagram pause |
+| 2026-12-13 | `72e7d4a` | stories shared / Instagram pause |
 | 2026-12-13 | `b187566` | Power cuts use the owner's pictures: 5 per reel, cover turning with the story (owner 13 Dec) |
 | 2026-12-13 | `a846c50` | stories shared / Instagram pause |
 | 2026-12-13 | `7bf7810` | stories shared / Instagram pause |
@@ -111,10 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `c94902f` | powercut: notices written |
 | 2026-12-13 | `dfdde4e` | stories shared / Instagram pause |
 | 2026-12-13 | `2b60b6e` | stories shared / Instagram pause |
-| 2026-12-13 | `8476689` | stories shared / Instagram pause |
-| 2026-12-13 | `779fed5` | stories shared / Instagram pause |
-| 2026-12-13 | `906291e` | stories shared / Instagram pause |
-| 2026-12-13 | `d21c3cb` | stories shared / Instagram pause |
-| 2026-12-13 | `2c32748` | stories shared / Instagram pause |
-| 2026-12-13 | `90e9944` | powercut: notices written |
 <!-- recent-changes:end -->
