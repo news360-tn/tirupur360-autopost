@@ -87,6 +87,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-13 | `e647bfc` | Remove one-time Tirupur cut workflow |
+| 2026-12-13 | `538dcd0` | stories shared / Instagram pause |
+| 2026-12-13 | `3535a32` | facebook RN-771 |
+| 2026-12-13 | `86be219` | posted RN-771 |
+| 2026-12-13 | `1e818a3` | stories shared / Instagram pause |
 | 2026-12-13 | `d1e368e` | One-time manual run: Tirupur Indira Nagar cut of Dinamalar 4402517 (owner 22:58) |
 | 2026-12-13 | `6ad52ad` | stories shared / Instagram pause |
 | 2026-12-13 | `14000bd` | stories shared / Instagram pause |
@@ -112,9 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-13 | `aca4d74` | stories shared / Instagram pause |
 | 2026-12-13 | `695d594` | powercut: notices written |
 | 2026-12-13 | `5441869` | stories shared / Instagram pause |
-| 2026-12-13 | `4724e50` | autofix: corrected held news |
-| 2026-12-13 | `5d55f49` | facebook RN-750 |
-| 2026-12-13 | `2dfa446` | posted RN-750 |
-| 2026-12-13 | `300db60` | stories shared / Instagram pause |
-| 2026-12-13 | `b886d25` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
