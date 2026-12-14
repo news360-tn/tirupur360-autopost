@@ -1,17 +1,14 @@
-writing [N]: வண்டலூரில் புலி சிக்கியது: திருப்பூரில் சிறுத்தை மீட்பு நினை
+writing [N]: நடத்தையில் சந்தேகம்- நர்சு படுகொலை
+writing [N]: அம்மாபாளையத்தில் குப்பை கொட்ட எதிா்ப்பு: வாயில் கருப்புத் து
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: பி.ஏ.பி. அணைகளில் நீர்மட்டம் சரிவு
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-writing [N]: இருளில் மூழ்கிய கிராமம்: தீப்பந்தம் ஏந்திய மக்கள்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -20,212 +17,67 @@ dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
+    "message": "You exceeded your current quota, please chefail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
     "message": "You exceeded your current quota, please che
+
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
+writing [N]: சின்னதாராபுரத்தில் மது விற்றவர் கைது
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
-ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (9s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  numbers not found in the article: 6
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script must tell how the story ENDED, as the article's last lines say ('வண்டலூரில் புலி சிக்கியது: திருப்பூரில் சிறுத்தை மீட்பு நினைவலைகள்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script and caption say the article's dams are located 'near Pongalur' (பொங்கலூர் அருகே) as a location, but the article gives Pongalur as the dateline place of the report; the reel_script's 'பொங்கலூர் அருகே' is a slight reframing of the dateline and is not clearly supported as the dams' location.
-  The caption's line '👮 அணைகளில் உள்ள நீரைச் சிக்கனமாகப் பயன்படுத்த வேண்டும்' uses a police emoji (👮) for water resources department officials' request, implying a police/enforcement context that is not in the article.
-  slides_spec slide 3 title 'விவசாயிகளின்' is an ungrammatical, incomplete phrase with no clear meaning in Tamil.
-  slides_spec slide 3 line 'நீர்வரத்து போதிய அளவு இல்லை' is presented under the farmers' heading, mixing the cause (inflow) with farmers' concern, combining two different facts in one sentence block.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script and caption say the article's dams are located 'near Pongalur' (பொங்கலூர் அருகே) as a location, but the article gives Pongalur as the dateline place of the report; the reel_script's 'பொங்கலூர் அருகே' is a slight reframing of the dateline and is not clearly supported as the dams' location.
-  fact-check: The caption's line '👮 அணைகளில் உள்ள நீரைச் சிக்கனமாகப் பயன்படுத்த வேண்டும்' uses a police emoji (👮) for water resources department officials' request, implying a police/enforcement context that is not in the article.
-  fact-check: slides_spec slide 3 title 'விவசாயிகளின்' is an ungrammatical, incomplete phrase with no clear meaning in Tamil.
-  fact-check: slides_spec slide 3 line 'நீர்வரத்து போதிய அளவு இல்லை' is presented under the farmers' heading, mixing the cause (inflow) with farmers' concern, combining two different facts in one sentence block.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The caption's closing sentence 'தெருவிளக்கு பழுது குறித்து உள்ளூர் ஊராட்சி அலுவலகத்தில் புகார் அளிக்கலாம்' (residents can complain to the local panchayat office) is an advice line not present in the article.
-  The caption's full-detail paragraph says the 15+ poles are damaged in the same sentence as the 300+ homes, mixing two separate facts (the article links 15 poles to the area; the caption phrasing is acceptable but the sentence structure combines the household count and pole count), which is a minor fact-mixing issue.
-  The caption adds an English line 'Palladam street lights off six months, villagers protest with torches | Tiruppur news' which is an invented English headline not derived from the article's Tamil text.
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The caption's closing sentence 'தெருவிளக்கு பழுது குறித்து உள்ளூர் ஊராட்சி அலுவலகத்தில் புகார் அளிக்கலாம்' (residents can complain to the local panchayat office) is an advice line not present in the article.
-  fact-check: The caption's full-detail paragraph says the 15+ poles are damaged in the same sentence as the 300+ homes, mixing two separate facts (the article links 15 poles to the area; the caption phrasing is acceptable but the sentence structure combines the household count and pole count), which is a minor fact-mixing issue.
-  fact-check: The caption adds an English line 'Palladam street lights off six months, villagers protest with torches | Tiruppur news' which is an invented English headline not derived from the article's Tamil text.
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('வண்டலூரில் புலி சிக்கியது: திருப்பூரில் சிறுத்தை மீட்பு நினைவலைகள்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'அவிநாசி' and the news itself, e.g. 'அவிநாசி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'பொங்கலூர்', e.g. 'பொங்கலூர்: ...' or 'பொங்கலூர்-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The caption's English line 'Street lights off for six months near Palladam, villagers protest with torches | Tiruppur news' is an extra English sentence appended after the Tamil text; it is not a problem of fact but the instruction is to check claims in headline, reel_script, slides_spec and caption, and the English line is an additional claim not found in the Tamil article wording — however it is a reasonable translation of the same facts, so this is not a real discrepancy.
-  reel_script says 'ஆறு மாதங்களாக தெருவிளக்கு எரியாததால் மக்கள் தீப்பந்தம் ஏந்தி போராட்டம் நடத்தினர்' while the article says the protest was against the lights not working for six months — consistent, no problem.
-  slides_spec 'என்ன நடந்தது?' slide line 'பல்லடம் அருகே பாச்சாங்காட்டுப்பாளையத்தில் தெருவிளக்குகள்' is an incomplete sentence with no verb, making its meaning unclear in Tamil.
-  The article's 'திருட்டு, வழிப்பறி அபாயமும்' is correctly reflected; no invented facts found otherwise.
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The caption's English line 'Street lights off for six months near Palladam, villagers protest with torches | Tiruppur news' is an extra English sentence appended after the Tamil text; it is not a problem of fact but the instruction is to check claims in headline, reel_script, slides_spec and caption, and the English line is an additional claim not found in the Tamil article wording — however it is a reasonable translation of the same facts, so this is not a real discrepancy.
-  fact-check: reel_script says 'ஆறு மாதங்களாக தெருவிளக்கு எரியாததால் மக்கள் தீப்பந்தம் ஏந்தி போராட்டம் நடத்தினர்' while the article says the protest was against the lights not working for six months — consistent, no problem.
-  fact-check: slides_spec 'என்ன நடந்தது?' slide line 'பல்லடம் அருகே பாச்சாங்காட்டுப்பாளையத்தில் தெருவிளக்குகள்' is an incomplete sentence with no verb, making its meaning unclear in Tamil.
-  fact-check: The article's 'திருட்டு, வழிப்பறி அபாயமும்' is correctly reflected; no invented facts found otherwise.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('வண்டலூரில் புலி சிக்கியது: திருப்பூரில் சிறுத்தை மீட்பு நினைவலைகள்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - வண்டலூர் புலி பிடிபட்டது; திருப்பூர் அவிநாசி சிறுத்தை நினைவுகள்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'பொங்கலூர்: பி.ஏ.பி. அணைகளில் நீர்மட்டம் சரிவு' -> 'பொங்கலூர்: பி.ஏ.பி. நீர்மட்டம் சரிவு'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-proofread skipped: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_request_error","param":"messages","code":"context_length_exceeded"}}
-
-viral: caption - பொங்கலூர்: பி.ஏ.பி. அணைகளில் நீர்மட்டம் சரிவு, விவசாயிகள் கவலை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 50 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  numbers not found in the article: 6
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - பல்லடம் அருகே 6 மாதமாக எரியாத தெருவிளக்குகள்: தீப்பந்தம் ஏந்தி மக்கள் போராட்டம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Pongalur: PAP dam water levels falling f'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0747","first":"RN-780"}
-posting job started at once
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-writing [N]: சுற்றுலா மேம்பாட்டு திட்டங்கள் விரைவில் துவங்குமா? திருமூர்த
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-free models unavailable: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Vandalur zoo tiger caught after nine day'
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
-switching away from groq/allam-2-7b for 10 min
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0748","first":"RN-781"}
-writing [N]: அம்மாபாளையத்தில் குப்பை கொட்ட எதிா்ப்பு: வாயில் கருப்புத் து
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 51 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 claude rewrite failed: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go
 ::error title=Claude backup cannot write::anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits - the news is kept for the next round
-hl1 shortened at a natural break: 'உடுமலை அருகே திருமூர்த்திமலையில் ரூ.19 கோடி திட்டம்' -> 'உடுமலை அருகே ரூ.19 கோடி திட்டம்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-viral: caption - உடுமலை திருமூர்த்திமலை: ரூ.19 கோடி சுற்றுலா திட்டம் அறிவிப்புக்குப் பின்னும் பணி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image brief failed, using the writer's image prompt: no free model answered: None
-claude rewrite failed: anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go
-::error title=Claude backup cannot write::anthropic 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits - the news is kept for the next round
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Residents of Pachangattupalayam near Pal'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0748","first":"RN-782"}
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image brief failed, using the writer's image prompt: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Thirumoorthy Hills, Udumalaipettai: Rs 1'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261214-0748","first":"RN-783"}
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+Claude backup not available (no ANTHROPIC_API_KEY, or it failed earlier in this run) - news kept for the next round
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/liquor-seller-in-chinnadharapuram-arrested/4403038
+manual link added: https://www.maalaimalar.com/news/tamilnadu/katpadi-near-nurse-murder-case-police-inquriy
 manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/13/அம்மாபாளையத்தில்-குப்பை-கொட்ட-எதிா்ப்பு-வாயில்-கருப்புத்-துணியுடன்-மனித-சங்கிலி-போராட்டம்
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/tourism-development-projects-soon-to-start-facilities-needed-in-thirumoorthimalai/4402432
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/tiger-trapped-in-vandalur-memoirs-of-the-leopard-rescue-in-tiruppur/4402810
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/water-level-in-pap-dams-goes-down/4402845
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/a-village-engulfed-in-darkness-with-people-carrying-a-firearm/4402781
-candidate filter: collected=5
-to write: 5 Tirupur district candidates (max 5 stories)
-round: top 5 of 5 candidates
-candidates waiting: 5 Tirupur; time left 79 min
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
-posting job started at once
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+candidate filter: collected=3
+to write: 3 Tirupur district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
+try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/katpadi-near-nurs
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
 NOT filed (N) அம்மாபாளையத்தில் குப்பை கொட்ட எதிா்ப்பு: வாயில் கர: all free models failed: no usable answer from the models; claude: anthropic 400 {"type":"error","error":
-candidate loop ended: left 0, tried={'N': 5}, done={'N': 4}, time left 78 min
-filed: 4 Tirupur district stories (target 5), reels only
+NOT filed (N) நடத்தையில் சந்தேகம்- நர்சு படுகொலை: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Reques
+NOT filed (N) சின்னதாராபுரத்தில் மது விற்றவர் கைது: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Reques
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 0}, time left 79 min
+filed: 0 Tirupur district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":5,"updated":0} 
-stories: 4
+All News sheet: {"ok":true,"added":2,"updated":1} 
+stories: 0
