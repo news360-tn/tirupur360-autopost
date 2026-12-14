@@ -101,7 +101,8 @@
    "category": "ரயில்",
    "score": 10.0,
    "power_cut": false,
-   "listed_at": "2026-12-14T20:34:27.075573+05:30"
+   "listed_at": "2026-12-14T20:34:27.075573+05:30",
+   "picked_at": "2026-12-14T23:35:55.327342+05:30"
   },
   "C83e2b68": {
    "id": "C83e2b68",
@@ -294,7 +295,8 @@
    "score": 10.0,
    "power_cut": false,
    "late_listed": true,
-   "listed_at": "2026-12-14T23:31:17.075357+05:30"
+   "listed_at": "2026-12-14T23:31:17.075357+05:30",
+   "picked_at": "2026-12-14T23:35:55.327338+05:30"
   },
   "C483acc4": {
    "id": "C483acc4",
@@ -1463,8 +1465,18 @@
    ],
    "sent": false,
    "deadline": "2026-12-15T00:31:17.075357+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 2 of 31 by insights",
+    "ids": [
+     "C183a3d2",
+     "C83b1b94"
+    ],
+    "at": "2026-12-14T23:35:55.327324+05:30"
+   },
+   "written": [
+    "C183a3d2",
+    "C83b1b94"
+   ]
   }
  },
  "retry": {},
