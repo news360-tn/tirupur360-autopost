@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-14 | `8651c0b` | Fix recurring news faults from the 7-day post audit (upcoming news only) |
-| 2026-12-14 | `60a7316` | stories shared / Instagram pause |
-| 2026-12-14 | `211c724` | pick: written and posted |
-| 2026-12-14 | `014fb3b` | pick: picked news saved |
-| 2026-12-14 | `15c7cf0` | stories shared / Instagram pause |
-| 2026-12-14 | `9d77ce6` | pick: picked news saved |
-| 2026-12-14 | `dc7fb44` | pick: list sent |
-| 2026-12-14 | `90a5e2a` | stories shared / Instagram pause |
-| 2026-12-14 | `d8e342d` | stories shared / Instagram pause |
-| 2026-12-14 | `5fcc572` | stories shared / Instagram pause |
-| 2026-12-14 | `32b0528` | powercut: notices written |
-| 2026-12-14 | `d851a3a` | stories shared / Instagram pause |
-| 2026-12-14 | `48b2ee7` | stories shared / Instagram pause |
-| 2026-12-14 | `e4fddc0` | autofix: corrected held news |
-| 2026-12-14 | `c4a2577` | stories shared / Instagram pause |
-| 2026-12-14 | `34f441a` | stories shared / Instagram pause |
-| 2026-12-14 | `f5144c8` | stories shared / Instagram pause |
-| 2026-12-14 | `4867b68` | stories shared / Instagram pause |
-| 2026-12-14 | `c27d0c3` | Fix posting, power cuts, reels, state saves and bridge security |
-| 2026-12-14 | `fa97717` | powercut: notices written |
-| 2026-12-14 | `bee2e21` | stories shared / Instagram pause |
-| 2026-12-14 | `638db31` | stories shared / Instagram pause |
-| 2026-12-14 | `893f399` | stories shared / Instagram pause |
-| 2026-12-14 | `15b0c75` | stories shared / Instagram pause |
-| 2026-12-14 | `ebe15d4` | stories shared / Instagram pause |
-| 2026-12-14 | `dc3b7a8` | autofix: corrected held news |
-| 2026-12-14 | `085eb1a` | stories shared / Instagram pause |
-| 2026-12-14 | `492ea67` | powercut: notices written |
-| 2026-12-14 | `e63bf4e` | stories shared / Instagram pause |
-| 2026-12-14 | `769856f` | stories shared / Instagram pause |
+| 2026-12-14 | `38a35ea` | Power cuts: a new substation on the same cut day is not an Instagram duplicate |
+| 2026-12-14 | `b9c9921` | stories shared / Instagram pause |
+| 2026-12-14 | `db982c3` | stories shared / Instagram pause |
+| 2026-12-14 | `a4df063` | stories shared / Instagram pause |
+| 2026-12-14 | `4ea5883` | autofix: corrected held news |
+| 2026-12-14 | `6d7f6c2` | stories shared / Instagram pause |
+| 2026-12-14 | `5d42f92` | stories shared / Instagram pause |
+| 2026-12-14 | `e644a36` | facebook RN-790 |
+| 2026-12-14 | `2b3195b` | posted RN-790 |
+| 2026-12-14 | `cc59f48` | stories shared / Instagram pause |
+| 2026-12-14 | `7c4822b` | stories shared / Instagram pause |
+| 2026-12-14 | `8739afe` | stories shared / Instagram pause |
+| 2026-12-14 | `587129b` | stories shared / Instagram pause |
+| 2026-12-14 | `081c238` | powercut: notices written |
+| 2026-12-14 | `925b340` | stories shared / Instagram pause |
+| 2026-12-14 | `f1cc882` | autofix: corrected held news |
+| 2026-12-14 | `dcecef1` | facebook RN-776 |
+| 2026-12-14 | `aaf5b17` | posted RN-776 |
+| 2026-12-14 | `8ac53a4` | media fallback (Cloudinary refused) media/20261214/6fa4ec75278b4166.jpg |
+| 2026-12-14 | `029cbdb` | media fallback (Cloudinary refused) media/20261214/59b0880e4c1df268.mp4 |
+| 2026-12-14 | `9dbd7df` | stories shared / Instagram pause |
+| 2026-12-14 | `3aa99d0` | powercut: notices written |
+| 2026-12-14 | `d1bf504` | stories shared / Instagram pause |
+| 2026-12-14 | `158da3c` | media fallback (Cloudinary refused) media/20261214/43ea5d836dceeeda.jpg |
+| 2026-12-14 | `0a50146` | stories shared / Instagram pause |
+| 2026-12-14 | `0eda101` | stories shared / Instagram pause |
+| 2026-12-14 | `8d70502` | facebook RN-789 |
+| 2026-12-14 | `043a341` | posted RN-789 |
+| 2026-12-14 | `da45086` | media fallback (Cloudinary refused) media/20261214/61ca26ce16363ea7.jpg |
+| 2026-12-14 | `bea19e5` | media fallback (Cloudinary refused) media/20261214/cb324bd0cf4d39e3.mp4 |
 <!-- recent-changes:end -->
