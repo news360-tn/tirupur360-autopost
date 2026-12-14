@@ -87,6 +87,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-15 | `edfacca` | Lowcar carousel: first comment uses the short text (fixes IndexError), tests updated for the short first comment |
+| 2026-12-14 | `1ff41c8` | stories shared / Instagram pause |
 | 2026-12-15 | `2afd203` | First comment back on, short: config switch, shorter comment text and test |
 | 2026-12-15 | `8d30e8b` | First comment back on, short: source + link, news date, one short line for sensitive news, DM line |
 | 2026-12-14 | `0ed7caa` | Workflows: state merge driver, always-saved posting records, red runs on lost saves, env-passed inputs, verify job, Actions for Node 24 |
@@ -115,6 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-14 | `be2906a` | stories shared / Instagram pause |
 | 2026-12-14 | `38a35ea` | Power cuts: a new substation on the same cut day is not an Instagram duplicate |
 | 2026-12-14 | `b9c9921` | stories shared / Instagram pause |
-| 2026-12-14 | `db982c3` | stories shared / Instagram pause |
-| 2026-12-14 | `a4df063` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
