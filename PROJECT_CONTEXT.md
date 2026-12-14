@@ -87,6 +87,25 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-15 | `8d30e8b` | First comment back on, short: source + link, news date, one short line for sensitive news, DM line |
+| 2026-12-14 | `0ed7caa` | Workflows: state merge driver, always-saved posting records, red runs on lost saves, env-passed inputs, verify job, Actions for Node 24 |
+| 2026-12-14 | `eae74e5` | stories shared / Instagram pause |
+| 2026-12-14 | `27b2060` | stories shared / Instagram pause |
+| 2026-12-14 | `8d94ce3` | stories shared / Instagram pause |
+| 2026-12-14 | `3f01194` | stories shared / Instagram pause |
+| 2026-12-14 | `0cb15ba` | stories shared / Instagram pause |
+| 2026-12-14 | `1ea6534` | stories shared / Instagram pause |
+| 2026-12-14 | `d545b10` | pick: written and posted |
+| 2026-12-14 | `76c67e8` | pick: picked news saved |
+| 2026-12-14 | `3463a99` | stories shared / Instagram pause |
+| 2026-12-14 | `5cd26a1` | pick: picked news saved |
+| 2026-12-14 | `7fa206d` | pick: list sent |
+| 2026-12-14 | `bf499b0` | stories shared / Instagram pause |
+| 2026-12-14 | `aa2d458` | stories shared / Instagram pause |
+| 2026-12-14 | `35a4aff` | stories shared / Instagram pause |
+| 2026-12-14 | `ab765e6` | stories shared / Instagram pause |
+| 2026-12-14 | `a1d8f99` | stories shared / Instagram pause |
+| 2026-12-14 | `8760274` | stories shared / Instagram pause |
 | 2026-12-14 | `480c7ae` | Rasipalan: built from 02:20, published every morning at 5:00 AM IST |
 | 2026-12-14 | `dec22ed` | stories shared / Instagram pause |
 | 2026-12-14 | `a3f3dcc` | stories shared / Instagram pause |
@@ -98,23 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-14 | `db982c3` | stories shared / Instagram pause |
 | 2026-12-14 | `a4df063` | stories shared / Instagram pause |
 | 2026-12-14 | `4ea5883` | autofix: corrected held news |
-| 2026-12-14 | `6d7f6c2` | stories shared / Instagram pause |
-| 2026-12-14 | `5d42f92` | stories shared / Instagram pause |
-| 2026-12-14 | `e644a36` | facebook RN-790 |
-| 2026-12-14 | `2b3195b` | posted RN-790 |
-| 2026-12-14 | `cc59f48` | stories shared / Instagram pause |
-| 2026-12-14 | `7c4822b` | stories shared / Instagram pause |
-| 2026-12-14 | `8739afe` | stories shared / Instagram pause |
-| 2026-12-14 | `587129b` | stories shared / Instagram pause |
-| 2026-12-14 | `081c238` | powercut: notices written |
-| 2026-12-14 | `925b340` | stories shared / Instagram pause |
-| 2026-12-14 | `f1cc882` | autofix: corrected held news |
-| 2026-12-14 | `dcecef1` | facebook RN-776 |
-| 2026-12-14 | `aaf5b17` | posted RN-776 |
-| 2026-12-14 | `8ac53a4` | media fallback (Cloudinary refused) media/20261214/6fa4ec75278b4166.jpg |
-| 2026-12-14 | `029cbdb` | media fallback (Cloudinary refused) media/20261214/59b0880e4c1df268.mp4 |
-| 2026-12-14 | `9dbd7df` | stories shared / Instagram pause |
-| 2026-12-14 | `3aa99d0` | powercut: notices written |
-| 2026-12-14 | `d1bf504` | stories shared / Instagram pause |
-| 2026-12-14 | `158da3c` | media fallback (Cloudinary refused) media/20261214/43ea5d836dceeeda.jpg |
 <!-- recent-changes:end -->
