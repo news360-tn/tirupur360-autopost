@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-13 | `9e17403` | rasipalan / கிளி ஜோசியம்: starts 5:00 AM IST (owner 14 Dec) - same content, format and sources |
-| 2026-12-13 | `60e6344` | stories shared / Instagram pause |
-| 2026-12-13 | `4085c01` | stories shared / Instagram pause |
-| 2026-12-13 | `858b4ac` | stories shared / Instagram pause |
-| 2026-12-13 | `1b87625` | stories shared / Instagram pause |
-| 2026-12-13 | `58834df` | stories shared / Instagram pause |
-| 2026-12-13 | `b746894` | stories shared / Instagram pause |
-| 2026-12-13 | `bf8b5d3` | stories shared / Instagram pause |
-| 2026-12-13 | `2787701` | stories shared / Instagram pause |
-| 2026-12-13 | `0c138ca` | stories shared / Instagram pause |
-| 2026-12-13 | `9fba9a9` | stories shared / Instagram pause |
-| 2026-12-13 | `e647bfc` | Remove one-time Tirupur cut workflow |
-| 2026-12-13 | `538dcd0` | stories shared / Instagram pause |
-| 2026-12-13 | `3535a32` | facebook RN-771 |
-| 2026-12-13 | `86be219` | posted RN-771 |
-| 2026-12-13 | `1e818a3` | stories shared / Instagram pause |
-| 2026-12-13 | `d1e368e` | One-time manual run: Tirupur Indira Nagar cut of Dinamalar 4402517 (owner 22:58) |
-| 2026-12-13 | `6ad52ad` | stories shared / Instagram pause |
-| 2026-12-13 | `14000bd` | stories shared / Instagram pause |
-| 2026-12-13 | `4c20d38` | Power-cut standard locked (owner 22:32): voice lists in one piece, long days split by substation, duplicates per area + day, neighbour listings / multi-district articles routed to their own page |
-| 2026-12-13 | `451c18d` | stories shared / Instagram pause |
-| 2026-12-13 | `b802d18` | stories shared / Instagram pause |
-| 2026-12-13 | `d668527` | autofix: corrected held news |
-| 2026-12-13 | `2698a4c` | stories shared / Instagram pause |
-| 2026-12-13 | `24270e0` | stories shared / Instagram pause |
-| 2026-12-13 | `e7261eb` | Remove the one-time power-cut workflows (done: RN-1182, RN-1183) |
-| 2026-12-13 | `96464ca` | Power cuts (owner 13 Dec 22:21): an article laid out by DISTRICT (Samayam 136694710: Salem, Coimbatore, Tiruppur, Pudukkottai) - each page writes only its own district's section; main area from the page's own place lists |
-| 2026-12-13 | `be39a5f` | stories shared / Instagram pause |
-| 2026-12-13 | `c212806` | Source links without their #fragment in captions, the Facebook text and the source comment (owner 13 Dec: '#district-section' showed as a hashtag) |
-| 2026-12-13 | `2b15981` | stories shared / Instagram pause |
+| 2026-12-14 | `f8d4b6d` | rasipalan: one outlet is enough from 05:30 + our own Swiss Ephemeris moon-transit source as second source; own data alone from 08:30 (owner 14 Dec) |
+| 2026-12-14 | `2b698ef` | facebook RN-775 |
+| 2026-12-14 | `d98d5db` | posted RN-775 |
+| 2026-12-14 | `6f4c479` | stories shared / Instagram pause |
+| 2026-12-14 | `1ef1633` | powercut: notices written |
+| 2026-12-14 | `9a2de05` | stories shared / Instagram pause |
+| 2026-12-14 | `c5ce443` | autofix: corrected held news |
+| 2026-12-14 | `de2560e` | facebook RN-773 |
+| 2026-12-14 | `cc8a799` | posted RN-773 |
+| 2026-12-14 | `b61edd8` | stories shared / Instagram pause |
+| 2026-12-14 | `959cb14` | stories shared / Instagram pause |
+| 2026-12-14 | `91ccd9f` | facebook RN-777 |
+| 2026-12-14 | `6f050e3` | posted RN-777 |
+| 2026-12-14 | `fae95b3` | stories shared / Instagram pause |
+| 2026-12-14 | `83f338d` | powercut: notices written |
+| 2026-12-14 | `c980ee2` | facebook RN-779 |
+| 2026-12-14 | `301d4c1` | posted RN-779 |
+| 2026-12-14 | `7ca03fa` | stories shared / Instagram pause |
+| 2026-12-14 | `8b6369a` | stories shared / Instagram pause |
+| 2026-12-14 | `7065a89` | facebook RN-774 |
+| 2026-12-14 | `c6fe23c` | posted RN-774 |
+| 2026-12-14 | `5d2f227` | stories shared / Instagram pause |
+| 2026-12-14 | `cd74a22` | autofix: corrected held news |
+| 2026-12-14 | `a94b72e` | powercut: notices written |
+| 2026-12-14 | `c2ed5a8` | stories shared / Instagram pause |
+| 2026-12-14 | `839d5cb` | facebook RN-772 |
+| 2026-12-14 | `8a84a00` | posted RN-772 |
+| 2026-12-14 | `afa230e` | stories shared / Instagram pause |
+| 2026-12-14 | `797a2f5` | stories shared / Instagram pause |
+| 2026-12-14 | `cbf9871` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
