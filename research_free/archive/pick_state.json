@@ -339,7 +339,8 @@
    "power_cut": false,
    "listed_at": "2026-12-14T04:33:58.689806+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-14T08:43:46.385485+05:30"
+   "picked_at": "2026-12-14T08:43:46.385485+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 {\"type\":\"error\",\"error\":"
   },
   "Cc5d1a95": {
    "id": "Cc5d1a95",
@@ -458,7 +459,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-14T08:41:30.460218+05:30",
-   "picked_at": "2026-12-14T08:43:46.385481+05:30"
+   "picked_at": "2026-12-14T08:43:46.385481+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
   },
   "C24089a6": {
    "id": "C24089a6",
@@ -472,7 +474,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-14T08:41:30.460218+05:30",
-   "picked_at": "2026-12-14T08:43:46.385483+05:30"
+   "picked_at": "2026-12-14T08:43:46.385483+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
   },
   "C9d4c017": {
    "id": "C9d4c017",
@@ -1532,7 +1535,12 @@
     "C1944992",
     "C24089a6",
     "Cf72d00c"
-   ]
+   ],
+   "refused": {
+    "Cf72d00c": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 {\"type\":\"error\",\"error\":",
+    "C24089a6": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques",
+    "C1944992": "not filed: all free models failed: no free model answered: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Reques"
+   }
   }
  },
  "retry": {},
