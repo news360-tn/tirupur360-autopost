@@ -3,8 +3,8 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/youth-gets-life-term-for-killing-friend/4403630",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/there-is-no-drainage-in-the-weekly-market/4403376",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/drug-testing-with-the-help-of-a-dog/4403650",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/railway-awareness-through-qr-line/4403628",
   "candidate filter: collected=2",
   "to write: 2 Tirupur district candidates (max 2 stories)",
   "round: top 2 of 2 candidates",
@@ -14,177 +14,176 @@
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 76 min",
+  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min",
   "filed: 2 Tirupur district stories (target 2), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":2,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok gemini/gemini-3.6-flash (50s)",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
-  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~20585 tokens, model takes 4096 - not sent",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3057 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3115 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
+  "ok anthropic/claude-haiku-5-5",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~20975 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3373 tokens, model takes 4096 - not sent",
-  "ok anthropic/claude-haiku-5-5",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3424 tokens, model takes 4096 - not sent",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3321 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/allam-2-7b: groq allam-2-7b 503: {\"error\":{\"message\":\"Service unavailable. Visit https://groqstatus.com/ to see if there is an activ",
-  "fail groq/allam-2-7b: groq allam-2-7b 503: {\"error\":{\"message\":\"Service unavailable. Visit https://groqstatus.com/ to see if there is an activ",
-  "switching away from groq/allam-2-7b for 10 min",
-  "ok anthropic/claude-haiku-5-5",
-  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
-  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5"
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok groq/openai/gpt-oss-20b (1s)"
  ],
  "stories": [
   {
-   "tamil_headline": "திருப்பூரில் வாலிபர் கொலை: நண்பருக்கு ஆயுள் தண்டனை",
-   "english_headline": "Tiruppur: friend gets life imprisonment for killing young migrant worker",
+   "tamil_headline": "அவிநாசி புதிய பஸ் ஸ்டாண்டில் மோப்ப நாய் உதவியுடன் போதைப்பொருள் சோதனை",
+   "english_headline": "Sniffer dog drug check at Avinashi new bus stand; no drugs found",
    "category": "Crime & Safety",
-   "location": "Tiruppur, Tirupur district",
+   "location": "Avinashi, Tirupur district",
    "importance": "Medium",
    "scope": "local",
    "post_to": "Tirupur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "தீர்ப்பு",
-    "loc": "திருப்பூர்",
-    "hl1": "திருப்பூரில் வாலிபரைக் நண்பருக்கு ஆயுள்",
-    "hl2": "நீதிமன்றம் தீர்ப்பு",
+    "cat": "போதைப்பொருள் சோதனை",
+    "loc": "அவிநாசி",
+    "hl1": "அவிநாசியில் போதைப்பொருள் சோதனை",
+    "hl2": "போதைப்பொருள் சிக்கவில்லை",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "எங்கே சோதனை?",
       "lines": [
-       "அசாம் மாநிலத்தைச் சேர்ந்த ஆகாஷ் வாங்க்ரா, <b>25</b> வயது",
-       "திருப்பூர் சிறுபூலுவபட்டி ரங்கநாதபுரத்தில் நடந்தது",
-       "பனியன் நிறுவனத்தில் வேலை செய்து வந்தார்"
+       "அவிநாசி புதிய பஸ் ஸ்டாண்ட் உள்ளிட்ட பகுதிகளில் சோதனை",
+       "போதைப்பொருள் தடுப்புப் பிரிவு போலீசார் நடத்தினர்",
+       "மோப்ப நாய் மேக்ஸ் உதவியுடன் சோதனை"
       ]
      },
      {
-      "title": "எப்போது, எப்படி?",
+      "title": "என்ன சோதனை?",
       "lines": [
-       "கடந்த ஆண்டு <b>அக். 11</b> இரவு நடந்தது",
-       "பணம் கொடுக்கல் வாங்கல் தகராறில் நண்பர் காய்கறி வெட்டும்",
-       "தடுக்க முயன்ற நண்பர் பிக்கி பிரோஜாவும் குத்தப்பட்டார்"
+       "<b>டிசம்பர் 14</b> அன்று எஸ்.ஐ. அய்யாசாமி தலைமையில் சோதனை",
+       "நிறுத்தப்பட்டிருந்த பஸ்கள், பயணிகள் உடமைகள், கடைகளில் சோதனை",
+       "சைக்கிள் ஸ்டாண்ட், வணிக வளாகங்களிலும் சோதனை"
       ]
      },
      {
-      "title": "கைது, தீர்ப்பு",
+      "title": "முடிவு என்ன?",
       "lines": [
-       "15 வேலம்பாளையம் போலீசார் வழக்குப்பதிவு செய்து",
-       "திருப்பூர் முதலாவது கூடுதல் மாவட்ட நீதிமன்றம் <b>ஆயுள்",
-       "நீதிபதி பாலு தீர்ப்பளித்தார்"
+       "இன்றைய சோதனையில் போதைப்பொருட்கள் எதுவும் சிக்கவில்லை",
+       "இதுபோன்ற சோதனைகள் முன்னறிவிப்பின்றி நடக்கும்",
+       "போலீசார் தெரிவித்தனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "திருப்பூரில் வாலிபரைக் கொலை செய்த நண்பருக்கு ஆயுள் தண்டனை விதிக்கப்பட்டுள்ளது. அசாம் மாநிலத்தைச் சேர்ந்த ஆகாஷ் வாங்க்ரா இளைஞர், திருப்பூர் சிறுபூலுவபட்டி ரங்கநாதபுரத்தில் தங்கி பனியன் நிறுவனத்தில் வேலை செய்து வந்தார். கடந்த ஆண்டு அக்டோபர் 11ஆம் தேதி இரவு வேலை முடிந்து அறைக்கு வெளியே நின்றபோது, நண்பர் அனில்கேர்கட்டா, பணம் கொடுக்கல் வாங்கல் தொடர்பாக வாக்குவாதம் செய்தார். ஆத்திரமடைந்த அவர் காய்கறி வெட்டும் கத்தியால் ஆகாஷைக் குத்தினார். தடுக்க முயன்ற மற்றொரு நண்பர் பிக்கி பிரோஜாவையும் குத்தினார். இதில் ஆகாஷ் உயிரிழந்தார். 15 வேலம்பாளையம் போலீசார் வழக்குப்பதிவு செய்து அனில்கேர்கட்டாவைக் கைது செய்தனர். திருப்பூர் முதலாவது கூடுதல் மாவட்ட நீதிமன்றத்தில் வழக்கு விசாரணை நடைபெற்றது. நீதிபதி பாலு குற்றவாளிக்கு ஆயுள் தண்டனை விதித்து தீர்ப்பளித்தார். அரசு தரப்பில் வக்கீல் கிருபாகரன் ஆஜரானார். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 திருப்பூரில் வாலிபரைக் கொன்ற நண்பருக்கு ஆயுள் தண்டனை\n👮 15 வேலம்பாளையம் போலீசார் வழக்குப்பதிவு செய்து அனில்கேர்கட்டாவைக் கைது செய்தனர்.\n\n📰 முழு விவரம்:\nஅசாம் மாநிலத்தைச் சேர்ந்த ஆகாஷ் வாங்க்ரா, திருப்பூர் சிறுபூலுவபட்டி ரங்கநாதபுரத்தில் உள்ள விடுதியில் தங்கி பனியன் நிறுவனத்தில் வேலை செய்து வந்தார்.\nகடந்த ஆண்டு அக். 11ஆம் தேதி இரவு வேலை முடிந்து அறைக்கு வெளியே நின்றிருந்தபோது, அதே மாநிலத்தைச் சேர்ந்த நண்பர் அனில்கேர்கட்டா, பணம் கொடுக்கல் வாங்கல் தொடர்பாக ஆகாஷுடன் வாக்குவாதம் செய்தார்.\nஆத்திரமடைந்த அவர் காய்கறி வெட்டும் கத்தியால் ஆகாஷைக் குத்தினார். தடுக்க முயன்ற நண்பர் பிக்கி பிரோஜாவையும் குத்தினார். இதில் ஆகாஷ் உயிரிழந்தார்.\n\n⚖️ திருப்பூர் முதலாவது கூடுதல் மாவட்ட நீதிமன்றத்தில் நடந்த விசாரணையில், குற்றவாளிக்கு ஆயுள் தண்டனை விதித்து நீதிபதி பாலு தீர்ப்பளித்தார். அரசு தரப்பில் வக்கீல் கிருபாகரன் ஆஜரானார்.\nTiruppur man gets life term for killing friend | Tiruppur news\n📍 திருப்பூர், திருப்பூர் மாவட்டம் | 14 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர் #கொலை",
-   "prompts": "A Tamil Nadu police sub-inspector in khaki stands at the gate of a plain two-storey lodging house in Ranganathapuram, Tiruppur, with a row of tin-roofed rooms and a narrow concrete courtyard behind him, as a few migrant workers in simple shirts and lungis stand quietly at a distance, seen from behind. Late evening after a night shift, with a faint yellow street light and a dim sky over the industrial area. Several sewing-machine workshop buildings and a lorry partly visible at the road end. The atmosphere is sombre, with no violence shown. Camera at eye level, 35 mm lens, wide enough to show the lodging house entrance, the courtyard and the police presence in the frame. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up on a plain wooden table inside a police station room, where a seized kitchen vegetable-cutting knife with a plain steel blade and a wooden handle lies beside a neatly stacked file of case papers. Behind it, a blurred police constable in khaki uniform stands at a distance with his back to the camera. Fluorescent tube light overhead, a grey painted wall and a calendar-less notice board in the background. The knife is clearly the focus, showing the everyday nature of the weapon. Shot at slightly high angle, 50 mm lens, shallow depth of field. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/youth-gets-life-term-for-killing-friend/4403630",
-   "published": "2026-12-14T20:12:36+05:30",
+   "reel_script": "அவிநாசி புதிய பஸ் ஸ்டாண்டில் போதைப்பொருள் சோதனை நடைபெற்றது. டிசம்பர் 14ஆம் தேதி போதைப்பொருள் தடுப்புப் பிரிவு போலீசார் மோப்ப நாய் உதவியுடன் சோதனை நடத்தினர். எஸ்.ஐ. அய்யாசாமி தலைமையிலான போலீசார் நிறுத்தப்பட்டிருந்த பஸ்கள், பயணிகளின் உடமைகள் மற்றும் கடைகளில் சோதனை செய்தனர். தொடர்ந்து சைக்கிள் ஸ்டாண்ட் மற்றும் வணிக வளாகங்களிலும் சோதனை நடைபெற்றது. திருப்பூர் மாவட்டத்தில் போதைப்பொருள் புழக்கத்தைக் கட்டுப்படுத்த இத்தகைய சோதனைகள் தொடர்ந்து நடைபெறுகின்றன. இன்றைய சோதனையில் போதைப்பொருட்கள் எதுவும் சிக்கவில்லை. இதுபோன்ற சோதனைகள் முன்னறிவிப்பின்றி எப்போது வேண்டுமானாலும் நடத்தப்படும் என போலீசார் தெரிவித்தனர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 அவிநாசி புதிய பஸ் ஸ்டாண்டில் மோப்ப நாய் உதவியுடன் போதைப்பொருள் சோதனை\n📍 இடம்: அவிநாசி புதிய பஸ் ஸ்டாண்ட், திருப்பூர் மாவட்டம்\n🗓️ நாள்: டிசம்பர் 14, 2026\n👮 நடவடிக்கை: போதைப்பொருள் தடுப்புப் பிரிவு போலீசாரின் தொடர் சோதனை\n\n📰 முழு விவரம்:\nஅவிநாசி புதிய பஸ் ஸ்டாண்ட் உள்ளிட்ட பகுதிகளில் போதைப்பொருள் தடுப்புப் பிரிவு போலீசார் மோப்ப நாய் உதவியுடன் சோதனை நடத்தினர்.\nடிசம்பர் 14ஆம் தேதி எஸ்.ஐ. அய்யாசாமி தலைமையிலான போலீசார், மோப்ப நாய் மேக்ஸ் உதவியுடன் நிறுத்தப்பட்டிருந்த பஸ்கள், பயணிகளின் உடமைகள் மற்றும் கடைகளில் சோதனை செய்தனர்.\nசைக்கிள் ஸ்டாண்ட் மற்றும் வணிக வளாகங்களிலும் சோதனை நடைபெற்றது.\nஇன்றைய சோதனையில் போதைப்பொருட்கள் எதுவும் சிக்கவில்லை.\nஇதுபோன்ற சோதனைகள் முன்னறிவிப்பின்றி எப்போது வேண்டுமானாலும் நடத்தப்படும் என போலீசார் தெரிவித்தனர்.\n\nAvinashi sniffer dog drug check at bus stand | Tiruppur news\n📍 அவிநாசி, திருப்பூர் மாவட்டம் | 14 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Avinashi #TiruppurNews #திருப்பூர்",
+   "prompts": "A khaki-uniformed Tamil Nadu police sub-inspector stands beside a black-and-tan sniffer dog at the Avinashi New Bus Stand in Tirupur district, as the dog sniffs along the side of a parked TNSTC bus while its handler holds the leash. The bus bay is busy but orderly, with parked red-and-white government buses, a commercial complex with shop shutters and signboard-free storefronts in the background, and a few passengers standing back with their travel bags held close. Two other constables in khaki stand near the bus door watching attentively, and a row of cycles is parked at the cycle stand further along the frame. It is bright daylight in the early afternoon with a clear sky. Shot at eye level from about 10 metres back with a 35 mm lens, wide enough to show the full bus bay, the police team, the parked buses and the commercial complex behind them, with the people seen from behind or in soft focus. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up detail of a police handler's hand holding the leash of a sniffer dog as it sniffs the open zip of a passenger's cloth travel bag placed on the concrete floor of a bus stand bay. Beside the bag, a pair of worn rubber slippers and a steel water bottle sit on the ground, and the edge of a khaki police trouser and boot is visible at the frame's left. Behind them, the side panel and tyre of a parked TNSTC bus are slightly out of focus, showing the bus bay setting. Natural daylight from above, shallow depth of field at about 35 mm, eye level, tight framing on the bag, dog's nose and hands, with no faces visible and no text or labels on any item. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/drug-testing-with-the-help-of-a-dog/4403650",
+   "published": "2026-12-14T20:32:02+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261214/073ab851ca84cf5b.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261214/20d8ec3712f60b43.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "திருப்பூர் ரயில் நிலையத்தில் கியூஆர் கோடு விழிப்புணர்வு பலகை",
+   "english_headline": "QR code awareness board at Tiruppur railway station warns passengers against train thieves",
+   "category": "Crime & Safety",
+   "location": "Tiruppur railway station, Tiruppur district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Tirupur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "ரயில் பாதுகாப்பு",
+    "loc": "திருப்பூர் ரயில் நிலையம்",
+    "hl1": "திருப்பூர் நிலையத்தில் விழிப்புணர்வு",
+    "hl2": "கியூஆர் கோடு ஸ்கேன்",
+    "slides": [
+     {
+      "title": "புதிய அறிவிப்பு",
+      "lines": [
+       "ரயில் நிலைய பிளாட்பாரத்தில் அறிவிப்பு பலகை",
+       "தமிழ், ஹிந்தி, மலையாளம், ஆங்கிலத்தில் தகவல்",
+       "‘ரயில் திருடர்களிடம் ஜாக்கிரதை’ என எச்சரிக்கை"
+      ]
+     },
+     {
+      "title": "கியூஆர் கோடில்",
+      "lines": [
+       "திருட்டு முறைகள் குறித்த விவரங்கள்",
+       "பையின் ஜிப்பை திறக்காமல் திருடும் முறை",
+       "ஆர்.பி.எப். அலுவலர்களைத் தொடர்பு கொள்ளும் வழி"
+      ]
+     },
+     {
+      "title": "உதவி எண்",
+      "lines": [
+       "ரயில்வே பாதுகாப்புப் படை உதவி எண்",
+       "<b>95009 56726</b>",
+       "பயணத்தின்போது பிரச்னை என்றால் அழையுங்கள்"
+      ]
+     },
+     {
+      "title": "பயணிகளுக்கு",
+      "lines": [
+       "நள்ளிரவு, அதிகாலையில் உடைமைகளை அருகிலேயே வையுங்கள்",
+       "சந்தேகப்படும்படி யாராவது நடந்தால் உடனே",
+       "தூக்கத்தில் அலட்சியமாக இருக்க வேண்டாம்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "திருப்பூர் ரயில் நிலையத்தில் புதிய விழிப்புணர்வு பலகை வைக்கப்பட்டுள்ளது. பிளாட்பாரத்தில் ‘ரயில் திருடர்களிடம் ஜாக்கிரதை’ என எச்சரிக்கும் அறிவிப்பு பலகை உள்ளது. தமிழ், ஹிந்தி, மலையாளம், ஆங்கிலம் ஆகிய நான்கு மொழிகளில் தகவல்கள் உள்ளன. அதில் உள்ள கியூஆர் கோடை ஸ்கேன் செய்தால் திருட்டு சம்பவங்கள் குறித்த விவரங்களை அறிந்துகொள்ளலாம். பையின் ஜிப்பைத் திறக்காமலேயே பொருட்களைத் திருடும் முறைகள் குறித்தும் விளக்கப்பட்டுள்ளது. பயணத்தின்போது பிரச்னை ஏற்பட்டால் ஆர்.பி.எப். அலுவலர்களைத் தொடர்பு கொள்ளலாம். ரயில்வே பாதுகாப்புப் படையின் உதவி எண்ணும் அதில் இடம்பெற்றுள்ளது. நள்ளிரவு, அதிகாலை நேரங்களில் உடைமைகளை அருகிலேயே வைத்துக்கொள்ளுமாறு ரயில்வே போலீசார் அறிவுறுத்தினர். சந்தேகப்படும்படி யாராவது நடந்தால் உடனே போலீசாருக்குத் தெரிவிக்க வேண்டும். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚆 திருப்பூர் ரயில் நிலையத்தில் கியூஆர் கோடு விழிப்புணர்வு பலகை\n📞 ரயில்வே பாதுகாப்புப் படை உதவி எண்: 95009 56726\n👮 ரயில்வே போலீசார் அறிவுறுத்தல்: நள்ளிரவு, அதிகாலையில் பயணிகள் தங்கள் உடைமைகளை அருகிலேயே வைத்துக்கொள்ள வேண்டும். சந்தேகப்படும்படி யாராவது நடந்தால் தாமதிக்காமல் போலீசாருக்குத் தெரிவிக்க வேண்டும்.\n📍 இடம்: திருப்பூர், ரயில்வே ஸ்டேஷன்\n🔖 இந்த விவரங்களை Save செய்து வைத்துக்கொள்ளுங்கள்.\n\n📰 முழு விவரம்:\nதிருப்பூர் ரயில் நிலைய பிளாட்பாரத்தில் ‘ரயில் திருடர்களிடம் ஜாக்கிரதை’ என எச்சரிக்கும் அறிவிப்பு பலகை வைக்கப்பட்டுள்ளது. தமிழ், ஹிந்தி, மலையாளம், ஆங்கிலத்தில் தகவல்கள் உள்ளன.\nகியூஆர் கோடை ஸ்கேன் செய்தால் ரயில்களில் பயணிகள் அசந்த நேரத்தில் நடக்கும் திருட்டு சம்பவங்கள் குறித்த விவரங்களை அறிந்துகொள்ளலாம். பையின் ஜிப்பைத் திறக்காமலேயே பொருட்களைத் திருடும் முறைகளும், பயணத்தின்போது பிரச்னை ஏற்பட்டால் ஆர்.பி.எப். அலுவலர்களைத் தொடர்பு கொள்ளும் வழியும் உள்ளன.\n\nTiruppur railway station QR code theft awareness board | Tiruppur news\n📍 திருப்பூர் ரயில் நிலையம், திருப்பூர் மாவட்டம் | 14 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர் #ரயில்",
+   "prompts": "A QR code awareness board stands on the platform of Tiruppur railway station, its glossy surface reflecting the morning light. The board, a rectangular slab of weather‑proof material, bears a large QR code and multilingual warnings in Tamil, Hindi, Malayalam and English, urging passengers to scan for theft tips. In the background, a few commuters in khaki police uniforms and casual travelers move along the platform, their silhouettes framed by the station’s concrete pillars and the overhead electric lines. The scene is captured at eye level, 35mm, with a wide enough angle to show the station’s typical layout of benches, ticket counters and the platform edge. The lighting is natural daylight, with a clear sky and no visible weather effects. This image conveys the installation of a safety measure at the railway station. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close‑up of the QR code awareness board focuses on the high‑contrast QR code and the surrounding multilingual text. The board’s surface is matte, with a subtle shadow from a nearby pole. The QR code is crisp, its black squares arranged in a square grid, ready to be scanned by a smartphone. The text in Tamil, Hindi, Malayalam and English is printed in bold, but the camera captures only the colors and shapes, not the readable words. The background shows a faint blur of the platform and a few distant commuters. The shot is taken at eye level, 35mm, with a shallow depth of field that isolates the board, emphasizing its role as a warning tool on the platform. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/railway-awareness-through-qr-line/4403628",
+   "published": "2026-12-14T20:12:31+05:30",
    "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
    "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261214/2a68d0418e839ce2.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261214/726447e728078cf4.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "உடுமலை அருகே பெதப்பம்பட்டி வாரச்சந்தையில் வடிகால் இல்லை: ரோட்டில் மழைநீர் தேங்கி வாகன ஓட்டிகள் அவதி",
-   "english_headline": "Lack of storm water drain at Pedappampatti weekly market near Udumalaipettai causes road waterlogging during rains",
-   "category": "Civic Issues",
-   "location": "Pedappampatti, Udumalai taluk, Tirupur district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Tirupur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "வடிகால் புகார்",
-    "loc": "பெதப்பம்பட்டி, உடுமலை",
-    "hl1": "பெதப்பம்பட்டி வடிகால் வசதியில்லை",
-    "hl2": "ரோட்டில் மழைநீர் தேங்கி அவதி",
-    "slides": [
-     {
-      "title": "என்ன பிரச்சினை?",
-      "lines": [
-       "உடுமலை அருகே பெதப்பம்பட்டி வாரச்சந்தை பகுதி",
-       "செஞ்சேரிமலை ரோட்டில் <b>வடிகால் வசதியில்லை</b>",
-       "மழைக்காலங்களில் அப்பகுதி மக்கள் பாதிப்பு"
-      ]
-     },
-     {
-      "title": "மக்கள் அவதி",
-      "lines": [
-       "கண்டியம்மன் கோவில் பகுதியிலிருந்து வரும் நீர் தேங்குகிறது",
-       "சில நேரங்களில் <b>கழிவுநீரும் கலந்து</b> ரோட்டில் செல்கிறது",
-       "இருசக்கர வாகன ஓட்டிகள் செல்ல முடியாத நிலை"
-      ]
-     },
-     {
-      "title": "மக்கள் கோரிக்கை",
-      "lines": [
-       "அதிகாரிகளுக்கு அப்பகுதி மக்கள் புகார் அளித்துள்ளனர்",
-       "<b>நெடுஞ்சாலைத்துறை</b> மற்றும் ஊராட்சி நிர்வாகம் இணைய வேண்டும்",
-       "உடனடியாக <b>வடிகால் அமைக்க</b> மக்கள் வலியுறுத்தல்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "உடுமலை அருகே பெதப்பம்பட்டி வாரச்சந்தை பகுதியில் வடிகால் இல்லாததால் மழைக்காலத்தில் ரோட்டில் நீர் தேங்குகிறது. குடிமங்கலம் ஒன்றியம் பெதப்பம்பட்டியில் செஞ்சேரிமலை ரோட்டில் வாரச்சந்தை செயல்பட்டு வருகிறது. இச்சந்தை அருகே கண்டியம்மன் கோவில் உள்ளிட்ட மேற்கு பகுதியில் இருந்து வரும் மழைநீர் ரோட்டிலேயே தேங்கி நிற்கிறது. செஞ்சேரிமலை ரோட்டில் கனரக போக்குவரத்து அதிகளவில் உள்ளது. சில நேரங்களில் மழைநீருடன் கழிவுநீரும் கலந்து செல்வதால் வாகன ஓட்டிகள் சிரமப்படுகின்றனர். இதனால் இருசக்கர வாகனங்கள் செல்ல முடியாமல் விபத்து அபாயமும் ஏற்படுகிறது. இதுகுறித்து அப்பகுதி மக்கள் அதிகாரிகளுக்கு புகார் தெரிவித்துள்ளனர். நெடுஞ்சாலைத்துறையும் சோமவாரப்பட்டி ஊராட்சி நிர்வாகமும் இணைந்து அங்கு வடிகால் அமைக்க நடவடிக்கை எடுக்க வேண்டும் என மக்கள் வலியுறுத்தியுள்ளனர். விவசாயிகள், வெளியூர் பயணிகளுக்கு இந்த தகவலை அனுப்புங்கள். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌊 உடுமலை அருகே பெதப்பம்பட்டி வாரச்சந்தையில் வடிகால் இல்லை - ரோட்டில் நீர் தேங்கி வாகன ஓட்டிகள் அவதி\n📍 இடம்: பெதப்பம்பட்டி, உடுமலை\nℹ️ மக்கள் கவனத்திற்கு: மழைக்காலத்தில் செஞ்சேரிமலை ரோட்டில் வாகன ஓட்டிகள் எச்சரிக்கையுடன் செல்லவும்.\n📢 விவசாயிகள், வெளியூர் பயணிகளுக்கு இந்த தகவலை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nஉடுமலை அருகே குடிமங்கலம் ஒன்றியம், பெதப்பம்பட்டியில் செஞ்சேரிமலை ரோட்டில் வாரச்சந்தை செயல்பட்டு வருகிறது. இச்சந்தை வளாகத்தின் அருகில் மழைநீர் ரோட்டைக் கடக்க வடிகால் வசதி இல்லாததால் மழைக்காலங்களில் மக்கள் பாதிக்கப்படுகின்றனர். செஞ்சேரிமலை ரோட்டில் கனரக போக்குவரத்து அதிகமாக உள்ள நிலையில், கண்டியம்மன் கோவில் உட்பட மேற்கு பகுதியிலிருந்து வரும் மழைநீர் ரோட்டிலேயே தேங்கி நிற்கிறது. சில நேரங்களில் கழிவுநீரும் கலந்து செல்வதால் இருசக்கர வாகன ஓட்டிகள் செல்ல முடியாமல் சிரமப்படுகின்றனர். இதனால் விபத்துகளும் ஏற்பட வாய்ப்புள்ளது. இதுகுறித்து அப்பகுதி மக்கள் அதிகாரிகளுக்கு புகார் தெரிவித்துள்ளனர். எனவே, நெடுஞ்சாலைத்துறையினரும், சோமவாரப்பட்டி ஊராட்சி நிர்வாகத்தினரும் இணைந்து பெதப்பம்பட்டி சந்தை பகுதியில் வடிகால் அமைக்க நடவடிக்கை எடுக்க வேண்டும் என மக்கள் வலியுறுத்தியுள்ளனர்.\n\nPedappampatti weekly market road flooded due to lack of storm water drain | Tiruppur news\n📍 பெதப்பம்பட்டி, திருப்பூர் மாவட்டம் | 14 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Udumalaipettai #மழை #திருப்பூர்",
-   "prompts": "A stretch of road beside the Pedappampatti weekly market in a Tamil Nadu village-town is covered with rainwater, and a two-wheeler rider and a lorry slowly wade through the flooded tarmac during a monsoon downpour. On one side stand market stall tarpaulins and rows of simple open stalls, with a few vendors and shoppers seen from behind under umbrellas and plastic sheets. Further along, a small temple gopuram of the Kandiyamman temple rises above the low roofs, partly hidden by rain. The grey overcast sky, wet asphalt reflecting the light and muddy edges of the road show the waterlogging clearly. The time is daytime under dull monsoon light. Taken from eye level at about 35 mm, wide enough to show the market, the road and the flooded lane. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the edge of a flooded village road where rainwater spreads across the cracked tarmac and collects in a shallow pool beside a broken, open concrete edge with no proper storm water drain. Muddy, dirty water with a faint greyish tinge sits in the depression, with a few plastic bags and wet leaves floating on the surface. Two pairs of rubber slippers and the front wheel of a two-wheeler are visible at the very edge of the frame, partly submerged. Grey overcast light, wet dark asphalt and mud define the scene. Taken from slightly above, at about 35 mm, close enough to show the water, the missing drain and the road surface in detail. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/there-is-no-drainage-in-the-weekly-market/4403376",
-   "published": "2026-12-14T18:27:07+05:30",
-   "verification": "DRAFT (gemini/gemini-3.6-flash) - fact-check: no problems found",
-   "note": "free-model draft gemini/gemini-3.6-flash, 1 attempt(s), 0 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261214/4409c5d2a34fdb91.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261214/ebd0c09b86a6e7ce.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261214/7104b574334e8488.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261214/7d6a1ca6e72c78ac.jpg#ai"
    ]
   }
  ]
