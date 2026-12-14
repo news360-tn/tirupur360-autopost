@@ -3755,3 +3755,91 @@ filed: 1 Tirupur district stories (target 1), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":0,"updated":1} 
 stories: 1
+writing [N]: திருப்பூர் மாவட்டத்தில் நாளை மின்தடை: ** (காலை 9.00 மணி முதல
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2753 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2753 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The draft states the power cut is on 'டிசம்பர் 16' (December 16) in the headline, reel_script and caption, but the article only says 'நாளை' (tomorrow) with no date; the date is not in the article.
+  The draft says the 9.00-2.00 timing applies to Thaluthalai and Thondamandurai and 10.00-3.00 to the other areas, but the article's timing bracket is ambiguous about which timing goes with which areas (both timings are listed in parallel with the same areas, so the assignment is invented).
+  The reel_script says the cut covers 'தளுதலை, தொண்டமந்துறை உட்பட 15 பகுதிகள்' – the article lists 2 main areas plus 13 others, so the total count of 15 is consistent, but the caption and reel also state the Krishnapuram substation covers all areas, which the article only links to Thaluthalai/Thondamandurai as the substation line.
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The draft states the power cut is on 'டிசம்பர் 16' (December 16) in the headline, reel_script and caption, but the article only says 'நாளை' (tomorrow) with no date; the date is not in the article.
+  fact-check: The draft says the 9.00-2.00 timing applies to Thaluthalai and Thondamandurai and 10.00-3.00 to the other areas, but the article's timing bracket is ambiguous about which timing goes with which areas (both timings are listed in parallel with the same areas, so the assignment is invented).
+  fact-check: The reel_script says the cut covers 'தளுதலை, தொண்டமந்துறை உட்பட 15 பகுதிகள்' – the article lists 2 main areas plus 13 others, so the total count of 15 is consistent, but the caption and reel also state the Krishnapuram substation covers all areas, which the article only links to Thaluthalai/Thondamandurai as the substation line.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script leaves out the headline's key number(s) 15 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'தளுதலை' and the news itself, e.g. 'தளுதலை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2776 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2776 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script and slides_spec state the date as 16 December (டிசம்பர் 16), but the article never states a calendar date; it only says 'நாளை' (tomorrow), so the date is an invented detail.
+  The reel_script and caption say the power cut is for 'பராமரிப்புப் பணி' (maintenance work), but the article gives no reason for the outage; the cause is invented.
+  The reel_script says the outage is in the 'கிருஷ்ணாபுரம் 110/22 கேவி துணை மின் நிலையத்தின் கீழ் உள்ள பகுதிகள்', which is a claim not made in the article; the article only lists Krishnapuram as the substation in the area header, so this is a mild embellishment, though it closely follows the source.
+  The reel_script says the 10 AM to 3 PM timing applies to 'சில பகுதிகள்' (some areas) and the article's timing is split between two listings, but the reel_script fails to clearly state that the 10–3 timing applies to the listed areas as the article does; the slides_spec labels it 'வேறு பகுதிகளுக்கு' (other areas) which is not stated in the article.
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script and slides_spec state the date as 16 December (டிசம்பர் 16), but the article never states a calendar date; it only says 'நாளை' (tomorrow), so the date is an invented detail.
+  fact-check: The reel_script and caption say the power cut is for 'பராமரிப்புப் பணி' (maintenance work), but the article gives no reason for the outage; the cause is invented.
+  fact-check: The reel_script says the outage is in the 'கிருஷ்ணாபுரம் 110/22 கேவி துணை மின் நிலையத்தின் கீழ் உள்ள பகுதிகள்', which is a claim not made in the article; the article only lists Krishnapuram as the substation in the area header, so this is a mild embellishment, though it closely follows the source.
+  fact-check: The reel_script says the 10 AM to 3 PM timing applies to 'சில பகுதிகள்' (some areas) and the article's timing is split between two listings, but the reel_script fails to clearly state that the 10–3 timing applies to the listed areas as the article does; the slides_spec labels it 'வேறு பகுதிகளுக்கு' (other areas) which is not stated in the article.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2912 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2912 tokens, model takes 4096 - not sent
+cut share: headline, English headline time, voice (owner form), caption, cover hl1/hl2/loc - திருப்பூர் மாவட்டத்தில் நாளை (டிசம்பர் 16) மின்தடை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261215-0525","first":"RN-799"}
+posting job started at once
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://tamil.samayam.com/tamil-nadu/news/power-outage-across-tamilnadu-on-december-15-2026-due-to-maintenance-work/articleshow/136742849.cms#district-section
+candidate filter: collected=1
+to write: 1 Tirupur district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Tirupur; time left 39 min
+try (N) manual=True: https://tamil.samayam.com/tamil-nadu/news/power-outage-acros
+auto images: 0 of 1 stories ({})
+posting job started at once
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 37 min
+filed: 1 Tirupur district stories (target 1), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":1,"updated":0} 
+stories: 1
