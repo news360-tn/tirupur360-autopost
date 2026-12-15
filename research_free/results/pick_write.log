@@ -1,12 +1,15 @@
-writing [N]: அவிநாசி கோவில் உண்டியலில் ரூ.27.94 லட்சம் காணிக்கை
-writing [N]: மடத்துக்குளத்தில் ஆய்வு முகாம் டிச. 16, 17 ல் நடக்கிறது
+writing [N]: டிச.17 ஆம் தேதி மின் நிறுத்தம்: திருப்பூர்
+writing [N] cut day 2026-12-17: டிச.17 ஆம் தேதி மின் நிறுத்தம்: திருப்பூர்
+writing [N]: இடமாற்றம் செய்யப்பட்ட ‘யு டர்ன்’ பல்லடம் ரோட்டில் தொடரும் அவ
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-writing [N]: தென்னை மரங்களுக்கு காப்பீடு திட்டம்: தோட்டக்கலைத்துறை அழைப்ப
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -17,196 +20,176 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.6-flash: Expecting ',' delimiter: line 41 column 3 (char 1297)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
-ok gemini/gemini-3.6-flash (15s)
-attempt 1 gemini/gemini-3.6-flash: 2 problems
-  numbers not found in the article: 2794855
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 855 ('மொத்தம், 27 லட்சத்து 94 ஆயிரத்து 855 ரூபாய் ரொக்கம், தங்கம் ')
-ok gemini/gemini-3-flash-preview (12s)
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  caption needs 5 hashtags (Instagram max), has 6
-  numbers not found in the article: 22331, 88922
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 15,016 ('குடிமங்கலம் வட்டாரத்தில், 15,016 ெஹக்டேரில் தென்னை சாகுபடி ச'); 8892222331 ('மேலும் தென்னை பயிர் காப்பீடு திட்டம் பற்றிய தகவல் மற்றும் ஆல')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (10s)
-attempt 1 gemini/gemini-3-flash-preview: 4 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption needs 5 hashtags (Instagram max), has 6
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): உடுமலை ('உடுமலை: மடத்துக்குளம் தாலுகாவில், 'உங்களை தேடி உங்கள் ஊரில்''); 1 ('மதியம், 1:30 வரை, இ-சேவை மையங்கள், ஆரம்ப சுகாதார நிலையங்கள்,'); 2 ('மதியம், 2:30 மணிக்கு கிருஷ்ணாபுரம் திருமண மண்டபத்தில், ஆய்வு')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (10s)
-attempt 2 gemini/gemini-3-flash-preview: 4 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption needs 5 hashtags (Instagram max), has 6
-  numbers not found in the article: 2794855
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok gemini/gemini-3-flash-preview (12s)
-attempt 2 gemini/gemini-3-flash-preview: 2 problems
-  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): உடுமலை ('உடுமலை: பேரிடர் நேரங்களில் ஏற்படும் பாதிப்புகளில் இருந்து, த')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok gemini/gemini-3-flash-preview (16s)
-attempt 2 gemini/gemini-3-flash-preview: 1 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
-    "message": "You exceeded your current quota, plea
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+skip groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b: prompt ~21411 tokens, model takes 8000 - not sent
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21411 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21411 tokens, model takes 4096 - not sent
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21070 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21070 tokens, model takes 4096 - not sent
+writing [N]: மருத்துவ கல்லூரி மருத்துவமனை 12 காலி பணியிடம் நிரப்ப ஏற்பாடு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok gemini/gemini-3-flash-preview (30s)
-attempt 3 gemini/gemini-3-flash-preview: 3 problems
-  caption needs 5 hashtags (Instagram max), has 6
-  numbers not found in the article: 6374821975, 8220782096, 8675556865, 9952147266
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 86755 ('மேலும் தென்னை பயிர் காப்பீடு திட்டம் பற்றிய தகவல் மற்றும் ஆல'); 56865 ('மேலும் தென்னை பயிர் காப்பீடு திட்டம் பற்றிய தகவல் மற்றும் ஆல'); 63748 ('மேலும் தென்னை பயிர் காப்பீடு திட்டம் பற்றிய தகவல் மற்றும் ஆல'); 21975 ('மேலும் தென்னை பயிர் காப்பீடு திட்டம் பற்றிய தகவல் மற்றும் ஆல'); 82207 ('மேலும் தென்னை பயிர் காப்பீடு திட்டம் பற்றிய தகவல் மற்றும் ஆல'); 82096 ('மேலும் தென்னை பயிர் காப்பீடு திட்டம் பற்றிய தகவல் மற்றும் ஆல')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): உடுமலை ('உடுமலை: மடத்துக்குளம் தாலுகாவில், 'உங்களை தேடி உங்கள் ஊரில்'')
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30 ('ஆண்டுக்கு, 30 காய்களுக்கு மேல் மகசூல் தரக்கூடிய அனைத்து தென்')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): உடுமலை ('உடுமலை: மடத்துக்குளம் தாலுகாவில், 'உங்களை தேடி உங்கள் ஊரில்'')
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  hl1 is 58 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script leaves out the headline's key number(s) 17 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): நல்லூர் ('காமநாயக்கன்பாளையம், ஏரிப்பாளையம், புதுப்பாளையம், நல்லிக்கவுண')
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3771 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3771 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  reel_script says 'உடுமலை அருகே' (near Udumalai), but the article only gives Udumalai as the dateline and says Kudimangalam block; the 'near' relation is not stated in the article
-  reel_script says 'வறட்சி' and 'தீ விபத்து' etc. are covered, but omits that the list is only applicable when a total loss occurs (minor), and the slide 'எந்த இழப்புக்கு?' omits the article's condition that cover applies to 'மொத்த இழப்பு' cases; the reel_script also omits the note that cover applies when the loss is total for drought
-  caption and slides_spec cite 'நடப்பாண்டில்' and 'Udumalaipettai' in caption English tags: the hashtag line 'Udumalaipettai coconut tree insurance scheme' uses a place name 'Udumalaipettai' that does not appear in the article
-  reel_script omits the contact phone numbers and the officers' names, an important actionable fact of the article (who to contact), though it only says to contact the officers without naming the Kudimangalam horticulture assistant director Selvakumar
-  reel_script mentions 'இந்திய வேளாண் காப்பீட்டு நிறுவனம்' as the implementing body but omits the article's detail that the scheme is for 'பேரிடர்' losses from 'தென்னை மரங்கள் திடீரென இறப்பதால்' - the sudden death/revenue-loss purpose is missing from the reel
-  reel_script says 'முழு பிரீமியத் தொகை ரூ.9' without noting it is for the same 4–15 year band, merging two facts into one sentence
-claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: reel_script says 'உடுமலை அருகே' (near Udumalai), but the article only gives Udumalai as the dateline and says Kudimangalam block; the 'near' relation is not stated in the article
-  fact-check: reel_script says 'வறட்சி' and 'தீ விபத்து' etc. are covered, but omits that the list is only applicable when a total loss occurs (minor), and the slide 'எந்த இழப்புக்கு?' omits the article's condition that cover applies to 'மொத்த இழப்பு' cases; the reel_script also omits the note that cover applies when the loss is total for drought
-  fact-check: caption and slides_spec cite 'நடப்பாண்டில்' and 'Udumalaipettai' in caption English tags: the hashtag line 'Udumalaipettai coconut tree insurance scheme' uses a place name 'Udumalaipettai' that does not appear in the article
-  fact-check: reel_script omits the contact phone numbers and the officers' names, an important actionable fact of the article (who to contact), though it only says to contact the officers without naming the Kudimangalam horticulture assistant director Selvakumar
-  fact-check: reel_script mentions 'இந்திய வேளாண் காப்பீட்டு நிறுவனம்' as the implementing body but omits the article's detail that the scheme is for 'பேரிடர்' losses from 'தென்னை மரங்கள் திடீரென இறப்பதால்' - the sudden death/revenue-loss purpose is missing from the reel
-  fact-check: reel_script says 'முழு பிரீமியத் தொகை ரூ.9' without noting it is for the same 4–15 year band, merging two facts into one sentence
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~20809 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~20809 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  reel_script has English words (in, nic, tiruppur) - the voice cannot read them; write them in Tamil letters
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  reel_script has numbers without their meaning (147, 2); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  known issue english_in_voice: voice script has English words the voice skips (in, nic, tiruppur) - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 7 problems
-  The reel_script says the camp begins on December 16 with a first sentence that says it starts 'டிசம்பர் 16ஆம் தேதி முதல்' — this is consistent, but the article says the camp starts 'நாளை (டிச.16)'; the draft states it correctly, so no problem here.
-  The reel_script states that the 'ஊராட்சி அலுவலகம்' and related office inspections happen 'மதியம் 1:30 மணி வரை' — the article says inspections of these offices run until 1:30 PM, so this matches.
-  Caption omits the important detail that the inspection continues to social justice hostels, bus stand and public toilets, but this is present in the caption; no omission there.
-  The reel_script omits the fact that the 17th-day inspections include 'பொது போக்குவரத்து' etc. — present, no omission.
-  The slides_spec 'எங்கே ஆய்வு?' slide lists 'சமூக நீதி விடுதிகள், பஸ் ஸ்டாண்ட்' under the 'ஊராட்சி அலுவலகம்' line, which is a grouping that matches the article's later sentence about social justice hostels and bus stand, so it is consistent.
-  The reel_script calls the 17 December inspection a 'நாளை மறுநாள்' (day after tomorrow) event starting '6 மணி' — article says 'காலை, 6:00 மணி முதல்', matches.
-  The reel_script's 'பொதுமக்களிடமிருந்து மனுக்கள் பெறப்படும்' is accurate; no invented facts found.
-claude rewrite 3 anthropic/claude-haiku-5-5: 7 problems
-  fact-check: The reel_script says the camp begins on December 16 with a first sentence that says it starts 'டிசம்பர் 16ஆம் தேதி முதல்' — this is consistent, but the article says the camp starts 'நாளை (டிச.16)'; the draft states it correctly, so no problem here.
-  fact-check: The reel_script states that the 'ஊராட்சி அலுவலகம்' and related office inspections happen 'மதியம் 1:30 மணி வரை' — the article says inspections of these offices run until 1:30 PM, so this matches.
-  fact-check: Caption omits the important detail that the inspection continues to social justice hostels, bus stand and public toilets, but this is present in the caption; no omission there.
-  fact-check: The reel_script omits the fact that the 17th-day inspections include 'பொது போக்குவரத்து' etc. — present, no omission.
-  fact-check: The slides_spec 'எங்கே ஆய்வு?' slide lists 'சமூக நீதி விடுதிகள், பஸ் ஸ்டாண்ட்' under the 'ஊராட்சி அலுவலகம்' line, which is a grouping that matches the article's later sentence about social justice hostels and bus stand, so it is consistent.
-  fact-check: The reel_script calls the 17 December inspection a 'நாளை மறுநாள்' (day after tomorrow) event starting '6 மணி' — article says 'காலை, 6:00 மணி முதல்', matches.
-  fact-check: The reel_script's 'பொதுமக்களிடமிருந்து மனுக்கள் பெறப்படும்' is accurate; no invented facts found.
+  The reel_script and caption say the U-turn is meant to reduce congestion/that the U-turn system was introduced to reduce traffic; the article says the system was introduced as a solution to congestion, which is consistent, but the caption/reel also say the U-turn 'increases congestion' - this matches the article. No issue there.
+  The reel_script states that the road at the U-turn location is narrow and encroachments are not removed, and that the public demands widening - these match the article.
+  The slides_spec line 'தென்னம்பாளையம் பிரிவிலும் இதே பிரச்சினை உள்ளது' is supported by the article.
+  The caption's hashtag-like English line 'U-turn at Nochipalayam, Palladam Road, traffic congestion | Tiruppur news' is an English addition not present in the article, though it is part of the caption footer and so not a problem.
+  The caption says 'பல்லடம் ரோட்டில் பல சிக்னல்கள் கைவிடப்பட்டு' - matches article.
+  The reel_script says 'சிக்னல்களுக்கு பதிலாக' in a general sense for all three roads - matches article.
+  The article does not name the Tiruppur reporter or any official, and the draft does not invent any; no missing key fact such as an arrest or casualty applies here.
+claude rewrite 1 anthropic/claude-haiku-5-5: 7 problems
+  fact-check: The reel_script and caption say the U-turn is meant to reduce congestion/that the U-turn system was introduced to reduce traffic; the article says the system was introduced as a solution to congestion, which is consistent, but the caption/reel also say the U-turn 'increases congestion' - this matches the article. No issue there.
+  fact-check: The reel_script states that the road at the U-turn location is narrow and encroachments are not removed, and that the public demands widening - these match the article.
+  fact-check: The slides_spec line 'தென்னம்பாளையம் பிரிவிலும் இதே பிரச்சினை உள்ளது' is supported by the article.
+  fact-check: The caption's hashtag-like English line 'U-turn at Nochipalayam, Palladam Road, traffic congestion | Tiruppur news' is an English addition not present in the article, though it is part of the caption footer and so not a problem.
+  fact-check: The caption says 'பல்லடம் ரோட்டில் பல சிக்னல்கள் கைவிடப்பட்டு' - matches article.
+  fact-check: The reel_script says 'சிக்னல்களுக்கு பதிலாக' in a general sense for all three roads - matches article.
+  fact-check: The article does not name the Tiruppur reporter or any official, and the draft does not invent any; no missing key fact such as an arrest or casualty applies here.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 58 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('காலை, 10:00 முதல் மாலை, 3:00 மணி வரை'); நல்லூர் ('காமநாயக்கன்பாளையம், ஏரிப்பாளையம், புதுப்பாளையம், நல்லிக்கவுண')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has numbers without their meaning (147, 2); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('காலை, 10:00 முதல் மாலை, 3:00 மணி வரை'); நல்லூர் ('காமநாயக்கன்பாளையம், ஏரிப்பாளையம், புதுப்பாளையம், நல்லிக்கவுண')
+hl1 shortened at a natural break: 'திருப்பூர் மாவட்டத்தில் (டிசம்பர் 17) நாளை மறுநாள் மின்தடை' -> 'திருப்பூர் மாவட்டத்தில் (டிசம்பர் 17)'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-viral: caption - மடத்துக்குளத்தில் டிசம்பர் 16, 17ல் ஆய்வு முகாம்
+cut share: voice list is interrupted and could not be moved: திருப்பூர் மாவட்டத்தில் (டிசம்பர் 17) நாளை மறுநாள் மின்தடை
+cut share: English headline time, voice (owner form), caption, cover box/hl1/hl2/loc - திருப்பூர் மாவட்டத்தில் (டிசம்பர் 17) நாளை மறுநாள் மின்தடை
+writing [N] cut day 2026-12-18: டிச.17 ஆம் தேதி மின் நிறுத்தம்: திருப்பூர்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21384 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21384 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
+  reel_script has English words (in, nic, tiruppur) - the voice cannot read them; write them in Tamil letters
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slide 2 line 2 longer than 60 characters
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  reel_script has numbers without their meaning (147); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  known issue english_in_voice: voice script has English words the voice skips (in, nic, tiruppur) - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: voice send line, caption - திருப்பூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனையில் 12 காலிப்பணியிடங்கள் நிரப்பப்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/allam-2-7b: groq allam-2-7b 413: {"error":{"message":"Request too large for model `allam-2-7b` in organization `org_01m7a2v9kzesta80
 too large for groq/allam-2-7b - skipped for 30 min
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The caption says the hundi count was held 'இன்று (டிசம்பர் 15)' and the reel script says 'டிசம்பர் 15ஆம் தேதி' — the article gives 'இன்று (டிச.,15)', so the date matches; however the caption's English hashtag line 'Avinashi temple hundi collection Rs 27.94 lakh | Tiruppur news' is an extra English line not in the article, which is a non-Tamil addition beyond the allowed footer
-  The reel_script says the collection was for 'இந்த ஆண்டின் மூன்றாவது' count and that the earlier counts were 'பிப்ரவரி, ஜூன்' — matches the article, but the reel_script and caption both state the 27.94 lakh was 'காணிக்கையாகக் கிடைத்தது' from a 'மொத்தம் ரொக்கம்' figure; the article says the devotees gave 27.94 lakh total, consistent, so no error here
-  The slides_spec 'யார் தலைமை?' slide says 'கோவில் நிர்வாகத்தினர் தகவல் தெரிவித்தனர்' — accurate; no problem found in the slides
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The caption says the hundi count was held 'இன்று (டிசம்பர் 15)' and the reel script says 'டிசம்பர் 15ஆம் தேதி' — the article gives 'இன்று (டிச.,15)', so the date matches; however the caption's English hashtag line 'Avinashi temple hundi collection Rs 27.94 lakh | Tiruppur news' is an extra English line not in the article, which is a non-Tamil addition beyond the allowed footer
-  fact-check: The reel_script says the collection was for 'இந்த ஆண்டின் மூன்றாவது' count and that the earlier counts were 'பிப்ரவரி, ஜூன்' — matches the article, but the reel_script and caption both state the 27.94 lakh was 'காணிக்கையாகக் கிடைத்தது' from a 'மொத்தம் ரொக்கம்' figure; the article says the devotees gave 27.94 lakh total, consistent, so no error here
-  fact-check: The slides_spec 'யார் தலைமை?' slide says 'கோவில் நிர்வாகத்தினர் தகவல் தெரிவித்தனர்' — accurate; no problem found in the slides
-ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 134 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('இடமாற்றம் செய்யப்பட்ட ‘யு டர்ன்’ பல்லடம் ரோட்டில் தொடரும் அவதி') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
-viral: caption - குடிமங்கலம் வட்டாரத்தில் தென்னை மரங்களுக்கு காப்பீடு: விவசாயிகளுக்கு அழைப்பு
+viral: caption - பல்லடம் ரோட்டில் யு டர்ன் நெரிசல்: நொச்சிபாளையம், தென்னம்பாளையத்தில் அவதி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  slides must have 3 or 4 items
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script leaves out the headline's key number(s) 10, 3 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 17 ('காமநாயக்கன்பாளையம், ஏரிப்பாளையம், புதுப்பாளையம், நல்லிக்கவுண')
 ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl2 longer than 28 characters
-  numbers not found in the article: 2794855
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 855 ('மொத்தம், 27 லட்சத்து 94 ஆயிரத்து 855 ரூபாய் ரொக்கம், தங்கம் ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Madathukulam: district collector's revie'
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 17 ('காமநாயக்கன்பாளையம், ஏரிப்பாளையம், புதுப்பாளையம், நல்லிக்கவுண')
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for '12 vacancies at Tiruppur Government Medi'
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  numbers not found in the article: 2794855
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 855 ('மொத்தம், 27 லட்சத்து 94 ஆயிரத்து 855 ரூபாய் ரொக்கம், தங்கம் ')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-viral: caption - அவிநாசி கோவில் உண்டியலில் ரூ.27.94 லட்சம் காணிக்கை
+  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 17 ('காமநாயக்கன்பாளையம், ஏரிப்பாளையம், புதுப்பாளையம், நல்லிக்கவுண')
+hl1 shortened at a natural break: 'திருப்பூர் மாவட்டத்தில் டிசம்பர் 18 மின்தடை' -> 'திருப்பூர் மாவட்டத்தில் 18 மின்தடை'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-2004","first":"RN-808"}
+proofread skipped: no free model answered: None
+cut share: voice (owner form), caption, cover box/hl1/hl2/loc - திருப்பூர் மாவட்டத்தில் டிசம்பர் 18 மின்தடை
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-2040","first":"RN-811"}
 posting job started at once
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 34 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
+Cloudinary skipped today: upload refused (401) - the next host is used
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image NOT made for 'U-turns on Palladam Road at Nochipalayam': 409 Client Error: Conflict for url: https://api.github.com/repos/news360-tn/tirupur360-autopost/contents/media/20261215/d0b4d3d350d2a1ba.jpg
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261215-2041","first":"RN-812"}
+cut share: voice list is interrupted and could not be moved: திருப்பூர் மாவட்டத்தில் (டிசம்பர் 17) நாளை மறுநாள் மின்தடை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Kudimangalam block invites coconut farme'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-2005","first":"RN-809"}
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Avinashi temple hundi collection crosses'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-2005","first":"RN-810"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261215-2041","first":"RN-813"}
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261215-2041","first":"RN-814"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/the-research-camp-at-madathukulam-is-still-going-on-16-17/4404202
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/horticulture-calls-for-insurance-scheme-for-coconut-trees/4404212
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/avinashi-temple-offering-at-kundil-rs-2794-lakh/4404487
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/power-outage-tomorrow/4404485
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/medical-college-and-hospital-to-fill-12-vacancies/4404517
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/relocated-u-turn-continues-to-suffer-on-palladam-road/4404486
 candidate filter: collected=3
 to write: 3 Tirupur district candidates (max 3 stories)
 round: top 3 of 3 candidates
@@ -216,10 +199,12 @@ try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tir
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
-filed: 3 Tirupur district stories (target 3), reels only
+auto image failed for 'U-turns on Palladam Road at Nochipalayam': 409 Client Error: Conflict for url: https://api.github.com/repos/news360-tn/tirupur360-autopost/contents/media/20261215/ -> posting job retries
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 4}, time left 77 min
+filed: 4 Tirupur district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+stories: 4
