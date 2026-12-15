@@ -1,4 +1,4 @@
-writing [N]: மாயமான இளைஞர் சடலமாக மீட்பு
+writing [N]: அறிவியல் கண்காட்சியில் சிறப்பிடம் அரசு பள்ளி மாணவனுக்கு பாரா
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -23,107 +23,132 @@ too large for groq/qwen/qwen3.8-27b - skipped for 30 min
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-writing [N]: காத்திருக்கும் ரூ.60 ஆயிரம் கோடி ரஷ்ய ஆடைச் சந்தை: பின்னலாடை
+writing [N]: அ.தி.மு.க. சார்பில் மருத்துவ முகாம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: பாலத்தில் மணல்; பயணத்தில் சறுக்கல்
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free models unavailable: no free model answered: None
+writing [N]: சுற்றுச்சூழல் பாதுகாப்பு விழிப்புணர்வு: மரக்கன்றுகள் நடவு செ
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21534 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21534 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21132 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21132 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  slides must have 3 or 4 items
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 45 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  slide 2 line 1 is cut off mid-phrase ('கிளப், ரோட்டரி கிளப்') - write a complete short phrase
+  numbers not found in the article: 10
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('்ஸ் கிளப், ரோட்டரி கிளப்') - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 23 ('அவிநாசி: பழங்கரை ஊராட்சி, நல்லிக்கவுண்டம்பாளையத்தைச் சேர்ந்த')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2721 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2721 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3674 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3674 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  slide 1 line 2 longer than 60 characters
-  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The reel_script and slides_spec say the camp was held at Anuppalayam (அனுப்பர்பாளையம்) in the headline, but the article places the camp at Thirunilakandapuram; the headline/location attribution differs from the article's dateline-style wording (article dateline is Anuppalayam, so this is acceptable only as the dateline) - minor, but the slides_spec 'loc' and headline present the venue inconsistently
+  The reel_script states the camp was started by 'முன்னாள் எம்.எல்.ஏ. விஜயகுமாரும், மாவட்டச் செயலாளர் வேல்குமார் சாமிநாதனும்' which matches the article, but the article's final line says the camp was started by Velkumar Saminathan alone, creating an unresolved inconsistency between the source's two statements that the draft does not reflect accurately
+  The caption and slide 1 say the camp was organised by 'திருப்பூர் மாநகர் மாவட்ட அதிமுக ஏற்பாடு' - the article only says the camp was held 'on behalf of' the district AIADMK, so this is a reasonable paraphrase, but the slides_spec 'cat' and hl2 'ரத்த அழுத்தம், சர்க்கரை' are fragmentary and do not form a clear claim
+  The caption's English line 'Free medical camp by AIADMK in Anuppar palayam' is a claim about location that is not consistent with the Tamil text which places the camp at Thirunilakandapuram
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The reel_script and slides_spec say the camp was held at Anuppalayam (அனுப்பர்பாளையம்) in the headline, but the article places the camp at Thirunilakandapuram; the headline/location attribution differs from the article's dateline-style wording (article dateline is Anuppalayam, so this is acceptable only as the dateline) - minor, but the slides_spec 'loc' and headline present the venue inconsistently
+  fact-check: The reel_script states the camp was started by 'முன்னாள் எம்.எல்.ஏ. விஜயகுமாரும், மாவட்டச் செயலாளர் வேல்குமார் சாமிநாதனும்' which matches the article, but the article's final line says the camp was started by Velkumar Saminathan alone, creating an unresolved inconsistency between the source's two statements that the draft does not reflect accurately
+  fact-check: The caption and slide 1 say the camp was organised by 'திருப்பூர் மாநகர் மாவட்ட அதிமுக ஏற்பாடு' - the article only says the camp was held 'on behalf of' the district AIADMK, so this is a reasonable paraphrase, but the slides_spec 'cat' and hl2 'ரத்த அழுத்தம், சர்க்கரை' are fragmentary and do not form a clear claim
+  fact-check: The caption's English line 'Free medical camp by AIADMK in Anuppar palayam' is a claim about location that is not consistent with the Tamil text which places the camp at Thirunilakandapuram
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  event place wrong (இடம் தவறு) in 📍 இடம்: 'பழங்கரை' is where the people in the news live / were going ('பழங்கரை ஊராட்சி, நல்லிக்கவுண்டம்பாளையத்தைச் சேர்ந்த'); the article says it happened at நல்லிக்கவுண்டம்பாளையத்தைச் / நல்லிக்கவுண்டம்பாளையத்தில் - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'பழங்கரை' only as 'X-ஐச் சேர்ந்த' in the story
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 23 ('அவிநாசி: பழங்கரை ஊராட்சி, நல்லிக்கவுண்டம்பாளையத்தைச் சேர்ந்த')
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script leaves out the headline's key number(s) 10 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  numbers not found in the article: 10
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): மடத்துக்குளம் ('உடுமலை: பொள்ளாச்சி, வாணவராயர் வேளாண்மைக் கல்லூரியைச் சேர்ந்த')
 ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The reel_script says the award was given at the state-level exhibition in the physics category, but the article says the first prize was in the physics category only; this is consistent, so no issue there.
+  The reel_script and slides_spec say the student 'won the first prize' in the exhibition (முதல் பரிசு), and the article supports this, so no issue there.
+  The reel_script and caption say the student 'உருவாக்கியிருந்தார்' (had created) a device; the article says he showcased a device at the exhibition, which is a minor extension but not contradicted.
+  The caption footer contains the English line 'Udumalaipettai govt school student wins first prize in science exhibition | Tiruppur news', which is not part of the article and reads as an English tagline, not Tamil content.
+  The reel_script says 'உடுமலை அருகே' (near Udumalai), but the article only says the location is Udumalai (உடுமலை) and does not state 'near' Udumalai; the school location is not specified as being near the town.
 claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl2 longer than 28 characters
-  caption must contain the exact follow line
-  hl1 (the first headline on screen) must name the place 'திருப்பூர்', e.g. 'திருப்பூர்: ...' or 'திருப்பூர்-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 60 ('ஆண்டுதோறும் ரூ.60 ஆயிரம் கோடி மதிப்பிலான ஆடைகளை இறக்குமதி செ'); 46 ('திருப்பூரின் பின்னலாடை ஏற்றுமதி மதிப்பு ஆண்டுக்கு ரூ.46 ஆயிர')
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 50 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 59 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-hl1 shortened at a natural break: 'திருமுருகன்பூண்டியில் தரைப்பாலத்தில் மணல் குவிப்பு' -> 'திருமுருகன்பூண்டியில் மணல் குவிப்பு'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2615 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2615 tokens, model takes 4096 - not sent
-viral: caption - திருமுருகன்பூண்டி ரிங் ரோடு கேது கோவில் தரைப்பாலத்தில் மணல் குவிந்து வாகன ஓட்டிக
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3107 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  slide 1 line 2 longer than 60 characters
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 23 ('அவிநாசி: பழங்கரை ஊராட்சி, நல்லிக்கவுண்டம்பாளையத்தைச் சேர்ந்த')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - அவிநாசி அருகே கிணற்றில் இளைஞர் சடலமாக மீட்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' fo
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+  fact-check: The reel_script says the award was given at the state-level exhibition in the physics category, but the article says the first prize was in the physics category only; this is consistent, so no issue there.
+  fact-check: The reel_script and slides_spec say the student 'won the first prize' in the exhibition (முதல் பரிசு), and the article supports this, so no issue there.
+  fact-check: The reel_script and caption say the student 'உருவாக்கியிருந்தார்' (had created) a device; the article says he showcased a device at the exhibition, which is a minor extension but not contradicted.
+  fact-check: The caption footer contains the English line 'Udumalaipettai govt school student wins first prize in science exhibition | Tiruppur news', which is not part of the article and reads as an English tagline, not Tamil content.
+  fact-check: The reel_script says 'உடுமலை அருகே' (near Udumalai), but the article only says the location is Udumalai (உடுமலை) and does not state 'near' Udumalai; the school location is not specified as being near the town.
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
   hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'திருப்பூர்: ரஷ்ய ஆடைச் சந்தையில் வாய்ப்பு' -> 'திருப்பூர்: ரஷ்ய சந்தையில் வாய்ப்பு'
+hl1 shortened at a natural break: 'திருநீலகண்டபுரத்தில் இலவச மருத்துவ முகாம்' -> 'திருநீலகண்டபுரத்தில் மருத்துவ முகாம்'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-viral: caption - திருப்பூர்: ரஷ்ய ஆடைச் சந்தையில் ரூ.60 ஆயிரம் கோடி வாய்ப்பு
+viral: voice send line, caption - திருநீலகண்டபுரத்தில் அதிமுக சார்பில் இலவச மருத்துவ முகாம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  numbers not found in the article: 10
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): காங்கேயம் ('அரசு பள்ளிக்கல்வித்துறை, காங்கேயம் கல்வி நிறுவனங்கள், கல்பாக')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3099 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3099 tokens, model takes 4096 - not sent
+viral: voice send line, caption - உடுமலை அரசு பள்ளி மாணவருக்கு அறிவியல் கண்காட்சியில் முதல் பரிசு
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3373 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3373 tokens, model takes 4096 - not sent
+viral: voice send line, caption - உடுமலை அருகே மரக்கன்றுகள் நடும் நிகழ்ச்சி: 10 மாணவிகள் பங்கேற்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 ok anthropic/claude-haiku-5-5
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Sand piles up on Kethu Kovil causeway at'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-0837","first":"RN-800"}
+carousel news: one wide picture made for 'Free medical camp by AIADMK held at Thir'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-1237","first":"RN-802"}
 posting job started at once
-image match: True The photo shows a police officer standing at the rim of a deep stone well during a rescue or retrieval operation with a 
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Young man missing from Avinashi found de'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-0837","first":"RN-801"}
+carousel news: one wide picture made for 'Udumalaipettai: 10 final-year agricultur'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-1237","first":"RN-803"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+carousel news: one wide picture made for 'Udumalaipettai govt school student wins '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261215-1237","first":"RN-804"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/missing-youth-s-body-found/4403649
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/sand-on-the-bridge-drifting-on-the-journey/4403290
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/the-awaited-rs-600-billion-russian-clothing-market-a-chance-to-mark-the-knitwear-city/4403695
+manual link added: https://www.dinamalar.com/news/kalvimalar-news/government-school-student-felicitated-for-securing-top-spot-in-science-exhibition/84454
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/aiadmk-holds-medical-camp/4403652
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/environmental-protection-awareness-girl-students-plant-tree-saplings/4403075
 candidate filter: collected=3
 to write: 3 Tirupur district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+try (N) manual=True: https://www.dinamalar.com/news/kalvimalar-news/government-sc
+carousel news (low-interest): wide picture for 'Free medical camp by AIADMK held at Thir'
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
 posting job started at once
-NOT filed (N) காத்திருக்கும் ரூ.60 ஆயிரம் கோடி ரஷ்ய ஆடைச் சந்தை:: old event: the story is about 01 May 2024, nothing in it happened in the last days
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
-filed: 2 Tirupur district stories (target 3), reels only
+carousel news (low-interest): wide picture for 'Udumalaipettai: 10 final-year agricultur'
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+carousel news (low-interest): wide picture for 'Udumalaipettai govt school student wins '
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+filed: 3 Tirupur district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 2
+stories: 3
