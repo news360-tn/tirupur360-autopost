@@ -3,9 +3,9 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/power-outage-tomorrow/4404485",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/medical-college-and-hospital-to-fill-12-vacancies/4404517",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/relocated-u-turn-continues-to-suffer-on-palladam-road/4404486",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/man-snatches-temple-lock-tries-to-steal-it/4404718",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/police-have-arrested-2-people-in-connection-with-the-attack/4404649",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/flu-cases-on-the-rise-crowd-gathers-in-gh/4404643",
   "candidate filter: collected=3",
   "to write: 3 Tirupur district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
@@ -15,53 +15,67 @@
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "auto image failed for 'U-turns on Palladam Road at Nochipalayam': 409 Client Error: Conflict for url: https://api.github.com/repos/news360-tn/tirupur360-autopost/contents/media/20261215/ -> posting job retries",
-  "auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 4}, time left 77 min",
-  "filed: 4 Tirupur district stories (target 3), reels only",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
+  "NOT filed (N) காய்ச்சல் பாதிப்பு அதிகரிப்பு: ஜி.ஹெச்.-ல் குவியுத: duplicate after write",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min",
+  "filed: 2 Tirupur district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "skip groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b: prompt ~21411 tokens, model takes 8000 - not sent",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21411 tokens, model takes 4096 - not sent",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21070 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
   "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
   "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3269 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3771 tokens, model takes 4096 - not sent",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3528 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' fo",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok gemini/gemini-3.5-flash (49s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21542 tokens, model takes 4096 - not sent",
+  "ok gemini/gemini-3-flash-preview (57s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~4065 tokens, model takes 4096 - not sent",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
@@ -69,263 +83,137 @@
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~21384 tokens, model takes 4096 - not sent",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' fo",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/allam-2-7b: groq allam-2-7b 413: {\"error\":{\"message\":\"Request too large for model `allam-2-7b` in organization `org_01m7a2v9kzesta80",
-  "too large for groq/allam-2-7b - skipped for 30 min",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "திருப்பூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனையில் 12 காலிப்பணியிடங்கள் நிரப்பப்படுகின்றன",
-   "english_headline": "12 vacancies at Tiruppur Government Medical College Hospital to be filled on contract basis",
-   "category": "Government & Services",
-   "location": "நெருப்பெரிச்சல், Tiruppur district",
-   "importance": "High",
-   "scope": "district",
-   "post_to": "Tirupur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "வேலைவாய்ப்பு",
-    "loc": "திருப்பூர் மாவட்டம்",
-    "hl1": "திருப்பூர் மருத்துவமனையில் 12 பணியிடம்",
-    "hl2": "டிசம்பர் 30 கடைசி நாள்",
-    "slides": [
-     {
-      "title": "என்ன பணியிடங்கள்?",
-      "lines": [
-       "அவசர சிகிச்சை பிரிவு செவிலியர், பதிவேடு உதவியாளர்",
-       "எகோ தொழில்நுட்ப வல்லுனர், தொழில்சார் சிகிச்சை நிபுணர்",
-       "ஆய்வக தொழில்நுட்ப வல்லுனர், டேட்டா என்ட்ரி ஆபரேட்டர்"
-      ]
-     },
-     {
-      "title": "பணி எப்படி?",
-      "lines": [
-       "ஒப்பந்த அடிப்படையில் <b>மொத்தம் 12 பணியிடங்கள்</b>",
-       "மாவட்ட நலச் சங்கம் மூலம் நிரப்பப்படும்",
-       "இப்பணி முற்றிலும் தற்காலிகமானது, நிரந்தரம் இல்லை"
-      ]
-     },
-     {
-      "title": "விண்ணப்பிப்பது",
-      "lines": [
-       "விண்ணப்பத்தை tiruppur.nic.in இணையதளத்தில் பதிவிறக்கலாம்",
-       "பூர்த்தி செய்த விண்ணப்பத்தை ஆவணங்களுடன் அனுப்புங்கள்",
-       "கடைசி நாள் <b>டிசம்பர் 30</b>, நேரில் அல்லது தபாலில்"
-      ]
-     },
-     {
-      "title": "முகவரி",
-      "lines": [
-       "மாவட்ட சுகாதார அலுவலர் அலுவலகம்",
-       "147, பூலுவப்பட்டி பிரிவு, நெருப்பெரிச்சல் ரோடு",
-       "திருப்பூர் – 2"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "திருப்பூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனையில் 12 காலிப்பணியிடங்கள் நிரப்பப்படுகின்றன. அவசர சிகிச்சை பிரிவு செவிலியர், பதிவேடு உதவியாளர், எகோ தொழில்நுட்ப வல்லுனர், தொழில்சார் சிகிச்சை நிபுணர், ஆய்வக தொழில்நுட்ப வல்லுனர், டேட்டா என்ட்ரி ஆபரேட்டர் உட்பட மொத்தம் 12 பணியிடங்கள் உள்ளன. மாவட்ட நலச் சங்கம் மூலம் ஒப்பந்த அடிப்படையில் இவை நிரப்பப்படும். இப்பணி முற்றிலும் தற்காலிகமானது; எந்தக் காலத்திலும் நிரந்தரம் செய்யப்படாது. விண்ணப்பப் படிவத்தை இணையதளத்தில் பதிவிறக்கம் செய்யலாம். பூர்த்தி செய்த விண்ணப்பத்தை உரிய ஆவணங்களுடன் டிசம்பர் 30ஆம் தேதிக்குள் அனுப்ப வேண்டும். நேரில் அல்லது தபாலில் மாவட்ட சுகாதார அலுவலர் அலுவலகத்துக்கு அனுப்பலாம். முகவரி: 147, பூலுவப்பட்டி பிரிவு, நெருப்பெரிச்சல் ரோடு, திருப்பூர் 2. இந்த வாய்ப்பு தேவைப்படும் இளைஞர்களுக்கு இந்த தகவலை அனுப்புங்கள். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 திருப்பூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனையில் 12 காலிப்பணியிடங்கள் நிரப்பப்படுகின்றன\n📅 பூர்த்தி செய்த விண்ணப்பத்தை உரிய ஆவணங்களுடன் டிசம்பர் 30ஆம் தேதிக்குள் அனுப்ப வேண்டும்.\n📍 முகவரி: மாவட்ட சுகாதார அலுவலர் அலுவலகம், 147, பூலுவப்பட்டி பிரிவு, நெருப்பெரிச்சல் ரோடு, திருப்பூர் – 2\nℹ️ மக்கள் கவனத்திற்கு: விண்ணப்பத்தை நேரில் அல்லது தபால் மூலம் அனுப்பலாம்.\n📢 இந்த வாய்ப்பு தேவைப்படும் இளைஞர்களுக்கு இந்த தகவலை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nதிருப்பூர் மாவட்ட அரசு மருத்துவக் கல்லூரி மருத்துவமனையில் காலியாக உள்ள 12 பணியிடங்கள் ஒப்பந்த அடிப்படையில் நிரப்பப்பட உள்ளன. மாவட்ட நலச் சங்கம் மூலம் இந்தப் பணியிடங்கள் நிரப்பப்படுகின்றன. அவசர சிகிச்சை பிரிவு செவிலியர், பதிவேடு உதவியாளர், எகோ தொழில்நுட்ப வல்லுனர், தொழில்சார் சிகிச்சை நிபுணர், ஆய்வக தொழில்நுட்ப வல்லுனர், டேட்டா என்ட்ரி ஆபரேட்டர் ஆகிய பணிகள் உள்ளன. இப்பணி முற்றிலும் தற்காலிகமானது; எந்தக் காலத்திலும் பணி நிரந்தரம் செய்யப்படாது.\n📝 விண்ணப்பத்தை tiruppur.nic.in இணையதளத்தில் உள்ள ஆட்சேர்ப்பு பகுதியில் பதிவிறக்கம் செய்யலாம்.\n\nTiruppur Govt Medical College hospital 12 contract vacancies | Tiruppur news\n📍 திருப்பூர் மாவட்டம் | 15 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர் #வேலைவாய்ப்பு",
-   "prompts": "A group of job applicants stands in a neat queue outside the entrance of a large government medical college hospital block in Tiruppur city, carrying brown and plastic folders of documents against their chests. The hospital is a tall, plain multi-storey concrete building with rows of windows, a covered porch and a wide entrance where a few uniformed hospital staff in white coats and a security guard in khaki stand near the door. Several applicants, seen from behind and far away, wear formal shirts and sarees, and a young woman in a salwar kameez holds a rolled sheet of paper. A few two-wheelers and a white government ambulance are parked at the side of the compound under a clear daylight sky. The atmosphere is calm and orderly. Shot in daylight at eye level, 35 mm lens, wide enough to show the full hospital facade and the queue leading toward the entrance. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a stack of completed application forms and a clear plastic document folder placed on a plain wooden counter inside a government health office. Beside the folder lie a blue ballpoint pen and a stapled bundle of certificate photocopies, with a neatly folded printed notice sheet at the edge. Behind the counter, slightly blurred, an office shelf holds stacked government files and a wall calendar, and the soft light from a window falls across the papers. The focus is on the forms and documents, symbolising submission of applications for the contract posts. Shot in natural daylight, close-up at a slightly high angle, 35 mm lens. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/medical-college-and-hospital-to-fill-12-vacancies/4404517",
-   "published": "2026-12-15T20:00:24+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has numbers without their meaning (147, 2); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'; slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 2 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261215/55d9c627bce71978.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261215/59e43319bf2b7088.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "பல்லடம் ரோட்டில் யு டர்ன் நெரிசல்: நொச்சிபாளையம், தென்னம்பாளையத்தில் அவதி",
-   "english_headline": "U-turns on Palladam Road at Nochipalayam and Thennampalayam add to traffic jams; motorists struggle with narrow roads and roadside encroachments",
-   "category": "Roads & Transport",
-   "location": "Nochipalayam and Thennampalayam, Palladam Road, Tirupur district",
-   "importance": "High",
+   "tamil_headline": "வெள்ளக்கோவிலில் மாரியம்மன் கோவில் பூட்டை உடைத்து திருட முயன்றவருக்கு வலை",
+   "english_headline": "Thief tried to break into Mariamman temple in Vellakoil; police searching for the man",
+   "category": "Crime & Safety",
+   "location": "Vellakoil, Tirupur district",
+   "importance": "Medium",
    "scope": "local",
    "post_to": "Tirupur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "போக்குவரத்து நெருக்கடி",
-    "loc": "நொச்சிபாளையம், பல்லடம் ரோடு",
-    "hl1": "பல்லடம் ரோட்டில் யு டர்ன் நெருக்கடி",
-    "hl2": "நொச்சிபாளையம்",
+    "cat": "திருட்டு முயற்சி",
+    "loc": "வெள்ளக்கோவில்",
+    "hl1": "வெள்ளக்கோவிலில் திருட்டு முயற்சி",
+    "hl2": "திருடனைத் தேடும் போலீசார்",
     "slides": [
      {
-      "title": "எங்கே?",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "பல்லடம் ரோடு நொச்சிபாளையம் பிரிவில் யு டர்ன்",
-       "தென்னம்பாளையத்திலும் யு டர்ன் அமைக்கப்பட்டுள்ளது",
-       "சிக்னல்களுக்கு பதிலாக யு டர்ன் நடைமுறை"
+       "வெள்ளக்கோவில் – மூலனூர் ரோட்டில் மாரியம்மன் கோவில் பூட்டு",
+       "டிசம்பர் 13 இரவு பூஜை முடித்து கோவில் பூட்டப்பட்டது",
+       "டிசம்பர் 14 காலை பூசாரி விஸ்வநாதன் கோவிலைத் திறக்க சென்றபோது"
       ]
      },
      {
-      "title": "ஏன் சிக்கல்?",
+      "title": "எது தப்பியது?",
       "lines": [
-       "யு டர்ன் பகுதியில் ரோடு குறுகலாக உள்ளது",
-       "ரோட்டோர ஆக்கிரமிப்புகள் அகற்றப்படவில்லை",
-       "வாகனங்கள் நின்று திரும்ப சிரமப்படுகின்றன"
+       "முன்பக்க கதவின் பூட்டு உடைக்கப்பட்டிருந்தது",
+       "கருவறை பூட்டு உடைக்கப்படவில்லை",
+       "உண்டியல் பாதுகாப்பாக இருந்தது"
       ]
      },
      {
-      "title": "என்ன தேவை?",
+      "title": "திறந்து கிடந்த",
       "lines": [
-       "ரோட்டை அகலப்படுத்த வேண்டும்",
-       "ஆக்கிரமிப்புகளை அகற்ற வேண்டும்",
-       "பொருத்தமான இடத்தில் யு டர்ன் அமைக்க வேண்டும்"
+       "மடப்பள்ளி அறை, அலுவலக அறை திறந்து கிடந்தன",
+       "அங்கிருந்த பொருட்கள் எதுவும் திருட்டுப் போகவில்லை",
+       "வெள்ளக்கோவில் போலீசில் புகார் அளிக்கப்பட்டது"
+      ]
+     },
+     {
+      "title": "போலீஸ் நடவடிக்கை",
+      "lines": [
+       "போலீசார் கோவிலுக்குச் சென்று பார்வையிட்டனர்",
+       "கைரேகை நிபுணர்கள் கைரேகைகளைப் பதிவு செய்தனர்",
+       "திருட முயன்ற நபரை போலீசார் தேடி வருகின்றனர்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "பல்லடம் ரோட்டில் யு டர்ன் நெரிசலை அதிகரிக்கிறது. நொச்சிபாளையம் பிரிவு மற்றும் தென்னம்பாளையத்தில் அமைக்கப்பட்டுள்ள யு டர்ன்கள் வாகன ஓட்டிகளுக்கு பெரும் சிக்கலை ஏற்படுத்துகின்றன. திருப்பூர் நகரில் போக்குவரத்து நெருக்கடியைக் குறைக்க அவிநாசி ரோடு, பல்லடம் ரோடு, தாராபுரம் ரோடு ஆகிய பிரதான ரோடுகளில் சிக்னல்களுக்குப் பதிலாக யு டர்ன் நடைமுறை கொண்டு வரப்பட்டது. யு டர்ன் அமைந்துள்ள இடங்களில் ரோடு குறுகலாக உள்ளது. அருகில் ரோட்டோர ஆக்கிரமிப்புகளும் அகற்றப்படாமல் உள்ளன. இதனால் வாகனங்கள் நின்று திரும்பி எதிர் திசையில் செல்ல சிரமப்படுகின்றன. ரோட்டை அகலப்படுத்தி, ஆக்கிரமிப்புகளை அகற்றி, பொருத்தமான இடங்களில் யு டர்ன் அமைக்க வேண்டும் என்பதே வாகன ஓட்டிகளின் கோரிக்கை. மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚦 பல்லடம் ரோட்டில் யு டர்ன் நெரிசல்: நொச்சிபாளையம், தென்னம்பாளையத்தில் அவதி\n📍 இடம்: பல்லடம் ரோடு, நொச்சிபாளையம் பிரிவு, தென்னம்பாளையம்\nℹ️ மக்கள் கவனத்திற்கு: ரோட்டை அகலப்படுத்தி, ஆக்கிரமிப்புகளை அகற்றி, பொருத்தமான இடங்களில் யு டர்ன் அமைக்க வேண்டும் என வாகன ஓட்டிகள் கோரிக்கை வைக்கின்றனர்.\n\n📰 முழு விவரம்:\nதிருப்பூர் நகரில் போக்குவரத்து நெருக்கடியைக் குறைக்க அவிநாசி ரோடு, பல்லடம் ரோடு, தாராபுரம் ரோடு ஆகிய பிரதான ரோடுகளில் சிக்னல்களுக்குப் பதிலாக யு டர்ன் நடைமுறை கொண்டு வரப்பட்டது.\nபல்லடம் ரோட்டில் நொச்சிபாளையம் பிரிவு, தென்னம்பாளையம் ஆகிய இடங்களில் அமைக்கப்பட்டுள்ள யு டர்ன்கள் வாகன ஓட்டிகளுக்கு பெரும் சிக்கலையும், போக்குவரத்து நெருக்கடியையும் அதிகரிக்கின்றன.\nயு டர்ன் அமைந்துள்ள இடங்களில் ரோடு குறுகலாகவும், அருகில் ரோட்டோர ஆக்கிரமிப்புகளும் உள்ளன. அவற்றை அகற்றாமல் யு டர்ன் அமைக்கப்பட்டதால் வாகனங்கள் நின்று திரும்ப சிரமப்படுகின்றன.\n\nPalladam Road U-turn traffic jam at Nochipalayam and Thennampalayam | Tiruppur news\n📍 பல்லடம் ரோடு, திருப்பூர் | 15 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Palladam #TiruppurNews #திருப்பூர்",
-   "prompts": "A stream of cars, two-wheelers and a TNSTC town bus queue up on Palladam Road in Tirupur, bunched together as they try to make a U-turn at the Nochipalayam junction. The road here is a busy city arterial, with a narrow carriageway, a median gap cut for the turn, and shops and tea stalls lining the roadside. Motorists and two-wheeler riders are seen from behind, some stopping and waiting, a traffic policeman in khaki standing at the junction to direct the vehicles. Several autorickshaws and a lorry are squeezed close together, their brake lights glowing. It is daytime under an ordinary grey-blue sky. Shot at eye level from slightly high, 35 mm lens, wide enough to show the jammed road and the junction. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close view of the narrow edge of the Palladam Road carriageway at the U-turn gap, where a two-wheeler and a car are tightly pressed against the kerb beside a row of roadside encroachments: a tarpaulin-covered handcart, stacked plastic crates and a wooden stall edge crowding the pavement. A metal median divider and the painted road markings lead into the cramped turning point. Rider and driver are seen only from behind, slightly blurred. Daylight, ordinary urban light. Shot at eye level, 35 mm, low angle to emphasise how little space remains for the turn. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/relocated-u-turn-continues-to-suffer-on-palladam-road/4404486",
-   "published": "2026-12-15T19:50:18+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script must tell how the story ENDED, as the article's last lines say ('இடமாற்றம் செய்யப்பட்ட ‘யு டர்ன்’ பல்லடம் ரோட்டில் தொடரும் அவதி') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown",
+   "reel_script": "வெள்ளக்கோவிலில் கோவிலின் பூட்டை உடைத்து திருட முயன்ற நபரை போலீசார் தேடி வருகின்றனர். வெள்ளக்கோவில் – மூலனூர் ரோட்டில் உள்ள மாரியம்மன் கோவிலில் இந்தச் சம்பவம் நடந்துள்ளது. டிசம்பர் 13ஆம் தேதி இரவு பூஜையை முடித்த பூசாரிகள் விஸ்வநாதன், ரங்கசாமி ஆகியோர் கோவிலைப் பூட்டிச் சென்றனர். டிசம்பர் 14ஆம் தேதி காலை பூசாரி விஸ்வநாதன் கோவிலைத் திறக்கச் சென்றபோது முன்பக்கக் கதவின் பூட்டு உடைக்கப்பட்டிருப்பதைக் கண்டார். கருவறையின் பூட்டு உடைக்கப்படவில்லை. உண்டியலும் பாதுகாப்பாக இருந்தது. மடப்பள்ளி அறையும் அலுவலக அறையும் திறந்து கிடந்தன. அங்கிருந்த பொருட்கள் எதுவும் திருட்டுப் போகவில்லை. கோவில் நிர்வாகிகளுக்குப் பூசாரி தகவல் தெரிவித்தார். வெள்ளக்கோவில் போலீசில் புகார் அளிக்கப்பட்டது. போலீசார் கோவிலுக்குச் சென்று பார்வையிட்டனர். கைரேகை நிபுணர்கள் கைரேகைகளைப் பதிவு செய்தனர். திருட முயன்ற நபரைப் போலீசார் தேடி வருகின்றனர். பயணம் திட்டமிட்டுள்ள உங்கள் நண்பர்களுக்கு இதை முன்கூட்டியே அனுப்புங்கள். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 வெள்ளக்கோவிலில் மாரியம்மன் கோவில் பூட்டை உடைத்து திருட முயன்றவருக்கு வலை\n📢 பயணம் திட்டமிட்டுள்ள உங்கள் நண்பர்களுக்கு இதை முன்கூட்டியே அனுப்புங்கள்.\n🔔 இந்த செய்தியின் அடுத்த தகவல் கிடைத்ததும் பதிவிடுவோம்.\n\n📰 முழு விவரம்:\nவெள்ளக்கோவில் – மூலனூர் ரோட்டில் உள்ள மாரியம்மன் கோவிலில் பூட்டு உடைத்து திருட முயற்சி நடந்துள்ளது. டிசம்பர் 13ஆம் தேதி இரவு பூஜையை முடித்த பூசாரிகள் விஸ்வநாதன், ரங்கசாமி ஆகியோர் கோவிலைப் பூட்டிச் சென்றனர்.\nடிசம்பர் 14ஆம் தேதி காலை பூசாரி விஸ்வநாதன் கோவிலைத் திறக்கச் சென்றபோது முன்பக்கக் கதவின் பூட்டு உடைக்கப்பட்டிருந்தது. கருவறையின் பூட்டு உடைக்கப்படவில்லை; உண்டியல் பாதுகாப்பாக இருந்தது.\nமடப்பள்ளி அறை, அலுவலக அறை ஆகியவை திறந்து கிடந்தன; அங்கிருந்த பொருட்கள் எதுவும் திருட்டுப் போகவில்லை.\nகோவில் நிர்வாகிகளுக்குத் தகவல் தெரிவிக்கப்பட்டது. வெள்ளக்கோவில் போலீசில் புகார் அளிக்கப்பட்டது. போலீசார் கோவிலைப் பார்வையிட்டனர். கைரேகை நிபுணர்களும் கைரேகைகளைப் பதிவு செய்தனர். திருட முயன்ற நபரைப் போலீசார் தேடி வருகின்றனர்.\n\nVellakoil temple lock broken, thief sought | Tirupur news\n📍 வெள்ளக்கோவில், திருப்பூர் மாவட்டம் | 15 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Vellakoil #TiruppurNews #திருப்பூர்",
+   "prompts": "A Tamil Nadu police officer in khaki uniform and a fingerprint expert in plain clothes stand at the front entrance of a small Mariamman temple on the Vellakoil-Mulanur road, examining the broken lock on the wooden front door of the shrine. Seen from a distance at eye level, two priests in white dhotis stand back near the steps, watching quietly. The temple is a modest single-storey stone and plaster building with a small painted gopuram tower and a low compound wall, set beside a dusty tar road in a small town in Tirupur district with a few parked two-wheelers and a roadside tea shop. Clear morning daylight, soft shadows, a few marigold garlands hanging at the doorway. Shot with a 35 mm lens at eye level, wide enough to show the temple, the road and the people. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up detail of a broken iron padlock and hasp hanging loose from the wooden front door of a temple, with the wood splintered around the screw holes. A gloved hand of a fingerprint expert holds a fine-brush and fingerprint powder dusted on the metal surface, a small black case open on the temple step beside it. Soft morning daylight falls on the old wooden door painted in faded red and turmeric yellow, with a brass bell and a string of marigold flowers above. Shallow depth of field, shot with a 50 mm lens at slightly high angle, no text or lettering visible. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/man-snatches-temple-lock-tries-to-steal-it/4404718",
+   "published": "2026-12-15T22:24:03+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): வெள்ளகோவில் ('வெள்ளகோவில்: வெள்ளக்கோவில் – மூலனூர் ரோட்டில், மாரியம்மன் கோ'); வெள்ளகோவில் ('தொடர்ந்து, வெள்ளகோவில் போலீசில் புகார் அளிக்கப்பட்டது.')",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
-   "auto_images": true
+   "images": [
+    "https://raw.githubusercontent.com/news360-tn/tirupur360-autopost/0edd4fd61b1c1f8c2be9a3a228d4c85567e33bea/media/20261215/9c21bb391f825b7d.jpg#ai",
+    "https://raw.githubusercontent.com/news360-tn/tirupur360-autopost/cdbd2d03bbfe5defb2d7b5c35f81e9b67b66c3cc/media/20261215/a664d4f9fcdfc530.jpg#ai"
+   ]
   },
   {
-   "tamil_headline": "திருப்பூர் மாவட்டத்தில் (டிசம்பர் 17) நாளை மறுநாள் மின்தடை",
-   "english_headline": "Tirupur district power cut on 17 Dec (day after tomorrow), Tirupur substation areas and Eripalayam substation areas (10 am to 5 pm)",
-   "category": "மின் தடை",
-   "location": "Tirupur city and surrounding areas, Tirupur district",
-   "importance": "High",
-   "scope": "district",
+   "tamil_headline": "திருப்பூரில் இரு தரப்பு தகராறு: இருவர் காயம், வழக்குப் பதிவு",
+   "english_headline": "Two injured in clash at Karumarampalayam bus stop, Tiruppur; police case registered",
+   "category": "Crime & Safety",
+   "location": "Karumarampalayam, Tiruppur, Tiruppur district",
+   "importance": "Medium",
+   "scope": "local",
    "post_to": "Tirupur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "மின் தடை",
-    "loc": "அவிநாசி, திருப்பூர்",
-    "hl1": "திருப்பூர் மாவட்டத்தில் (டிசம்பர் 17) நாளை மறுநாள் மின்தடை",
-    "hl2": "காலை 10 மணி முதல் மாலை 5 மணி வரை",
+    "cat": "தகராறு",
+    "loc": "கருமாரம்பாளையம், திருப்பூர்",
+    "hl1": "கருமாரம்பாளையத்தில் தாக்குதல்",
+    "hl2": "இருவர் காயம், வழக்குப் பதிவு",
     "slides": [
      {
-      "title": "எப்போது?",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "டிசம்பர் <b>17</b> (நாளை மறுநாள் (டிச.17))",
-       "காலை <b>10 மணி</b> முதல் மாலை <b>5 மணி</b> வரை",
-       "திருப்பூர் துணை மின் நிலைய பராமரிப்பு பணி"
+       "நேற்று (<b>டிசம்பர் 14</b>) இரவு பஸ் ஸ்டாப் அருகே தகராறு",
+       "டூவீலரில் வந்தவர்கள் மீது மோதுவது போல் வந்ததால் வாக்குவாதம்",
+       "இரு தரப்பினர் கட்டையால் தாக்கிக்கொண்டனர்"
       ]
      },
      {
-      "title": "எந்தப் பகுதிகள்?",
+      "title": "யார்?",
       "lines": [
-       "அவிநாசி ரோடு, புஷ்பா தியேட்டர், காலேஜ் ரோடு",
-       "பங்களா ஸ்டாப், காவேரி வீதி, நேதாஜி வீதி",
-       "வித்யா நகர், பாரதி நகர், முருங்கப்பாளையம் உட்பட பல பகுதிகள்"
+       "பனியன் தொழிலாளர்கள் வாகீசன், சந்தோஷ்",
+       "ஊத்துக்குளியைச் சேர்ந்த நிதிஷ், சக்திவேல்",
+       "நால்வரும் இரு தரப்பைச் சேர்ந்தவர்கள்"
       ]
      },
      {
-      "title": "மக்கள் கவனத்திற்கு",
+      "title": "காயம், நடவடிக்கை",
       "lines": [
-       "தொடர்புடைய பகுதி மக்கள் முன்கூட்டியே தயாராகுங்கள்",
-       "மொபைல் சார்ஜ், குடிநீரை முன்பே தயார் செய்யுங்கள்",
-       "முழுப் பகுதிப் பட்டியல் விவரப் பகுதியில்"
+       "வாகீசன், சந்தோஷ், சக்திவேலுக்கு காயம்",
+       "பொதுமக்கள் மீட்டு மருத்துவமனைக்கு அனுப்பினர்",
+       "நிதிஷ், சக்திவேல் மீது திருப்பூர் வடக்கு போலீசார்"
       ]
      }
     ],
-    "box": "திருப்பூர் துணை மின் நிலையம்",
     "carousel": false
    },
-   "reel_script": "திருப்பூர் மாவட்டத்தில் நாளை மறுநாள் மின்தடை. பராமரிப்பு பணி காரணமாக இந்த மின்தடை. திருப்பூர் துணை மின் நிலையம். அவிநாசி ரோடு, புஷ்பா தியேட்டர், காலேஜ் ரோடு, ஓடக்காடு, பங்களா ஸ்டாப், காவேரி வீதி, ஸ்டேன்ஸ் வீதி, ஹவுசிங் யூனிட், முத்துசாமி வீதி விரிவு, கே.ஆர்.இ, லே-அவுட், எஸ்.ஆர், நகர் வடக்கு, நேதாஜி வீதி, குமரன் வீதி, பாத்திமா நகர், டெலிபோன் காலனி, வித்யா நகர், எம்.ஜி.ஆர், நகர், பாரதி நகர், வளையங்காடு, முருங்கப்பாளையம், மாஸ்கோ நகர், காமாட்சிபுரம், பூத்தார் தியேட்டர் பகுதி, சாமுண்டிபுரம், லட்சுமி தியேட்டர் பகுதி, கல்லம்பாளையம், எஸ்.ஏ.பி, தியேட்டர் ஏரியா, ஆஷர் நகர், நாராயணசாமி நகர், காந்தி நகர், டி.டி.பி, மில்லின் ஒரு பகுதி, சாமிநாதபுரம், பத்மாவதிபுரம், அண்ணா காலனி, ஜீவா காலனி, அங்கேரிபாளையம் ரோடு, சிங்காரவேலன் நகர், காட்டன் மில், சக்தி தியேட்டர் ரோடு, பாப்பா நகர், பாரதிநகர், கஞ்சம்பாளையம், சின்னபொம்ம நாயக்கன்பாளையம், ராதா நகர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "⚡ திருப்பூர் மாவட்டத்தில் (டிசம்பர் 17) நாளை மறுநாள் மின்தடை\n📌 49 பகுதிகளில் மின்தடை\n\n📰 முழு விவரம்:\nடிசம்பர் 17ஆம் தேதி (நாளை மறுநாள்) காலை 10 மணி முதல் மாலை 5 மணி வரை மின்தடை இருக்கும். பராமரிப்பு பணி காரணமாக இந்த மின்தடை செய்யப்படுகிறது.\n🕘 நேரம்: காலை 10 மணி முதல் மாலை 5 மணி வரை\n🏘️ திருப்பூர் துணை மின் நிலையம்: அவிநாசி ரோடு, புஷ்பா தியேட்டர், காலேஜ் ரோடு, ஓடக்காடு, பங்களா ஸ்டாப், காவேரி வீதி, ஸ்டேன்ஸ் வீதி, ஹவுசிங் யூனிட், முத்துசாமி வீதி விரிவு, கே.ஆர்.இ., லே-அவுட், எஸ்.ஆர்., நகர் வடக்கு, நேதாஜி வீதி, குமரன் வீதி, பாத்திமா நகர், டெலிபோன் காலனி, வித்யா நகர், எம்.ஜி.ஆர்., நகர், பாரதி நகர், வளையங்காடு, முருங்கப்பாளையம், மாஸ்கோ நகர், காமாட்சிபுரம், பூத்தார் தியேட்டர் பகுதி, சாமுண்டிபுரம், லட்சுமி தியேட்டர் பகுதி, கல்லம்பாளையம், எஸ்.ஏ.பி., தியேட்டர் ஏரியா, ஆஷர் நகர், நாராயணசாமி நகர், காந்தி நகர், டி.டி.பி., மில்லின் ஒரு பகுதி, சாமிநாதபுரம், பத்மாவதிபுரம், அண்ணா காலனி, ஜீவா காலனி, அங்கேரிபாளையம் ரோடு, சிங்காரவேலன் நகர், காட்டன் மில், சக்தி தியேட்டர் ரோடு, பாப்பா நகர், பாரதிநகர், கஞ்சம்பாளையம், சின்னபொம்ம நாயக்கன்பாளையம் மற்றும் ராதா நகர் பகுதிகள்.\n\nTirupur power cut day after tomorrow, 17 Dec | Tiruppur news\n📍 திருப்பூர் மாவட்டம் | 15 டிசம்பர் 2026\n\n🔋 மொபைல் சார்ஜ், குடிநீர் போன்றவற்றை முன்கூட்டியே தயார் செய்துகொள்ளுங்கள்.\n📢 உங்கள் பகுதி குடும்பத்தினர், நண்பர்களுக்கு இந்த தகவலை Share செய்யுங்கள்.\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurPowerCut #Avinashi #திருப்பூர்",
-   "prompts": "A TNEB lineman in uniform stands on a ladder beside a transformer on a power pole, switching off the supply during a planned maintenance shutdown in Tirupur city. Behind him, a busy Tirupur street in daylight with rows of two-storey houses and small shops, their fans and lights off. A two-wheeler and an autorickshaw are parked at the roadside, and a few residents stand at a distance, seen from behind. Electric poles and tangled overhead wires run along the road. Bright midday light, clear sky. Camera at eye level, 35 mm, wide enough to show the street and the substation feel of the area. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a TNEB electricity substation panel and a row of heavy switches and transformer units in a grey metal enclosure, with one switch pulled down to the off position as part of the planned shutdown in Tirupur. Thick insulated cables run along the concrete base and up to overhead lines. Behind the equipment, a blurred view of a Tirupur street with houses and a parked two-wheeler, seen in soft daylight from midday. Camera slightly high, 35 mm, focus on the switchgear with the street softly out of focus behind. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/power-outage-tomorrow/4404485",
-   "published": "2026-12-15T20:16:02+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('காலை, 10:00 முதல் மாலை, 3:00 மணி வரை'); நல்லூர் ('காமநாயக்கன்பாளையம், ஏரிப்பாளையம், புதுப்பாளையம், நல்லிக்கவுண')",
-   "note": "power cut of 17 Dec (one story per cut day) - free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "reel_script": "திருப்பூர் கருமாரம்பாளையத்தில் இருதரப்பு தாக்குதலில் மூவர் காயமடைந்தனர். டிசம்பர் 14ஆம் தேதி இரவு கருமாரம்பாளையம் பஸ் ஸ்டாப் அருகே வாகீசன், சந்தோஷ் ஆகிய இருவரும் நின்று பேசிக்கொண்டிருந்தனர். அவ்வழியாக டூவீலரில் வந்த ஊத்துக்குளியைச் சேர்ந்த நிதிஷ், சக்திவேல், 21 ஆகியோர் வாகீசன் மீது மோதுவது போல் வந்தனர். இதனால் இரு தரப்புக்கு இடையே வாக்குவாதம் ஏற்பட்டது. பின்னர் கட்டையால் ஒருவரை ஒருவர் தாக்கிக்கொண்டனர். வாகீசன், சந்தோஷ், சக்திவேல் ஆகியோர் காயமடைந்தனர். பொதுமக்கள் அவர்களை மீட்டு திருப்பூர் அரசு தலைமை மருத்துவக் கல்லூரி மருத்துவமனைக்கு அனுப்பி வைத்தனர். வாகீசன் அளித்த புகாரின் பேரில் நிதிஷ், சக்திவேல் ஆகியோர் மீது திருப்பூர் வடக்கு போலீசார் வழக்குப் பதிவு செய்து விசாரிக்கின்றனர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 கருமாரம்பாளையத்தில் கட்டையால் தாக்குதல்: மூவர் காயம்\n📍 இடம்: கருமாரம்பாளையம் பஸ் ஸ்டாப், ஊத்துக்குளி ரோடு, திருப்பூர்\n🗓️ நாள்: டிசம்பர் 14, 2026\n\n📰 முழு விவரம்:\nதிருப்பூர், ஊத்துக்குளி ரோடு, கருமாரம்பாளையத்தைச் சேர்ந்த பனியன் தொழிலாளர்கள் வாகீசன், சந்தோஷ், நேற்று (டிசம்பர் 14) இரவு கருமாரம்பாளையம் பஸ் ஸ்டாப் அருகே பேசிக்கொண்டிருந்தனர்.\nஅவ்வழியாக டூவீலரில் வந்த ஊத்துக்குளியைச் சேர்ந்த நிதிஷ், சக்திவேல், வாகீசன் மீது மோதுவது போல் வந்தனர்.\nஇதனால் வாக்குவாதம் ஏற்பட்டு, இரு தரப்பினரும் கட்டையால் தாக்கிக்கொண்டனர்.\nவாகீசன், சந்தோஷ், சக்திவேல் ஆகியோர் காயமடைந்தனர். பொதுமக்கள் மீட்டு திருப்பூர் அரசு தலைமை மருத்துவக் கல்லூரி மருத்துவமனைக்கு அனுப்பினர்.\nவாகீசன் அளித்த புகாரின் பேரில் நிதிஷ், சக்திவேல் மீது திருப்பூர் வடக்கு போலீசார் வழக்குப் பதிவு செய்து விசாரிக்கின்றனர்.\n\nTwo injured in clash at Karumarampalayam, Tiruppur | Tiruppur news\n📍 கருமாரம்பாளையம், திருப்பூர் | 14 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Karumarampalayam #TiruppurNews #திருப்பூர்",
+   "prompts": "A group of police in khaki stand beside a roadside bus stop on Uthukuli Road in Karumarampalayam, Tiruppur, at night, where a clash between young men has just taken place. A police jeep is parked at the kerb near the bus shelter, its light bar off. Two or three onlookers, young men in plain shirts and trousers, stand at a distance, seen from behind, while an officer in khaki questions them. A two-wheeler stands on the road edge and a few Tamil Nadu police khaki figures move around the shelter. The street is lit by sodium street lamps and the glow of small shop fronts behind the bus stop, with a TNSTC town bus waiting at the stop. Shot at eye level, 35 mm, wide enough to show the bus stop, road and shops, no visible text or signboards. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of wooden sticks (kattai) lying on the wet tarmac beside a bus stop bench at night, with a two-wheeler's footrest and tyre in the frame and a police officer's khaki boots in the background. Street lamp light falls across the road surface, and the edge of a bus shelter pillar is visible. No people's faces visible, no blood, no text. Shot at low angle, 50 mm, shallow depth of field, showing the scattered sticks as the key object of the clash. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/police-have-arrested-2-people-in-connection-with-the-attack/4404649",
+   "published": "2026-12-15T21:32:02+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 25 ('திருப்பூர்: திருப்பூர், ஊத்துக்குளி ரோடு, கருமாரம்பாளையத்தை '); 20 ('அவ்வழியாக டூவீலரில் வந்த ஊத்துக்குளியை சேர்ந்த நிதிஷ், 20 மற'); 21 ('அவ்வழியாக டூவீலரில் வந்த ஊத்துக்குளியை சேர்ந்த நிதிஷ், 20 மற'); 2 ('2 பேர் மீது தாக்குதல் போலீசார் விசாரணை')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
-   "auto_images": true
-  },
-  {
-   "tamil_headline": "திருப்பூர் மாவட்டத்தில் டிசம்பர் 18 மின்தடை",
-   "english_headline": "Tiruppur district power cut on December 18, 10 AM to 3 PM at Eripalayam substation",
-   "category": "மின் தடை",
-   "location": "Eripalayam substation area, Tiruppur district",
-   "importance": "High",
-   "scope": "district",
-   "post_to": "Tirupur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "மின் தடை",
-    "loc": "காமநாயக்கன்பாளையம், திருப்பூர்",
-    "hl1": "திருப்பூர் மாவட்டத்தில் டிசம்பர் 18 மின்தடை",
-    "hl2": "காலை 10 மணி முதல் மதியம் 3 மணி வரை",
-    "slides": [
-     {
-      "title": "எப்போது?",
-      "lines": [
-       "டிசம்பர் <b>18</b>",
-       "காலை <b>10 மணி</b> முதல் மதியம் <b>3 மணி</b> வரை",
-       "பராமரிப்பு பணி காரணமாக மின்தடை"
-      ]
-     },
-     {
-      "title": "எந்தப் பகுதிகள்?",
-      "lines": [
-       "ஏரிப்பாளையம் துணை மின் நிலையம்",
-       "காமநாயக்கன்பாளையம், ஏரிப்பாளையம், புதுப்பாளையம்",
-       "நல்லிக்கவுண்டம்பாளையம், ஆலாம்பாளையம், புதுநல்லூர்"
-      ]
-     },
-     {
-      "title": "மேலும் பகுதிகள்",
-      "lines": [
-       "சூரிபாளையம், சேரன் நகர், தண்ணீர் பந்தல்பாளையம்",
-       "வெங்கக்கல்பாளையம் உள்ளிட்ட பகுதிகள்",
-       "மின்சாதனங்களை முன்கூட்டியே பாதுகாத்துக்கொள்ளுங்கள்"
-      ]
-     }
-    ],
-    "box": "ஏரிப்பாளையம் துணை மின் நிலையம்",
-    "carousel": false
-   },
-   "reel_script": "திருப்பூர் மாவட்டத்தில் டிசம்பர் 18 மின்தடை. பராமரிப்பு பணி காரணமாக இந்த மின்தடை. ஏரிப்பாளையம் துணை மின் நிலையம். காமநாயக்கன்பாளையம், ஏரிப்பாளையம், புதுப்பாளையம், நல்லிக்கவுண்டம்பாளையம், ஆலாம்பாளையம், புதுநல்லூர், சூரிபாளையம், சேரன் நகர், தண்ணீர் பந்தல்பாளையம், வெங்கக்கல்பாளையம். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "⚡ திருப்பூர் மாவட்டத்தில் டிசம்பர் 18 மின்தடை\n📌 10 பகுதிகளில் மின்தடை\n\n📰 முழு விவரம்:\nடிசம்பர் 18ஆம் தேதி காலை 10 மணி முதல் மதியம் 3 மணி வரை மின்தடை.\n🕘 நேரம்: காலை 10 மணி முதல் மதியம் 3 மணி வரை\n🏘️ ஏரிப்பாளையம் துணை மின் நிலையம்: காமநாயக்கன்பாளையம், ஏரிப்பாளையம், புதுப்பாளையம், நல்லிக்கவுண்டம்பாளையம், ஆலாம்பாளையம், புதுநல்லூர், சூரிபாளையம், சேரன் நகர், தண்ணீர் பந்தல்பாளையம், வெங்கக்கல்பாளையம்.\n\nTiruppur power cut December 18 | Tiruppur news\n📍 ஏரிப்பாளையம், திருப்பூர் மாவட்டம் | 18 டிசம்பர் 2026\n\n🔋 மொபைல் சார்ஜ், குடிநீர் போன்றவற்றை முன்கூட்டியே தயார் செய்துகொள்ளுங்கள்.\n📢 உங்கள் பகுதி குடும்பத்தினர், நண்பர்களுக்கு இந்த தகவலை Share செய்யுங்கள்.\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurPowerCut #TiruppurDistrict #திருப்பூர்",
-   "prompts": "A TNEB lineman in uniform stands on a metal ladder beside an electricity pole, switching off a power line during a planned power cut in Tiruppur. The place is a residential street in the Eripalayam area of Tiruppur city, with low two-storey houses, a few shops with shutters half-down, and a tangle of overhead wires across the sky. Behind him, a small group of residents stands at a distance near a doorway, seen from behind, one holding a plastic water pot. A two-wheeler is parked by the roadside and a TNEB van with a ladder on its roof is visible further down the road. It is bright midday daylight, with a clear sky. Shot at eye level with a 35 mm lens, wide enough to show the street, the pole and the substation-area setting. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a power distribution transformer on a concrete pole at the edge of a Tiruppur street, with its cables disconnected and a TNEB lineman's insulated gloves and tool bag resting on the pole's base. Behind it, the blurred outline of a row of houses and a shuttered shop in the Eripalayam substation area. A dull grey sky with bright daylight, around midday, before a planned power cut ends. No people in sharp focus; a worker's legs in khaki trousers are seen at the bottom edge, out of focus. Shot slightly high with a 35 mm lens, shallow depth of field, showing the transformer, the cut wires and the street behind it. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/power-outage-tomorrow/4404485",
-   "published": "2026-12-15T20:16:02+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 17 ('காமநாயக்கன்பாளையம், ஏரிப்பாளையம், புதுப்பாளையம், நல்லிக்கவுண')",
-   "note": "power cut of 18 Dec (one story per cut day) - free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "auto_images": true
+   "images": [
+    "https://raw.githubusercontent.com/news360-tn/tirupur360-autopost/6a347aa10a8425129b7e22ab678cd0fd7458a024/media/20261215/a4e046a89a3ca820.jpg#ai",
+    "https://raw.githubusercontent.com/news360-tn/tirupur360-autopost/bc64e3f579a3bd9b2eef67927ba7de728d4d6d96/media/20261215/6743ccf0eb7a6c2a.jpg#ai"
+   ]
   }
  ]
 }
