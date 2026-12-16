@@ -1,60 +1,50 @@
-13:21:31 1 held news to fix: ['RN-829']
+14:03:29 1 held news to fix: ['RN-829']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  slide 2 line 2 longer than 60 characters
-  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 111 ('அதேநேரம், அமெரிக்காவின் மொத்த ஜவுளி மற்றும் ஆடை இறக்குமதிச் '); 26 ('அதேநேரம், அமெரிக்காவின் மொத்த ஜவுளி மற்றும் ஆடை இறக்குமதிச் ')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 114 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 20761, 22486
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 27 ('அதன்படி, இந்திய பொருட்களுக்கான இறக்குமதி வரி, ஆக., 27ம் தேதி'); 50 ('அதன்படி, இந்திய பொருட்களுக்கான இறக்குமதி வரி, ஆக., 27ம் தேதி')
-ok anthropic/claude-haiku-5-5
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+ok gemini/gemini-3.5-flash (29s)
+attempt 1 gemini/gemini-3.5-flash: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 27 ('அதன்படி, இந்திய பொருட்களுக்கான இறக்குமதி வரி, ஆக., 27ம் தேதி'); 50 ('அதன்படி, இந்திய பொருட்களுக்கான இறக்குமதி வரி, ஆக., 27ம் தேதி'); 10 ('தற்போது இந்தியாவின் ஜவுளி மற்றும் ஆடை ஏற்றுமதி அமெரிக்காவிற்'); 9 ('தற்போது இந்தியாவின் ஜவுளி மற்றும் ஆடை ஏற்றுமதி அமெரிக்காவிற்'); 92,390 ('தற்போது இந்தியாவின் ஜவுளி மற்றும் ஆடை ஏற்றுமதி அமெரிக்காவிற்'); 111 ('அதேநேரம், அமெரிக்காவின் மொத்த ஜவுளி மற்றும் ஆடை இறக்குமதிச் ')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~8611 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~8611 tokens, model takes 4096 - not sent
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (20s)
+attempt 2 gemini/gemini-3-flash-preview: 2 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'திருப்பூர்' and the news itself, e.g. 'திருப்பூர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 9,239 ('பட்டு, தரைவிரிப்புகள் மற்றும் பெண்களுக்கான ஆடைகள் உள்ளிட்ட ஏ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~26915 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~26915 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 6 problems
-  reel_script says the trade agreement was signed on டிசம்பர் 15, but the article only says it was signed 'நேற்று' (yesterday) without giving that date
-  reel_script and caption say the 50% tariff rise began in 2025 ஆகஸ்ட் (August), but the article says ஆக., 27ம் தேதி (27 August) - the caption gives the day, but the reel_script's month/year phrasing is not stated as 27 August
-  caption says the Supreme Court intervention ended the tariff rise in பிப்ரவரி, while the article says பிப்., மாதம் (February) - consistent, but reel_script omits the 27 August date; minor
-  caption says 'வங்கதேசம், இந்தோனேசியா, மலேஷியா 18%, வியட்நாம், சீனா 20%' - the article lists Cambodia (கம்போடியா) at 18% which the caption omits, a missing fact
-  caption states 'செப்டம்பர் முதல்தான் இந்திய ஏற்றுமதி இயல்புநிலைக்குத் திரும்பியது' - article says 'செப்., மாதத்தில் இருந்துதான்', consistent
-  reel_script says 'அமெரிக்க ஆர்டர்கள் மீண்டும் இந்தியாவுக்கு வரும் என எதிர்பார்க்கப்படுகிறது' but the 2025 August-to-tariff sentence merges two facts (tariff rise and the ₹2,000 crore impact) without the article's context, which is acceptable; no separate problem
-claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: reel_script says the trade agreement was signed on டிசம்பர் 15, but the article only says it was signed 'நேற்று' (yesterday) without giving that date
-  fact-check: reel_script and caption say the 50% tariff rise began in 2025 ஆகஸ்ட் (August), but the article says ஆக., 27ம் தேதி (27 August) - the caption gives the day, but the reel_script's month/year phrasing is not stated as 27 August
-  fact-check: caption says the Supreme Court intervention ended the tariff rise in பிப்ரவரி, while the article says பிப்., மாதம் (February) - consistent, but reel_script omits the 27 August date; minor
-  fact-check: caption says 'வங்கதேசம், இந்தோனேசியா, மலேஷியா 18%, வியட்நாம், சீனா 20%' - the article lists Cambodia (கம்போடியா) at 18% which the caption omits, a missing fact
-  fact-check: caption states 'செப்டம்பர் முதல்தான் இந்திய ஏற்றுமதி இயல்புநிலைக்குத் திரும்பியது' - article says 'செப்., மாதத்தில் இருந்துதான்', consistent
-  fact-check: reel_script says 'அமெரிக்க ஆர்டர்கள் மீண்டும் இந்தியாவுக்கு வரும் என எதிர்பார்க்கப்படுகிறது' but the 2025 August-to-tariff sentence merges two facts (tariff rise and the ₹2,000 crore impact) without the article's context, which is acceptable; no separate problem
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 114 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  numbers not found in the article: 22486
+  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 27 ('அதன்படி, இந்திய பொருட்களுக்கான இறக்குமதி வரி, ஆக., 27ம் தேதி'); 50 ('அதன்படி, இந்திய பொருட்களுக்கான இறக்குமதி வரி, ஆக., 27ம் தேதி'); 111 ('அதேநேரம், அமெரிக்காவின் மொத்த ஜவுளி மற்றும் ஆடை இறக்குமதிச் '); 26 ('அதேநேரம், அமெரிக்காவின் மொத்த ஜவுளி மற்றும் ஆடை இறக்குமதிச் '); 9,239 ('பட்டு, தரைவிரிப்புகள் மற்றும் பெண்களுக்கான ஆடைகள் உள்ளிட்ட ஏ')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  hl1 is 49 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 112 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'திருப்பூர்' and the news itself, e.g. 'திருப்பூர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 18 ('வங்கதேசம் - 18 சதவீதம், இந்தோனேசியா - 18, கம்போடியா - 18, மல'); 18, ('வங்கதேசம் - 18 சதவீதம், இந்தோனேசியா - 18, கம்போடியா - 18, மல')
+hl1 shortened at a natural break: 'திருப்பூரில் ஆடை ஏற்றுமதிக்கு நல்ல செய்தி' -> 'திருப்பூரில் ஆடை நல்ல செய்தி'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - திருப்பூருக்கு நல்ல செய்தி: அமெரிக்கா இந்திய பொருட்களுக்கு 17 சதவீத வரி
-13:22:10 RN-829 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - numbers not found in the article: 20761, 22486
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+viral: caption - அமெரிக்காவில் இந்தியப் பொருட்களுக்கு 17% வரி: திருப்பூர் ஆடை ஏற்றுமதியாளர்கள் மக
+14:07:56 RN-829 NOT fixed (try 2 of 2 ): still held: held: location is only the district - the town from the article is missing
