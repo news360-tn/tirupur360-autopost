@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-15 | `b35e702` | power-cut: headline names the main area (<district> <area> பகுதியில் <date> மின்தடை); all areas stay in the reel and caption |
-| 2026-12-15 | `4e12d87` | stories shared / Instagram pause |
-| 2026-12-15 | `926c82a` | powercut: notices written |
-| 2026-12-15 | `3a6bbbe` | power-cut: Tiruppur district area candidates (data only) |
-| 2026-12-15 | `f4a56e4` | autofix: corrected held news |
-| 2026-12-15 | `570f104` | stories shared / Instagram pause |
-| 2026-12-15 | `8532bc8` | autofix: corrected held news |
-| 2026-12-15 | `9f72a33` | stories shared / Instagram pause |
-| 2026-12-15 | `0930a30` | stories shared / Instagram pause |
-| 2026-12-15 | `213d412` | stories shared / Instagram pause |
-| 2026-12-15 | `015a9b8` | powercut: notices written |
-| 2026-12-15 | `ce3c95e` | stories shared / Instagram pause |
-| 2026-12-15 | `73dcffe` | media fallback (Cloudinary refused) media/20261215/5ec77677eb99daf2.jpg |
-| 2026-12-15 | `52bdf59` | stories shared / Instagram pause |
-| 2026-12-15 | `023bc3a` | autofix: corrected held news |
-| 2026-12-15 | `ad43bf8` | stories shared / Instagram pause |
-| 2026-12-15 | `1895f38` | stories shared / Instagram pause |
-| 2026-12-15 | `4b515fc` | stories shared / Instagram pause |
-| 2026-12-15 | `7cdb482` | powercut: notices written |
-| 2026-12-15 | `6e16ada` | stories shared / Instagram pause |
-| 2026-12-15 | `fe95ab8` | stories shared / Instagram pause |
-| 2026-12-15 | `27fa76e` | stories shared / Instagram pause |
-| 2026-12-15 | `6d72829` | autofix: corrected held news |
-| 2026-12-15 | `99a60a1` | media fallback (Cloudinary refused) media/20261215/f0982b5027d83a77.jpg |
-| 2026-12-15 | `1437931` | facebook RN-814 |
-| 2026-12-15 | `64ecb07` | posted RN-814 |
-| 2026-12-15 | `eb5181e` | powercut: daily report |
-| 2026-12-15 | `2f1b359` | powercut: notices written |
-| 2026-12-15 | `6fbf8fe` | stories shared / Instagram pause |
-| 2026-12-15 | `c3911bc` | stories shared / Instagram pause |
+| 2026-12-16 | `34e09f2` | tests: follow the 15 Dec power-cut headline form (<district> <area> பகுதியில்), cover limit 64; must-topics test checks the rule, not a fixed topic |
+| 2026-12-16 | `4952f7a` | powercut: notices written |
+| 2026-12-16 | `bce77b5` | stories shared / Instagram pause |
+| 2026-12-16 | `4c0cc28` | stories shared / Instagram pause |
+| 2026-12-16 | `e9a4bf2` | goldrate posted |
+| 2026-12-16 | `66e8fdf` | stories shared / Instagram pause |
+| 2026-12-16 | `cd3903d` | media fallback: 1 old folder(s) removed |
+| 2026-12-16 | `940221a` | stories shared / Instagram pause |
+| 2026-12-16 | `a0d537c` | autofix: corrected held news |
+| 2026-12-16 | `4b29d91` | stories shared / Instagram pause |
+| 2026-12-16 | `3bd444a` | stories shared / Instagram pause |
+| 2026-12-16 | `ed8a311` | powercut: notices written |
+| 2026-12-16 | `4297320` | stories shared / Instagram pause |
+| 2026-12-16 | `798ed14` | stories shared / Instagram pause |
+| 2026-12-16 | `d126118` | stories shared / Instagram pause |
+| 2026-12-16 | `ddf6b59` | stories shared / Instagram pause |
+| 2026-12-16 | `9f18e21` | stories shared / Instagram pause |
+| 2026-12-16 | `004f3b6` | stories shared / Instagram pause |
+| 2026-12-16 | `959fb38` | autofix: corrected held news |
+| 2026-12-16 | `bab22b7` | stories shared / Instagram pause |
+| 2026-12-16 | `1a7ce91` | powercut: notices written |
+| 2026-12-16 | `620b688` | stories shared / Instagram pause |
+| 2026-12-16 | `7ddfd67` | stories shared / Instagram pause |
+| 2026-12-16 | `ce79951` | facebook RN-820 |
+| 2026-12-16 | `a503ead` | posted RN-820 |
+| 2026-12-16 | `679567e` | pick: written and posted |
+| 2026-12-16 | `9f4c645` | stories shared / Instagram pause |
+| 2026-12-16 | `0540842` | pick: picked news saved |
+| 2026-12-16 | `04ab430` | pick: picked news saved |
+| 2026-12-16 | `4b0501b` | pick: list sent |
 <!-- recent-changes:end -->
