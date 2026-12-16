@@ -1,22 +1,31 @@
-writing [N]: சேலம், ஈரோடு, திருப்பூர் வழியாக கோட்டயத்திற்கு சிறப்பு ரயில்
+writing [N]: சில வரி செய்திகள்: விழுங்கும் குப்பை; மாயமாகும் ஆறு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+writing [N]: ஊராட்சி சுகாதாரப் பணி நிலம் வழங்கிய மூவர்
+writing [N]: ஸ்ரீமாரியம்மன் பொங்கல் விழா அனுமதி அளித்தது ஐகோர்ட்
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: பெண் கழுத்தறுத்து கொலை :6 பேருக்கு இரட்டை ஆயுள்
-writing [N]: குடிநீர் பணியாளர் பலி இழப்பீடு வழங்கப்படுமா?
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -26,126 +35,129 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message"
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~24875 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~24875 tokens, model takes 4096 - not sent
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'கொலை' is where the people in the news live / were going ('கொலை தொடர்பாக, மதுரையை சேர்ந்த'); the article says it happened at அவிநாசியில் / அவிநாசி / கொடுத்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'கொலை' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in hl1: 'கொலை' is where the people in the news live / were going ('கொலை தொடர்பாக, மதுரையை சேர்ந்த'); the article says it happened at அவிநாசியில் / அவிநாசி / கொடுத்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'கொலை' only as 'X-ஐச் சேர்ந்த' in the story
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script leaves out the headline's key number(s) 3 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'கொலை' is where the people in the news live / were going ('கொலை தொடர்பாக, மதுரையை சேர்ந்த'); the article says it happened at அவிநாசியில் / அவிநாசி / கொடுத்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'கொலை' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in hl1: 'கொலை' is where the people in the news live / were going ('கொலை தொடர்பாக, மதுரையை சேர்ந்த'); the article says it happened at அவிநாசியில் / அவிநாசி / கொடுத்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'கொலை' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'கொலை' is where the people in the news live / were going ('கொலை தொடர்பாக, மதுரையை சேர்ந்த'); the article says it happened at அவிநாசியில் / அவிநாசி / கொடுத்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'கொலை' only as 'X-ஐச் சேர்ந்த' in the story
-  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok gemini/gemini-3-flash-preview (23s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  caption needs 5 hashtags (Instagram max), has 6
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 02 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 05 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 06 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 48 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 58 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 04 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்')
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 49 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+free models unavailable: no free model answered: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your c
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  reel_script leaves out the headline's key number(s) 3 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'திருப்பூர்', e.g. 'திருப்பூர்: ...' or 'திருப்பூர்-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~23571 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~23571 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3143 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3143 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script says "3 தன்னார்வலர்கள்" (3 volunteers) in the first sentence, but the article names four volunteers (நடராஜன், ரமேஷ், பிரகாஷ், அப்புக்குட்டி) and the draft itself later says "நான்கு தன்னார்வலர்கள்"; the headline and caption also say 3, which contradicts the article's count of four.
+  The reel_script states "3 தன்னார்வலர்கள் இடம் வழங்கியுள்ளனர்" and the slides_spec hl2 and caption headline repeat the number 3, which is a number not supported by the article.
+  The reel_script says the garbage problem is solved ("குப்பைப் பிரச்னைக்கு ... இடம் வழங்கியுள்ளனர்"), which is framed as an accomplished fix; the article only says the volunteers offered land and a pit was dug, not that the problem was resolved.
 claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  event place wrong (இடம் தவறு) in tamil_headline: 'கொலை' is where the people in the news live / were going ('கொலை தொடர்பாக, மதுரையை சேர்ந்த'); the article says it happened at அவிநாசியில் / அவிநாசி / கொடுத்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'கொலை' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in hl1: 'கொலை' is where the people in the news live / were going ('கொலை தொடர்பாக, மதுரையை சேர்ந்த'); the article says it happened at அவிநாசியில் / அவிநாசி / கொடுத்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'கொலை' only as 'X-ஐச் சேர்ந்த' in the story
-  event place wrong (இடம் தவறு) in voice sentence 1: 'கொலை' is where the people in the news live / were going ('கொலை தொடர்பாக, மதுரையை சேர்ந்த'); the article says it happened at அவிநாசியில் / அவிநாசி / கொடுத்து - write THAT place in the headline, hl1, slides_spec.loc and 📍 இடம், and 'கொலை' only as 'X-ஐச் சேர்ந்த' in the story
+  fact-check: The reel_script says "3 தன்னார்வலர்கள்" (3 volunteers) in the first sentence, but the article names four volunteers (நடராஜன், ரமேஷ், பிரகாஷ், அப்புக்குட்டி) and the draft itself later says "நான்கு தன்னார்வலர்கள்"; the headline and caption also say 3, which contradicts the article's count of four.
+  fact-check: The reel_script states "3 தன்னார்வலர்கள் இடம் வழங்கியுள்ளனர்" and the slides_spec hl2 and caption headline repeat the number 3, which is a number not supported by the article.
+  fact-check: The reel_script says the garbage problem is solved ("குப்பைப் பிரச்னைக்கு ... இடம் வழங்கியுள்ளனர்"), which is framed as an accomplished fix; the article only says the volunteers offered land and a pit was dug, not that the problem was resolved.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3054 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3054 tokens, model takes 4096 - not sent
+viral: caption - பல்லடம் கரைப்புதூரில் குப்பை உரமாக்க 3 தன்னார்வலர்கள் நிலம் வழங்கினர்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 50 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'திருப்பூர்: நொய்யலில் இரவில் குப்பை கொட்டும் அவலம்' -> 'திருப்பூர்: நொய்யலில் கொட்டும் அவலம்'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3410 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3410 tokens, model takes 4096 - not sent
+viral: caption - திருப்பூர்: நொய்யல் ஆற்றில் இரவில் குப்பை கொட்டுவது தொடர்கிறது; இயற்கை ஆர்வலர்கள
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - அவிநாசியில் பெண் கழுத்தறுத்து கொலை: 6 பேருக்கு இரட்டை ஆயுள் தண்டனை
+ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The article says the festival runs until the 31st (வரும் 31ம் தேதி) without naming a month; the draft adds 'டிசம்பர்' (December), which is not in the article.
+  The caption's 🗓️ line also states 'டிசம்பர் 31 வரை' with the invented month, repeating the same unsupported detail.
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The article says the festival runs until the 31st (வரும் 31ம் தேதி) without naming a month; the draft adds 'டிசம்பர்' (December), which is not in the article.
+  fact-check: The caption's 🗓️ line also states 'டிசம்பர் 31 வரை' with the invented month, repeating the same unsupported detail.
 ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 02 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 06 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 48 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 58 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 04 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 07 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 Cloudflare R2 refused (R2 daily safety limit reached for tirupur360 (299 MB, 25 files today) - R2 is skipped until tomorrow (free tier protected)) - trying Cloudinary
 Cloudinary skipped today: upload refused (401) - the next host is used
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Woman's throat slit in Avinashi in 2015:'
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 02 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 06 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 48 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 58 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 04 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 40 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்')
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0038","first":"RN-837"}
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+hl1 shortened at a natural break: 'நத்தக்காடையூரில் பொங்கல் விழாவுக்கு அனுமதி' -> 'நத்தக்காடையூரில் விழாவுக்கு அனுமதி'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: caption - காங்கயம் அருகே நத்தக்காடையூர் மாரியம்மன் பொங்கல் விழாவுக்கு ஐகோர்ட் அனுமதி
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Three volunteers in Karaiputhur, Pallada'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0138","first":"RN-840"}
 posting job started at once
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 02 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 06 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 48 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 58 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 04 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்'); 07 ('தமிழகத்தின் காட்பாடி, ஜோலார்பேட்டை, சேலம், ஈரோடு, திருப்பூர்')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3686 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3686 tokens, model takes 4096 - not sent
-viral: caption - சேலம், ஈரோடு, திருப்பூர் வழியாக கோட்டயத்திற்கு சிறப்பு ரயில்: அட்டவணை வெளியீடு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3449 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21578 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21578 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 50 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  slide 3 line 1 longer than 60 characters
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  slide 3 line 1 longer than 60 characters
-hl1 shortened at a natural break: 'திருப்பூரில் தொட்டி சுத்தம்: பணியாளர் பலி' -> 'திருப்பூரில் தொட்டி பணியாளர் பலி'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2925 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2925 tokens, model takes 4096 - not sent
-viral: caption - திருப்பூரில் தொட்டி சுத்தம் செய்தபோது குடிநீர் பணியாளர் உயிரிழப்பு: இழப்பீடு கோர
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/allam-2-7b (1s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
-switching away from groq/allam-2-7b for 10 min
-ok anthropic/claude-haiku-5-5
-image match: False The image only shows a close-up of a train door with AI-generated text ('Indian Ezres') and does not show any timetable 
-image match: False The image is a generic photo showing the open door of a train carriage with luggage, which does not depict the specific 
-images made: 2 for 'Special train via Salem, Erode and Tirup'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0040","first":"RN-838"}
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Tiruppur: municipal water worker dies wh'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0041","first":"RN-839"}
+images made: 2 for 'Tiruppur: garbage dumped into Noyyal riv'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0139","first":"RN-841"}
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+carousel news: one wide picture made for 'Madras High Court allows Sri Mariamman P'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261217-0139","first":"RN-842"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/6-get-double-life-for-slitting-woman-s-throat/4405696
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/will-compensation-be-paid-for-the-death-of-the-drinking-water-worker/4405659
-manual link added: https://tamil.samayam.com/tamil-nadu/news/special-train-kundur-to-kottayam-via-salem-erode-and-tiruppur-timetable-released/articleshow/136792880.cms
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/high-court-allows-sri-mariamman-pongal-festival/4405625
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/4-news/4405583
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/three-grantees-of-panchayat-health-service-land/4405635
 candidate filter: collected=3
 to write: 3 Tirupur district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Tirupur; time left 79 min
-try (N) manual=True: https://tamil.samayam.com/tamil-nadu/news/special-train-kund
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+carousel news (low-interest): wide picture for 'Madras High Court allows Sri Mariamman P'
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 76 min
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
 filed: 3 Tirupur district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":0} 
+All News sheet: {"ok":true,"added":2,"updated":1} 
 stories: 3
