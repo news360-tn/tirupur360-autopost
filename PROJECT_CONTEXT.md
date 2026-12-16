@@ -87,6 +87,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-16 | `81d69a7` | tests: AI-tag test follows the removed real-photo code |
+| 2026-12-16 | `7ca8843` | stories shared / Instagram pause |
+| 2026-12-16 | `6697674` | powercut: notices written |
+| 2026-12-16 | `b679086` | stories shared / Instagram pause |
 | 2026-12-16 | `beecc49` | AI label on (only for AI pictures; YouTube synthetic-media flag); source photos never used: real-photo / watermark-removal code removed |
 | 2026-12-16 | `5ba8263` | stories shared / Instagram pause |
 | 2026-12-16 | `fd76b20` | stories shared / Instagram pause |
@@ -113,8 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-16 | `75514f3` | stories shared / Instagram pause |
 | 2026-12-16 | `34e09f2` | tests: follow the 15 Dec power-cut headline form (<district> <area> பகுதியில்), cover limit 64; must-topics test checks the rule, not a fixed topic |
 | 2026-12-16 | `4952f7a` | powercut: notices written |
-| 2026-12-16 | `bce77b5` | stories shared / Instagram pause |
-| 2026-12-16 | `4c0cc28` | stories shared / Instagram pause |
-| 2026-12-16 | `e9a4bf2` | goldrate posted |
-| 2026-12-16 | `66e8fdf` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
