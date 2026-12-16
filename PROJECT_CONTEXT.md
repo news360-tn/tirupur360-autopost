@@ -87,6 +87,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-16 | `beecc49` | AI label on (only for AI pictures; YouTube synthetic-media flag); source photos never used: real-photo / watermark-removal code removed |
+| 2026-12-16 | `5ba8263` | stories shared / Instagram pause |
+| 2026-12-16 | `fd76b20` | stories shared / Instagram pause |
+| 2026-12-16 | `a4faa70` | stories shared / Instagram pause |
+| 2026-12-16 | `c34fcd9` | autofix: corrected held news |
 | 2026-12-16 | `8af8dd3` | Legal rules: no guilt words before a verdict, no private phones in crime news, no suicide method, identity protection for adult sexual-offence victims and children in crime news; caption carries the presumption-of-innocence / appeal / Tele-MANAS 14416 line |
 | 2026-12-16 | `a6a074f` | autofix: corrected held news |
 | 2026-12-16 | `8584086` | stories shared / Instagram pause |
@@ -112,9 +117,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-16 | `4c0cc28` | stories shared / Instagram pause |
 | 2026-12-16 | `e9a4bf2` | goldrate posted |
 | 2026-12-16 | `66e8fdf` | stories shared / Instagram pause |
-| 2026-12-16 | `cd3903d` | media fallback: 1 old folder(s) removed |
-| 2026-12-16 | `940221a` | stories shared / Instagram pause |
-| 2026-12-16 | `a0d537c` | autofix: corrected held news |
-| 2026-12-16 | `4b29d91` | stories shared / Instagram pause |
-| 2026-12-16 | `3bd444a` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
