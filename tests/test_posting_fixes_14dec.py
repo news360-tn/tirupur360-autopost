@@ -170,7 +170,7 @@ class MediaHosts(unittest.TestCase):
 
     def test_r2_full_today_is_not_listed_again(self):
         env = {"R2_ACCOUNT_ID": "a" * 32, "R2_ACCESS_KEY_ID": "k", "R2_SECRET_ACCESS_KEY": "s", "R2_BUCKET": "b", "R2_PUBLIC_URL": "https://p"}
-        with mock.patch.dict(os.environ, env), mock.patch.object(r2host, "used_today", return_value=(299 * 1048576, 30)) as used:
+        with mock.patch.dict(os.environ, env), mock.patch.object(r2host, "used_today", return_value=(499 * 1048576, 30)) as used:      # Tirupur limit 500 MB (owner 17 Dec)
             for _ in range(3):
                 with self.assertRaises(RuntimeError):
                     r2host.put(b"x" * 2 * 1048576, "a.mp4", "video", page="pg")

@@ -72,12 +72,12 @@ class R2Test(unittest.TestCase):
             self.assertIn("Signature=" + hmac.new(kk, sts.encode(), hashlib.sha256).hexdigest(), h["Authorization"], method)
 
     def test_daily_size_limit_stops_r2(self):
-        big = "<ListBucketResult><Contents><Size>%d</Size></Contents><IsTruncated>false</IsTruncated></ListBucketResult>" % (299 * 1048576)
+        big = "<ListBucketResult><Contents><Size>%d</Size></Contents><IsTruncated>false</IsTruncated></ListBucketResult>" % (499 * 1048576)
         calls = []
         with mock.patch.dict(os.environ, R2), self.fake(calls, listing=big):
-            r2host.put(b"x" * 1000, "a.jpg")      # still under 300 MB
+            r2host.put(b"x" * 1000, "a.jpg")      # still under 500 MB (Tirupur, owner 17 Dec)
             with self.assertRaises(RuntimeError) as e:
-                r2host.put(b"x" * (2 * 1048576), "b.jpg")      # would pass 300 MB
+                r2host.put(b"x" * (2 * 1048576), "b.jpg")      # would pass 500 MB
         self.assertIn("safety limit", str(e.exception))
         self.assertEqual([c[0] for c in calls].count("PUT"), 1)
 
@@ -88,7 +88,7 @@ class R2Test(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 r2host.put(b"x")
         with mock.patch.dict(os.environ, dict(R2, R2_DAILY_MB="99999")):
-            self.assertEqual(r2host._limits()[0], 300 * 1048576)
+            self.assertEqual(r2host._limits()[0], 500 * 1048576)
         with mock.patch.dict(os.environ, dict(R2, R2_DAILY_MB="50")):
             self.assertEqual(r2host._limits()[0], 50 * 1048576)
 

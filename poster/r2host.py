@@ -49,7 +49,7 @@ def _sign(key, msg):
 # owner 25 Nov ("R2 carefully - my card is on Cloudflare"): hard limits so the free tier (10 GB stored, 1 million writes and
 # 10 million reads a month, downloads free) is never passed. With the bucket's 3-day delete rule, 7 pages x 300 MB x 3 days = 6.3 GB
 # at most. When a limit is reached, R2 is skipped for that page for the rest of the day (Cloudinary / GitHub / direct upload instead).
-DAILY_MB = 300        # most this page may store in R2 per day (env R2_DAILY_MB can only LOWER it)
+DAILY_MB = 500        # most this page may store in R2 per day (env R2_DAILY_MB can only LOWER it); owner 17 Dec: Tirupur 300 -> 500 MB (Cloudinary 401, 17 Dec evening posts stopped) - 6 pages x 300 + 500 = 2.3 GB a day, x 3 days = 6.9 GB < 10 GB free
 DAILY_FILES = 400     # most uploads per page per day (each upload = 2 writes: list + put)
 MAX_FILE_MB = 100     # one file bigger than this never goes to R2
 
