@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-16 | `81d69a7` | tests: AI-tag test follows the removed real-photo code |
-| 2026-12-16 | `7ca8843` | stories shared / Instagram pause |
-| 2026-12-16 | `6697674` | powercut: notices written |
-| 2026-12-16 | `b679086` | stories shared / Instagram pause |
-| 2026-12-16 | `beecc49` | AI label on (only for AI pictures; YouTube synthetic-media flag); source photos never used: real-photo / watermark-removal code removed |
-| 2026-12-16 | `5ba8263` | stories shared / Instagram pause |
-| 2026-12-16 | `fd76b20` | stories shared / Instagram pause |
-| 2026-12-16 | `a4faa70` | stories shared / Instagram pause |
-| 2026-12-16 | `c34fcd9` | autofix: corrected held news |
-| 2026-12-16 | `8af8dd3` | Legal rules: no guilt words before a verdict, no private phones in crime news, no suicide method, identity protection for adult sexual-offence victims and children in crime news; caption carries the presumption-of-innocence / appeal / Tele-MANAS 14416 line |
-| 2026-12-16 | `a6a074f` | autofix: corrected held news |
-| 2026-12-16 | `8584086` | stories shared / Instagram pause |
-| 2026-12-16 | `001f718` | stories shared / Instagram pause |
-| 2026-12-16 | `36c3d2f` | powercut: notices written |
-| 2026-12-16 | `8d404f6` | stories shared / Instagram pause |
-| 2026-12-16 | `255cde3` | stories shared / Instagram pause |
-| 2026-12-16 | `06327d6` | stories shared / Instagram pause |
-| 2026-12-16 | `68d22a3` | stories shared / Instagram pause |
-| 2026-12-16 | `0ff510f` | stories shared / Instagram pause |
-| 2026-12-16 | `2e76cf1` | stories shared / Instagram pause |
-| 2026-12-16 | `02051d2` | powercut: notices written |
-| 2026-12-16 | `781e7f1` | stories shared / Instagram pause |
-| 2026-12-16 | `ac589b2` | autofix: corrected held news |
-| 2026-12-16 | `c86c734` | stories shared / Instagram pause |
-| 2026-12-16 | `9e00bef` | stories shared / Instagram pause |
-| 2026-12-16 | `2e4979e` | stories shared / Instagram pause |
-| 2026-12-16 | `af99573` | stories shared / Instagram pause |
-| 2026-12-16 | `75514f3` | stories shared / Instagram pause |
-| 2026-12-16 | `34e09f2` | tests: follow the 15 Dec power-cut headline form (<district> <area> பகுதியில்), cover limit 64; must-topics test checks the rule, not a fixed topic |
-| 2026-12-16 | `4952f7a` | powercut: notices written |
+| 2026-12-17 | `dd7bc43` | Facebook / YouTube: power cut news, rasipalan and morning gold rate only; gold rate once a day (morning) |
+| 2026-12-17 | `078de98` | autofix: corrected held news |
+| 2026-12-17 | `c8b908a` | stories shared / Instagram pause |
+| 2026-12-17 | `2507fca` | powercut: daily report |
+| 2026-12-17 | `b739847` | powercut: notices written |
+| 2026-12-17 | `2766c9d` | stories shared / Instagram pause |
+| 2026-12-17 | `ba574c3` | stories shared / Instagram pause |
+| 2026-12-17 | `6f91976` | stories shared / Instagram pause |
+| 2026-12-17 | `fad45de` | stories shared / Instagram pause |
+| 2026-12-17 | `a05d14c` | powercut: notices written |
+| 2026-12-17 | `fc76be3` | stories shared / Instagram pause |
+| 2026-12-17 | `b740ec6` | autofix: corrected held news |
+| 2026-12-17 | `80f0ca1` | stories shared / Instagram pause |
+| 2026-12-17 | `6b2ffd0` | facebook RN-858 |
+| 2026-12-17 | `43695f3` | posted RN-858 |
+| 2026-12-17 | `b8efc0d` | media fallback (Cloudinary refused) media/20261217/a89cec971df1b7fb.jpg |
+| 2026-12-17 | `e6bb15d` | stories shared / Instagram pause |
+| 2026-12-17 | `8a04e06` | stories shared / Instagram pause |
+| 2026-12-17 | `5723e75` | pick: written and posted |
+| 2026-12-17 | `0ab822c` | pick: picked news saved |
+| 2026-12-17 | `4bb3704` | stories shared / Instagram pause |
+| 2026-12-17 | `9364c82` | powercut: notices written |
+| 2026-12-17 | `4956356` | pick: picked news saved |
+| 2026-12-17 | `bc7a316` | pick: list sent |
+| 2026-12-17 | `ee42b3b` | stories shared / Instagram pause |
+| 2026-12-17 | `6d4e4ca` | stories shared / Instagram pause |
+| 2026-12-17 | `0c084d7` | stories shared / Instagram pause |
+| 2026-12-17 | `1202938` | autofix: corrected held news |
+| 2026-12-17 | `cca2bf0` | stories shared / Instagram pause |
+| 2026-12-17 | `b48a353` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
