@@ -88,6 +88,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-17 | `6f117e8` | Power cut: a fast-lane notice whose cut day is over is never posted |
+| 2026-12-17 | `efa67b6` | pick: written and posted |
+| 2026-12-17 | `d5cf58e` | pick: picked news saved |
+| 2026-12-17 | `bc9de55` | media fallback (Cloudinary refused) media/20261217/df6eab3c103d4c1f.jpg |
+| 2026-12-17 | `4b792af` | media fallback (Cloudinary refused) media/20261217/f40ac323ab7f03c1.jpg |
+| 2026-12-17 | `74da4bd` | media fallback (Cloudinary refused) media/20261217/69d5bc24f5492937.jpg |
+| 2026-12-17 | `0aefc94` | stories shared / Instagram pause |
+| 2026-12-17 | `eab1716` | pick: picked news saved |
+| 2026-12-17 | `8eb7f18` | pick: list sent |
 | 2026-12-17 | `dd7bc43` | Facebook / YouTube: power cut news, rasipalan and morning gold rate only; gold rate once a day (morning) |
 | 2026-12-17 | `078de98` | autofix: corrected held news |
 | 2026-12-17 | `c8b908a` | stories shared / Instagram pause |
@@ -109,13 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-17 | `5723e75` | pick: written and posted |
 | 2026-12-17 | `0ab822c` | pick: picked news saved |
 | 2026-12-17 | `4bb3704` | stories shared / Instagram pause |
-| 2026-12-17 | `9364c82` | powercut: notices written |
-| 2026-12-17 | `4956356` | pick: picked news saved |
-| 2026-12-17 | `bc7a316` | pick: list sent |
-| 2026-12-17 | `ee42b3b` | stories shared / Instagram pause |
-| 2026-12-17 | `6d4e4ca` | stories shared / Instagram pause |
-| 2026-12-17 | `0c084d7` | stories shared / Instagram pause |
-| 2026-12-17 | `1202938` | autofix: corrected held news |
-| 2026-12-17 | `cca2bf0` | stories shared / Instagram pause |
-| 2026-12-17 | `b48a353` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
