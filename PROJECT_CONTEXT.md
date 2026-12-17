@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-17 | `93a1d7a` | Power cut never lost: no Hold before its day is over; English in brackets out of the voice |
-| 2026-12-17 | `d6d838b` | stories shared / Instagram pause |
-| 2026-12-17 | `42e6c1c` | stories shared / Instagram pause |
-| 2026-12-17 | `69a81b6` | powercut: notices written |
-| 2026-12-17 | `aa7c7df` | stories shared / Instagram pause |
-| 2026-12-17 | `e5e89aa` | stories shared / Instagram pause |
-| 2026-12-17 | `6f117e8` | Power cut: a fast-lane notice whose cut day is over is never posted |
-| 2026-12-17 | `efa67b6` | pick: written and posted |
-| 2026-12-17 | `d5cf58e` | pick: picked news saved |
-| 2026-12-17 | `bc9de55` | media fallback (Cloudinary refused) media/20261217/df6eab3c103d4c1f.jpg |
-| 2026-12-17 | `4b792af` | media fallback (Cloudinary refused) media/20261217/f40ac323ab7f03c1.jpg |
-| 2026-12-17 | `74da4bd` | media fallback (Cloudinary refused) media/20261217/69d5bc24f5492937.jpg |
-| 2026-12-17 | `0aefc94` | stories shared / Instagram pause |
-| 2026-12-17 | `eab1716` | pick: picked news saved |
-| 2026-12-17 | `8eb7f18` | pick: list sent |
-| 2026-12-17 | `dd7bc43` | Facebook / YouTube: power cut news, rasipalan and morning gold rate only; gold rate once a day (morning) |
-| 2026-12-17 | `078de98` | autofix: corrected held news |
-| 2026-12-17 | `c8b908a` | stories shared / Instagram pause |
-| 2026-12-17 | `2507fca` | powercut: daily report |
-| 2026-12-17 | `b739847` | powercut: notices written |
-| 2026-12-17 | `2766c9d` | stories shared / Instagram pause |
-| 2026-12-17 | `ba574c3` | stories shared / Instagram pause |
-| 2026-12-17 | `6f91976` | stories shared / Instagram pause |
-| 2026-12-17 | `fad45de` | stories shared / Instagram pause |
-| 2026-12-17 | `a05d14c` | powercut: notices written |
-| 2026-12-17 | `fc76be3` | stories shared / Instagram pause |
-| 2026-12-17 | `b740ec6` | autofix: corrected held news |
-| 2026-12-17 | `80f0ca1` | stories shared / Instagram pause |
-| 2026-12-17 | `6b2ffd0` | facebook RN-858 |
-| 2026-12-17 | `43695f3` | posted RN-858 |
+| 2026-12-17 | `a04f303` | R2: Tirupur daily safety limit 300 -> 500 MB |
+| 2026-12-17 | `ccaef46` | stories shared / Instagram pause |
+| 2026-12-17 | `becf4f7` | stories shared / Instagram pause |
+| 2026-12-17 | `2427003` | powercut: notices written |
+| 2026-12-17 | `6217381` | stories shared / Instagram pause |
+| 2026-12-17 | `a7b4aa1` | stories shared / Instagram pause |
+| 2026-12-17 | `2d45cc1` | stories shared / Instagram pause |
+| 2026-12-17 | `7c5e810` | stories shared / Instagram pause |
+| 2026-12-17 | `8f88548` | stories shared / Instagram pause |
+| 2026-12-17 | `413fa91` | autofix: corrected held news |
+| 2026-12-17 | `2ea122a` | stories shared / Instagram pause |
+| 2026-12-17 | `11af9c1` | stories shared / Instagram pause |
+| 2026-12-17 | `ce8aa05` | stories shared / Instagram pause |
+| 2026-12-17 | `84cd27d` | powercut: notices written |
+| 2026-12-17 | `7b9b6ea` | stories shared / Instagram pause |
+| 2026-12-17 | `d50a0b4` | stories shared / Instagram pause |
+| 2026-12-17 | `70c79b7` | facebook RN-862 |
+| 2026-12-17 | `576ba1a` | posted RN-862 |
+| 2026-12-17 | `f71add6` | stories shared / Instagram pause |
+| 2026-12-17 | `4177ce5` | autofix: corrected held news |
+| 2026-12-17 | `ef90bea` | stories shared / Instagram pause |
+| 2026-12-17 | `589defb` | stories shared / Instagram pause |
+| 2026-12-17 | `098577b` | stories shared / Instagram pause |
+| 2026-12-17 | `b20f416` | stories shared / Instagram pause |
+| 2026-12-17 | `fbf6cdf` | media fallback (Cloudinary refused) media/20261217/49c6d95f325d2175.jpg |
+| 2026-12-17 | `5e4f9fb` | stories shared / Instagram pause |
+| 2026-12-17 | `b15e30d` | stories shared / Instagram pause |
+| 2026-12-17 | `7522b9c` | stories shared / Instagram pause |
+| 2026-12-17 | `982fa29` | stories shared / Instagram pause |
+| 2026-12-17 | `f3c50b5` | media fallback (Cloudinary refused) media/20261217/ed3048a5017c2a91.jpg |
 <!-- recent-changes:end -->
