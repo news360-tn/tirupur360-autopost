@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-17 | `a04f303` | R2: Tirupur daily safety limit 300 -> 500 MB |
-| 2026-12-17 | `ccaef46` | stories shared / Instagram pause |
-| 2026-12-17 | `becf4f7` | stories shared / Instagram pause |
-| 2026-12-17 | `2427003` | powercut: notices written |
-| 2026-12-17 | `6217381` | stories shared / Instagram pause |
-| 2026-12-17 | `a7b4aa1` | stories shared / Instagram pause |
-| 2026-12-17 | `2d45cc1` | stories shared / Instagram pause |
-| 2026-12-17 | `7c5e810` | stories shared / Instagram pause |
-| 2026-12-17 | `8f88548` | stories shared / Instagram pause |
-| 2026-12-17 | `413fa91` | autofix: corrected held news |
-| 2026-12-17 | `2ea122a` | stories shared / Instagram pause |
-| 2026-12-17 | `11af9c1` | stories shared / Instagram pause |
-| 2026-12-17 | `ce8aa05` | stories shared / Instagram pause |
-| 2026-12-17 | `84cd27d` | powercut: notices written |
-| 2026-12-17 | `7b9b6ea` | stories shared / Instagram pause |
-| 2026-12-17 | `d50a0b4` | stories shared / Instagram pause |
-| 2026-12-17 | `70c79b7` | facebook RN-862 |
-| 2026-12-17 | `576ba1a` | posted RN-862 |
-| 2026-12-17 | `f71add6` | stories shared / Instagram pause |
-| 2026-12-17 | `4177ce5` | autofix: corrected held news |
-| 2026-12-17 | `ef90bea` | stories shared / Instagram pause |
-| 2026-12-17 | `589defb` | stories shared / Instagram pause |
-| 2026-12-17 | `098577b` | stories shared / Instagram pause |
-| 2026-12-17 | `b20f416` | stories shared / Instagram pause |
-| 2026-12-17 | `fbf6cdf` | media fallback (Cloudinary refused) media/20261217/49c6d95f325d2175.jpg |
-| 2026-12-17 | `5e4f9fb` | stories shared / Instagram pause |
-| 2026-12-17 | `b15e30d` | stories shared / Instagram pause |
-| 2026-12-17 | `7522b9c` | stories shared / Instagram pause |
-| 2026-12-17 | `982fa29` | stories shared / Instagram pause |
-| 2026-12-17 | `f3c50b5` | media fallback (Cloudinary refused) media/20261217/ed3048a5017c2a91.jpg |
+| 2026-12-18 | `494a5f2` | Gold rate: price down = green, price up = red |
+| 2026-12-18 | `8961758` | stories shared / Instagram pause |
+| 2026-12-18 | `a978d31` | stories shared / Instagram pause |
+| 2026-12-18 | `0c3a90b` | stories shared / Instagram pause |
+| 2026-12-18 | `e6dd07b` | autofix: corrected held news |
+| 2026-12-18 | `60eea9b` | stories shared / Instagram pause |
+| 2026-12-18 | `2b4fb33` | stories shared / Instagram pause |
+| 2026-12-18 | `8621afa` | powercut: notices written |
+| 2026-12-18 | `82efaee` | stories shared / Instagram pause |
+| 2026-12-18 | `54636ac` | stories shared / Instagram pause |
+| 2026-12-18 | `e994983` | stories shared / Instagram pause |
+| 2026-12-18 | `8cffdef` | stories shared / Instagram pause |
+| 2026-12-18 | `f90cb42` | stories shared / Instagram pause |
+| 2026-12-18 | `a329f1f` | stories shared / Instagram pause |
+| 2026-12-18 | `87151c4` | powercut: notices written |
+| 2026-12-18 | `c909800` | autofix: corrected held news |
+| 2026-12-18 | `e07a1b3` | stories shared / Instagram pause |
+| 2026-12-18 | `bc51613` | stories shared / Instagram pause |
+| 2026-12-18 | `a0de283` | stories shared / Instagram pause |
+| 2026-12-18 | `78e9508` | stories shared / Instagram pause |
+| 2026-12-18 | `b73e4cb` | stories shared / Instagram pause |
+| 2026-12-18 | `cb51ee1` | powercut: notices written |
+| 2026-12-18 | `428cbd2` | stories shared / Instagram pause |
+| 2026-12-18 | `b97d3b3` | stories shared / Instagram pause |
+| 2026-12-18 | `4672864` | stories shared / Instagram pause |
+| 2026-12-18 | `43ba0c2` | stories shared / Instagram pause |
+| 2026-12-18 | `ca46de1` | stories shared / Instagram pause |
+| 2026-12-18 | `5b95d90` | autofix: corrected held news |
+| 2026-12-18 | `c1c1fad` | stories shared / Instagram pause |
+| 2026-12-18 | `a4ef620` | pick: written and posted |
 <!-- recent-changes:end -->
