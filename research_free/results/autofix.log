@@ -1,4 +1,4 @@
-07:23:38 1 held news to fix: ['RN-877']
+08:04:12 1 held news to fix: ['RN-881']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -18,25 +18,27 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21740 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21740 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~23270 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~23270 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 49 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 43 words; need 45-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  not grounded: place word 'உடுமலை' is not in the article
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 54 ('இதனை ஆதாரமாக கொண்டு, திருப்பூர் மற்றும் கரூர் மாவட்டத்தில் ப'); 637 ('இதனை ஆதாரமாக கொண்டு, திருப்பூர் மற்றும் கரூர் மாவட்டத்தில் ப')
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 40 words; need 45-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  hl1 (the first headline on screen) must name the place 'பார்க் ரோடு', e.g. 'பார்க் ரோடு: ...' or 'பார்க் ரோடு-இல் ...' - viewers share news of their own area
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): உடுமலை ('இதனால் விவசாயிகள் கவலை அடைந்து உள்ளதோடு, சாகுபடி பணியை தொடங்')
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'பார்க் ரோடு: எம்.எல்.ஏ. அலுவலகத்தில் புழுக்கள்' -> 'பார்க் ரோடு அலுவலகத்தில் புழுக்கள்'
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  numbers not found in the article: 25250, 29387, 54637
+  not grounded: place word 'உடுமலை' is not in the article
+  not grounded: location 'உடுமலை' is not in the article
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 29 ('இதனை ஆதாரமாக கொண்டு, திருப்பூர் மற்றும் கரூர் மாவட்டத்தில் ப'); 387 ('இதனை ஆதாரமாக கொண்டு, திருப்பூர் மற்றும் கரூர் மாவட்டத்தில் ப'); 25 ('இதனை ஆதாரமாக கொண்டு, திருப்பூர் மற்றும் கரூர் மாவட்டத்தில் ப'); 250 ('இதனை ஆதாரமாக கொண்டு, திருப்பூர் மற்றும் கரூர் மாவட்டத்தில் ப'); 54 ('இதனை ஆதாரமாக கொண்டு, திருப்பூர் மற்றும் கரூர் மாவட்டத்தில் ப'); 637 ('இதனை ஆதாரமாக கொண்டு, திருப்பூர் மற்றும் கரூர் மாவட்டத்தில் ப')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2642 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~2642 tokens, model takes 4096 - not sent
-viral: caption - திருப்பூர் பார்க் ரோடு எம்.எல்.ஏ. அலுவலகத்தில் கம்பளிப்புழு படையெடுப்பு
-07:24:02 RN-877 FIXED - posts with the corrected text: திருப்பூர் பார்க் ரோடு எம்.எல்.ஏ. அலுவலகத்தில் கம்பளிப்புழு படையெடுப்பு
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
+proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
+
+viral: caption - அமராவதி அணையின் நீர்மட்டம் 63 அடியாக சரிவு: விவசாயிகள் தவிப்பு
+08:04:45 RN-881 FIXED - posts with the corrected text: அமராவதி அணையின் நீர்மட்டம் 63 அடியாக சரிவு: விவசாயிகள் தவிப்பு
