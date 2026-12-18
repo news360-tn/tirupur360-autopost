@@ -110,3 +110,58 @@ proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error"
 20:54:01 0 held news to fix: []
 21:38:15 0 held news to fix: []
 05:25:04 0 held news to fix: []
+05:33:50 0 held news to fix: []
+05:39:09 1 held news to fix: ['RN-876 (power cut)']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  place opening: tamil_headline starts with the small place 'ஏரிப்பாளையத்தில்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே ஏரிப்பாளையத்தில்', 'CITY ஏரிப்பாளையத்தில்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  place opening: reel_script starts with the small place 'ஏரிப்பாளையத்தில்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே ஏரிப்பாளையத்தில்', 'CITY ஏரிப்பாளையத்தில்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
+  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  not grounded: place word 'திருப்பூர்' is not in the article
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The draft says the power cut is 'today' (இன்று) in the headline, reel script, slide and caption, but the article says it is on Friday, December 18; the posting date is not the event date, so 'today' is an unsupported timing claim.
+  The reel script says the power cut is in Eriyapalayam 'near Avinashi' (அவிநாசி அருகே), while the article only names Avinashi electricity board as the announcer and does not state the location relative to Avinashi.
+  The slide 'மக்கள் கவனத்திற்கு' adds advice to charge mobile phones and store drinking water in advance, which is not in the article.
+  The reel script adds the claim that the power cut is 'announced' and that people should be ready before the power goes off, which goes beyond the article's content.
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The draft says the power cut is 'today' (இன்று) in the headline, reel script, slide and caption, but the article says it is on Friday, December 18; the posting date is not the event date, so 'today' is an unsupported timing claim.
+  fact-check: The reel script says the power cut is in Eriyapalayam 'near Avinashi' (அவிநாசி அருகே), while the article only names Avinashi electricity board as the announcer and does not state the location relative to Avinashi.
+  fact-check: The slide 'மக்கள் கவனத்திற்கு' adds advice to charge mobile phones and store drinking water in advance, which is not in the article.
+  fact-check: The reel script adds the claim that the power cut is 'announced' and that people should be ready before the power goes off, which goes beyond the article's content.
+place opening fixed: ['tamil_headline']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+cut share: headline, voice (owner form), caption, cover hl1/hl2/loc - திருப்பூர் அவிநாசி பகுதியில் இன்று (டிசம்பர் 18) மின்தடை
+05:39:34 RN-876 FIXED - posts with the corrected text: திருப்பூர் அவிநாசி பகுதியில் இன்று (டிசம்பர் 18) மின்தடை
