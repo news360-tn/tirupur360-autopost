@@ -88,6 +88,18 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-18 | `9c5bad1` | Reels: 3 live designs take turns - A, FULL (red/yellow/black/white) and FULLG (green/orange) over the full picture; power cut stays A |
+| 2026-12-18 | `5e1a597` | stories shared / Instagram pause |
+| 2026-12-18 | `c0636e7` | stories shared / Instagram pause |
+| 2026-12-18 | `79d1485` | stories shared / Instagram pause |
+| 2026-12-18 | `4ad8712` | stories shared / Instagram pause |
+| 2026-12-18 | `0ad016d` | stories shared / Instagram pause |
+| 2026-12-18 | `d0edba9` | stories shared / Instagram pause |
+| 2026-12-18 | `493433d` | stories shared / Instagram pause |
+| 2026-12-18 | `cd39b68` | stories shared / Instagram pause |
+| 2026-12-18 | `ed8ce3a` | stories shared / Instagram pause |
+| 2026-12-18 | `4300fa3` | stories shared / Instagram pause |
+| 2026-12-18 | `06e70e9` | stories shared / Instagram pause |
 | 2026-12-18 | `3933738` | Reels: keep only the live design A, remove the unused designs |
 | 2026-12-18 | `0750221` | stories shared / Instagram pause |
 | 2026-12-18 | `796bd94` | facebook RN-894 |
@@ -106,16 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-18 | `3882a79` | Power cut headline: notice stories name the most popular area ('<district> <area> பகுதியில் <day> மின்தடை'), not the district-only text |
 | 2026-12-18 | `090e182` | stories shared / Instagram pause |
 | 2026-12-18 | `66b592e` | stories shared / Instagram pause |
-| 2026-12-18 | `df08b0d` | autofix: corrected held news |
-| 2026-12-18 | `91fca6c` | stories shared / Instagram pause |
-| 2026-12-18 | `a39a1e0` | stories shared / Instagram pause |
-| 2026-12-18 | `ce037cf` | stories shared / Instagram pause |
-| 2026-12-18 | `925ac24` | stories shared / Instagram pause |
-| 2026-12-18 | `11241a8` | stories shared / Instagram pause |
-| 2026-12-18 | `59400b1` | stories shared / Instagram pause |
-| 2026-12-18 | `042cccb` | stories shared / Instagram pause |
-| 2026-12-18 | `a5a3e0b` | pick: written and posted |
-| 2026-12-18 | `39521e9` | pick: picked news saved |
-| 2026-12-18 | `8895699` | pick: picked news saved |
-| 2026-12-18 | `e7eceba` | pick: list sent |
 <!-- recent-changes:end -->
