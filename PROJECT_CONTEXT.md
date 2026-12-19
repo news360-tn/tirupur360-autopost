@@ -88,6 +88,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `ea37c39` | Photo Card: taller card with a wider white strip and a bigger photo, headline/captions lower; style lookup safe on pages without reel_style() |
+| 2026-12-19 | `053fa47` | stories shared / Instagram pause |
+| 2026-12-19 | `1e38233` | powercut: notices written |
+| 2026-12-19 | `cdb6149` | stories shared / Instagram pause |
+| 2026-12-19 | `2f16ff8` | autofix: corrected held news |
+| 2026-12-19 | `ed18b3d` | stories shared / Instagram pause |
 | 2026-12-19 | `7bb47ec` | Reels: 6th design Photo Card (PC) - picture in a tilted white card on red, no text over the picture, yellow headline, text shadow |
 | 2026-12-19 | `60a03fe` | stories shared / Instagram pause |
 | 2026-12-19 | `b6833ad` | stories shared / Instagram pause |
@@ -112,10 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `1613274` | Reels: the place of the news leads the top left; the page name stays in the top-right logo only |
 | 2026-12-19 | `838465a` | powercut: notices written |
 | 2026-12-19 | `a10bd8e` | stories shared / Instagram pause |
-| 2026-12-19 | `9aeceed` | Reels: remove the page footer picture strip - the top-right logo is the only page mark |
-| 2026-12-19 | `12ac4d2` | stories shared / Instagram pause |
-| 2026-12-19 | `bf9f9dc` | stories shared / Instagram pause |
-| 2026-12-19 | `7e36637` | Reels FULL/FULLG: a long headline stays in its box, captions wait for it, kept in the safe area |
-| 2026-12-19 | `931488e` | stories shared / Instagram pause |
-| 2026-12-19 | `97cf74a` | Reels D/E: thick frame flush with the edge, red page name, gap under the band, long hooks fit; designs take turns within a run |
 <!-- recent-changes:end -->
