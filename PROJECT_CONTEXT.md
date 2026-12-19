@@ -88,6 +88,19 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `a99d3cb` | Design audit: Instagram safe margins, no cut lines, label by kind of news, short place line, headline effects, Studio design live, designs A-G with on/off |
+| 2026-12-19 | `f961f87` | stories shared / Instagram pause |
+| 2026-12-19 | `5e15e48` | autofix: corrected held news |
+| 2026-12-19 | `308204f` | stories shared / Instagram pause |
+| 2026-12-19 | `2ea794b` | powercut: notices written |
+| 2026-12-19 | `f29a6e6` | stories shared / Instagram pause |
+| 2026-12-19 | `428e7fa` | facebook RN-899 |
+| 2026-12-19 | `d17ea61` | posted RN-899 |
+| 2026-12-19 | `c40ca9d` | stories shared / Instagram pause |
+| 2026-12-19 | `3aa3379` | stories shared / Instagram pause |
+| 2026-12-19 | `a6d93aa` | facebook RN-896 |
+| 2026-12-19 | `f36efce` | posted RN-896 |
+| 2026-12-19 | `78eb7ad` | stories shared / Instagram pause |
 | 2026-12-19 | `732d060` | Photo Card: more room under the card, strip line fits in 3 lines (no ...) |
 | 2026-12-19 | `8602040` | stories shared / Instagram pause |
 | 2026-12-19 | `79eb999` | powercut: notices written |
@@ -105,17 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `248d0f7` | powercut: daily report |
 | 2026-12-19 | `bdb5bbf` | powercut: notices written |
 | 2026-12-19 | `67fae23` | stories shared / Instagram pause |
-| 2026-12-19 | `b9ecd90` | stories shared / Instagram pause |
-| 2026-12-19 | `3b5badc` | stories shared / Instagram pause |
-| 2026-12-19 | `beaf234` | stories shared / Instagram pause |
-| 2026-12-19 | `4607437` | autofix: corrected held news |
-| 2026-12-19 | `8bf2d2c` | stories shared / Instagram pause |
-| 2026-12-19 | `8383769` | pick: written and posted |
-| 2026-12-19 | `90b6014` | pick: picked news saved |
-| 2026-12-19 | `3348002` | pick: picked news saved |
-| 2026-12-19 | `5bb33af` | pick: list sent |
-| 2026-12-19 | `38cc1db` | stories shared / Instagram pause |
-| 2026-12-19 | `adf1389` | stories shared / Instagram pause |
-| 2026-12-19 | `7402109` | stories shared / Instagram pause |
-| 2026-12-19 | `2c34f06` | tests check: install playwright so the reel design tests can import the renderer |
 <!-- recent-changes:end -->
