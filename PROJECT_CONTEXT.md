@@ -88,6 +88,19 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `cd441f1` | Reel music: never the same track for every news; power cut keeps its approved sound |
+| 2026-12-19 | `03fa68c` | stories shared / Instagram pause |
+| 2026-12-19 | `a6131dc` | stories shared / Instagram pause |
+| 2026-12-19 | `3ba985d` | stories shared / Instagram pause |
+| 2026-12-19 | `54dc303` | pick: written and posted |
+| 2026-12-19 | `e7a8912` | pick: picked news saved |
+| 2026-12-19 | `f357f86` | pick: picked news saved |
+| 2026-12-19 | `a0fa499` | pick: list sent |
+| 2026-12-19 | `ba6ee42` | stories shared / Instagram pause |
+| 2026-12-19 | `d8f0bcf` | powercut: notices written |
+| 2026-12-19 | `03562e8` | stories shared / Instagram pause |
+| 2026-12-19 | `5d6e414` | stories shared / Instagram pause |
+| 2026-12-19 | `fb6e05e` | stories shared / Instagram pause |
 | 2026-12-19 | `06fccf1` | Reels: one thing on screen at a time, design by news type, TV-news sounds and music on every reel |
 | 2026-12-19 | `9097341` | stories shared / Instagram pause |
 | 2026-12-19 | `ba6eab9` | stories shared / Instagram pause |
@@ -105,17 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `6da7d2c` | autofix: corrected held news |
 | 2026-12-19 | `8131ae4` | Power-cut design H: red edges, clear picture in the middle (owner's choice #6) |
 | 2026-12-19 | `0f6f085` | facebook RN-911 |
-| 2026-12-19 | `364310c` | posted RN-911 |
-| 2026-12-19 | `f4603d3` | media fallback (Cloudinary refused) media/20261219/465e26b39bd9e20c.jpg |
-| 2026-12-19 | `fdc4206` | media fallback (Cloudinary refused) media/20261219/475ff7e4d6c36bd3.mp4 |
-| 2026-12-19 | `f95543d` | Power-cut design H on: natural picture, red badge, yellow headline, white time box, red ticker of the areas |
-| 2026-12-19 | `912f5be` | Reels: TV news ticker with this news's own details (A, B, C); power-cut design H ready but off until the owner checks it |
-| 2026-12-19 | `61396ff` | stories shared / Instagram pause |
-| 2026-12-19 | `915085f` | stories shared / Instagram pause |
-| 2026-12-19 | `c61911d` | facebook RN-906 |
-| 2026-12-19 | `bbe3c5e` | posted RN-906 |
-| 2026-12-19 | `b67e684` | media fallback (Cloudinary refused) media/20261219/b923b5da73d2ddbf.jpg |
-| 2026-12-19 | `264471a` | media fallback (Cloudinary refused) media/20261219/7265ca9722c17b7f.mp4 |
-| 2026-12-19 | `da9b29e` | stories shared / Instagram pause |
-| 2026-12-19 | `fa8f118` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
