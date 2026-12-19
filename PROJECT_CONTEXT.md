@@ -88,6 +88,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `7bb47ec` | Reels: 6th design Photo Card (PC) - picture in a tilted white card on red, no text over the picture, yellow headline, text shadow |
+| 2026-12-19 | `60a03fe` | stories shared / Instagram pause |
+| 2026-12-19 | `b6833ad` | stories shared / Instagram pause |
+| 2026-12-19 | `ef6b941` | stories shared / Instagram pause |
+| 2026-12-19 | `ab9baee` | powercut: notices written |
 | 2026-12-19 | `0e01cad` | Reels: put the page name back on the top left (owner: only the 360 in the name was the question) |
 | 2026-12-19 | `8fae184` | stories shared / Instagram pause |
 | 2026-12-19 | `9f21d1f` | autofix: corrected held news |
@@ -113,9 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `7e36637` | Reels FULL/FULLG: a long headline stays in its box, captions wait for it, kept in the safe area |
 | 2026-12-19 | `931488e` | stories shared / Instagram pause |
 | 2026-12-19 | `97cf74a` | Reels D/E: thick frame flush with the edge, red page name, gap under the band, long hooks fit; designs take turns within a run |
-| 2026-12-19 | `d749e63` | stories shared / Instagram pause |
-| 2026-12-19 | `2333be6` | stories shared / Instagram pause |
-| 2026-12-19 | `149277e` | powercut: notices written |
-| 2026-12-19 | `9d9a460` | stories shared / Instagram pause |
-| 2026-12-19 | `78cd5a7` | Reels: remove the round news reader from every reel (owner 19 Dec: leave reels as before) |
 <!-- recent-changes:end -->
