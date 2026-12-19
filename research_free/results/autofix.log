@@ -1,10 +1,6 @@
-01:32:04 1 held news to fix: ['RN-921']
+05:03:52 1 held news to fix: ['RN-924']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -24,41 +20,24 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message"
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~23301 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~23301 tokens, model takes 4096 - not sent
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  reel_script writes ages as newspaper shorthand (கந்தசாமி, 17,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
+  numbers not found in the article: 17885
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 17 ('கடந்த, 4ம் தேதி மருத்துவமனைக்கு வந்த சுரேஷ், 17 ஆயிரத்து 885'); 885 ('கடந்த, 4ம் தேதி மருத்துவமனைக்கு வந்த சுரேஷ், 17 ஆயிரத்து 885')
 ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  numbers not found in the article: 17885
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 17 ('கடந்த, 4ம் தேதி மருத்துவமனைக்கு வந்த சுரேஷ், 17 ஆயிரத்து 885'); 885 ('கடந்த, 4ம் தேதி மருத்துவமனைக்கு வந்த சுரேஷ், 17 ஆயிரத்து 885')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  numbers not found in the article: 17885
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 17 ('கடந்த, 4ம் தேதி மருத்துவமனைக்கு வந்த சுரேஷ், 17 ஆயிரத்து 885'); 885 ('கடந்த, 4ம் தேதி மருத்துவமனைக்கு வந்த சுரேஷ், 17 ஆயிரத்து 885')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~4439 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~4439 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 8 problems
-  The reel_script says the couple was stranded and the constable 'immediately extended a helping hand' and then 'immediately stopped his patrol vehicle' — the article supports this, but the reel_script says the vehicle stopped in the middle, which is consistent; no issue there.
-  The caption and reel_script state the constable 'listened to the situation' (நிலைமையைக் கேட்டறிந்தார்) — supported by the article, no issue.
-  The reel_script calls the vehicle a broken vehicle 'stuck in the middle' and says the traffic was disrupted — supported.
-  The caption's 'நடவடிக்கை' line presents the constable's help as an action taken; the article describes it as an act of assistance, which is acceptable wording.
-  The headline and reel_script say the constable 'helped' and 'stopped' — no fact mismatch found in the article.
-  The slides_spec line 'ரோந்து வாகனத்தை நிறுத்தி நிலைமையைக் கேட்டறிந்தார்' and 'பழுதான வாகனத்தை ரோந்து வாகனம் மூலம் இழுத்துச் சென்றார்' match the article.
-  The caption's Tamil line 'தம்பதி பயணித்த வாகனத்தில் தொழில்நுட்பக் கோளாறு ஏற்பட்டு நடுவே திடீரென நின்றது' matches the article.
-  The caption's English line 'Coimbatore traffic constable helps stranded couple on Avinashi Road flyover | Tiruppur news' is an English addition not sourced from the article, but it describes the same event; this is a minor embellishment rather than a factual error.
-claude rewrite 2 anthropic/claude-haiku-5-5: 8 problems
-  fact-check: The reel_script says the couple was stranded and the constable 'immediately extended a helping hand' and then 'immediately stopped his patrol vehicle' — the article supports this, but the reel_script says the vehicle stopped in the middle, which is consistent; no issue there.
-  fact-check: The caption and reel_script state the constable 'listened to the situation' (நிலைமையைக் கேட்டறிந்தார்) — supported by the article, no issue.
-  fact-check: The reel_script calls the vehicle a broken vehicle 'stuck in the middle' and says the traffic was disrupted — supported.
-  fact-check: The caption's 'நடவடிக்கை' line presents the constable's help as an action taken; the article describes it as an act of assistance, which is acceptable wording.
-  fact-check: The headline and reel_script say the constable 'helped' and 'stopped' — no fact mismatch found in the article.
-  fact-check: The slides_spec line 'ரோந்து வாகனத்தை நிறுத்தி நிலைமையைக் கேட்டறிந்தார்' and 'பழுதான வாகனத்தை ரோந்து வாகனம் மூலம் இழுத்துச் சென்றார்' match the article.
-  fact-check: The caption's Tamil line 'தம்பதி பயணித்த வாகனத்தில் தொழில்நுட்பக் கோளாறு ஏற்பட்டு நடுவே திடீரென நின்றது' matches the article.
-  fact-check: The caption's English line 'Coimbatore traffic constable helps stranded couple on Avinashi Road flyover | Tiruppur news' is an English addition not sourced from the article, but it describes the same event; this is a minor embellishment rather than a factual error.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3250 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3250 tokens, model takes 4096 - not sent
-viral: caption - கோவை அவிநாசி சாலை மேம்பாலத்தில் பழுதான வாகனத்துடன் தவித்த தம்பதிக்கு போக்குவரத்த
-01:32:48 RN-921 FIXED - posts with the corrected text: கோவை அவிநாசி சாலை மேம்பாலத்தில் பழுதான வாகனத்துடன் தவித்த தம்பதிக்கு போக்குவரத்த
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+viral: voice send line, caption - உடுமலை நகராட்சியில் ஏஐ மூலம் போலி ரசீது கொடுத்து வரி வசூல்
+05:04:23 RN-924 NOT fixed (try 1 of 3 ): still held: held: fact-check problems - numbers not found in the article: 17885
