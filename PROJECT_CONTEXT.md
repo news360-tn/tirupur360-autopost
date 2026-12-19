@@ -88,6 +88,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `8131ae4` | Power-cut design H: red edges, clear picture in the middle (owner's choice #6) |
+| 2026-12-19 | `0f6f085` | facebook RN-911 |
+| 2026-12-19 | `364310c` | posted RN-911 |
+| 2026-12-19 | `f4603d3` | media fallback (Cloudinary refused) media/20261219/465e26b39bd9e20c.jpg |
+| 2026-12-19 | `fdc4206` | media fallback (Cloudinary refused) media/20261219/475ff7e4d6c36bd3.mp4 |
 | 2026-12-19 | `f95543d` | Power-cut design H on: natural picture, red badge, yellow headline, white time box, red ticker of the areas |
 | 2026-12-19 | `912f5be` | Reels: TV news ticker with this news's own details (A, B, C); power-cut design H ready but off until the owner checks it |
 | 2026-12-19 | `61396ff` | stories shared / Instagram pause |
@@ -113,9 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `428e7fa` | facebook RN-899 |
 | 2026-12-19 | `d17ea61` | posted RN-899 |
 | 2026-12-19 | `c40ca9d` | stories shared / Instagram pause |
-| 2026-12-19 | `3aa3379` | stories shared / Instagram pause |
-| 2026-12-19 | `a6d93aa` | facebook RN-896 |
-| 2026-12-19 | `f36efce` | posted RN-896 |
-| 2026-12-19 | `78eb7ad` | stories shared / Instagram pause |
-| 2026-12-19 | `732d060` | Photo Card: more room under the card, strip line fits in 3 lines (no ...) |
 <!-- recent-changes:end -->
