@@ -88,6 +88,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `46787c7` | Reels: the picture is made in the shape of its design - D / E get a wide picture for their window (nothing cut at the top or bottom), A / FULL / FULLG keep 9:16; the renderer gives a wide picture D or E and a tall one A, FULL or FULLG |
+| 2026-12-19 | `c817c5c` | stories shared / Instagram pause |
+| 2026-12-19 | `e8bf941` | stories shared / Instagram pause |
+| 2026-12-19 | `6a9652c` | stories shared / Instagram pause |
+| 2026-12-19 | `e44e604` | powercut: notices written |
+| 2026-12-19 | `1cf4a89` | pick: written and posted |
+| 2026-12-19 | `ba9bf59` | pick: picked news saved |
+| 2026-12-19 | `424b815` | stories shared / Instagram pause |
+| 2026-12-19 | `aea1f4b` | stories shared / Instagram pause |
+| 2026-12-19 | `757ca9e` | pick: picked news saved |
+| 2026-12-19 | `35ea4a7` | pick: list sent |
 | 2026-12-19 | `6e43eaa` | Reels: designs D (white header/footer bands) and E (red bands) join the loop - A, FULL, FULLG, D, E take turns; picture fits the window; captions wait for the headline; power cut stays A |
 | 2026-12-19 | `4cccf9f` | stories shared / Instagram pause |
 | 2026-12-19 | `6b97026` | stories shared / Instagram pause |
@@ -107,15 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `460142b` | stories shared / Instagram pause |
 | 2026-12-19 | `8e72535` | autofix: corrected held news |
 | 2026-12-19 | `eda6d7f` | stories shared / Instagram pause |
-| 2026-12-19 | `6fb8a13` | powercut: notices written |
-| 2026-12-19 | `c265d83` | stories shared / Instagram pause |
-| 2026-12-19 | `36cc64b` | powercut: notices written |
-| 2026-12-19 | `b7238ef` | stories shared / Instagram pause |
-| 2026-12-19 | `ce0860e` | stories shared / Instagram pause |
-| 2026-12-19 | `4b163f0` | stories shared / Instagram pause |
-| 2026-12-19 | `4329cce` | stories shared / Instagram pause |
-| 2026-12-19 | `45312e3` | stories shared / Instagram pause |
-| 2026-12-19 | `2dc3747` | stories shared / Instagram pause |
-| 2026-12-19 | `28629b6` | media fallback: 1 old folder(s) removed |
-| 2026-12-19 | `b084277` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
