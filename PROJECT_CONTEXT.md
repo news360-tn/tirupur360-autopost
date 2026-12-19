@@ -88,6 +88,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `ee31242` | Very long text: a long category keeps its first whole words, A's long headline zooms before the captions, a long Photo Card fact gets a smaller font |
+| 2026-12-19 | `e73f73c` | stories shared / Instagram pause |
+| 2026-12-19 | `e079184` | stories shared / Instagram pause |
+| 2026-12-19 | `0cf1540` | stories shared / Instagram pause |
+| 2026-12-19 | `140bf4e` | stories shared / Instagram pause |
+| 2026-12-19 | `06474b4` | stories shared / Instagram pause |
+| 2026-12-19 | `6da7d2c` | autofix: corrected held news |
 | 2026-12-19 | `8131ae4` | Power-cut design H: red edges, clear picture in the middle (owner's choice #6) |
 | 2026-12-19 | `0f6f085` | facebook RN-911 |
 | 2026-12-19 | `364310c` | posted RN-911 |
@@ -111,11 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `1403560` | stories shared / Instagram pause |
 | 2026-12-19 | `a99d3cb` | Design audit: Instagram safe margins, no cut lines, label by kind of news, short place line, headline effects, Studio design live, designs A-G with on/off |
 | 2026-12-19 | `f961f87` | stories shared / Instagram pause |
-| 2026-12-19 | `5e15e48` | autofix: corrected held news |
-| 2026-12-19 | `308204f` | stories shared / Instagram pause |
-| 2026-12-19 | `2ea794b` | powercut: notices written |
-| 2026-12-19 | `f29a6e6` | stories shared / Instagram pause |
-| 2026-12-19 | `428e7fa` | facebook RN-899 |
-| 2026-12-19 | `d17ea61` | posted RN-899 |
-| 2026-12-19 | `c40ca9d` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
