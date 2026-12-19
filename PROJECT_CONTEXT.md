@@ -88,6 +88,18 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `a66b935` | Reels: design rotation finds the power-cut test when the renderer runs alone (every reel had stayed A) |
+| 2026-12-19 | `14e8a86` | stories shared / Instagram pause |
+| 2026-12-19 | `22c1225` | goldrate posted |
+| 2026-12-19 | `6aedc42` | autofix: corrected held news |
+| 2026-12-19 | `464d9f2` | stories shared / Instagram pause |
+| 2026-12-19 | `214f7b5` | stories shared / Instagram pause |
+| 2026-12-19 | `495494d` | stories shared / Instagram pause |
+| 2026-12-19 | `f0680d7` | stories shared / Instagram pause |
+| 2026-12-19 | `423d2ff` | powercut: notices written |
+| 2026-12-19 | `e1a181a` | stories shared / Instagram pause |
+| 2026-12-19 | `ab47daa` | stories shared / Instagram pause |
+| 2026-12-19 | `c678dd9` | stories shared / Instagram pause |
 | 2026-12-19 | `f29ee91` | Posting: watchdog file fetched with retries (GitHub SSL timeouts made runs red); direct upload waits 6/24/72 h after refusals in a row (Trichy ProcessingFailedError every 6 h); tests follow the banner switch and the new request form |
 | 2026-12-19 | `0a156cf` | stories shared / Instagram pause |
 | 2026-12-19 | `7906edf` | stories shared / Instagram pause |
@@ -106,16 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `c25591f` | pick: picked news saved |
 | 2026-12-19 | `2b6ce90` | pick: picked news saved |
 | 2026-12-19 | `e3992bc` | pick: list sent |
-| 2026-12-19 | `1782c71` | stories shared / Instagram pause |
-| 2026-12-19 | `225355e` | stories shared / Instagram pause |
-| 2026-12-19 | `43a7480` | stories shared / Instagram pause |
-| 2026-12-19 | `e89f080` | stories shared / Instagram pause |
-| 2026-12-19 | `2a32bde` | autofix: corrected held news |
-| 2026-12-19 | `775b4e4` | powercut: notices written |
-| 2026-12-19 | `96b1cce` | stories shared / Instagram pause |
-| 2026-12-19 | `b7b1d6a` | stories shared / Instagram pause |
-| 2026-12-19 | `eb11bb2` | autofix: corrected held news |
-| 2026-12-19 | `af1237d` | facebook RN-909 |
-| 2026-12-19 | `de6c485` | posted RN-909 |
-| 2026-12-19 | `6a0ed02` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
