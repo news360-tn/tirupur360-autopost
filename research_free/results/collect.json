@@ -3,19 +3,139 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
+  "manual link added: https://tamil.indianexpress.com/viral/coimbatore-traffic-police-head-constable-helps-stranded-couple-by-towing-their-broken-down-vehicle-12927513",
   "manual link added: https://www.dailythanthi.com/news/tamilnadu/special-train-between-hubli-and-kollam-via-tiruppur",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/pensioners-should-have-no-qualms/4407547",
   "candidate filter: collected=2",
   "to write: 2 Tirupur district candidates (max 2 stories)",
   "round: top 2 of 2 candidates",
-  "daily cap: 26 stories already written today (cap 25) - only main / important news is written now",
-  "archive round: priority scan only (urgent local news, if any)",
-  "candidates waiting: 0 Tirupur; time left 79 min",
-  "candidate loop ended: left 0, tried={'N': 0}, done={'N': 0}, time left 79 min",
-  "filed: 0 Tirupur district stories (target 2), reels only",
+  "candidates waiting: 2 Tirupur; time left 79 min",
+  "try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/special-train-be",
+  "try (N) manual=True: https://tamil.indianexpress.com/viral/coimbatore-traffic-pol",
+  "NOT filed (N) திருப்பூர் வழியாக ஹூப்ளி-கொல்லம் இடையே சிறப்பு ரெய: duplicate after write",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
+  "posting job started at once",
+  "candidate loop ended: left 0, tried={'N': 2}, done={'N': 1}, time left 78 min",
+  "filed: 1 Tirupur district stories (target 2), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":1,\"updated\":1}"
+  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":2}"
  ],
- "llm": [],
- "stories": []
+ "llm": [
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (10s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (10s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (13s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (9s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
+  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~22124 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
+  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~4398 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3112 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3417 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash"
+ ],
+ "stories": [
+  {
+   "tamil_headline": "கோவை அவிநாசி சாலை மேம்பாலத்தில் பழுதான வாகனம்; தம்பதிக்கு உதவிய போக்குவரத்துக் காவலர்",
+   "english_headline": "Coimbatore Avinashi Road flyover: constable helps couple whose vehicle broke down mid-bridge",
+   "category": "Government & Services",
+   "location": "Avinashi Road flyover, Coimbatore (Coimbatore district)",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Tirupur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "பொதுமக்கள் உதவி",
+    "loc": "கோவை, அவிநாசி சாலை",
+    "hl1": "கோவை அவிநாசி சாலை மேம்பாலத்தில் பழுது",
+    "hl2": "காவலரின் உதவி",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "அவிநாசி சாலை மேம்பாலத்தில் தம்பதியின் வாகனம் பழுதாகி நின்றது",
+       "போக்குவரத்துக்கும் இடையூறு ஏற்பட்டது",
+       "என்ன செய்வதென்று தெரியாமல் தம்பதி தவித்தனர்"
+      ]
+     },
+     {
+      "title": "காவலரின் உதவி",
+      "lines": [
+       "பீளமேடு போக்குவரத்துத் தலைமைக் காவலர் வெங்கடாசலபதி உதவினார்",
+       "தனது ரோந்து வாகனத்தின் உதவியுடன் பழுதான வாகனத்தை",
+       "பாதுகாப்பான இடத்தில் கொண்டு சேர்த்தார்"
+      ]
+     },
+     {
+      "title": "பாராட்டு",
+      "lines": [
+       "நெட்டிசன்கள் பலரும் பாராட்டுகளைத் தெரிவித்து வருகின்றனர்",
+       "பொதுமக்களின் சிரமத்தை உணர்ந்து உடனடியாக உதவிய செயல்",
+       "'காவல்துறை உங்கள் நண்பன்' என்ற வாசகத்தை மெய்ப்பித்தார்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கோவை அவிநாசி சாலை மேம்பாலத்தில் பழுதாகி நின்ற வாகனத்தால் தம்பதி தவித்தனர். போக்குவரத்துத் தலைமைக் காவலர் வெங்கடாசலபதி அவ்வழியே ரோந்துப் பணியில் இருந்தபோது இதைக் கவனித்தார். அவர் தனது ரோந்து வாகனத்தை நிறுத்தி, தம்பதியிடம் நிலைமையைக் கேட்டறிந்தார். பின்னர், பழுதான வாகனத்தை ரோந்து வாகனத்தின் உதவியுடன் இழுத்துச் சென்று பாதுகாப்பான இடத்தில் சேர்த்தார். இதனால் தம்பதியின் சிரமம் தீர்ந்தது; போக்குவரத்து நெரிசலும் தவிர்க்கப்பட்டது. பொதுமக்களின் சிரமத்தை உணர்ந்து உடனடியாக உதவிய இந்தச் செயலுக்கு நெட்டிசன்கள் பாராட்டுகளைத் தெரிவித்து வருகின்றனர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 கோவை அவிநாசி சாலை மேம்பாலத்தில் பழுதாகி நின்ற வாகனம்: தம்பதிக்கு உதவிய காவலர்\n👮 நடவடிக்கை: பொதுமக்களின் சிரமத்தை உணர்ந்து உடனடியாக உதவிய செயலுக்கு நெட்டிசன்கள் பலரும் பாராட்டுத் தெரிவித்து வருகின்றனர்.\n\n📰 முழு விவரம்:\nகோவை அவிநாசி சாலை மேம்பாலத்தில் தம்பதியின் வாகனத்தில் திடீரெனத் தொழில்நுட்பக் கோளாறு ஏற்பட்டு, மேம்பாலத்தின் நடுவே நின்றது. என்ன செய்வதென்று தெரியாமல் தம்பதி தவித்தனர்; போக்குவரத்துக்கும் இடையூறு ஏற்பட்டது.\nஅவ்வழியே ரோந்துப் பணியில் இருந்த பீளமேடு போக்குவரத்துத் தலைமைக் காவலர் வெங்கடாசலபதி, தம்பதியிடம் நிலைமையைக் கேட்டறிந்தார். தனது ரோந்து வாகனத்தின் உதவியுடன் பழுதான வாகனத்தை இழுத்துச் சென்று பாதுகாப்பான இடத்தில் சேர்த்தார்.\n\nCoimbatore Avinashi Road flyover breakdown, constable helps couple | Tiruppur 360\n📍 அவிநாசி சாலை மேம்பாலம், கோவை | 19 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Coimbatore #TiruppurNews #திருப்பூர்",
+   "prompts": "A Tamil Nadu traffic head constable in khaki uniform hooks a tow rope from his police patrol vehicle to a stalled vehicle in the middle of a flyover bridge on Avinashi Road in Coimbatore. A husband and wife stand to one side of the stalled vehicle, seen from behind and at a distance, watching the constable work. The bridge is a wide multi-lane concrete flyover with a median divider and steel railings, lined with a few passing cars, autorickshaws and two-wheelers that have slowed down. Tall urban buildings and city signage-free shop facades line the road below and beside the bridge, and Coimbatore's busy traffic flow is visible in the distance. Daylight, slightly overcast, even soft light. Camera at eye level, 35 mm, wide enough to show the full bridge and the patrol vehicle. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of the rear bumper of a stalled vehicle on a flyover bridge, with a tow rope tied from it to the rear of a Tamil Nadu police patrol vehicle in khaki and white livery. A constable's gloved hands are visible adjusting the rope, seen from the side, his face not shown. Behind, on the concrete deck of the flyover, a husband and wife stand at a distance, slightly blurred. The bridge's steel railing and the edge of the road surface are in the frame, with a few passing two-wheelers slowing down in the background. Daylight, soft even light. Camera slightly high, 35 mm, shallow depth of field, focused on the hitch and rope. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://tamil.indianexpress.com/viral/coimbatore-traffic-police-head-constable-helps-stranded-couple-by-towing-their-broken-down-vehicle-12927513",
+   "published": "2026-12-19T12:59:35+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 63 words; need 66-103 (the key facts once each, in about 40-60 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261219/ef6dfdcf31288c40.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261219/517233af200e3e16.jpg#ai"
+   ]
+  }
+ ]
 }
