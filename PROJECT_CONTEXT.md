@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `732d060` | Photo Card: more room under the card, strip line fits in 3 lines (no ...) |
+| 2026-12-19 | `8602040` | stories shared / Instagram pause |
+| 2026-12-19 | `79eb999` | powercut: notices written |
+| 2026-12-19 | `a6ceddb` | autofix: corrected held news |
+| 2026-12-19 | `67ecc35` | stories shared / Instagram pause |
+| 2026-12-19 | `e29e285` | stories shared / Instagram pause |
+| 2026-12-19 | `510f67c` | stories shared / Instagram pause |
+| 2026-12-19 | `e4e6443` | pick: written and posted |
+| 2026-12-19 | `cd03c4b` | pick: picked news saved |
+| 2026-12-19 | `5768165` | pick: picked news saved |
+| 2026-12-19 | `0a16f2c` | pick: list sent |
+| 2026-12-19 | `8636d82` | stories shared / Instagram pause |
+| 2026-12-19 | `17676e6` | stories shared / Instagram pause |
+| 2026-12-19 | `50c694e` | stories shared / Instagram pause |
+| 2026-12-19 | `248d0f7` | powercut: daily report |
+| 2026-12-19 | `bdb5bbf` | powercut: notices written |
+| 2026-12-19 | `67fae23` | stories shared / Instagram pause |
+| 2026-12-19 | `b9ecd90` | stories shared / Instagram pause |
+| 2026-12-19 | `3b5badc` | stories shared / Instagram pause |
+| 2026-12-19 | `beaf234` | stories shared / Instagram pause |
+| 2026-12-19 | `4607437` | autofix: corrected held news |
+| 2026-12-19 | `8bf2d2c` | stories shared / Instagram pause |
+| 2026-12-19 | `8383769` | pick: written and posted |
+| 2026-12-19 | `90b6014` | pick: picked news saved |
+| 2026-12-19 | `3348002` | pick: picked news saved |
+| 2026-12-19 | `5bb33af` | pick: list sent |
+| 2026-12-19 | `38cc1db` | stories shared / Instagram pause |
+| 2026-12-19 | `adf1389` | stories shared / Instagram pause |
+| 2026-12-19 | `7402109` | stories shared / Instagram pause |
 | 2026-12-19 | `2c34f06` | tests check: install playwright so the reel design tests can import the renderer |
-| 2026-12-19 | `19b5930` | stories shared / Instagram pause |
-| 2026-12-19 | `d79d5c5` | powercut: notices written |
-| 2026-12-19 | `8d3c031` | stories shared / Instagram pause |
-| 2026-12-19 | `7756c5f` | Photo Card review: a long headline stays under the card (no !important top), takes 2 lines instead of a tiny zoom |
-| 2026-12-19 | `5a23fde` | stories shared / Instagram pause |
-| 2026-12-19 | `ea37c39` | Photo Card: taller card with a wider white strip and a bigger photo, headline/captions lower; style lookup safe on pages without reel_style() |
-| 2026-12-19 | `053fa47` | stories shared / Instagram pause |
-| 2026-12-19 | `1e38233` | powercut: notices written |
-| 2026-12-19 | `cdb6149` | stories shared / Instagram pause |
-| 2026-12-19 | `2f16ff8` | autofix: corrected held news |
-| 2026-12-19 | `ed18b3d` | stories shared / Instagram pause |
-| 2026-12-19 | `7bb47ec` | Reels: 6th design Photo Card (PC) - picture in a tilted white card on red, no text over the picture, yellow headline, text shadow |
-| 2026-12-19 | `60a03fe` | stories shared / Instagram pause |
-| 2026-12-19 | `b6833ad` | stories shared / Instagram pause |
-| 2026-12-19 | `ef6b941` | stories shared / Instagram pause |
-| 2026-12-19 | `ab9baee` | powercut: notices written |
-| 2026-12-19 | `0e01cad` | Reels: put the page name back on the top left (owner: only the 360 in the name was the question) |
-| 2026-12-19 | `8fae184` | stories shared / Instagram pause |
-| 2026-12-19 | `9f21d1f` | autofix: corrected held news |
-| 2026-12-19 | `1a8d9d5` | stories shared / Instagram pause |
-| 2026-12-19 | `8fd8371` | stories shared / Instagram pause |
-| 2026-12-19 | `ae8e3ed` | stories shared / Instagram pause |
-| 2026-12-19 | `ec2a5fb` | stories shared / Instagram pause |
-| 2026-12-19 | `ffcfee0` | powercut: notices written |
-| 2026-12-19 | `10fa596` | stories shared / Instagram pause |
-| 2026-12-19 | `3c522b6` | stories shared / Instagram pause |
-| 2026-12-19 | `2be80c8` | stories shared / Instagram pause |
-| 2026-12-19 | `c3326e6` | stories shared / Instagram pause |
-| 2026-12-19 | `333b2ab` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
