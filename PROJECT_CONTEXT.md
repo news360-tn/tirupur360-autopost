@@ -88,6 +88,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `1613274` | Reels: the place of the news leads the top left; the page name stays in the top-right logo only |
+| 2026-12-19 | `838465a` | powercut: notices written |
+| 2026-12-19 | `a10bd8e` | stories shared / Instagram pause |
 | 2026-12-19 | `9aeceed` | Reels: remove the page footer picture strip - the top-right logo is the only page mark |
 | 2026-12-19 | `12ac4d2` | stories shared / Instagram pause |
 | 2026-12-19 | `bf9f9dc` | stories shared / Instagram pause |
@@ -115,7 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `e3ac58f` | stories shared / Instagram pause |
 | 2026-12-19 | `0345712` | autofix: corrected held news |
 | 2026-12-19 | `cb94c33` | autofix: corrected held news |
-| 2026-12-19 | `2684fbd` | stories shared / Instagram pause |
-| 2026-12-19 | `7e42a20` | powercut: notices written |
-| 2026-12-19 | `aaa71c0` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
