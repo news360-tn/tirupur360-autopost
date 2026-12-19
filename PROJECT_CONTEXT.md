@@ -88,6 +88,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-19 | `912f5be` | Reels: TV news ticker with this news's own details (A, B, C); power-cut design H ready but off until the owner checks it |
+| 2026-12-19 | `61396ff` | stories shared / Instagram pause |
+| 2026-12-19 | `915085f` | stories shared / Instagram pause |
+| 2026-12-19 | `c61911d` | facebook RN-906 |
+| 2026-12-19 | `bbe3c5e` | posted RN-906 |
+| 2026-12-19 | `b67e684` | media fallback (Cloudinary refused) media/20261219/b923b5da73d2ddbf.jpg |
+| 2026-12-19 | `264471a` | media fallback (Cloudinary refused) media/20261219/7265ca9722c17b7f.mp4 |
+| 2026-12-19 | `da9b29e` | stories shared / Instagram pause |
+| 2026-12-19 | `fa8f118` | stories shared / Instagram pause |
+| 2026-12-19 | `6637aaa` | facebook RN-904 |
+| 2026-12-19 | `f212cee` | posted RN-904 |
 | 2026-12-19 | `67f0d39` | Captions: one very long word shrinks the line instead of running under the like/share icons |
 | 2026-12-19 | `7e1e44b` | stories shared / Instagram pause |
 | 2026-12-19 | `1d4e4e3` | Design audit: Tamil vowel signs no longer count as a cut line (strip text kept its size); a zoomed long headline keeps its margins |
@@ -107,15 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-19 | `78eb7ad` | stories shared / Instagram pause |
 | 2026-12-19 | `732d060` | Photo Card: more room under the card, strip line fits in 3 lines (no ...) |
 | 2026-12-19 | `8602040` | stories shared / Instagram pause |
-| 2026-12-19 | `79eb999` | powercut: notices written |
-| 2026-12-19 | `a6ceddb` | autofix: corrected held news |
-| 2026-12-19 | `67ecc35` | stories shared / Instagram pause |
-| 2026-12-19 | `e29e285` | stories shared / Instagram pause |
-| 2026-12-19 | `510f67c` | stories shared / Instagram pause |
-| 2026-12-19 | `e4e6443` | pick: written and posted |
-| 2026-12-19 | `cd03c4b` | pick: picked news saved |
-| 2026-12-19 | `5768165` | pick: picked news saved |
-| 2026-12-19 | `0a16f2c` | pick: list sent |
-| 2026-12-19 | `8636d82` | stories shared / Instagram pause |
-| 2026-12-19 | `17676e6` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
