@@ -88,6 +88,15 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-20 | `a17178b` | Power cut: every area of the notice, always - a written story that leaves out an area (voice or caption, also in the autofix rewrite) is replaced by the notice's own draft; the 40-45 s cut never touches a power cut |
+| 2026-12-20 | `bdefddb` | stories shared / Instagram pause |
+| 2026-12-20 | `a55909f` | powercut: notices written |
+| 2026-12-20 | `0bc3109` | stories shared / Instagram pause |
+| 2026-12-20 | `a904c4d` | powercut: notices written |
+| 2026-12-20 | `5f4b55b` | stories shared / Instagram pause |
+| 2026-12-20 | `7e98fb7` | stories shared / Instagram pause |
+| 2026-12-20 | `eee6289` | stories shared / Instagram pause |
+| 2026-12-20 | `620991b` | autofix: corrected held news |
 | 2026-12-20 | `c2f360d` | stories shared / Instagram pause |
 | 2026-12-20 | `f2c7ed5` | Reels 40-45 s (script 60-66 words, at most 46 s; older long scripts cut, the caption keeps every fact; power cut unchanged), TV-style 3-6 word headline rule, 4 more upbeat info tracks |
 | 2026-12-20 | `cee26c9` | stories shared / Instagram pause |
@@ -109,13 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-20 | `c707e5c` | stories shared / Instagram pause |
 | 2026-12-20 | `7555467` | stories shared / Instagram pause |
 | 2026-12-20 | `db47ed5` | stories shared / Instagram pause |
-| 2026-12-20 | `7917e26` | stories shared / Instagram pause |
-| 2026-12-20 | `1832c97` | powercut: notices written |
-| 2026-12-20 | `2093bf5` | stories shared / Instagram pause |
-| 2026-12-20 | `6669266` | Reels: never the same design twice in a row |
-| 2026-12-20 | `bfcf128` | stories shared / Instagram pause |
-| 2026-12-20 | `841eed1` | autofix: corrected held news |
-| 2026-12-20 | `7ecdfc5` | stories shared / Instagram pause |
-| 2026-12-20 | `be2dbc0` | stories shared / Instagram pause |
-| 2026-12-20 | `9d4ff32` | pick: written and posted |
 <!-- recent-changes:end -->
