@@ -51,7 +51,8 @@
    "power_cut": false,
    "listed_at": "2026-12-20T04:31:46.757204+05:30",
    "writer_retries": 2,
-   "picked_at": "2026-12-20T21:26:30.646787+05:30"
+   "picked_at": "2026-12-20T21:26:30.646787+05:30",
+   "posted": true
   },
   "C66272e9": {
    "id": "C66272e9",
@@ -162,7 +163,8 @@
    "power_cut": false,
    "listed_at": "2026-12-20T12:34:13.476347+05:30",
    "writer_retries": 1,
-   "picked_at": "2026-12-20T21:26:30.646789+05:30"
+   "picked_at": "2026-12-20T21:26:30.646789+05:30",
+   "refused": "not filed: all free models failed: no free model answered: None"
   },
   "C94c3ec4": {
    "id": "C94c3ec4",
@@ -1105,7 +1107,10 @@
    "written": [
     "C008cf04",
     "C16da14f"
-   ]
+   ],
+   "refused": {
+    "C008cf04": "not filed: all free models failed: no free model answered: None"
+   }
   }
  },
  "retry": {
