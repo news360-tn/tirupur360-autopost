@@ -50,7 +50,8 @@
    "score": 3.0,
    "power_cut": false,
    "listed_at": "2026-12-20T04:31:46.757204+05:30",
-   "picked_at": "2026-12-20T16:35:30.102930+05:30"
+   "picked_at": "2026-12-20T16:35:30.102930+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "C66272e9": {
    "id": "C66272e9",
@@ -160,7 +161,8 @@
    "score": 3.0,
    "power_cut": false,
    "listed_at": "2026-12-20T12:34:13.476347+05:30",
-   "picked_at": "2026-12-20T16:35:30.102935+05:30"
+   "picked_at": "2026-12-20T16:35:30.102935+05:30",
+   "refused": "not filed: all free models failed: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis."
   },
   "C94c3ec4": {
    "id": "C94c3ec4",
@@ -187,7 +189,8 @@
    "score": 3.0,
    "power_cut": false,
    "listed_at": "2026-12-20T14:16:36.469321+05:30",
-   "picked_at": "2026-12-20T16:35:30.102933+05:30"
+   "picked_at": "2026-12-20T16:35:30.102933+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22210 tokens, model takes 4096 "
   }
  },
  "rounds": {
@@ -1148,7 +1151,12 @@
     "C008cf04",
     "C153e3f7",
     "C16da14f"
-   ]
+   ],
+   "refused": {
+    "C008cf04": "not filed: all free models failed: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis.",
+    "C153e3f7": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22210 tokens, model takes 4096 ",
+    "C16da14f": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
+   }
   }
  },
  "retry": {
