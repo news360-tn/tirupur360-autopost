@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-19 | `cd441f1` | Reel music: never the same track for every news; power cut keeps its approved sound |
-| 2026-12-19 | `03fa68c` | stories shared / Instagram pause |
-| 2026-12-19 | `a6131dc` | stories shared / Instagram pause |
-| 2026-12-19 | `3ba985d` | stories shared / Instagram pause |
-| 2026-12-19 | `54dc303` | pick: written and posted |
-| 2026-12-19 | `e7a8912` | pick: picked news saved |
-| 2026-12-19 | `f357f86` | pick: picked news saved |
-| 2026-12-19 | `a0fa499` | pick: list sent |
-| 2026-12-19 | `ba6ee42` | stories shared / Instagram pause |
-| 2026-12-19 | `d8f0bcf` | powercut: notices written |
-| 2026-12-19 | `03562e8` | stories shared / Instagram pause |
-| 2026-12-19 | `5d6e414` | stories shared / Instagram pause |
-| 2026-12-19 | `fb6e05e` | stories shared / Instagram pause |
-| 2026-12-19 | `06fccf1` | Reels: one thing on screen at a time, design by news type, TV-news sounds and music on every reel |
-| 2026-12-19 | `9097341` | stories shared / Instagram pause |
-| 2026-12-19 | `ba6eab9` | stories shared / Instagram pause |
-| 2026-12-19 | `e2821e3` | stories shared / Instagram pause |
-| 2026-12-19 | `3526aca` | stories shared / Instagram pause |
-| 2026-12-19 | `5d80bd3` | stories shared / Instagram pause |
-| 2026-12-19 | `0260b6b` | stories shared / Instagram pause |
-| 2026-12-19 | `d5478c9` | stories shared / Instagram pause |
-| 2026-12-19 | `ee31242` | Very long text: a long category keeps its first whole words, A's long headline zooms before the captions, a long Photo Card fact gets a smaller font |
-| 2026-12-19 | `e73f73c` | stories shared / Instagram pause |
-| 2026-12-19 | `e079184` | stories shared / Instagram pause |
-| 2026-12-19 | `0cf1540` | stories shared / Instagram pause |
-| 2026-12-19 | `140bf4e` | stories shared / Instagram pause |
-| 2026-12-19 | `06474b4` | stories shared / Instagram pause |
-| 2026-12-19 | `6da7d2c` | autofix: corrected held news |
-| 2026-12-19 | `8131ae4` | Power-cut design H: red edges, clear picture in the middle (owner's choice #6) |
-| 2026-12-19 | `0f6f085` | facebook RN-911 |
+| 2026-12-20 | `d7e106a` | Sound: find ffmpeg on PATH, else imageio-ffmpeg's copy; the GitHub test job installs imageio-ffmpeg |
+| 2026-12-20 | `98bc216` | stories shared / Instagram pause |
+| 2026-12-20 | `16abe2d` | stories shared / Instagram pause |
+| 2026-12-20 | `1e6aad2` | stories shared / Instagram pause |
+| 2026-12-20 | `26b336b` | stories shared / Instagram pause |
+| 2026-12-20 | `b957a34` | stories shared / Instagram pause |
+| 2026-12-20 | `efae728` | stories shared / Instagram pause |
+| 2026-12-20 | `dc973f5` | stories shared / Instagram pause |
+| 2026-12-20 | `5a6a595` | stories shared / Instagram pause |
+| 2026-12-20 | `d7591eb` | stories shared / Instagram pause |
+| 2026-12-20 | `abf0762` | stories shared / Instagram pause |
+| 2026-12-20 | `c909e64` | stories shared / Instagram pause |
+| 2026-12-20 | `d4ac4a9` | stories shared / Instagram pause |
+| 2026-12-20 | `0366540` | facebook RN-932 |
+| 2026-12-20 | `763e54c` | posted RN-932 |
+| 2026-12-20 | `9b92e6e` | stories shared / Instagram pause |
+| 2026-12-20 | `01ad05d` | autofix: corrected held news |
+| 2026-12-20 | `35a19a5` | stories shared / Instagram pause |
+| 2026-12-20 | `84911f9` | powercut: notices written |
+| 2026-12-20 | `2242897` | stories shared / Instagram pause |
+| 2026-12-20 | `d001b39` | facebook RN-930 |
+| 2026-12-20 | `b1929f5` | posted RN-930 |
+| 2026-12-20 | `1a1915e` | stories shared / Instagram pause |
+| 2026-12-20 | `1753283` | stories shared / Instagram pause |
+| 2026-12-20 | `800e936` | stories shared / Instagram pause |
+| 2026-12-20 | `61221a3` | stories shared / Instagram pause |
+| 2026-12-20 | `c455df2` | facebook RN-929 |
+| 2026-12-20 | `79982b4` | posted RN-929 |
+| 2026-12-20 | `7690f1a` | stories shared / Instagram pause |
+| 2026-12-20 | `e42bc10` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
