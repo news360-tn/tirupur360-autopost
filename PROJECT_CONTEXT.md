@@ -88,6 +88,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-20 | `6669266` | Reels: never the same design twice in a row |
+| 2026-12-20 | `bfcf128` | stories shared / Instagram pause |
+| 2026-12-20 | `841eed1` | autofix: corrected held news |
+| 2026-12-20 | `7ecdfc5` | stories shared / Instagram pause |
+| 2026-12-20 | `be2dbc0` | stories shared / Instagram pause |
+| 2026-12-20 | `9d4ff32` | pick: written and posted |
+| 2026-12-20 | `8efdb8c` | stories shared / Instagram pause |
+| 2026-12-20 | `00a0ca5` | pick: picked news saved |
+| 2026-12-20 | `d9e7669` | stories shared / Instagram pause |
+| 2026-12-20 | `4a11587` | pick: picked news saved |
+| 2026-12-20 | `49f0fe7` | pick: list sent |
 | 2026-12-20 | `d7e106a` | Sound: find ffmpeg on PATH, else imageio-ffmpeg's copy; the GitHub test job installs imageio-ffmpeg |
 | 2026-12-20 | `98bc216` | stories shared / Instagram pause |
 | 2026-12-20 | `16abe2d` | stories shared / Instagram pause |
@@ -107,15 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-20 | `01ad05d` | autofix: corrected held news |
 | 2026-12-20 | `35a19a5` | stories shared / Instagram pause |
 | 2026-12-20 | `84911f9` | powercut: notices written |
-| 2026-12-20 | `2242897` | stories shared / Instagram pause |
-| 2026-12-20 | `d001b39` | facebook RN-930 |
-| 2026-12-20 | `b1929f5` | posted RN-930 |
-| 2026-12-20 | `1a1915e` | stories shared / Instagram pause |
-| 2026-12-20 | `1753283` | stories shared / Instagram pause |
-| 2026-12-20 | `800e936` | stories shared / Instagram pause |
-| 2026-12-20 | `61221a3` | stories shared / Instagram pause |
-| 2026-12-20 | `c455df2` | facebook RN-929 |
-| 2026-12-20 | `79982b4` | posted RN-929 |
-| 2026-12-20 | `7690f1a` | stories shared / Instagram pause |
-| 2026-12-20 | `e42bc10` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
