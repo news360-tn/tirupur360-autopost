@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-20 | `a17178b` | Power cut: every area of the notice, always - a written story that leaves out an area (voice or caption, also in the autofix rewrite) is replaced by the notice's own draft; the 40-45 s cut never touches a power cut |
-| 2026-12-20 | `bdefddb` | stories shared / Instagram pause |
-| 2026-12-20 | `a55909f` | powercut: notices written |
-| 2026-12-20 | `0bc3109` | stories shared / Instagram pause |
-| 2026-12-20 | `a904c4d` | powercut: notices written |
-| 2026-12-20 | `5f4b55b` | stories shared / Instagram pause |
-| 2026-12-20 | `7e98fb7` | stories shared / Instagram pause |
-| 2026-12-20 | `eee6289` | stories shared / Instagram pause |
-| 2026-12-20 | `620991b` | autofix: corrected held news |
-| 2026-12-20 | `c2f360d` | stories shared / Instagram pause |
-| 2026-12-20 | `f2c7ed5` | Reels 40-45 s (script 60-66 words, at most 46 s; older long scripts cut, the caption keeps every fact; power cut unchanged), TV-style 3-6 word headline rule, 4 more upbeat info tracks |
-| 2026-12-20 | `cee26c9` | stories shared / Instagram pause |
-| 2026-12-20 | `fca8191` | stories shared / Instagram pause |
-| 2026-12-20 | `385c410` | powercut: notices written |
-| 2026-12-20 | `20c6fee` | goldrate posted |
-| 2026-12-20 | `d18dfaa` | stories shared / Instagram pause |
-| 2026-12-20 | `aba6f80` | stories shared / Instagram pause |
-| 2026-12-20 | `37dc929` | stories shared / Instagram pause |
-| 2026-12-20 | `64cfd86` | stories shared / Instagram pause |
-| 2026-12-20 | `c7f749e` | stories shared / Instagram pause |
-| 2026-12-20 | `d312f46` | autofix: corrected held news |
-| 2026-12-20 | `1c5ad3b` | stories shared / Instagram pause |
-| 2026-12-20 | `5a92f44` | powercut: notices written |
-| 2026-12-20 | `a09b25b` | stories shared / Instagram pause |
-| 2026-12-20 | `c8a73dc` | stories shared / Instagram pause |
-| 2026-12-20 | `c3539d0` | Reels: 'build' headline way in on every other news (key word lands in 0.5 s, headline 3-4 s), stamp sound; music heard all through (two gappy calm tracks out, quiet starts trimmed) |
-| 2026-12-20 | `5a4f439` | stories shared / Instagram pause |
-| 2026-12-20 | `c707e5c` | stories shared / Instagram pause |
-| 2026-12-20 | `7555467` | stories shared / Instagram pause |
-| 2026-12-20 | `db47ed5` | stories shared / Instagram pause |
+| 2026-12-20 | `36f8aa3` | News reels 45 s at most; a power cut reads every area name whatever the length (no writer word limit, up to 180 s, never shortened, split by substation at 230 words); more towns on the place-card map |
+| 2026-12-20 | `e760aec` | stories shared / Instagram pause |
+| 2026-12-20 | `b410909` | pick: written and posted |
+| 2026-12-20 | `35d3818` | pick: picked news saved |
+| 2026-12-20 | `7a1e7fd` | stories shared / Instagram pause |
+| 2026-12-20 | `d989415` | pick: picked news saved |
+| 2026-12-20 | `372b58c` | pick: list sent |
+| 2026-12-20 | `4045b4a` | stories shared / Instagram pause |
+| 2026-12-20 | `9bef93a` | autofix: corrected held news |
+| 2026-12-20 | `3996ca8` | stories shared / Instagram pause |
+| 2026-12-20 | `32bf46c` | stories shared / Instagram pause |
+| 2026-12-20 | `4b7c6fa` | powercut: notices written |
+| 2026-12-20 | `4e15d3c` | stories shared / Instagram pause |
+| 2026-12-20 | `7137073` | stories shared / Instagram pause |
+| 2026-12-20 | `efeb48f` | stories shared / Instagram pause |
+| 2026-12-20 | `3dd7529` | stories shared / Instagram pause |
+| 2026-12-20 | `0c4f01a` | stories shared / Instagram pause |
+| 2026-12-20 | `489099d` | stories shared / Instagram pause |
+| 2026-12-20 | `960b9ab` | powercut: notices written |
+| 2026-12-20 | `68152d3` | stories shared / Instagram pause |
+| 2026-12-20 | `ed9bbb7` | autofix: corrected held news |
+| 2026-12-20 | `e2cec11` | stories shared / Instagram pause |
+| 2026-12-20 | `37d6ff4` | stories shared / Instagram pause |
+| 2026-12-20 | `d368d63` | stories shared / Instagram pause |
+| 2026-12-20 | `1b714b4` | stories shared / Instagram pause |
+| 2026-12-20 | `64a04a6` | stories shared / Instagram pause |
+| 2026-12-20 | `2d18f64` | powercut: notices written |
+| 2026-12-20 | `9e0566d` | stories shared / Instagram pause |
+| 2026-12-20 | `aea8aec` | stories shared / Instagram pause |
+| 2026-12-20 | `e4de60c` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
