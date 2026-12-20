@@ -175,7 +175,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-21T00:34:13.696841+05:30",
-   "picked_at": "2026-12-21T00:38:49.431006+05:30"
+   "picked_at": "2026-12-21T00:38:49.431006+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "C7c09fde": {
    "id": "C7c09fde",
@@ -188,7 +189,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T00:34:13.696841+05:30",
-   "picked_at": "2026-12-21T00:38:49.430992+05:30"
+   "picked_at": "2026-12-21T00:38:49.430992+05:30",
+   "refused": "not filed: all free models failed: no free model answered: None"
   },
   "C1ff48ee": {
    "id": "C1ff48ee",
@@ -201,7 +203,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T00:34:13.696841+05:30",
-   "picked_at": "2026-12-21T00:38:49.430997+05:30"
+   "picked_at": "2026-12-21T00:38:49.430997+05:30",
+   "refused": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t"
   },
   "Cb8d7e2d": {
    "id": "Cb8d7e2d",
@@ -214,7 +217,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T00:34:13.696841+05:30",
-   "picked_at": "2026-12-21T00:38:49.431001+05:30"
+   "picked_at": "2026-12-21T00:38:49.431001+05:30",
+   "refused": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22079 tokens, model takes 4096 "
   },
   "C7a30834": {
    "id": "C7a30834",
@@ -1388,7 +1392,13 @@
     "C7c09fde",
     "C8d9ef67",
     "Cb8d7e2d"
-   ]
+   ],
+   "refused": {
+    "C8d9ef67": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
+    "Cb8d7e2d": "not filed: all free models failed: no free model answered: groq allam-2-7b: prompt ~22079 tokens, model takes 4096 ",
+    "C1ff48ee": "not filed: all free models failed: no usable answer from the models; claude: anthropic 400 Your credit balance is t",
+    "C7c09fde": "not filed: all free models failed: no free model answered: None"
+   }
   }
  },
  "retry": {},
