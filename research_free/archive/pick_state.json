@@ -39,7 +39,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T00:34:13.696841+05:30",
-   "writer_retries": 4
+   "writer_retries": 4,
+   "picked_at": "2026-12-21T08:35:17.173981+05:30"
   },
   "C1ff48ee": {
    "id": "C1ff48ee",
@@ -52,7 +53,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T00:34:13.696841+05:30",
-   "writer_retries": 4
+   "writer_retries": 4,
+   "picked_at": "2026-12-21T08:35:17.173982+05:30"
   },
   "Cb8d7e2d": {
    "id": "Cb8d7e2d",
@@ -65,7 +67,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T00:34:13.696841+05:30",
-   "writer_retries": 4
+   "writer_retries": 4,
+   "picked_at": "2026-12-21T08:35:17.173984+05:30"
   },
   "C7a30834": {
    "id": "C7a30834",
@@ -78,7 +81,8 @@
    "score": 11.21,
    "power_cut": false,
    "listed_at": "2026-12-21T00:34:13.696841+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-21T08:35:17.173986+05:30"
   },
   "C1d5a2d9": {
    "id": "C1d5a2d9",
@@ -332,7 +336,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T03:27:43.638655+05:30",
-   "writer_retries": 3
+   "writer_retries": 3,
+   "picked_at": "2026-12-21T08:35:17.173975+05:30"
   },
   "C0edcd1a": {
    "id": "C0edcd1a",
@@ -345,7 +350,8 @@
    "score": 12.5,
    "power_cut": false,
    "listed_at": "2026-12-21T03:27:43.638655+05:30",
-   "writer_retries": 3
+   "writer_retries": 3,
+   "picked_at": "2026-12-21T08:35:17.173979+05:30"
   },
   "Cd216c3a": {
    "id": "Cd216c3a",
@@ -429,7 +435,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-21T07:05:33.330091+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-21T08:35:17.173977+05:30"
   },
   "C1787805": {
    "id": "C1787805",
@@ -1438,8 +1445,28 @@
    ],
    "sent": false,
    "deadline": "2026-12-21T09:33:46.983343+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 36 by insights + 4 of a must topic",
+    "ids": [
+     "C9eef416",
+     "Cbcb9049",
+     "C0edcd1a",
+     "C7c09fde",
+     "C1ff48ee",
+     "Cb8d7e2d",
+     "C7a30834"
+    ],
+    "at": "2026-12-21T08:35:17.173963+05:30"
+   },
+   "written": [
+    "C0edcd1a",
+    "C1ff48ee",
+    "C7a30834",
+    "C7c09fde",
+    "C9eef416",
+    "Cb8d7e2d",
+    "Cbcb9049"
+   ]
   }
  },
  "retry": {},
