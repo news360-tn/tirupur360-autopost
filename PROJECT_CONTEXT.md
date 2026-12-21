@@ -88,6 +88,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `6a6a7eb` | Reel place card: never above the place row (power-cut reels have no fact cards, the card sat on the logo/date header) |
 | 2026-12-21 | `a37b10f` | Power cut template: keep the notice's whole 'பகுதிகள்:' list (Erode RN-903 kept 2 of 30) and name the substation in voice and caption |
 | 2026-12-21 | `535bdfd` | stories shared / Instagram pause |
 | 2026-12-21 | `bf1ed73` | autofix: corrected held news |
@@ -117,5 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `12962a4` | stories shared / Instagram pause |
 | 2026-12-21 | `bebad45` | facebook RN-947 |
 | 2026-12-21 | `3c1d0bc` | posted RN-947 |
-| 2026-12-21 | `762abe7` | pick: written and posted |
 <!-- recent-changes:end -->
