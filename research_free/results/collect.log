@@ -1,14 +1,6 @@
-writing [N]: நாளைய மின்தடை: மடத்துக்குளம்writing [N]: நாளைய மின்தடை: முத்தூா்
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: நாளைய மின்தடை: காடையூா், பழையகோட்டை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -24,430 +16,374 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+writing [N]: நாளை மின் நிறுத்தம் ( 22ம் தேதி )
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+skip groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b: prompt ~21831 tokens, model takes 7000 - not sent
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~21547 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~21547 tokens, model takes 4096 - not sent
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~21753 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~21753 tokens, model takes 4096 - not sent
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-writing [N]: 19ம் தேதி மின்தடை:திருப்பூர்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22073 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22073 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  numbers not found in the article: 8
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl2 longer than 28 characters
-  slide 1 line 1 longer than 60 characters
+claude rewrite 1 anthropic/claude-haiku-5-5: 28 problemsclaude rewrite 1 anthropic/claude-haiku-5-5: 6 problems
+  tamil_headline: the article's நாளை is டிசம்பர் 21 (published day + 1), not டிசம்பர் 22
+  
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'காடையூா்' and the news itself, e.g. 'காடையூா்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா், »
+  reel_script: the article's நாளை is டிசம்பர் 21 (published day + 1), not டிசம்பர் 22stray Tamil sign '்' after 'ா' in «ாடையூா், ப»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா் ம»
+  
+  stray Tamil sign '்' after 'ா' in «ாடையூா் மற»
+  caption: the article's நாளை is டிசம்பர் 21 (published day + 1), not டிசம்பர் 22stray Tamil sign 'ா' after 'ூ' in «காடையூா் த»
+  stray Tamil sign '்' after 'ா' in «ாடையூா் து»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா், »
+  hl1: the article's நாளை is டிசம்பர் 21 (published day + 1), not டிசம்பர் 22
+  hl1 is 50 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  
+  stray Tamil sign '்' after 'ா' in «ாடையூா், க»
+  hl1 (the first headline on screen) must name the place 'முதலிபாளையம்', e.g. 'முதலிபாளையம்: ...' or 'முதலிபாளையம்-இல் ...' - viewers share news of their own areastray Tamil sign 'ா' after 'ூ' in «ம்புதூா், »
+
+  stray Tamil sign '்' after 'ா' in «்புதூா், ப»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா், »
+  stray Tamil sign '்' after 'ா' in «ாடையூா், ம»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா், »
+  stray Tamil sign '்' after 'ா' in «ாடையூா், ப»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா், »
+  stray Tamil sign '்' after 'ா' in «ாடையூா், ப»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா் த»
+  stray Tamil sign '்' after 'ா' in «ாடையூா் து»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா், »
+  stray Tamil sign '்' after 'ா' in «ாடையூா், க»
+  stray Tamil sign 'ா' after 'ூ' in «ம்புதூா், »
+  stray Tamil sign '்' after 'ா' in «்புதூா், ப»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா், »
+  stray Tamil sign '்' after 'ா' in «ாடையூா், ம»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா், »
+  stray Tamil sign '்' after 'ா' in «ாடையூா், ப»
+  day word wrong: the draft says நாளை but its day (21 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
+claude rewrite 2 anthropic/claude-haiku-5-5: 26 problems
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா் ம»
+  stray Tamil sign '்' after 'ா' in «ாடையூா் மற»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா் ம»
+  stray Tamil sign '்' after 'ா' in «ாடையூா் மற»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா், »
+  stray Tamil sign '்' after 'ா' in «ாடையூா், ப»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா் த»
+  stray Tamil sign '்' after 'ா' in «ாடையூா் து»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா், »
+  stray Tamil sign '்' after 'ா' in «ாடையூா், க»
+  stray Tamil sign 'ா' after 'ூ' in «ம்புதூா், »
+  stray Tamil sign '்' after 'ா' in «்புதூா், ப»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா், »
+  stray Tamil sign '்' after 'ா' in «ாடையூா், ம»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா், »
+  stray Tamil sign '்' after 'ா' in «ாடையூா், ப»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா், »
+  stray Tamil sign '்' after 'ா' in «ாடையூா், ப»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா் த»
+  stray Tamil sign '்' after 'ா' in «ாடையூா் து»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா், »
+  stray Tamil sign '்' after 'ா' in «ாடையூா், க»
+  stray Tamil sign 'ா' after 'ூ' in «ம்புதூா், »
+  stray Tamil sign '்' after 'ா' in «்புதூா், ப»
+  stray Tamil sign 'ா' after 'ூ' in «காடையூா், »
+  stray Tamil sign '்' after 'ா' in «ாடையூா், ம»
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The reel_script and caption state the reason as 'பராமரிப்புப் பணி' (maintenance work) in the caption, but the article gives no cause for the power cut.
-  The reel_script says 'மொபைல் சார்ஜ், குடிநீர் தேவைகளை முன்கூட்டியே பார்த்துக்கொள்ளுங்கள்' (advice to charge phones and secure drinking water), which is an added recommendation not in the article.
-  The reel_script says the power cut affects 'திருப்பூர் மாவட்டத்தில்' (Tiruppur district), while the article only lists Tiruppur city substations, and the headline and slides say 'திருப்பூர் நகரம்' (Tiruppur city); the district-wide wording is not supported by the article.
-  The reel_script says the outage area list 'மின்தடை ஏற்படும் பகுதிகளின் முழுப் பட்டியல் விவரப்பகுதியில் உள்ளது', which is a claim about the page's content not stated in the article, and the caption says 'பராமரிப்புப் பணிக்காக' tying the outage to work the article never describes.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The reel_script and caption state the reason as 'பராமரிப்புப் பணி' (maintenance work) in the caption, but the article gives no cause for the power cut.
-  fact-check: The reel_script says 'மொபைல் சார்ஜ், குடிநீர் தேவைகளை முன்கூட்டியே பார்த்துக்கொள்ளுங்கள்' (advice to charge phones and secure drinking water), which is an added recommendation not in the article.
-  fact-check: The reel_script says the power cut affects 'திருப்பூர் மாவட்டத்தில்' (Tiruppur district), while the article only lists Tiruppur city substations, and the headline and slides say 'திருப்பூர் நகரம்' (Tiruppur city); the district-wide wording is not supported by the article.
-  fact-check: The reel_script says the outage area list 'மின்தடை ஏற்படும் பகுதிகளின் முழுப் பட்டியல் விவரப்பகுதியில் உள்ளது', which is a claim about the page's content not stated in the article, and the caption says 'பராமரிப்புப் பணிக்காக' tying the outage to work the article never describes.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the messages or completion.","type":"invalid_reque
-too large for groq/allam-2-7b - skipped for 30 min
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The reel_script says the power cut lasts '5 மணி நேரம்' (5 hours), which is not stated in the article; the article gives only the time window 10 AM to 3 PM, and no duration.
-  The reel_script says the cut is in 'முத்தூர் பகுதியில்' (Muthur area) and that the area list will lose supply, but the article gives the cut's location as the Muthur area near Vellakoil, which is consistent; however the phrase 'நாளை 5 மணி நேரம் மின்தடை' is an invented detail as noted above.
 claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The reel_script says the power cut lasts '5 மணி நேரம்' (5 hours), which is not stated in the article; the article gives only the time window 10 AM to 3 PM, and no duration.
-  fact-check: The reel_script says the cut is in 'முத்தூர் பகுதியில்' (Muthur area) and that the area list will lose supply, but the article gives the cut's location as the Muthur area near Vellakoil, which is consistent; however the phrase 'நாளை 5 மணி நேரம் மின்தடை' is an invented detail as noted above.
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 22 ('செட்டிபாளையம், பலவஞ்சிபாளையம், பூங்காநகர், பாலாஜி நகர், அய்ய')
+  day word wrong: the draft says நாளை but its day (21 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'காடையூர்' and the news itself, e.g. 'காடையூர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  day word wrong: the draft says நாளை but its day (21 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-cut share: headline, voice (owner form), caption, cover hl1/hl2/loc - திருப்பூர் மாவட்டத்தில் நாளை (டிசம்பர் 19) மின்தடை: மடத்துக்குளம் உள்ளிட்ட பகுதிகளில் காலை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'முத்தூர் உட்பட பல பகுதிகளில் நாளை மின்தடை' -> 'முத்தூர் உட்பட பல நாளை மின்தடை'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-cut share: headline, voice (owner form), caption, cover hl1/hl2/loc - திருப்பூர் மாவட்டத்தில் நாளை (டிசம்பர் 19) மின்தடை: முத்தூர் உள்ளிட்ட பகுதிகளில் காலை 10 ம
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3177 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3177 tokens, model takes 4096 - not sent
+cut share: voice list is interrupted and could not be moved: திருப்பூர் மாவட்டத்தில் நாளை (டிசம்பர் 22) மின்தடை: மேட்டுப்
+cut share: headline, voice (owner form), caption, cover box/hl1/hl2/loc - திருப்பூர் மாவட்டத்தில் நாளை (டிசம்பர் 22) மின்தடை: மேட்டுப்பாளையம் உள்ளிட்ட பகுதிகளில் கா
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
-cut share: caption - திருப்பூர் மாவட்டத்தில் நாளை (டிசம்பர் 19) மின்தடை: மடத்துக்குளம் உள்ளிட்ட பகுதிகளில் காலை
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261218-2308","first":"RN-890"}
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The draft's tamil_headline, reel_script and slides_spec say 'நாளை' (tomorrow), but the article only gives the date as 19 (no month or relative day); the reel_script and slides add 'டிசம்பர்' (December), which is not stated in the article.
-  The reel_script says 'மின்விநியோகம் இருக்காது' and 'மின்தடை இருக்கும' for the areas, but the article only lists the affected areas under the substations; the article does not say the outage is for all these areas, so the phrasing 'பல பகுதிகளில் மின்தடை' is an overstatement relative to the source.
-  The caption says 'நாளை (டிசம்பர் 19) மின்தடை' and 'Tirupur power cut on 19 Dec' in the English line, adding a month the article does not state.
-  The caption renames 'ெஷரீப் காலனி' as 'ஷரீப் காலனி' which is a spelling change but not a factual error; however the reel_script's list omits the note that the outage is for the listed substation areas, which is a minor mismatch.
-  The reel_script omits the key cause/detail of the outage type (article gives only the schedule and area list), so no cause is invented, but the slide 'என்ன செய்யலாம்?' advice ('மொபைல் சார்ஜ், குடிநீரை முன்பே தயார் செய்யுங்கள்') is an invented recommendation not present in the article.
 claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The draft's tamil_headline, reel_script and slides_spec say 'நாளை' (tomorrow), but the article only gives the date as 19 (no month or relative day); the reel_script and slides add 'டிசம்பர்' (December), which is not stated in the article.
-  fact-check: The reel_script says 'மின்விநியோகம் இருக்காது' and 'மின்தடை இருக்கும' for the areas, but the article only lists the affected areas under the substations; the article does not say the outage is for all these areas, so the phrasing 'பல பகுதிகளில் மின்தடை' is an overstatement relative to the source.
-  fact-check: The caption says 'நாளை (டிசம்பர் 19) மின்தடை' and 'Tirupur power cut on 19 Dec' in the English line, adding a month the article does not state.
-  fact-check: The caption renames 'ெஷரீப் காலனி' as 'ஷரீப் காலனி' which is a spelling change but not a factual error; however the reel_script's list omits the note that the outage is for the listed substation areas, which is a minor mismatch.
-  fact-check: The reel_script omits the key cause/detail of the outage type (article gives only the schedule and area list), so no cause is invented, but the slide 'என்ன செய்யலாம்?' advice ('மொபைல் சார்ஜ், குடிநீரை முன்பே தயார் செய்யுங்கள்') is an invented recommendation not present in the article.
-hl1 shortened at a natural break: 'திருப்பூர் நகரில் நாளை (டிசம்பர் 19) மின்தடை' -> 'திருப்பூர் நகரில் (டிசம்பர் 19) மின்தடை'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-cut share: headline, voice (owner form), caption, cover box/hl1/hl2/loc - திருப்பூர் மாவட்டத்தில் நாளை (டிசம்பர் 19) மின்தடை: வீரபாண்டி உள்ளிட்ட பகுதிகளில் காலை 10 
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-posting job started at once
-cut share: caption - திருப்பூர் மாவட்டத்தில் நாளை (டிசம்பர் 19) மின்தடை: முத்தூர் உள்ளிட்ட பகுதிகளில் காலை 10 ம
-writing [N]: போதைக் கடத்தல் நபர்களை நடுங்க வைக்கணும் போலீஸ் ஏக்ஷன்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261218-2308","first":"RN-891"}
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261218-2308","first":"RN-892"}
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-writing [N]: நாளைய மின்தடை: காங்கயம், சிவன்மலை, ஆலாம்பாடி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 51 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script talks about the article instead of the news (கட்டுரை) - if the article has no real news, return an empty reel_script
-  known issue meta_article: script talks about the article instead of the news ('கட்டுரை') - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): அவிநாசி ('ஆய்வின்போது காமநாயக்கன்பாளையம், பல்லடம், அவிநாசிபாளையம் போலீ')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: caption - காமநாயக்கன்பாளையத்தில் போதைப் பொருள் கடத்தலைத் தடுக்க போலீசுக்கு ஐ.ஜி. அறிவுரை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  place opening: tamil_headline starts with the small place 'காங்கயத்தில்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே காங்கயத்தில்', 'CITY காங்கயத்தில்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'West Zone IG asks police at Kamanayakkan'
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 44 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-hl1 shortened at a natural break: 'காங்கயத்தில் நாளை மின்தடை: 3 துணை நிலையங்கள்' -> 'காங்கயத்தில் நாளை 3 துணை நிலையங்கள்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-cut share: headline, voice (owner form), caption, cover hl1/hl2/loc - திருப்பூர் மாவட்டத்தில் நாளை (டிசம்பர் 19) மின்தடை: தாராபுரம் உள்ளிட்ட பகுதிகளில் காலை 10 
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-2308","first":"RN-893"}
-ok anthropic/claude-haiku-5-5
-cut share: caption - திருப்பூர் மாவட்டத்தில் நாளை (டிசம்பர் 19) மின்தடை: தாராபுரம் உள்ளிட்ட பகுதிகளில் காலை 10 
-power cut is a duplicate of RN-863: திருப்பூர் வீரபாண்டி பகுதியில் (டிசம்பர் 19) நாளை மறுநாள் மின்தடை
-power cut is a duplicate of a story filed this round: திருப்பூர் மாவட்டத்தில் நாளை (டிசம்பர் 19) மின்தடை: வீரபாண்டி உள்ளிட்ட
-power cut is a duplicate of a story filed this round: திருப்பூர் மாவட்டத்தில் நாளை (டிசம்பர் 19) மின்தடை: முத்தூர் உள்ளிட்ட 
-power cut is a duplicate of RN-863: திருப்பூர் வீரபாண்டி பகுதியில் (டிசம்பர் 19) நாளை மறுநாள் மின்தடை
-writing [N]: நாய்கள் கடித்ததில் 5 ஆடுகள் உயிரிழப்பு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  reel_script: the article's நாளை is டிசம்பர் 21 (published day + 1), not டிசம்பர் 22
+  caption: the article's நாளை is டிசம்பர் 21 (published day + 1), not டிசம்பர் 22
   hl1 is 49 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  slide 4 must have 2-3 lines
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The caption's date line says 'டிசம்பர் 18, 2026' (year 2026), which is an invented year not stated in the article; the article only gives 'டிச.,18' with no year.
-  The caption's time line '🕘 நேரம்: காலை' is consistent with the article, but the 'நடவடிக்கை' line says the veterinary hospital was informed and the goats were buried, which is accurate; no problem there.
-  The reel_script and slides_spec say 'இன்று டிசம்பர் 18ஆம் தேதி' and the caption says 'இன்று (டிசம்பர் 18)'; the month/day matches the article, but the reel_script's 'இன்று' phrasing is acceptable, so no problem there.
-  The slides_spec 'எங்கே?' slide says 'தோட்டத்துப்பாளையத்தில் உள்ள விவசாய நிலம்' and 'பச்சாம்பாளையத்தைச் சேர்ந்த முத்துசாமி விவசாயி' which matches the article; no problem there.
-  The slides_spec 'என்ன நடந்தது?' slide line 'குன்னத்தூர் அருகே நல்லிகவுண்டம்பாளையம் ஊராட்சியில் சம்பவம்' is consistent with the article; no problem there.
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The caption's date line says 'டிசம்பர் 18, 2026' (year 2026), which is an invented year not stated in the article; the article only gives 'டிச.,18' with no year.
-  fact-check: The caption's time line '🕘 நேரம்: காலை' is consistent with the article, but the 'நடவடிக்கை' line says the veterinary hospital was informed and the goats were buried, which is accurate; no problem there.
-  fact-check: The reel_script and slides_spec say 'இன்று டிசம்பர் 18ஆம் தேதி' and the caption says 'இன்று (டிசம்பர் 18)'; the month/day matches the article, but the reel_script's 'இன்று' phrasing is acceptable, so no problem there.
-  fact-check: The slides_spec 'எங்கே?' slide says 'தோட்டத்துப்பாளையத்தில் உள்ள விவசாய நிலம்' and 'பச்சாம்பாளையத்தைச் சேர்ந்த முத்துசாமி விவசாயி' which matches the article; no problem there.
-  fact-check: The slides_spec 'என்ன நடந்தது?' slide line 'குன்னத்தூர் அருகே நல்லிகவுண்டம்பாளையம் ஊராட்சியில் சம்பவம்' is consistent with the article; no problem there.
+  not grounded: place word 'திருப்பூர்' is not in the article
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'முதலிபாளையம்' and the news itself, e.g. 'முதலிபாளையம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-viral: caption - குன்னத்தூரில் நாய்கள் கடித்து 5 ஆடுகள் உயிரிழப்பு
+cut share: headline, voice (owner form), caption, cover box/hl1/hl2/loc - திருப்பூர் மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: காஞ்சிபுரம் உள்ளிட்ட பகுதிகளில் காலை 
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
+fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
+fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
+switching away from groq/allam-2-7b for 10 min
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
+switching away from groq/allam-2-7b for 10 min
+ok anthropic/claude-haiku-5-5
+cut share: caption - திருப்பூர் மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: காஞ்சிபுரம் உள்ளிட்ட பகுதிகளில் காலை 
+ok anthropic/claude-haiku-5-5
+writing [N]: 16 திருமணம் செய்து பணத்தை சுருட்டிய ‘கல்யாண ராணி’ கைது: 17வத
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261221-0836","first":"RN-952"}
+posting job started at once
+cut share: voice list is interrupted and could not be moved: திருப்பூர் மாவட்டத்தில் நாளை (டிசம்பர் 22) மின்தடை: மேட்டுப்
+cut share: caption - திருப்பூர் மாவட்டத்தில் நாளை (டிசம்பர் 22) மின்தடை: மேட்டுப்பாளையம் உள்ளிட்ட பகுதிகளில் கா
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261221-0836","first":"RN-953"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('கடந்த மார்ச் 3ம் தேதி மகாலட்சுமிக்கு அவர்கள் அழைத்துவர தனது '); 1 ('பிரிட்ஜ், வாஷிங் மெஷின், காஸ் அடுப்பு, பீரோ, கட்டில், மெத்தை'); 8 ('பிரிட்ஜ், வாஷிங் மெஷின், காஸ் அடுப்பு, பீரோ, கட்டில், மெத்தை'); 2 ('வீட்டின் உரிமையாளரிடம் விசாரித்தபோது, அவர் 2 பெண்கள் மற்றும்'); 9 ('தனிப்படை போலீசார் கடந்த 9 மாதங்களாக மகாலட்சுமி மற்றும் அவருக')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 90 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 79 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('பிரிட்ஜ், வாஷிங் மெஷின், காஸ் அடுப்பு, பீரோ, கட்டில், மெத்தை'); 8 ('பிரிட்ஜ், வாஷிங் மெஷின், காஸ் அடுப்பு, பீரோ, கட்டில், மெத்தை'); 2 ('வீட்டின் உரிமையாளரிடம் விசாரித்தபோது, அவர் 2 பெண்கள் மற்றும்'); 9 ('தனிப்படை போலீசார் கடந்த 9 மாதங்களாக மகாலட்சுமி மற்றும் அவருக')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+viral: caption - தாராபுரத்தில் 16 திருமணம் செய்து பணம் மோசடி: 17வது திருமணத்தின்போது பெண் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Five goats killed in dog attack in Kunna'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261218-2309","first":"RN-894"}
+images made: 2 for 'Woman held in Dharapuram for allegedly m'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261221-0837","first":"RN-956"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 source dinamalar list: 15 items
-source google 'திருப்பூர்': 100 items
+source google 'திருப்பூர்': 72 items
 source bing 'திருப்பூர்': 12 items
-source google 'அவிநாசி': 12 items
+source google 'அவிநாசி': 8 items
 source bing 'அவிநாசி': 12 items
-source google 'பல்லடம்': 12 items
+source google 'பல்லடம்': 8 items
 source bing 'பல்லடம்': 12 items
-source google 'உடுமலை': 20 items
+source google 'உடுமலை': 10 items
 source bing 'உடுமலை': 12 items
-source google 'உடுமலைப்பேட்டை': 0 items
+source google 'உடுமலைப்பேட்டை': 2 items
 source bing 'உடுமலைப்பேட்டை': 12 items
-source google 'தாராபுரம்': 7 items
+source google 'தாராபுரம்': 8 items
 source bing 'தாராபுரம்': 12 items
 source google 'காங்கேயம்': 5 items
 source bing 'காங்கேயம்': 11 items
-source google 'வெள்ளகோவில்': 0 items
+source google 'வெள்ளகோவில்': 2 items
 source bing 'வெள்ளகோவில்': 3 items
-source google 'மடத்துக்குளம்': 7 items
+source google 'மடத்துக்குளம்': 1 items
 source bing 'மடத்துக்குளம்': 12 items
-source google 'குண்டடம்': 1 items
+source google 'குண்டடம்': 0 items
 source bing 'குண்டடம்': 6 items
-source google 'ஊத்துக்குளி': 4 items
-source bing 'ஊத்துக்குளி': 11 items
+source google 'ஊத்துக்குளி': 2 items
+source bing 'ஊத்துக்குளி': 12 items
 source google 'மூலனூர்': 0 items
-source bing 'மூலனூர்': 12 items
-source google 'பொங்கலூர்': 0 items
-source bing 'பொங்கலூர்': 4 items
-source google 'குடிமங்கலம்': 1 items
+source bing 'மூலனூர்': 6 items
+source google 'பொங்கலூர்': 1 items
+source bing 'பொங்கலூர்': 3 items
+source google 'குடிமங்கலம்': 4 items
 source bing 'குடிமங்கலம்': 4 items
 source google 'சேவூர்': 0 items
 source bing 'சேவூர்': 4 items
 source google 'குன்னத்தூர்': 0 items
-source bing 'குன்னத்தூர்': 12 items
+source bing 'குன்னத்தூர்': 11 items
 source google 'முத்தூர்': 1 items
 source bing 'முத்தூர்': 11 items
-source google 'திருப்பூர் மாவட்டம்': 63 items
+source google 'திருப்பூர் மாவட்டம்': 57 items
 source bing 'திருப்பூர் மாவட்டம்': 12 items
-source google 'திருப்பூர் மின்தடை': 11 items
+source google 'திருப்பூர் மின்தடை': 7 items
 source bing 'திருப்பூர் மின்தடை': 12 items
-source google 'பல்லடம் மின்தடை': 2 items
+source google 'பல்லடம் மின்தடை': 0 items
 source bing 'பல்லடம் மின்தடை': 7 items
 source google 'உடுமலை மின்தடை': 1 items
-source bing 'உடுமலை மின்தடை': 9 items
+source bing 'உடுமலை மின்தடை': 8 items
 source google 'அவிநாசி மின்தடை': 0 items
 source bing 'அவிநாசி மின்தடை': 4 items
 source google 'திருப்பூர் ஆட்சியர் அறிவிப்பு': 0 items
 source bing 'திருப்பூர் ஆட்சியர் அறிவிப்பு': 3 items
-source google 'திருப்பூர் மாவட்ட நிர்வாகம்': 7 items
+source google 'திருப்பூர் மாவட்ட நிர்வாகம்': 5 items
 source bing 'திருப்பூர் மாவட்ட நிர்வாகம்': 12 items
-source google 'திருப்பூர் வேலைவாய்ப்பு முகாம்': 3 items
+source google 'திருப்பூர் வேலைவாய்ப்பு முகாம்': 0 items
 source bing 'திருப்பூர் வேலைவாய்ப்பு முகாம்': 3 items
-source google 'திருப்பூர் ஆட்சேர்ப்பு': 6 items
-source bing 'திருப்பூர் ஆட்சேர்ப்பு': 0 items
-source google 'திருப்பூர் சிறப்பு முகாம்': 4 items
+source google 'திருப்பூர் ஆட்சேர்ப்பு': 2 items
+source bing 'திருப்பூர் ஆட்சேர்ப்பு': 1 items
+source google 'திருப்பூர் சிறப்பு முகாம்': 9 items
 source bing 'திருப்பூர் சிறப்பு முகாம்': 9 items
-source google 'திருப்பூர் குறைதீர் கூட்டம்': 1 items
+source google 'திருப்பூர் குறைதீர் கூட்டம்': 0 items
 source bing 'திருப்பூர் குறைதீர் கூட்டம்': 2 items
-source google 'நல்லூர்': 2 items
+source google 'நல்லூர்': 5 items
 source bing 'நல்லூர்': 12 items
-source google 'அனுப்பர்பாளையம்': 3 items
+source google 'அனுப்பர்பாளையம்': 4 items
 source bing 'அனுப்பர்பாளையம்': 3 items
-source google 'கொங்கு நகர்': 1 items
+source google 'கொங்கு நகர்': 0 items
 source bing 'கொங்கு நகர்': 5 items
 source google 'நெருப்பெரிச்சல்': 0 items
 source bing 'நெருப்பெரிச்சல்': 2 items
-source google 'காதர்பேட்டை': 1 items
+source google 'காதர்பேட்டை': 0 items
 source bing 'காதர்பேட்டை': 3 items
-source google '15 வேலம்பாளையம்': 2 items
+source google '15 வேலம்பாளையம்': 0 items
 source bing '15 வேலம்பாளையம்': 8 items
 source google 'உடுமலைப்பேட்டை மின்தடை': 1 items
 source bing 'உடுமலைப்பேட்டை மின்தடை': 8 items
-source google 'தாராபுரம் மின்தடை': 3 items
-source bing 'தாராபுரம் மின்தடை': 8 items
-source google 'காங்கேயம் மின்தடை': 1 items
+source google 'தாராபுரம் மின்தடை': 0 items
+source bing 'தாராபுரம் மின்தடை': 9 items
+source google 'காங்கேயம் மின்தடை': 0 items
 source bing 'காங்கேயம் மின்தடை': 4 items
-source google 'வெள்ளகோவில் மின்தடை': 1 items
+source google 'வெள்ளகோவில் மின்தடை': 0 items
 source bing 'வெள்ளகோவில் மின்தடை': 0 items
-source google 'மடத்துக்குளம் மின்தடை': 2 items
+source google 'மடத்துக்குளம் மின்தடை': 0 items
 source bing 'மடத்துக்குளம் மின்தடை': 5 items
 source google 'குண்டடம் மின்தடை': 0 items
 source bing 'குண்டடம் மின்தடை': 0 items
 source google 'ஊத்துக்குளி மின்தடை': 1 items
 source bing 'ஊத்துக்குளி மின்தடை': 4 items
 source google 'மூலனூர் மின்தடை': 0 items
-source bing 'மூலனூர் மின்தடை': 1 items
+source bing 'மூலனூர் மின்தடை': 0 items
 source google 'பொங்கலூர் மின்தடை': 0 items
 source bing 'பொங்கலூர் மின்தடை': 0 items
 source google 'குடிமங்கலம் மின்தடை': 0 items
 source bing 'குடிமங்கலம் மின்தடை': 0 items
 source google 'சேவூர் மின்தடை': 0 items
 source bing 'சேவூர் மின்தடை': 1 items
-source google 'திருப்பூர் மின்தடை நாளை': 10 items
+source google 'திருப்பூர் மின்தடை நாளை': 4 items
 source bing 'திருப்பூர் மின்தடை நாளை': 12 items
-source google 'திருப்பூர் மின்தடை பகுதிகள்': 10 items
+source google 'திருப்பூர் மின்தடை பகுதிகள்': 4 items
 source bing 'திருப்பூர் மின்தடை பகுதிகள்': 12 items
-source google 'திருப்பூர் மின் நிறுத்தம்': 4 items
-source bing 'திருப்பூர் மின் நிறுத்தம்': 5 items
+source google 'திருப்பூர் மின் நிறுத்தம்': 6 items
+source bing 'திருப்பூர் மின் நிறுத்தம்': 4 items
 source google தினமலர் 'திருப்பூர்': 100 items
 source bing தினமலர் 'திருப்பூர்': 12 items
-source google தினமலர் 'பல்லடம்': 33 items
+source google தினமலர் 'பல்லடம்': 12 items
 source bing தினமலர் 'பல்லடம்': 12 items
-source google தினமணி 'திருப்பூர்': 34 items
+source google தினமணி 'திருப்பூர்': 19 items
 source bing தினமணி 'திருப்பூர்': 12 items
-source google தினமணி 'பல்லடம்': 10 items
+source google தினமணி 'பல்லடம்': 3 items
 source bing தினமணி 'பல்லடம்': 12 items
 source google தினகரன் 'திருப்பூர்': 100 items
-source bing தினகரன் 'திருப்பூர்': 12 items
+source bing தினகரன் 'திருப்பூர்': 11 items
 source google தினகரன் 'பல்லடம்': 0 items
 source bing தினகரன் 'பல்லடம்': 0 items
 source google ஒன்இந்தியா 'திருப்பூர்': 100 items
 source bing ஒன்இந்தியா 'திருப்பூர்': 12 items
-source google ஒன்இந்தியா 'பல்லடம்': 1 items
+source google ஒன்இந்தியா 'பல்லடம்': 0 items
 source bing ஒன்இந்தியா 'பல்லடம்': 12 items
-source google தினத்தந்தி 'திருப்பூர்': 11 items
+source google தினத்தந்தி 'திருப்பூர்': 100 items
 source bing தினத்தந்தி 'திருப்பூர்': 12 items
-source google தினத்தந்தி 'பல்லடம்': 3 items
+source google தினத்தந்தி 'பல்லடம்': 7 items
 source bing தினத்தந்தி 'பல்லடம்': 2 items
 source google மாலைமலர் 'திருப்பூர்': 3 items
 source bing மாலைமலர் 'திருப்பூர்': 12 items
 source google மாலைமலர் 'பல்லடம்': 0 items
 source bing மாலைமலர் 'பல்லடம்': 4 items
 source google தந்தி டிவி 'திருப்பூர்': 2 items
-source bing தந்தி டிவி 'திருப்பூர்': 8 items
-source google தந்தி டிவி 'பல்லடம்': 12 items
-source bing தந்தி டிவி 'பல்லடம்': 1 items
-source google இந்து தமிழ் 'திருப்பூர்': 7 items
-source bing இந்து தமிழ் 'திருப்பூர்': 4 items
+source bing தந்தி டிவி 'திருப்பூர்': 9 items
+source google தந்தி டிவி 'பல்லடம்': 2 items
+source bing தந்தி டிவி 'பல்லடம்': 2 items
+source google இந்து தமிழ் 'திருப்பூர்': 6 items
+source bing இந்து தமிழ் 'திருப்பூர்': 6 items
 source google இந்து தமிழ் 'பல்லடம்': 0 items
 source bing இந்து தமிழ் 'பல்லடம்': 0 items
-source google பாலிமர் 'திருப்பூர்': 10 items
+source google பாலிமர் 'திருப்பூர்': 2 items
 source bing பாலிமர் 'திருப்பூர்': 2 items
 source google பாலிமர் 'பல்லடம்': 0 items
 source bing பாலிமர் 'பல்லடம்': 1 items
-source google மாலை முரசு 'திருப்பூர்': 1 items
+source google மாலை முரசு 'திருப்பூர்': 5 items
 source bing மாலை முரசு 'திருப்பூர்': 0 items
-source google மாலை முரசு 'பல்லடம்': 0 items
+source google மாலை முரசு 'பல்லடம்': 1 items
 source bing மாலை முரசு 'பல்லடம்': 0 items
 source google நியூஸ்18 தமிழ் 'திருப்பூர்': 100 items
 source bing நியூஸ்18 தமிழ் 'திருப்பூர்': 12 items
 source google நியூஸ்18 தமிழ் 'பல்லடம்': 0 items
-source bing நியூஸ்18 தமிழ் 'பல்லடம்': 2 items
+source bing நியூஸ்18 தமிழ் 'பல்லடம்': 1 items
 source google இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'திருப்பூர்': 2 items
-source bing இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'திருப்பூர்': 3 items
+source bing இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'திருப்பூர்': 4 items
 source google இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'பல்லடம்': 0 items
 source bing இந்தியன் எக்ஸ்பிரஸ் தமிழ் 'பல்லடம்': 0 items
 source தினமணி திருப்பூர்: 9 items
 source இந்து தமிழ் திருப்பூர்: 9 items
 source விகடன் திருப்பூர்: 14 items
 source பாலிமர் திருப்பூர்: 8 items
-source ஒன்இந்தியா திருப்பூர்: 14 items
+source ஒன்இந்தியா திருப்பூர்: 15 items
 source தினத்தந்தி திருப்பூர்: 0 items
 source மாலைமலர் திருப்பூர்: 0 items
 source மாலைமலர் திருப்பூர் (TN): 0 items
 source தினகரன் திருப்பூர்: 10 items
 source தினமணி ஈரோடு (திருப்பூர் ஊர்கள்): 9 items
-Tamil outlets only: kept 1240 of 1402 items
-all sources: 1203 items -> 751 different news
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/17/நாளைய-மின்தடை-மடத்துக்குளம்-3
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/17/நாளைய-மின்தடை-முத்தூா்-3
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/tomorrow-19th-resistor/4406466
-candidate filter: not written=438, not Tirupur district news (state-wide / =189, already filed=65, old=35, collected=18, not written=6, checked earlier=2, checked earlier=1
+Tamil outlets only: kept 1204 of 1353 items
+all sources: 1172 items -> 770 different news
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/tomorrow-power-outage-22nd/4408912
+candidate filter: not written=475, not Tirupur district news (state-wide / =182, already filed=49, old=33, collected=18, not written=7, checked earlier=5, checked earlier=1, checked earlier=1
 to write: 18 Tirupur district candidates (max 3 stories)
 round: top 3 of 18 candidates + 5 power cut(s)
 candidates waiting: 18 Tirupur; time left 53 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
+try (N) manual=False: நாளை மின்தடை: ஓலப்பாளையம்
+try (N) manual=False: நாளைய மின்தடை: காடையூா், பழையகோட்டை
+skip (N) too old (2026-12-18T00:11:15+05:30): நாளைய மின்தடை: பூமலூா்
+try (N) manual=False: இணையவழி வா்த்தகத்தில் ரூ.60 லட்சம் மோசடி: 5 போ் கைது
+skip (N) too old (2026-12-20T23:04:04+05:30): ஆன்லைன் வர்த்தக மோசடி ரூ.60 லட்சம் சுருட்டிய 5 பேர
+try (N) manual=False: நாளைய மின்தடை: சிப்காட், ஈங்கூா், பெரியாண்டிபாளையம்,
+அறச்சலூ
+skip (N) no Tirupur place in article: நாளைய மின்தடை: சிப்காட், ஈங்கூா், பெரியாண்டிபாளையம
+try (N) manual=False: நாளை, நாளை மறுநாள் மின்தடை
+skip (N) no Tirupur place in article: நாளை, நாளை மறுநாள் மின்தடை
+try (N) manual=False: நாளைய மின் நிறுத்தம் ( 22.12.2026)
+skip (N) no Tirupur place in article: நாளைய மின் நிறுத்தம் ( 22.12.2026)
+try (N) manual=False: திருமணம் செய்து மோசடி 3 பேர் கும்பல் கைது
+skip (N) no Tirupur place in article: திருமணம் செய்து மோசடி 3 பேர் கும்பல் கைது
+try (N) manual=False: சூதாட்டம் 6 பேர் கைது
+skip (N) too old (2026-12-20T21:32:05+05:30): சூதாட்டம் 6 பேர் கைது
+try (N) manual=False: விவசாயியுடன் 10-வது திருமணம்... திருப்பூர் கல்யாண ராணி கைது!
+skip (N) not a Tamil article: Dinamalar Reels | ரீல்ஸ் |Trending Reels in Tamil  [https://www.dinamalar.com/videos/shorts-reels/short-news-rou]
+try (N) manual=False: சூதாட்டம் 6 பேர் கைது
+skip (N) too old (2026-12-20T21:32:05+05:30): சூதாட்டம் 6 பேர் கைது
+try (N) manual=False: 16 திருமணம் செய்து பணத்தை சுருட்டிய ‘கல்யாண ராணி’ கைது: 17வத
 auto images: 0 of 1 stories ({})
 posting job started at once
-try (N) manual=False: போதைக் கடத்தல் நபர்களை நடுங்க வைக்கணும் போலீஸ் ஏக்ஷன்
+try (N) manual=False: ரயிலில் 6 கிலோ கஞ்சா கடத்தி வந்த இளைஞா் கைது
 auto images: 0 of 1 stories ({})
-try (N) manual=False: நாளைய மின்தடை நன்னிலம், நீலக்குடி
-skip (N) no Tirupur place in article: நாளைய மின்தடை
-நன்னிலம், நீலக்குடி
-try (N) manual=False: நாளைய மின்தடை: காங்கயம், சிவன்மலை, ஆலாம்பாடி
-auto images: 0 of 1 stories ({})
-try (N) manual=False: பவர்கட் அலெர்ட்: தமிழ்நாட்டின் பல்வேறு பகுதிகளில் நாளை(19.12
-skip (N) could not open: பவர்கட் அலெர்ட்: தமிழ்நாட்டின் பல்வேறு பகுதிகளில்  [https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb2p0NDB] 403 Client Error: Forbidden for url: https://tamil.news18.com/photogallery/tamil
-try (N) manual=False: டிச.17 மின்தடை: (காலை 10:00
-skip (N) too old (2026-12-15T20:03:02+05:30): டிச.17 மின்தடை: (காலை 10:00 – மதியம் 3:00 மணி)திண்
-try (N) manual=False: டிச. 18 ல் மின் நிறுத்தம்:கடலுார்
-skip (N) no Tirupur place in article: டிச. 18 ல் மின் நிறுத்தம்:கடலூர்
-try (N) manual=False: அரசு வங்கிக் கணக்கிலேயே கைவரிசை! ரூ 22 கோடி சுருட்டிய 2 பேர்
-skip (N) could not open: அரசு வங்கிக் கணக்கிலேயே கைவரிசை! ரூ 22 கோடி சுருட் [https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUtRcFd] 403 Client Error: Forbidden for url: https://tamil.news18.com/tamil-nadu/crore-r
-try (N) manual=False: சாலை விரிவாக்கம் ‘அரைகுறை’; விபத்து அபாயம்
-skip (N) similar to a filed story: சாலை விரிவாக்கம் ‘அரைகுறை’; விபத்து அபாயம்
-try (N) manual=False: ஆம்னி பஸ்சில் ரூ-.3.60 லட்சம் மதிப்பு கஞ்சா கடத்தியவர் கைது
-skip (N) too old (2026-12-15T18:15:03+05:30): ஆம்னி பஸ்சில் ரூ-.3.60 லட்சம் மதிப்பு கஞ்சா கடத்தி
-try (N) manual=False: ஊராட்சி செயலர் துாக்கில் தற்கொலை
+try (N) manual=False: ரயிலில் தவறி விழுந்த இளைஞா் உயிரிழப்பு
+skip (N) too old (2026-12-18T23:47:12+05:30): ரயிலில் 6 கிலோ கஞ்சா கடத்தி வந்த இளைஞா் கைது
+try (N) manual=False: வண்டலூர் உயிரியல் பூங்காவில் ஒரே வாரத்தில் 2 புலிகள் உயிரிழப
+skip (N) could not open: வண்டலூர் உயிரியல் பூங்காவில் ஒரே வாரத்தில் 2 புலிக [https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcFVlVUp] 403 Client Error: Forbidden for url: https://tamil.news18.com/photogallery/tamil
+try (N) manual=False: மெகுல் சோக்சியின் ரூ.6,097 கோடி சொத்துகளை பறிமுதல் செய்ய நடவ
+skip (N) no Tirupur place in article: ரயிலில் தவறி விழுந்த இளைஞா் உயிரிழப்பு
+try (N) manual=False: கஞ்சா கடத்தல் வழக்கில் இருவருக்கு 14 ஆண்டுகள் சிறை
+skip (N) too old (2026-12-17T02:54:23+05:30): கஞ்சா கடத்தல் வழக்கில் இருவருக்கு 14 ஆண்டுகள் சிறை
+try (N) manual=False: கருத்துக்களை நாகரிகமான முறையில் வெளியிட வேண்டும்; அரசியல் வி
+skip (N) no Tirupur place in article: மெகுல் சோக்சியின் ரூ.6,097 கோடி சொத்துகளை பறிமுதல்
+skip (N) no Tirupur place in article: கருத்துக்களை நாகரிகமான முறையில் வெளியிட வேண்டும்; 
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
-try (N) manual=False: தப்பி ஓட முயன்ற வாலிபரை தட்டித் தூக்கிய போலீஸ் | Youth atroc
-skip (N) too old (2026-12-07T20:26:03+05:30): ஊராட்சி செயலர் தூக்கில் தற்கொலை
-try (N) manual=False: சமூக வலைதளங்களில்
-அச்சுறுத்தும் வகையில் பதிவு:
-4 சிறுவா்கள் 
-skip (N) no Tirupur place in article: சமூக வலைதளங்களில் 
-அச்சுறுத்தும் வகையில் பதிவு: 
-4
-try (N) manual=False: எல்லையில் ஊடுருவிய பாக். நபர் சுட்டுக்கொலை
-NOT filed (N) நாளைய மின்தடை: காங்கயம், சிவன்மலை, ஆலாம்பாடி: duplicate after write
-try (N) manual=False: நாய்கள் கடித்ததில் 5 ஆடுகள் உயிரிழப்பு
-skip (N) no Tirupur place in article: எல்லையில் ஊடுருவிய பாக். நபர் சுட்டுக்கொலை
-try (N) manual=False: அவிநாசி, அடுத்த ஆட்டையாம்பாளையம், மேட்டுபாளையம் மெயின் ரோட்ட
-skip (N) only a headline, 5 words of text: தப்பி ஓட முயன்ற வாலிபரை தட்டித் தூக்கிய போலீஸ் [https://l-www.dinamalar.com/dinamalartv/31/325229]
-skip (N) similar to a filed story: அவிநாசி, அடுத்த ஆட்டையாம்பாளையம், மேட்டுபாளையம் மெ
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 18}, done={'N': 5}, time left 51 min
-filed: 5 Tirupur district stories (target 3), reels only
-queue: 3 news waiting to be written
-All News sheet: {"ok":true,"added":56,"updated":4}
-All News sheet: {"ok":true,"added":33,"updated":27}
-All News sheet: {"ok":true,"added":30,"updated":30}
+candidate loop ended: left 0, tried={'N': 18}, done={'N': 3}, time left 51 min
+filed: 3 Tirupur district stories (target 3), reels only
+queue: 1 news waiting to be written
 All News sheet: {"ok":true,"added":55,"updated":5}
+All News sheet: {"ok":true,"added":36,"updated":24}
+All News sheet: {"ok":true,"added":32,"updated":28}
 All News sheet: {"ok":true,"added":58,"updated":2}
-All News sheet: {"ok":true,"added":45,"updated":15}
-All News sheet: {"ok":true,"added":37,"updated":23}
-All News sheet: {"ok":true,"added":9,"updated":24} 
-stories: 5
+All News sheet: {"ok":true,"added":53,"updated":7}
+All News sheet: {"ok":true,"added":47,"updated":13}
+All News sheet: {"ok":true,"added":57,"updated":3}
+All News sheet: {"ok":true,"added":8,"updated":52}
+All News sheet: {"ok":true,"added":7,"updated":0} 
+stories: 3
