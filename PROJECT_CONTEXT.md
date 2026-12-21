@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-20 | `c36549e` | Power-cut reel at most 90 s (88 s) with every area name: notices split by substation at 130 words, a long written story read up to 1.45x faster; nothing dropped |
-| 2026-12-20 | `8bdcf2f` | stories shared / Instagram pause |
-| 2026-12-20 | `f42a4f8` | stories shared / Instagram pause |
-| 2026-12-20 | `27edced` | stories shared / Instagram pause |
-| 2026-12-20 | `10a8063` | stories shared / Instagram pause |
-| 2026-12-20 | `721a8f2` | autofix: corrected held news |
-| 2026-12-20 | `6e318b4` | powercut: notices written |
-| 2026-12-20 | `9daad5c` | stories shared / Instagram pause |
-| 2026-12-20 | `f16b52b` | stories shared / Instagram pause |
-| 2026-12-20 | `603985d` | stories shared / Instagram pause |
-| 2026-12-20 | `7fc9347` | stories shared / Instagram pause |
-| 2026-12-20 | `a9748c3` | stories shared / Instagram pause |
-| 2026-12-20 | `567750a` | stories shared / Instagram pause |
-| 2026-12-20 | `8f4e914` | powercut: notices written |
-| 2026-12-20 | `d9e38bb` | stories shared / Instagram pause |
-| 2026-12-20 | `3a0011a` | stories shared / Instagram pause |
-| 2026-12-20 | `bf95af0` | autofix: corrected held news |
-| 2026-12-20 | `fe0b9d6` | stories shared / Instagram pause |
-| 2026-12-20 | `bebb098` | stories shared / Instagram pause |
-| 2026-12-20 | `5453582` | stories shared / Instagram pause |
-| 2026-12-20 | `38c58d3` | stories shared / Instagram pause |
-| 2026-12-20 | `7edb2c4` | pick: written and posted |
-| 2026-12-20 | `84ea722` | pick: picked news saved |
-| 2026-12-20 | `96207b2` | stories shared / Instagram pause |
-| 2026-12-20 | `7d4bf27` | stories shared / Instagram pause |
-| 2026-12-20 | `6fdcede` | pick: picked news saved |
-| 2026-12-20 | `4ba09fb` | pick: list sent |
-| 2026-12-20 | `88b9839` | stories shared / Instagram pause |
-| 2026-12-20 | `7011822` | powercut: notices written |
-| 2026-12-20 | `ff356a6` | stories shared / Instagram pause |
+| 2026-12-21 | `a37b10f` | Power cut template: keep the notice's whole 'பகுதிகள்:' list (Erode RN-903 kept 2 of 30) and name the substation in voice and caption |
+| 2026-12-21 | `535bdfd` | stories shared / Instagram pause |
+| 2026-12-21 | `bf1ed73` | autofix: corrected held news |
+| 2026-12-21 | `7e4a974` | powercut: notices written |
+| 2026-12-21 | `8b36102` | stories shared / Instagram pause |
+| 2026-12-21 | `34c1819` | stories shared / Instagram pause |
+| 2026-12-21 | `b890c06` | autofix: corrected held news |
+| 2026-12-21 | `3d85bbb` | stories shared / Instagram pause |
+| 2026-12-21 | `7bf3225` | stories shared / Instagram pause |
+| 2026-12-21 | `0665425` | stories shared / Instagram pause |
+| 2026-12-21 | `0b91e80` | powercut: notices written |
+| 2026-12-21 | `42bb847` | stories shared / Instagram pause |
+| 2026-12-21 | `33ec2cf` | stories shared / Instagram pause |
+| 2026-12-21 | `d8f9399` | stories shared / Instagram pause |
+| 2026-12-21 | `b6557a1` | stories shared / Instagram pause |
+| 2026-12-21 | `191d318` | powercut: notices written |
+| 2026-12-21 | `a9e9bb5` | stories shared / Instagram pause |
+| 2026-12-21 | `32d486d` | stories shared / Instagram pause |
+| 2026-12-21 | `f481953` | stories shared / Instagram pause |
+| 2026-12-21 | `917652b` | stories shared / Instagram pause |
+| 2026-12-21 | `12efad3` | stories shared / Instagram pause |
+| 2026-12-21 | `df408eb` | stories shared / Instagram pause |
+| 2026-12-21 | `aebb720` | stories shared / Instagram pause |
+| 2026-12-21 | `606a5bb` | autofix: corrected held news |
+| 2026-12-21 | `1a604b9` | stories shared / Instagram pause |
+| 2026-12-21 | `5478bd4` | stories shared / Instagram pause |
+| 2026-12-21 | `12962a4` | stories shared / Instagram pause |
+| 2026-12-21 | `bebad45` | facebook RN-947 |
+| 2026-12-21 | `3c1d0bc` | posted RN-947 |
+| 2026-12-21 | `762abe7` | pick: written and posted |
 <!-- recent-changes:end -->
