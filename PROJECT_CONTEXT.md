@@ -88,6 +88,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-21 | `6b2f4e2` | Power cut duplicate guard: a held story that never posted does not count as filed (RN-1335 blocked Coimbatore's 21 Dec cut all of 20 Dec); 'EB' is spoken as இ.பி. |
+| 2026-12-21 | `b5fda16` | stories shared / Instagram pause |
 | 2026-12-21 | `5282e8e` | stories shared / Instagram pause |
 | 2026-12-21 | `f0b6fab` | Power cut voice (owner 21 Dec 09:00): '<district> <main area> பகுதியில் <day> மின்தடை.', then the time, reason, substations and areas; '🕘 <time>: a, b' lists are read (RN-1374 kept the writer's voice); a main area is always picked |
 | 2026-12-21 | `1ee30c0` | facebook RN-955 |
@@ -116,6 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-21 | `bf1ed73` | autofix: corrected held news |
 | 2026-12-21 | `7e4a974` | powercut: notices written |
 | 2026-12-21 | `8b36102` | stories shared / Instagram pause |
-| 2026-12-21 | `34c1819` | stories shared / Instagram pause |
-| 2026-12-21 | `b890c06` | autofix: corrected held news |
 <!-- recent-changes:end -->
