@@ -1,4 +1,4 @@
-09:48:34 3 held news to fix: ['RN-953 (power cut)', 'RN-949', 'RN-951']
+10:33:19 3 held news to fix: ['RN-953 (power cut)', 'RN-949', 'RN-951']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -18,106 +18,83 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2957 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2957 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The article says the power cut is on Monday 21 December (நாளைய மின்தடை, 'tomorrow's power cut'), but the draft repeatedly says 'இன்று' (today) in the headline, reel_script and caption, which misstates the date of the outage.
-  The reel_script's list of affected areas omits Kavundampalayam-style items: it lists only some of the areas (e.g. omits மேட்டுப்பாறை, பொன்னாங்காளிவலசு, சடையபாளையம, சம்பந்தம்பாளையம for Kadayur and several Palayakottai areas), though it defers to the caption; the omission is of key affected localities, which is an incomplete summary.
-  The caption adds an unsupported advice line 'மொபைல் சார்ஜ், குடிநீரை தயார் செய்துகொள்ளுங்கள்' that is not in the article.
-  The caption's hashtag-style English line 'Kadayur Palayakottai power cut today 10 AM to 3 PM' repeats the 'today' error, conflicting with the article's 'tomorrow' framing.
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The article says the power cut is on Monday 21 December (நாளைய மின்தடை, 'tomorrow's power cut'), but the draft repeatedly says 'இன்று' (today) in the headline, reel_script and caption, which misstates the date of the outage.
-  fact-check: The reel_script's list of affected areas omits Kavundampalayam-style items: it lists only some of the areas (e.g. omits மேட்டுப்பாறை, பொன்னாங்காளிவலசு, சடையபாளையம, சம்பந்தம்பாளையம for Kadayur and several Palayakottai areas), though it defers to the caption; the omission is of key affected localities, which is an incomplete summary.
-  fact-check: The caption adds an unsupported advice line 'மொபைல் சார்ஜ், குடிநீரை தயார் செய்துகொள்ளுங்கள்' that is not in the article.
-  fact-check: The caption's hashtag-style English line 'Kadayur Palayakottai power cut today 10 AM to 3 PM' repeats the 'today' error, conflicting with the article's 'tomorrow' framing.
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl2 longer than 28 characters
-  day word wrong: the draft says நாளை but its day (21 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The article says the power cut is on Monday 21 December, a planned event for tomorrow (நாளைய மின்தடை), but the draft's headline, reel_script and caption say 'இன்று' (today), which contradicts the article.
-  The slides_spec and caption say 'இன்று' (today) for the outage, conflicting with the article's 'நாளைய' (tomorrow) framing for the 21 December date.
-  The slides_spec 'பழையகோட்டை துணை' list omits கண்ணம்மாபுரம், which is listed in the article's Pazhayakottai substation areas.
-  The reel_script says 'காங்கயம் அருகே' (near Kangayam), a location claim not stated in the article, which only names the Kangayam electricity board division.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The article says the power cut is on Monday 21 December, a planned event for tomorrow (நாளைய மின்தடை), but the draft's headline, reel_script and caption say 'இன்று' (today), which contradicts the article.
-  fact-check: The slides_spec and caption say 'இன்று' (today) for the outage, conflicting with the article's 'நாளைய' (tomorrow) framing for the 21 December date.
-  fact-check: The slides_spec 'பழையகோட்டை துணை' list omits கண்ணம்மாபுரம், which is listed in the article's Pazhayakottai substation areas.
-  fact-check: The reel_script says 'காங்கயம் அருகே' (near Kangayam), a location claim not stated in the article, which only names the Kangayam electricity board division.
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The article says the power cut is on Monday 21 December, which is tomorrow (நாளைய மின்தடை), but the reel_script, headline, slides and caption say 'இன்று' (today).
+  In the slides, the Melattupparai area is written as 'மேட்டுப்பாளையம்' instead of the article's 'மேட்டுப்பாறை'; a place name differs from the article.
+  The caption's Tamil-blocks omit the Kannammapuram detail in slides, while the reel_script includes it; slides_spec's Palaiyakottai list omits கண்ணம்மாபுரம் (a listed area is missing from slides).
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The article says the power cut is on Monday 21 December, which is tomorrow (நாளைய மின்தடை), but the reel_script, headline, slides and caption say 'இன்று' (today).
+  fact-check: In the slides, the Melattupparai area is written as 'மேட்டுப்பாளையம்' instead of the article's 'மேட்டுப்பாறை'; a place name differs from the article.
+  fact-check: The caption's Tamil-blocks omit the Kannammapuram detail in slides, while the reel_script includes it; slides_spec's Palaiyakottai list omits கண்ணம்மாபுரம் (a listed area is missing from slides).
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  day word wrong: the draft says நாளை but its day (21 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  place opening: reel_script starts with the small place 'காடையூர்-இல்' - start with the district / its city or the big town people know (e.g. 'BIGTOWN அருகே காடையூர்-இல்', 'CITY காடையூர்-இல்'; a power cut: 'DISTRICT மாவட்டத்தில் நாளை (date) மின்தடை'), then the small place
+place opening fixed: ['reel_script']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 cut share: voice list is interrupted and could not be moved: திருப்பூர் மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: குமாரபா
 cut share: headline, voice (owner form), caption, cover box/hl1/hl2/loc - திருப்பூர் மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: குமாரபாளையம் உள்ளிட்ட பகுதிகளில் காலை
 cut share: voice list is interrupted and could not be moved: திருப்பூர் மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: குமாரபா
-09:49:04 RN-953 NOT fixed (try 2 of 3 ): still held: held: fact-check problems - day word wrong: the draft says நாளை but its day (21 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+10:33:45 RN-953 FIXED - posts with the corrected text: திருப்பூர் மாவட்டத்தில் இன்று (டிசம்பர் 21) மின்தடை: குமாரபாளையம் உள்ளிட்ட பகுதி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script leaves out the headline's key number(s) 3 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  reel_script has 73 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 55 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 is 46 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~2887 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2887 tokens, model takes 4096 - not sent
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3048 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3048 tokens, model takes 4096 - not sent
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 13 problems
-  reel_script says 'மகாலட்சுமி, என்பவரை சந்தித்தார்' (second marriage meeting with Mahalakshmi) — this is acceptable, but the reel_script states Balusamy met her 'for a second marriage' while the article says she was introduced by Sakunthala and broker Balamurugan; the draft's 'சகுந்தலா, மற்றும் புரோக்கர் பாலமுருகன், ஏற்பாடு செய்தனர்' is fine, but the sentence 'இரண்டாவது திருமணத்திற்காக மகாலட்சுமி, என்பவரை சந்தித்தார்' has a stray comma splitting the name, making it ungrammatical.
-  reel_script omits that Mahalakshmi is from Tiruppur (திருப்பூரை சேர்ந்த), an important fact about the person.
-  reel_script omits that Mahalakshmi is a broker (புரோக்கர்) who took the items, and does not clearly state she is the one who married Balusamy and fled with jewellery and household goods — it lists 'பாலுசாமி, என்பவரை திருமணம் செய்த' only in slides, not reel.
-  Slide 'என்ன நடந்தது?' says 'பாலுசாமி, என்பவரைத் திருமணம் செய்த பெண் மாயம்' — ungrammatical comma after the name, and it garbles the subject.
-  Slide 'யார்?' lists Sakunthala as the one who 'இரண்டாவது திருமணம் ஏற்பாடு செய்ததாகக் கூறியவர்' — the article says she said she would arrange the marriage, which is consistent, but Balamurugan's age (43) and Mahalakshmi's age (39) are not claims that need checking; no error here.
-  Slide 'மீட்பு' ends with 'தாராபுரம் போலீசார் விசாரணை நடத்தி வருகின்றனர' — missing the final 'ர' (typo, ungrammatical/incomplete word) and the claim that police are investigating is not in the article.
-  Slide 'மீட்பு' says the recovered items included 'பீரோ, கட்டில்' as recovered — the article says police recovered the jewellery and items, which is consistent, but the reel_script and caption say the 3 were arrested while the article says the 3 were arrested only as a group — no issue.
-  Caption says 'இருபது ஆண்டுகளாகத் தனியே வசித்து வந்தார்' — the article says 20 years living alone; consistent.
-  Caption says Balusamy's first wife left ('முதல் மனைவியை பிரிந்து') is omitted — minor, not required.
-  Caption says 'ஜூன் மாதம் இருவரும் திருமணம் செய்தனர்' — the article says only Balusamy married her in June; 'இருவரும்' (both) is an unsupported detail, as the article does not specify the broker or Sakunthala married anyone.
-  Caption 'நடவடிக்கை' line says police arrested and recovered items — consistent with article.
-  Reel_script says 'நகைகளுடன் மோசடி செய்ததாக 3 பேர் கைது செய்யப்பட்டனர்' — the article says 3 arrested; but it implies all three were arrested for fraud with jewellery, which the article supports via the complaint; acceptable.
-  Headline 'தாராபுரம் அருகே திருமணம் செய்து மோசடி: 3 பேர் கைது' is consistent with the article.
-claude rewrite 3 anthropic/claude-haiku-5-5: 13 problems
-  fact-check: reel_script says 'மகாலட்சுமி, என்பவரை சந்தித்தார்' (second marriage meeting with Mahalakshmi) — this is acceptable, but the reel_script states Balusamy met her 'for a second marriage' while the article says she was introduced by Sakunthala and broker Balamurugan; the draft's 'சகுந்தலா, மற்றும் புரோக்கர் பாலமுருகன், ஏற்பாடு செய்தனர்' is fine, but the sentence 'இரண்டாவது திருமணத்திற்காக மகாலட்சுமி, என்பவரை சந்தித்தார்' has a stray comma splitting the name, making it ungrammatical.
-  fact-check: reel_script omits that Mahalakshmi is from Tiruppur (திருப்பூரை சேர்ந்த), an important fact about the person.
-  fact-check: reel_script omits that Mahalakshmi is a broker (புரோக்கர்) who took the items, and does not clearly state she is the one who married Balusamy and fled with jewellery and household goods — it lists 'பாலுசாமி, என்பவரை திருமணம் செய்த' only in slides, not reel.
-  fact-check: Slide 'என்ன நடந்தது?' says 'பாலுசாமி, என்பவரைத் திருமணம் செய்த பெண் மாயம்' — ungrammatical comma after the name, and it garbles the subject.
-  fact-check: Slide 'யார்?' lists Sakunthala as the one who 'இரண்டாவது திருமணம் ஏற்பாடு செய்ததாகக் கூறியவர்' — the article says she said she would arrange the marriage, which is consistent, but Balamurugan's age (43) and Mahalakshmi's age (39) are not claims that need checking; no error here.
-  fact-check: Slide 'மீட்பு' ends with 'தாராபுரம் போலீசார் விசாரணை நடத்தி வருகின்றனர' — missing the final 'ர' (typo, ungrammatical/incomplete word) and the claim that police are investigating is not in the article.
-  fact-check: Slide 'மீட்பு' says the recovered items included 'பீரோ, கட்டில்' as recovered — the article says police recovered the jewellery and items, which is consistent, but the reel_script and caption say the 3 were arrested while the article says the 3 were arrested only as a group — no issue.
-  fact-check: Caption says 'இருபது ஆண்டுகளாகத் தனியே வசித்து வந்தார்' — the article says 20 years living alone; consistent.
-  fact-check: Caption says Balusamy's first wife left ('முதல் மனைவியை பிரிந்து') is omitted — minor, not required.
-  fact-check: Caption says 'ஜூன் மாதம் இருவரும் திருமணம் செய்தனர்' — the article says only Balusamy married her in June; 'இருவரும்' (both) is an unsupported detail, as the article does not specify the broker or Sakunthala married anyone.
-  fact-check: Caption 'நடவடிக்கை' line says police arrested and recovered items — consistent with article.
-  fact-check: Reel_script says 'நகைகளுடன் மோசடி செய்ததாக 3 பேர் கைது செய்யப்பட்டனர்' — the article says 3 arrested; but it implies all three were arrested for fraud with jewellery, which the article supports via the complaint; acceptable.
-  fact-check: Headline 'தாராபுரம் அருகே திருமணம் செய்து மோசடி: 3 பேர் கைது' is consistent with the article.
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  Reel script says 'சில நாட்களில்' (within a few days) for when the woman disappeared, a timing not stated in the article
+  Slides state the full 5 savaran jewellery was recovered ('5 சவரன் நகை மீட்பு'), but the article only says jewellery and goods were recovered without confirming the full 5 savaran
+  Caption has a stray comma in 'மகாலட்சுமி, என்பவரை', making the Tamil sentence ungrammatical
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: Reel script says 'சில நாட்களில்' (within a few days) for when the woman disappeared, a timing not stated in the article
+  fact-check: Slides state the full 5 savaran jewellery was recovered ('5 சவரன் நகை மீட்பு'), but the article only says jewellery and goods were recovered without confirming the full 5 savaran
+  fact-check: Caption has a stray comma in 'மகாலட்சுமி, என்பவரை', making the Tamil sentence ungrammatical
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 72 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-viral: voice send line, caption - தாராபுரம் அருகே திருமணம் செய்து மோசடி: 3 பேர் கைது
-09:49:35 RN-949 NOT fixed (try 2 of 3 ): still held: held: voice script too short (55 words, needs 58+ for 40-45 s) - rewritten with every key fact
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2786 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2786 tokens, model takes 4096 - not sent
+viral: caption - தாராபுரம் அருகே திருமண மோசடி: 3 பேர் கைது
+10:34:15 RN-949 FIXED - posts with the corrected text: தாராபுரம் அருகே திருமண மோசடி: 3 பேர் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  reel_script says the gamblers were arrested and Rs.16,000 seized in a garden 'near Vellakovil' while the article places it at Vaikkal Medupudur; the location is consistent, so no problem there.
+  reel_script lists 'நல்லசிவம், 45 மற்றும் குணசேகரன், 39' in a way that is ungrammatical and unclear: the 45 is attached to Nallasivam but the sentence merges it into a list with no clear meaning, and the age of 45 is written without the 'வயது' label used for the other ages, creating ambiguity.
+  reel_script gives the ages of Shanmugam (62) and Krishnamurthy (66) but omits the surnames/names of Arumugam, Manoharan and others consistently, and states Manoharan's age (67) correctly; however the reel_script calls the 6 people's areas unspecified, while the article's residence details (Erode district Kandasamypalayam, Velampalayam, Annanagar, Uppupalayam) are only partly carried into the reel; this is an omission of a place detail present in the article for Shanmugam's home town is not in the reel, though the slide includes it, so this is minor.
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: reel_script says the gamblers were arrested and Rs.16,000 seized in a garden 'near Vellakovil' while the article places it at Vaikkal Medupudur; the location is consistent, so no problem there.
+  fact-check: reel_script lists 'நல்லசிவம், 45 மற்றும் குணசேகரன், 39' in a way that is ungrammatical and unclear: the 45 is attached to Nallasivam but the sentence merges it into a list with no clear meaning, and the age of 45 is written without the 'வயது' label used for the other ages, creating ambiguity.
+  fact-check: reel_script gives the ages of Shanmugam (62) and Krishnamurthy (66) but omits the surnames/names of Arumugam, Manoharan and others consistently, and states Manoharan's age (67) correctly; however the reel_script calls the 6 people's areas unspecified, while the article's residence details (Erode district Kandasamypalayam, Velampalayam, Annanagar, Uppupalayam) are only partly carried into the reel; this is an omission of a place detail present in the article for Shanmugam's home town is not in the reel, though the slide includes it, so this is minor.
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
@@ -125,19 +102,19 @@ fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Please reduce th
 too large for groq/allam-2-7b - skipped for 30 min
 free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b 400: {"error":{"message":"Please reduce the length of the me
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  In slides_spec, the 'பறிமுதல்' (seizure) slide lists arrested persons (நல்லசிவம் 45, குணசேகரன் 39) and their localities (அண்ணாநகர், உப்புபாளையம்) under the seizure heading, mislabelling them as seizure items rather than arrested persons.
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: In slides_spec, the 'பறிமுதல்' (seizure) slide lists arrested persons (நல்லசிவம் 45, குணசேகரன் 39) and their localities (அண்ணாநகர், உப்புபாளையம்) under the seizure heading, mislabelling them as seizure items rather than arrested persons.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-factcheck unavailable: no free model answered: None
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: could not be run
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  reel_script says the arrested men include Anna Nagar's Manoharan at 67 and mixes ages into the list incorrectly: it attaches '67 வயது' to Manoharan while the article gives Manoharan 67 and Aaruagam 58; the draft's 'ஆறுமுகம், மனோகரன் 67 வயது' is ambiguous, and slides_spec similarly drops ages correctly but the reel_script wrongly implies Aaruagam has no age while 58 is in article - minor, but a wrong age association risk
+  reel_script omits the location detail that the men were from Erode district's Kandasamypalayam and other places, and omits that they were gambling in the garden with money staked, though 'பணம் வைத்து' is present; the reel_script omits the Erode/Kandasamypalayam origin which is a notable fact of who the arrested people are
+  caption claims some arrested men are from 'Erode district Kandasamypalayam, Velampalayam' - Velampalayam is not stated as Erode district; the article only says Kandasamypalayam is in Erode district and Velampalayam without a district, so the caption adds an unsupported association
+  slides_spec 'எப்படிக்' is an ungrammatical, meaningless slide title in Tamil
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: reel_script says the arrested men include Anna Nagar's Manoharan at 67 and mixes ages into the list incorrectly: it attaches '67 வயது' to Manoharan while the article gives Manoharan 67 and Aaruagam 58; the draft's 'ஆறுமுகம், மனோகரன் 67 வயது' is ambiguous, and slides_spec similarly drops ages correctly but the reel_script wrongly implies Aaruagam has no age while 58 is in article - minor, but a wrong age association risk
+  fact-check: reel_script omits the location detail that the men were from Erode district's Kandasamypalayam and other places, and omits that they were gambling in the garden with money staked, though 'பணம் வைத்து' is present; the reel_script omits the Erode/Kandasamypalayam origin which is a notable fact of who the arrested people are
+  fact-check: caption claims some arrested men are from 'Erode district Kandasamypalayam, Velampalayam' - Velampalayam is not stated as Erode district; the article only says Kandasamypalayam is in Erode district and Velampalayam without a district, so the caption adds an unsupported association
+  fact-check: slides_spec 'எப்படிக்' is an ungrammatical, meaningless slide title in Tamil
 claude rewrite failed: claude not available
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-viral: caption - வெள்ளகோவில் அருகே சூதாட்டம்: 6 பேர் கைது, ரூ.16 ஆயிரம் பறிமுதல்
-09:49:57 RN-951 NOT fixed (try 2 of 3 ): still held: held: fact-check problems - fact-check: could not be run
+viral: voice send line, caption - வெள்ளகோவில் அருகே சூதாடிய 6 பேர் கைது: ரூ.16 ஆயிரம் பறிமுதல்
+10:34:38 RN-951 NOT fixed (try 3 of 3 ): still held: held: fact-check problems - fact-check: reel_script says the gamblers were arrested and Rs.16,000 seized in a garden 'near Vellakovil' while the article places it at Vaikkal Medupudur; fac
