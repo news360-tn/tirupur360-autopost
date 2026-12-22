@@ -88,6 +88,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-22 | `e94c047` | Power-cut hook never swaps a named town for a smaller place (tiers, headline town first) |
+| 2026-12-22 | `bc1c128` | stories shared / Instagram pause |
+| 2026-12-22 | `0ffedc3` | stories shared / Instagram pause |
+| 2026-12-22 | `722ff88` | stories shared / Instagram pause |
+| 2026-12-22 | `741e0d1` | stories shared / Instagram pause |
+| 2026-12-22 | `365d7fa` | stories shared / Instagram pause |
+| 2026-12-22 | `7c3b4fd` | stories shared / Instagram pause |
+| 2026-12-22 | `2c1dd18` | stories shared / Instagram pause |
+| 2026-12-22 | `851aee6` | stories shared / Instagram pause |
+| 2026-12-22 | `c3e2206` | autofix: corrected held news |
+| 2026-12-22 | `0557a07` | stories shared / Instagram pause |
 | 2026-12-22 | `fe5e373` | Power-cut hook names the known town |
 | 2026-12-22 | `5f15fd3` | stories shared / Instagram pause |
 | 2026-12-22 | `7e3a800` | stories shared / Instagram pause |
@@ -107,15 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-22 | `6affdda` | stories shared / Instagram pause |
 | 2026-12-22 | `66cc398` | stories shared / Instagram pause |
 | 2026-12-22 | `c1fe658` | powercut: notices written |
-| 2026-12-22 | `9a09691` | stories shared / Instagram pause |
-| 2026-12-22 | `db532bb` | stories shared / Instagram pause |
-| 2026-12-22 | `1494816` | autofix: corrected held news |
-| 2026-12-22 | `41239e3` | stories shared / Instagram pause |
-| 2026-12-22 | `9cfd5b9` | stories shared / Instagram pause |
-| 2026-12-22 | `9381f57` | stories shared / Instagram pause |
-| 2026-12-22 | `4880f7f` | stories shared / Instagram pause |
-| 2026-12-22 | `a237d16` | powercut: daily report |
-| 2026-12-22 | `ce08cfb` | powercut: notices written |
-| 2026-12-22 | `366097f` | stories shared / Instagram pause |
-| 2026-12-22 | `edaeed1` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
