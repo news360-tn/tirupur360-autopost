@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-22 | `a0a7f6d` | Restore daily news volume per page; cap Facebook and YouTube at 10 a day |
-| 2026-12-22 | `66169d1` | stories shared / Instagram pause |
-| 2026-12-22 | `94813d4` | stories shared / Instagram pause |
-| 2026-12-22 | `9e823dc` | powercut: notices written |
-| 2026-12-22 | `d7af4af` | stories shared / Instagram pause |
-| 2026-12-22 | `600b7af` | autofix: corrected held news |
-| 2026-12-22 | `2551f7a` | stories shared / Instagram pause |
-| 2026-12-22 | `37b913a` | stories shared / Instagram pause |
-| 2026-12-22 | `a86435b` | stories shared / Instagram pause |
-| 2026-12-22 | `b899904` | powercut: notices written |
-| 2026-12-22 | `ecc9f5a` | stories shared / Instagram pause |
-| 2026-12-22 | `956ee54` | stories shared / Instagram pause |
-| 2026-12-22 | `b2a7369` | stories shared / Instagram pause |
-| 2026-12-22 | `a96cdb9` | stories shared / Instagram pause |
-| 2026-12-22 | `ad43601` | stories shared / Instagram pause |
-| 2026-12-22 | `1ce83be` | facebook RN-988 |
-| 2026-12-22 | `779a214` | posted RN-988 |
-| 2026-12-22 | `a79e455` | Power cut night hold off (night posts get the most views); caption search line on line 2 (owner 22 Dec) |
-| 2026-12-22 | `c51d4d3` | Caption search line: + town, district and topic keywords; kept when the story has English names (owner 22 Dec) |
-| 2026-12-22 | `42d0bfa` | stories shared / Instagram pause |
-| 2026-12-22 | `0a6d886` | powercut: notices written |
-| 2026-12-22 | `d438499` | stories shared / Instagram pause |
-| 2026-12-22 | `bb7da4f` | autofix: corrected held news |
-| 2026-12-22 | `eeaf522` | facebook RN-987 |
-| 2026-12-22 | `a76f371` | posted RN-987 |
-| 2026-12-22 | `f36c39c` | pick: written and posted |
-| 2026-12-22 | `529ece7` | pick: picked news saved |
-| 2026-12-22 | `182463e` | stories shared / Instagram pause |
-| 2026-12-22 | `b5ddce1` | stories shared / Instagram pause |
-| 2026-12-22 | `3ae3a19` | pick: picked news saved |
+| 2026-12-22 | `fe5e373` | Power-cut hook names the known town |
+| 2026-12-22 | `5f15fd3` | stories shared / Instagram pause |
+| 2026-12-22 | `7e3a800` | stories shared / Instagram pause |
+| 2026-12-22 | `0aadc21` | stories shared / Instagram pause |
+| 2026-12-22 | `36727ce` | stories shared / Instagram pause |
+| 2026-12-22 | `954f72e` | stories shared / Instagram pause |
+| 2026-12-22 | `3843198` | stories shared / Instagram pause |
+| 2026-12-22 | `019e3f5` | stories shared / Instagram pause |
+| 2026-12-22 | `7b08de3` | stories shared / Instagram pause |
+| 2026-12-22 | `9492735` | autofix: corrected held news |
+| 2026-12-22 | `4e53994` | stories shared / Instagram pause |
+| 2026-12-22 | `c54e319` | powercut: notices written |
+| 2026-12-22 | `32ca61c` | stories shared / Instagram pause |
+| 2026-12-22 | `bcab7b9` | stories shared / Instagram pause |
+| 2026-12-22 | `134efe5` | stories shared / Instagram pause |
+| 2026-12-22 | `0c47a4f` | stories shared / Instagram pause |
+| 2026-12-22 | `6affdda` | stories shared / Instagram pause |
+| 2026-12-22 | `66cc398` | stories shared / Instagram pause |
+| 2026-12-22 | `c1fe658` | powercut: notices written |
+| 2026-12-22 | `9a09691` | stories shared / Instagram pause |
+| 2026-12-22 | `db532bb` | stories shared / Instagram pause |
+| 2026-12-22 | `1494816` | autofix: corrected held news |
+| 2026-12-22 | `41239e3` | stories shared / Instagram pause |
+| 2026-12-22 | `9cfd5b9` | stories shared / Instagram pause |
+| 2026-12-22 | `9381f57` | stories shared / Instagram pause |
+| 2026-12-22 | `4880f7f` | stories shared / Instagram pause |
+| 2026-12-22 | `a237d16` | powercut: daily report |
+| 2026-12-22 | `ce08cfb` | powercut: notices written |
+| 2026-12-22 | `366097f` | stories shared / Instagram pause |
+| 2026-12-22 | `edaeed1` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
