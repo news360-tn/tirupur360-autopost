@@ -88,6 +88,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-23 | `eb0afb3` | Keep the picture turns and the place card on news reels that carry the news chip |
+| 2026-12-22 | `a06429e` | facebook RN-995 |
+| 2026-12-22 | `979e2eb` | posted RN-995 |
+| 2026-12-23 | `4436608` | Remove the old design-rotation records |
+| 2026-12-22 | `1f65947` | stories shared / Instagram pause |
+| 2026-12-23 | `bc7dfe9` | Remove the old design-rotation records |
+| 2026-12-22 | `ee4face` | facebook RN-993 |
+| 2026-12-22 | `22a3b99` | posted RN-993 |
 | 2026-12-23 | `14818f5` | One news design for every reel; power-cut notice without the photo tint; remove old designs |
 | 2026-12-22 | `c5d64f1` | pick: written and posted |
 | 2026-12-22 | `100361e` | pick: picked news saved |
@@ -110,12 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-22 | `a6d8f23` | Power-cut hook: another district's town is never matched by its short alias |
 | 2026-12-22 | `2877ef2` | stories shared / Instagram pause |
 | 2026-12-22 | `e94c047` | Power-cut hook never swaps a named town for a smaller place (tiers, headline town first) |
-| 2026-12-22 | `bc1c128` | stories shared / Instagram pause |
-| 2026-12-22 | `0ffedc3` | stories shared / Instagram pause |
-| 2026-12-22 | `722ff88` | stories shared / Instagram pause |
-| 2026-12-22 | `741e0d1` | stories shared / Instagram pause |
-| 2026-12-22 | `365d7fa` | stories shared / Instagram pause |
-| 2026-12-22 | `7c3b4fd` | stories shared / Instagram pause |
-| 2026-12-22 | `2c1dd18` | stories shared / Instagram pause |
-| 2026-12-22 | `851aee6` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
