@@ -1,1 +1,93 @@
-02:12:58 0 held news to fix: []
+05:03:22 2 held news to fix: ['RN-1004', 'RN-1002']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+too large for groq/openai/gpt-oss-120b - skipped for 30 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+too large for groq/qwen/qwen3.8-27b - skipped for 30 min
+fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
+too large for groq/openai/gpt-oss-20b - skipped for 30 min
+free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2841 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~2841 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script and caption say 'போலீசார் தெரிவித்துள்ளனர்' (police said) about the multi-district theft involvement, but the article states this as a fact without attributing it to police.
+  The reel_script says he was 'தேடப்பட்டு வந்தார்' (being searched for), which is a slight addition not stated in the article, though it is a reasonable paraphrase of 'தலைமறைவாக இருந்தவர்'.
+  The slides_spec 'என்ன நடந்தது?' slide says he was arrested for 'வழிப்பறி' but the line 'நீதிமன்றத்தில் ஆஜராகாமல் தலைமறைவாக இருந்த நபர் கைது' merges two facts (the court non-appearance and the arrest) without clarifying the sequence, which is acceptable but the arrest case is the 2024 robbery, not the non-appearance.
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script and caption say 'போலீசார் தெரிவித்துள்ளனர்' (police said) about the multi-district theft involvement, but the article states this as a fact without attributing it to police.
+  fact-check: The reel_script says he was 'தேடப்பட்டு வந்தார்' (being searched for), which is a slight addition not stated in the article, though it is a reasonable paraphrase of 'தலைமறைவாக இருந்தவர்'.
+  fact-check: The slides_spec 'என்ன நடந்தது?' slide says he was arrested for 'வழிப்பறி' but the line 'நீதிமன்றத்தில் ஆஜராகாமல் தலைமறைவாக இருந்த நபர் கைது' merges two facts (the court non-appearance and the arrest) without clarifying the sequence, which is acceptable but the arrest case is the 2024 robbery, not the non-appearance.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  slides must have 3 or 4 items
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21575s, gemini/gemini-3.5-fla
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The slides_spec line 'இவர் பல்வேறு மாவட்டங்களில் திருட்டு வழக்குகளில்' is cut off and does not form a clear, complete Tamil sentence.
+  The slides_spec line 'கேரள மாநிலம் திருவனந்தபுரத்தில் பெருமாநல்லூர் போலீசார் கைது' is ungrammatical and mixes location and arrest actor in a way that does not read as a clear sentence.
+  The caption contains an English line 'Perumanallur robbery case accused held in Kerala | Tiruppur news' which is not part of the Tamil copy, and the caption's 'வழிப்பறி வழக்கில் தலைமறைவானவர் கேரளாவில் கைது' headline line places the arrest in Kerala, which is consistent with the article, so only the English line and the broken slide lines are flagged.
+  The caption's 'நடவடிக்கை' line merges two facts (warrant issued and arrest/imprisonment in Kerala) into one sentence, combining distinct events.
+  The reel_script states 'பெருமாநல்லூர் பகுதியில் வழிப்பறி வழக்கில் தலைமறைவாக இருந்தவர் கைது செய்யப்பட்டார்' as the opening, which is acceptable, but the reel_script omits that the accused was arrested for the 2024 robbery case itself being the basis; the main arrest context (the first arrest and warrant sequence) is present, so no missing-fact problem is recorded.
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The slides_spec line 'இவர் பல்வேறு மாவட்டங்களில் திருட்டு வழக்குகளில்' is cut off and does not form a clear, complete Tamil sentence.
+  fact-check: The slides_spec line 'கேரள மாநிலம் திருவனந்தபுரத்தில் பெருமாநல்லூர் போலீசார் கைது' is ungrammatical and mixes location and arrest actor in a way that does not read as a clear sentence.
+  fact-check: The caption contains an English line 'Perumanallur robbery case accused held in Kerala | Tiruppur news' which is not part of the Tamil copy, and the caption's 'வழிப்பறி வழக்கில் தலைமறைவானவர் கேரளாவில் கைது' headline line places the arrest in Kerala, which is consistent with the article, so only the English line and the broken slide lines are flagged.
+  fact-check: The caption's 'நடவடிக்கை' line merges two facts (warrant issued and arrest/imprisonment in Kerala) into one sentence, combining distinct events.
+  fact-check: The reel_script states 'பெருமாநல்லூர் பகுதியில் வழிப்பறி வழக்கில் தலைமறைவாக இருந்தவர் கைது செய்யப்பட்டார்' as the opening, which is acceptable, but the reel_script omits that the accused was arrested for the 2024 robbery case itself being the basis; the main arrest context (the first arrest and warrant sequence) is present, so no missing-fact problem is recorded.
+hl1 shortened at a natural break: 'பெருமாநல்லூர் அருகே வழிப்பறி வழக்கில் கைது' -> 'பெருமாநல்லூர் அருகே வழக்கில் கைது'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~2747 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~2747 tokens, model takes 4096 - not sent
+viral: voice send line, caption - பெருமாநல்லூர் வழிப்பறி வழக்கு: ஆஜராகாமல் தலைமறைவான சேவியர் அருள் கைது
+05:03:51 RN-1004 FIXED - posts with the corrected text: பெருமாநல்லூர் வழிப்பறி வழக்கு: ஆஜராகாமல் தலைமறைவான சேவியர் அருள் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~23773 tokens, model takes 4096 - not sent
+free models unavailable: no free model answered: groq allam-2-7b: prompt ~23773 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 90 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~4326 tokens, model takes 4096 - not sent
+free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~4326 tokens, model takes 4096 - not sent
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 1 problems
+  reel_script omits the Tuesday (செவ்வாய்க்கிழமை) day of the inspection, which is an article fact but not a required one; main issue check: caption includes an English line 'Palladam Collector inspects Rs.7.13 crore development works | Tiruppur news' which is an extra English translation not part of the Tamil text, and the caption omits the 'உயிரி எரிவாயு ஆலை' (biogas plant) inspections in Tiruppur corporation and Manikapuram panchayat that are mentioned in the article but not in the reel_script, and the reel_script omits the பசுமைக்குடில் (greenhouse) at Anna Nagar and the 'hl2' headline claim is fine
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  fact-check: reel_script omits the Tuesday (செவ்வாய்க்கிழமை) day of the inspection, which is an article fact but not a required one; main issue check: caption includes an English line 'Palladam Collector inspects Rs.7.13 crore development works | Tiruppur news' which is an extra English translation not part of the Tamil text, and the caption omits the 'உயிரி எரிவாயு ஆலை' (biogas plant) inspections in Tiruppur corporation and Manikapuram panchayat that are mentioned in the article but not in the reel_script, and the reel_script omits the பசுமைக்குடில் (greenhouse) at Anna Nagar and the 'hl2' headline claim is fine
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script has 75 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+skip groq/allam-2-7b: groq allam-2-7b: prompt ~3563 tokens, model takes 4096 - not sent
+proofread skipped: no free model answered: groq allam-2-7b: prompt ~3563 tokens, model takes 4096 - not sent
+05:04:22 RN-1002 FIXED - posts with the corrected text: பல்லடத்தில் ரூ.7.13 கோடி திட்டப் பணிகளை ஆட்சியர் ஆய்வு
