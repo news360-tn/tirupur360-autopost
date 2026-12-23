@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-23 | `375f6c8` | Power cut: the posting-time fact check keeps the town headline and today's day word |
-| 2026-12-23 | `8107307` | stories shared / Instagram pause |
-| 2026-12-23 | `5029f03` | powercut: notices written |
-| 2026-12-23 | `a6ececb` | stories shared / Instagram pause |
-| 2026-12-23 | `554313d` | stories shared / Instagram pause |
-| 2026-12-23 | `35fd931` | stories shared / Instagram pause |
-| 2026-12-23 | `e506b99` | stories shared / Instagram pause |
-| 2026-12-23 | `326f799` | powercut: notices written |
-| 2026-12-23 | `62ef545` | stories shared / Instagram pause |
-| 2026-12-23 | `bba1ee1` | stories shared / Instagram pause |
-| 2026-12-23 | `713512e` | stories shared / Instagram pause |
-| 2026-12-23 | `06c81c5` | autofix: corrected held news |
-| 2026-12-23 | `a1507f9` | stories shared / Instagram pause |
-| 2026-12-23 | `1412c63` | stories shared / Instagram pause |
-| 2026-12-23 | `1b0eef8` | stories shared / Instagram pause |
-| 2026-12-23 | `8e50473` | powercut: notices written |
-| 2026-12-23 | `37225f1` | stories shared / Instagram pause |
-| 2026-12-23 | `4ad7660` | stories shared / Instagram pause |
-| 2026-12-23 | `d11996f` | stories shared / Instagram pause |
-| 2026-12-23 | `e7b847c` | stories shared / Instagram pause |
-| 2026-12-23 | `6922541` | stories shared / Instagram pause |
-| 2026-12-23 | `a987554` | stories shared / Instagram pause |
-| 2026-12-23 | `aa48f70` | powercut: notices written |
-| 2026-12-23 | `6e79559` | autofix: corrected held news |
-| 2026-12-23 | `96995a9` | stories shared / Instagram pause |
-| 2026-12-23 | `093a3d1` | stories shared / Instagram pause |
-| 2026-12-23 | `4122284` | stories shared / Instagram pause |
-| 2026-12-23 | `0de6595` | stories shared / Instagram pause |
-| 2026-12-23 | `ba16e73` | stories shared / Instagram pause |
-| 2026-12-23 | `dddd529` | stories shared / Instagram pause |
+| 2026-12-23 | `2f4367f` | Reels: header in separate boxes instead of the red band, ticker just above the profile name (power cuts get it too), cards and headline start on the header line, cleaner power-cut notice, long page names fit before the logo |
+| 2026-12-23 | `7ae150d` | autofix: corrected held news |
+| 2026-12-23 | `43c1cce` | stories shared / Instagram pause |
+| 2026-12-23 | `6adf838` | stories shared / Instagram pause |
+| 2026-12-23 | `81c92ee` | stories shared / Instagram pause |
+| 2026-12-23 | `45a4702` | stories shared / Instagram pause |
+| 2026-12-23 | `eedb2d4` | stories shared / Instagram pause |
+| 2026-12-23 | `5f7f560` | stories shared / Instagram pause |
+| 2026-12-23 | `3e493d0` | facebook RN-1010 |
+| 2026-12-23 | `41ed39e` | posted RN-1010 |
+| 2026-12-23 | `18f29d8` | stories shared / Instagram pause |
+| 2026-12-23 | `501da35` | stories shared / Instagram pause |
+| 2026-12-23 | `fc6eeb8` | powercut: notices written |
+| 2026-12-23 | `3407835` | autofix: corrected held news |
+| 2026-12-23 | `63bfca6` | facebook RN-1006 |
+| 2026-12-23 | `4402616` | posted RN-1006 |
+| 2026-12-23 | `72c03a1` | stories shared / Instagram pause |
+| 2026-12-23 | `29a5473` | stories shared / Instagram pause |
+| 2026-12-23 | `66e4f0f` | facebook RN-1000 |
+| 2026-12-23 | `468ca5a` | posted RN-1000 |
+| 2026-12-23 | `d0d1a28` | stories shared / Instagram pause |
+| 2026-12-23 | `8382a20` | stories shared / Instagram pause |
+| 2026-12-23 | `33fcbb6` | stories shared / Instagram pause |
+| 2026-12-23 | `608e268` | powercut: notices written |
+| 2026-12-23 | `b4ead8e` | stories shared / Instagram pause |
+| 2026-12-23 | `27daf83` | stories shared / Instagram pause |
+| 2026-12-23 | `4856759` | autofix: corrected held news |
+| 2026-12-23 | `6b1e975` | stories shared / Instagram pause |
+| 2026-12-23 | `d6f504c` | stories shared / Instagram pause |
+| 2026-12-23 | `65b7933` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
