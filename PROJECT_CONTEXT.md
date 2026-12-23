@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-23 | `cb46664` | Give the condolence chip to an illness story only when it reports a death |
-| 2026-12-22 | `a8acef0` | stories shared / Instagram pause |
-| 2026-12-23 | `eb0afb3` | Keep the picture turns and the place card on news reels that carry the news chip |
-| 2026-12-22 | `a06429e` | facebook RN-995 |
-| 2026-12-22 | `979e2eb` | posted RN-995 |
-| 2026-12-23 | `4436608` | Remove the old design-rotation records |
-| 2026-12-22 | `1f65947` | stories shared / Instagram pause |
-| 2026-12-23 | `bc7dfe9` | Remove the old design-rotation records |
-| 2026-12-22 | `ee4face` | facebook RN-993 |
-| 2026-12-22 | `22a3b99` | posted RN-993 |
-| 2026-12-23 | `14818f5` | One news design for every reel; power-cut notice without the photo tint; remove old designs |
-| 2026-12-22 | `c5d64f1` | pick: written and posted |
-| 2026-12-22 | `100361e` | pick: picked news saved |
-| 2026-12-22 | `d84bb4c` | stories shared / Instagram pause |
-| 2026-12-22 | `e4b0e52` | pick: picked news saved |
-| 2026-12-22 | `dabb4dc` | pick: list sent |
-| 2026-12-22 | `6d64ca2` | stories shared / Instagram pause |
-| 2026-12-22 | `3996b52` | stories shared / Instagram pause |
-| 2026-12-22 | `79b6975` | stories shared / Instagram pause |
-| 2026-12-22 | `723c78d` | stories shared / Instagram pause |
-| 2026-12-22 | `e18dc4a` | stories shared / Instagram pause |
-| 2026-12-22 | `4299bdc` | Heartbeat |
-| 2026-12-22 | `7496ef1` | stories shared / Instagram pause |
-| 2026-12-22 | `aaa1203` | stories shared / Instagram pause |
-| 2026-12-22 | `87019ce` | stories shared / Instagram pause |
-| 2026-12-22 | `dbe330c` | stories shared / Instagram pause |
-| 2026-12-22 | `2bd23e3` | Power-cut hook: keep the district HQ city when its areas belong to the cut (two towns at most) |
-| 2026-12-22 | `f8368cf` | stories shared / Instagram pause |
-| 2026-12-22 | `cf330bf` | stories shared / Instagram pause |
-| 2026-12-22 | `a6d8f23` | Power-cut hook: another district's town is never matched by its short alias |
+| 2026-12-23 | `fced005` | Reels: keep words clear of Instagram's buttons, less empty space, complete headlines, numbers stay with their words in subtitles |
+| 2026-12-23 | `fa4f380` | stories shared / Instagram pause |
+| 2026-12-23 | `62a4185` | stories shared / Instagram pause |
+| 2026-12-23 | `177df15` | stories shared / Instagram pause |
+| 2026-12-23 | `4196048` | stories shared / Instagram pause |
+| 2026-12-23 | `3c0525a` | stories shared / Instagram pause |
+| 2026-12-23 | `7f2af8b` | autofix: corrected held news |
+| 2026-12-23 | `77f8015` | stories shared / Instagram pause |
+| 2026-12-23 | `8ff0b07` | goldrate posted |
+| 2026-12-23 | `1567031` | powercut: notices written |
+| 2026-12-23 | `8092f36` | stories shared / Instagram pause |
+| 2026-12-23 | `0689e71` | stories shared / Instagram pause |
+| 2026-12-23 | `225823b` | stories shared / Instagram pause |
+| 2026-12-23 | `0cba9b3` | stories shared / Instagram pause |
+| 2026-12-23 | `bbfff1b` | stories shared / Instagram pause |
+| 2026-12-23 | `eca5d14` | stories shared / Instagram pause |
+| 2026-12-23 | `4067db8` | stories shared / Instagram pause |
+| 2026-12-23 | `9abe529` | autofix: corrected held news |
+| 2026-12-23 | `1ffad68` | stories shared / Instagram pause |
+| 2026-12-23 | `fea1b40` | powercut: notices written |
+| 2026-12-23 | `e62eba5` | stories shared / Instagram pause |
+| 2026-12-23 | `f22fe93` | stories shared / Instagram pause |
+| 2026-12-23 | `aa4e430` | stories shared / Instagram pause |
+| 2026-12-23 | `0e4be9a` | facebook RN-1009 |
+| 2026-12-23 | `b7f4cd5` | posted RN-1009 |
+| 2026-12-23 | `67dbb82` | stories shared / Instagram pause |
+| 2026-12-23 | `d2a2e17` | powercut: notices written |
+| 2026-12-23 | `6f18798` | facebook RN-1011 |
+| 2026-12-23 | `8af24b3` | posted RN-1011 |
+| 2026-12-23 | `8a90cc1` | autofix: corrected held news |
 <!-- recent-changes:end -->
