@@ -1,4 +1,4 @@
-08:38:49 2 held news to fix: ['RN-1008', 'RN-1010']
+09:11:57 1 held news to fix: ['RN-1008']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -11,6 +11,12 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (26s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
@@ -18,65 +24,27 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
 too large for groq/qwen/qwen3.8-27b - skipped for 30 min
 fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
 too large for groq/openai/gpt-oss-20b - skipped for 30 min
 free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
   slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 80 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
   slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  hl1 is 47 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  slide 3 line 2 longer than 60 characters
+  hl1 is 45 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+  reel_script has 85 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
   slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3265 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3265 tokens, model takes 4096 - not sent
-viral: caption - திருப்பூரை வறட்சி மாவட்டமாக அறிவிக்க விவசாயிகள் கோரிக்கை
-08:39:19 RN-1008 NOT fixed (try 1 of 2 ): still held: held: location is only the district - the town from the article is missing
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~23092 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~23092 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-ok anthropic/claude-haiku-5-5
+hl1 shortened at a natural break: 'திருப்பூர் வறட்சி மாவட்டமாக அறிவிக்க கோரிக்கை' -> 'திருப்பூர் வறட்சி அறிவிக்க கோரிக்கை'
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21553s, gemini/gemini-3.5-fla
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The article gives the school name as 'ராயா்பாளையம்' spelled the same way; the draft's 'ராயர்பாளையம்' is a spelling variant, which is acceptable. However, the reel_script and slides omit the article's key fact that the bhoomi puja was led/presided by ப. ஈஸ்வரமூர்த்தி and the ceremony was held with the Municipal Commissioner present only in slides, so the reel_script is missing the presiding councillor/Congress leader (ப. ஈஸ்வரமூர்த்தி) who chaired the event.
-  The caption says the event was 'நிகழ்வு' with sweets distributed and the reel/slides say 'தொடங்கி வைத்தார' without the article's detail that the MLA distributed sweets; this is a minor omission rather than an error.
-  The slides_spec 'யார் நிகழ்ச்சி?' slide lists 'ப. ஈஸ்வரமூர்த்தி தலைமை வகித்தார்' under the MLA line; this is accurate, but the slide's 'ஏன் தேவை?' section and 'நிதி விவரம்' section mix the construction cost with the approval sentence, combining two facts in one line ('அரசு அனுமதி அளித்ததை அடுத்து பணி தொடக்கம்' implies work has started, which the article does not state; the article only says the puja was held).
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The article gives the school name as 'ராயா்பாளையம்' spelled the same way; the draft's 'ராயர்பாளையம்' is a spelling variant, which is acceptable. However, the reel_script and slides omit the article's key fact that the bhoomi puja was led/presided by ப. ஈஸ்வரமூர்த்தி and the ceremony was held with the Municipal Commissioner present only in slides, so the reel_script is missing the presiding councillor/Congress leader (ப. ஈஸ்வரமூர்த்தி) who chaired the event.
-  fact-check: The caption says the event was 'நிகழ்வு' with sweets distributed and the reel/slides say 'தொடங்கி வைத்தார' without the article's detail that the MLA distributed sweets; this is a minor omission rather than an error.
-  fact-check: The slides_spec 'யார் நிகழ்ச்சி?' slide lists 'ப. ஈஸ்வரமூர்த்தி தலைமை வகித்தார்' under the MLA line; this is accurate, but the slide's 'ஏன் தேவை?' section and 'நிதி விவரம்' section mix the construction cost with the approval sentence, combining two facts in one line ('அரசு அனுமதி அளித்ததை அடுத்து பணி தொடக்கம்' implies work has started, which the article does not state; the article only says the puja was held).
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 9 problems
-  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 76 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  stray Tamil sign '்' after 'ா' in «் ராயா்பாள»
-  stray Tamil sign '்' after 'ா' in «ே ராயா்பாள»
-  stray Tamil sign '்' after 'ா' in «் ராயா்பாள»
-  stray Tamil sign '்' after 'ா' in «ள ராயா்பாள»
-  stray Tamil sign '்' after 'ா' in «ட ராயா்பாள»
-  stray Tamil sign '்' after 'ா' in «📍 ராயா்பாள»
-hl1 shortened at a natural break: 'பல்லடம் ராயர்பாளையம் பள்ளியில் வகுப்பறைகள்' -> 'பல்லடம் பள்ளியில் வகுப்பறைகள்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3282 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3282 tokens, model takes 4096 - not sent
-viral: voice send line, caption - பல்லடம் அருகே ராயர்பாளையம் அரசுப் பள்ளியில் கூடுதல் வகுப்பறைகள்: பூமி பூஜை
-08:39:51 RN-1010 FIXED - posts with the corrected text: பல்லடம் அருகே ராயர்பாளையம் அரசுப் பள்ளியில் கூடுதல் வகுப்பறைகள்: பூமி பூஜை
+proofread skipped: no free model answered: every model is paused (gemini/gemini-3-flash-preview 21571s, gemini/gemini-3.6-flash 21544s, gemini/gemini-3.5-flash 21544s, groq/openai/gpt-oss-120b 1771s, groq/qwen/qwen3.8-27b 1772s, groq/openai/gpt-oss-20b 1772s) - tried again in the next round
+viral: caption - திருப்பூர் மாவட்டத்தை வறட்சி மாவட்டமாக அறிவிக்க விவசாயிகள் கோரிக்கை
+09:12:56 RN-1008 NOT fixed (try 2 of 2 ): still held: held: location is only the district - the town from the article is missing
