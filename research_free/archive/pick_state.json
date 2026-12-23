@@ -397,7 +397,8 @@
    "category": "விபத்து",
    "score": 11.07,
    "power_cut": false,
-   "listed_at": "2026-12-23T20:34:09.909321+05:30"
+   "listed_at": "2026-12-23T20:34:09.909321+05:30",
+   "picked_at": "2026-12-23T20:37:13.249167+05:30"
   },
   "Cdde6801": {
    "id": "Cdde6801",
@@ -433,7 +434,8 @@
    "category": "குற்றம்",
    "score": 9.7,
    "power_cut": false,
-   "listed_at": "2026-12-23T20:34:09.909321+05:30"
+   "listed_at": "2026-12-23T20:34:09.909321+05:30",
+   "picked_at": "2026-12-23T20:37:13.249171+05:30"
   },
   "Ce1d6d05": {
    "id": "Ce1d6d05",
@@ -1572,8 +1574,22 @@
    ],
    "sent": false,
    "deadline": "2026-12-23T21:34:09.909321+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 2 of 30 by insights",
+    "ids": [
+     "C4358bcc",
+     "C55f66b4"
+    ],
+    "topics": {
+     "C4358bcc": "accident",
+     "C55f66b4": "other"
+    },
+    "at": "2026-12-23T20:37:13.249133+05:30"
+   },
+   "written": [
+    "C4358bcc",
+    "C55f66b4"
+   ]
   }
  },
  "retry": {},
