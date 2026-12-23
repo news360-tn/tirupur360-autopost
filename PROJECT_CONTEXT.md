@@ -88,6 +88,18 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-23 | `0cf9c54` | First comment only on sensitive news, every line with its mark, DM line for update or removal requests; Tamil links shown as words |
+| 2026-12-23 | `cea9cd0` | stories shared / Instagram pause |
+| 2026-12-23 | `d4fbf26` | stories shared / Instagram pause |
+| 2026-12-23 | `5e0e25c` | stories shared / Instagram pause |
+| 2026-12-23 | `bde3190` | stories shared / Instagram pause |
+| 2026-12-23 | `98e93fc` | stories shared / Instagram pause |
+| 2026-12-23 | `07d83ea` | powercut: notices written |
+| 2026-12-23 | `6bb86ca` | stories shared / Instagram pause |
+| 2026-12-23 | `cf0112d` | powercut: notices written |
+| 2026-12-23 | `3029cff` | autofix: corrected held news |
+| 2026-12-23 | `049c05e` | stories shared / Instagram pause |
+| 2026-12-23 | `1f6c40e` | stories shared / Instagram pause |
 | 2026-12-23 | `4af09dc` | Fix doubled words, old-print letters and two spelling slips on screen and voice; keep SI in Tamil on screen; fix the kilogram reading; keep caption length and hashtag count in insights |
 | 2026-12-23 | `e772b45` | stories shared / Instagram pause |
 | 2026-12-23 | `0293b0b` | stories shared / Instagram pause |
@@ -106,16 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-23 | `fa4f380` | stories shared / Instagram pause |
 | 2026-12-23 | `62a4185` | stories shared / Instagram pause |
 | 2026-12-23 | `177df15` | stories shared / Instagram pause |
-| 2026-12-23 | `4196048` | stories shared / Instagram pause |
-| 2026-12-23 | `3c0525a` | stories shared / Instagram pause |
-| 2026-12-23 | `7f2af8b` | autofix: corrected held news |
-| 2026-12-23 | `77f8015` | stories shared / Instagram pause |
-| 2026-12-23 | `8ff0b07` | goldrate posted |
-| 2026-12-23 | `1567031` | powercut: notices written |
-| 2026-12-23 | `8092f36` | stories shared / Instagram pause |
-| 2026-12-23 | `0689e71` | stories shared / Instagram pause |
-| 2026-12-23 | `225823b` | stories shared / Instagram pause |
-| 2026-12-23 | `0cba9b3` | stories shared / Instagram pause |
-| 2026-12-23 | `bbfff1b` | stories shared / Instagram pause |
-| 2026-12-23 | `eca5d14` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
