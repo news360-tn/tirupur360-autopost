@@ -88,6 +88,26 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `280ece9` | Voice: amounts of 1,000 crore and more no longer stop the reel; the backup voice gets its missing package |
+| 2026-12-24 | `066c562` | stories shared / Instagram pause |
+| 2026-12-24 | `315139e` | stories shared / Instagram pause |
+| 2026-12-24 | `9c5d7b2` | autofix: corrected held news |
+| 2026-12-24 | `f7254dd` | stories shared / Instagram pause |
+| 2026-12-24 | `92715b5` | stories shared / Instagram pause |
+| 2026-12-24 | `521c3ce` | stories shared / Instagram pause |
+| 2026-12-24 | `3f0ec9d` | stories shared / Instagram pause |
+| 2026-12-24 | `eada690` | stories shared / Instagram pause |
+| 2026-12-24 | `2481d44` | stories shared / Instagram pause |
+| 2026-12-24 | `54f294d` | powercut: notices written |
+| 2026-12-24 | `ffd0233` | stories shared / Instagram pause |
+| 2026-12-24 | `92a11cf` | facebook RN-1031 |
+| 2026-12-24 | `37720fa` | posted RN-1031 |
+| 2026-12-24 | `5e647a4` | stories shared / Instagram pause |
+| 2026-12-24 | `b755477` | stories shared / Instagram pause |
+| 2026-12-24 | `0e4feb1` | autofix: corrected held news |
+| 2026-12-24 | `eda5b3e` | facebook RN-1025 |
+| 2026-12-24 | `d5b65a3` | posted RN-1025 |
+| 2026-12-24 | `fbf79e2` | stories shared / Instagram pause |
 | 2026-12-24 | `a9165f8` | Reel header: the place and the AI label back inside the red band |
 | 2026-12-24 | `b1bdae9` | stories shared / Instagram pause |
 | 2026-12-24 | `a4e98b3` | stories shared / Instagram pause |
@@ -98,24 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `79386b9` | stories shared / Instagram pause |
 | 2026-12-24 | `d09d126` | stories shared / Instagram pause |
 | 2026-12-24 | `2906e44` | autofix: corrected held news |
-| 2026-12-24 | `f1f6263` | stories shared / Instagram pause |
-| 2026-12-24 | `d2e608f` | powercut: daily report |
-| 2026-12-24 | `0e3597f` | powercut: notices written |
-| 2026-12-24 | `eee83a0` | stories shared / Instagram pause |
-| 2026-12-24 | `33e6b30` | stories shared / Instagram pause |
-| 2026-12-24 | `53f9f1e` | facebook RN-1048 |
-| 2026-12-24 | `d4a3849` | posted RN-1048 |
-| 2026-12-24 | `32cf699` | stories shared / Instagram pause |
-| 2026-12-24 | `f5de098` | pick: written and posted |
-| 2026-12-24 | `467d2d7` | pick: picked news saved |
-| 2026-12-24 | `eec0624` | pick: picked news saved |
-| 2026-12-24 | `f278177` | pick: list sent |
-| 2026-12-24 | `2913369` | stories shared / Instagram pause |
-| 2026-12-24 | `bb92e6c` | stories shared / Instagram pause |
-| 2026-12-24 | `b793177` | powercut: notices written |
-| 2026-12-24 | `69040d1` | facebook RN-1045 |
-| 2026-12-24 | `af6c03d` | posted RN-1045 |
-| 2026-12-24 | `4a75eee` | stories shared / Instagram pause |
-| 2026-12-24 | `607d3f1` | stories shared / Instagram pause |
-| 2026-12-24 | `2a2b91b` | facebook RN-1044 |
 <!-- recent-changes:end -->
