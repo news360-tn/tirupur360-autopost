@@ -88,6 +88,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `27e98c5` | YouTube upload on again for Tirupur: new login in the shared project |
+| 2026-12-24 | `35f0c5a` | stories shared / Instagram pause |
+| 2026-12-24 | `c3432d6` | stories shared / Instagram pause |
+| 2026-12-24 | `f06a73f` | autofix: corrected held news |
+| 2026-12-24 | `3b92869` | stories shared / Instagram pause |
+| 2026-12-24 | `15724f3` | stories shared / Instagram pause |
+| 2026-12-24 | `37cc14f` | powercut: notices written |
 | 2026-12-24 | `a5b1c11` | Reel header: the page name at its medium size again; a taller red band with the place half on its yellow edge; the boxes back to their 23 Dec size |
 | 2026-12-24 | `23b3afc` | stories shared / Instagram pause |
 | 2026-12-24 | `91c67d4` | facebook RN-1042 |
@@ -111,11 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `ab58006` | stories shared / Instagram pause |
 | 2026-12-24 | `c22613b` | stories shared / Instagram pause |
 | 2026-12-24 | `388d485` | stories shared / Instagram pause |
-| 2026-12-24 | `8dc2503` | stories shared / Instagram pause |
-| 2026-12-24 | `fa4b611` | stories shared / Instagram pause |
-| 2026-12-24 | `3e0b60b` | powercut: notices written |
-| 2026-12-24 | `76498fd` | stories shared / Instagram pause |
-| 2026-12-24 | `d70b34c` | stories shared / Instagram pause |
-| 2026-12-24 | `a32d257` | autofix: corrected held news |
-| 2026-12-24 | `cf82f07` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
