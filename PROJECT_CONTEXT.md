@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-24 | `c75735f` | News writing: 32 written a day (was 25), so refused drafts no longer empty the evening; posts stay at 24-25 |
-| 2026-12-24 | `ab9c656` | stories shared / Instagram pause |
-| 2026-12-24 | `36772b3` | powercut: notices written |
-| 2026-12-24 | `ce97406` | stories shared / Instagram pause |
-| 2026-12-24 | `e151e58` | stories shared / Instagram pause |
-| 2026-12-24 | `325f251` | stories shared / Instagram pause |
-| 2026-12-24 | `59c400c` | stories shared / Instagram pause |
-| 2026-12-24 | `c9bddc3` | autofix: corrected held news |
-| 2026-12-24 | `9a10a07` | stories shared / Instagram pause |
-| 2026-12-24 | `c644f9d` | stories shared / Instagram pause |
-| 2026-12-24 | `5572ba1` | powercut: notices written |
-| 2026-12-24 | `6acc6cf` | stories shared / Instagram pause |
-| 2026-12-24 | `7afbfd3` | stories shared / Instagram pause |
-| 2026-12-24 | `f52451e` | stories shared / Instagram pause |
-| 2026-12-24 | `98adeb0` | stories shared / Instagram pause |
-| 2026-12-24 | `daab7e4` | stories shared / Instagram pause |
-| 2026-12-24 | `71cfb55` | stories shared / Instagram pause |
-| 2026-12-24 | `2d0b9d3` | powercut: notices written |
-| 2026-12-24 | `5b299ee` | stories shared / Instagram pause |
-| 2026-12-24 | `0fdbf4e` | YouTube: a power cut also uploads at night (after 22:00 and just after midnight) |
-| 2026-12-24 | `8b3cefc` | autofix: corrected held news |
-| 2026-12-24 | `b0c9541` | stories shared / Instagram pause |
-| 2026-12-24 | `f051cc7` | Posting limits: Instagram 24 a day, Facebook and YouTube 10 a day |
-| 2026-12-24 | `087a5b1` | stories shared / Instagram pause |
-| 2026-12-24 | `6ee30d9` | stories shared / Instagram pause |
-| 2026-12-24 | `ecea5ed` | stories shared / Instagram pause |
-| 2026-12-24 | `dfd9b89` | stories shared / Instagram pause |
-| 2026-12-24 | `e081cee` | powercut: notices written |
-| 2026-12-24 | `7ddd225` | stories shared / Instagram pause |
-| 2026-12-24 | `6488763` | Every reel ends with the same spoken line: Follow <page> Three Sixty for more local news; no spoken share request |
+| 2026-12-24 | `a9165f8` | Reel header: the place and the AI label back inside the red band |
+| 2026-12-24 | `b1bdae9` | stories shared / Instagram pause |
+| 2026-12-24 | `a4e98b3` | stories shared / Instagram pause |
+| 2026-12-24 | `93c4051` | powercut: notices written |
+| 2026-12-24 | `41bf758` | stories shared / Instagram pause |
+| 2026-12-24 | `6720209` | stories shared / Instagram pause |
+| 2026-12-24 | `b476fce` | stories shared / Instagram pause |
+| 2026-12-24 | `79386b9` | stories shared / Instagram pause |
+| 2026-12-24 | `d09d126` | stories shared / Instagram pause |
+| 2026-12-24 | `2906e44` | autofix: corrected held news |
+| 2026-12-24 | `f1f6263` | stories shared / Instagram pause |
+| 2026-12-24 | `d2e608f` | powercut: daily report |
+| 2026-12-24 | `0e3597f` | powercut: notices written |
+| 2026-12-24 | `eee83a0` | stories shared / Instagram pause |
+| 2026-12-24 | `33e6b30` | stories shared / Instagram pause |
+| 2026-12-24 | `53f9f1e` | facebook RN-1048 |
+| 2026-12-24 | `d4a3849` | posted RN-1048 |
+| 2026-12-24 | `32cf699` | stories shared / Instagram pause |
+| 2026-12-24 | `f5de098` | pick: written and posted |
+| 2026-12-24 | `467d2d7` | pick: picked news saved |
+| 2026-12-24 | `eec0624` | pick: picked news saved |
+| 2026-12-24 | `f278177` | pick: list sent |
+| 2026-12-24 | `2913369` | stories shared / Instagram pause |
+| 2026-12-24 | `bb92e6c` | stories shared / Instagram pause |
+| 2026-12-24 | `b793177` | powercut: notices written |
+| 2026-12-24 | `69040d1` | facebook RN-1045 |
+| 2026-12-24 | `af6c03d` | posted RN-1045 |
+| 2026-12-24 | `4a75eee` | stories shared / Instagram pause |
+| 2026-12-24 | `607d3f1` | stories shared / Instagram pause |
+| 2026-12-24 | `2a2b91b` | facebook RN-1044 |
 <!-- recent-changes:end -->
