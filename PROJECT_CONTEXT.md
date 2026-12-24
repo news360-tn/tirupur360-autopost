@@ -88,6 +88,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `f051cc7` | Posting limits: Instagram 24 a day, Facebook and YouTube 10 a day |
+| 2026-12-24 | `087a5b1` | stories shared / Instagram pause |
+| 2026-12-24 | `6ee30d9` | stories shared / Instagram pause |
+| 2026-12-24 | `ecea5ed` | stories shared / Instagram pause |
+| 2026-12-24 | `dfd9b89` | stories shared / Instagram pause |
+| 2026-12-24 | `e081cee` | powercut: notices written |
+| 2026-12-24 | `7ddd225` | stories shared / Instagram pause |
 | 2026-12-24 | `6488763` | Every reel ends with the same spoken line: Follow <page> Three Sixty for more local news; no spoken share request |
 | 2026-12-24 | `27e98c5` | YouTube upload on again for Tirupur: new login in the shared project |
 | 2026-12-24 | `35f0c5a` | stories shared / Instagram pause |
@@ -111,11 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `3f56e49` | stories shared / Instagram pause |
 | 2026-12-24 | `599e295` | powercut: notices written |
 | 2026-12-24 | `686c2a7` | stories shared / Instagram pause |
-| 2026-12-24 | `a315885` | stories shared / Instagram pause |
-| 2026-12-24 | `a279700` | powercut: notices written |
-| 2026-12-24 | `f94dfae` | autofix: corrected held news |
-| 2026-12-24 | `48ebb17` | news carousel posted |
-| 2026-12-24 | `6a72fe6` | stories shared / Instagram pause |
-| 2026-12-24 | `ab58006` | stories shared / Instagram pause |
-| 2026-12-24 | `c22613b` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
