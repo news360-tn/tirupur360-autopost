@@ -88,6 +88,23 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `d695466` | Texts: the same verb in two tenses side by side is said once; no gap in the caption where the paper's name was |
+| 2026-12-24 | `e32b48f` | powercut: notices written |
+| 2026-12-24 | `66b773e` | stories shared / Instagram pause |
+| 2026-12-24 | `2eabde4` | stories shared / Instagram pause |
+| 2026-12-24 | `6f1bb1b` | stories shared / Instagram pause |
+| 2026-12-24 | `3781337` | stories shared / Instagram pause |
+| 2026-12-24 | `8d1f291` | stories shared / Instagram pause |
+| 2026-12-24 | `014adc9` | powercut: notices written |
+| 2026-12-24 | `73081ba` | stories shared / Instagram pause |
+| 2026-12-24 | `cb6e7c4` | autofix: corrected held news |
+| 2026-12-24 | `1e234e2` | facebook RN-1036 |
+| 2026-12-24 | `cc3a911` | posted RN-1036 |
+| 2026-12-24 | `b20f18f` | stories shared / Instagram pause |
+| 2026-12-24 | `92f0c1f` | stories shared / Instagram pause |
+| 2026-12-24 | `2279c8a` | stories shared / Instagram pause |
+| 2026-12-24 | `ff693c7` | pick: written and posted |
+| 2026-12-24 | `5e143bb` | pick: picked news saved |
 | 2026-12-24 | `1b2e209` | Tests follow the 22 Dec rules (45 s power cuts, own AI pictures, one notice one reel) and no longer depend on the date |
 | 2026-12-24 | `853964d` | stories shared / Instagram pause |
 | 2026-12-24 | `acbf84a` | facebook RN-1027 |
@@ -101,21 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `9c17661` | stories shared / Instagram pause |
 | 2026-12-24 | `8ddf6b5` | stories shared / Instagram pause |
 | 2026-12-24 | `0a7342e` | autofix: corrected held news |
-| 2026-12-24 | `1a35d59` | stories shared / Instagram pause |
-| 2026-12-24 | `5bfe86a` | stories shared / Instagram pause |
-| 2026-12-24 | `3332758` | stories shared / Instagram pause |
-| 2026-12-24 | `dca09aa` | powercut: notices written |
-| 2026-12-24 | `830075a` | stories shared / Instagram pause |
-| 2026-12-24 | `589c8f4` | stories shared / Instagram pause |
-| 2026-12-24 | `70b25c4` | stories shared / Instagram pause |
-| 2026-12-24 | `aa8b246` | facebook RN-1030 |
-| 2026-12-24 | `62e2e3e` | posted RN-1030 |
-| 2026-12-24 | `6586473` | stories shared / Instagram pause |
-| 2026-12-24 | `cccf7fb` | stories shared / Instagram pause |
-| 2026-12-24 | `1e86499` | powercut: notices written |
-| 2026-12-24 | `f44546a` | autofix: corrected held news |
-| 2026-12-24 | `1229c10` | facebook RN-1026 |
-| 2026-12-24 | `3310602` | posted RN-1026 |
-| 2026-12-24 | `a3ddefa` | stories shared / Instagram pause |
-| 2026-12-24 | `42b056c` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
