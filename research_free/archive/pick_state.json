@@ -146,7 +146,8 @@
    "score": 5.7,
    "power_cut": false,
    "listed_at": "2026-12-23T20:34:09.909321+05:30",
-   "picked_at": "2026-12-24T16:36:47.137623+05:30"
+   "picked_at": "2026-12-24T16:36:47.137623+05:30",
+   "refused": "not filed: duplicate after write"
   },
   "C0397aeb": {
    "id": "C0397aeb",
@@ -189,7 +190,8 @@
     "https://www.dinamalar.com/news/tamil-nadu-news/state-hockey-championship-centenary-school-special/4411919"
    ],
    "listed_at": "2026-12-24T00:33:58.001377+05:30",
-   "picked_at": "2026-12-24T16:36:47.137626+05:30"
+   "picked_at": "2026-12-24T16:36:47.137626+05:30",
+   "posted": true
   },
   "C31e1ce4": {
    "id": "C31e1ce4",
@@ -214,7 +216,8 @@
    "score": 6.4,
    "power_cut": false,
    "listed_at": "2026-12-24T00:33:58.001377+05:30",
-   "picked_at": "2026-12-24T16:36:47.137625+05:30"
+   "picked_at": "2026-12-24T16:36:47.137625+05:30",
+   "posted": true
   },
   "C01394cb": {
    "id": "C01394cb",
@@ -340,7 +343,8 @@
    "power_cut": true,
    "late_listed": true,
    "listed_at": "2026-12-24T16:33:45.227318+05:30",
-   "picked_at": "2026-12-24T16:36:47.137617+05:30"
+   "picked_at": "2026-12-24T16:36:47.137617+05:30",
+   "refused": "not filed: stale: says 'today' but was published 23 Dec"
   },
   "C11230d9": {
    "id": "C11230d9",
@@ -353,7 +357,8 @@
    "score": 2.7,
    "power_cut": false,
    "listed_at": "2026-12-24T16:33:45.227318+05:30",
-   "picked_at": "2026-12-24T16:36:47.137620+05:30"
+   "picked_at": "2026-12-24T16:36:47.137620+05:30",
+   "posted": true
   }
  },
  "rounds": {
@@ -1600,7 +1605,11 @@
     "Ce56b61c",
     "Cf25afa9",
     "Cfcff95c"
-   ]
+   ],
+   "refused": {
+    "Cfcff95c": "not filed: duplicate after write",
+    "Ce56b61c": "not filed: stale: says 'today' but was published 23 Dec"
+   }
   }
  },
  "retry": {},
