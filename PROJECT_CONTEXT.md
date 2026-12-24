@@ -88,6 +88,18 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `9efd70e` | Reel header: the place and the kind of news are the big words, the page name a small one on the date line; the logo back to its earlier size |
+| 2026-12-24 | `1494945` | stories shared / Instagram pause |
+| 2026-12-24 | `4f90cfe` | autofix: corrected held news |
+| 2026-12-24 | `1784118` | stories shared / Instagram pause |
+| 2026-12-24 | `055dccd` | stories shared / Instagram pause |
+| 2026-12-24 | `bf91ae6` | stories shared / Instagram pause |
+| 2026-12-24 | `73c2182` | stories shared / Instagram pause |
+| 2026-12-24 | `e55973d` | powercut: notices written |
+| 2026-12-24 | `44c8e68` | stories shared / Instagram pause |
+| 2026-12-24 | `a9e008a` | stories shared / Instagram pause |
+| 2026-12-24 | `41773a4` | stories shared / Instagram pause |
+| 2026-12-24 | `3be40fa` | stories shared / Instagram pause |
 | 2026-12-24 | `6477f19` | Reels: a light sweep over the headline, chip and page name, the ticker drawn in, power-cut lightning and area names one by one; a condolence stays quiet |
 | 2026-12-24 | `a0976af` | autofix: corrected held news |
 | 2026-12-24 | `c84c316` | stories shared / Instagram pause |
@@ -106,16 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `f479eac` | News reels: two header looks take turns, the boxes and the improved red band (poster/config.json reel_looks); power cuts unchanged |
 | 2026-12-24 | `4fa3ace` | stories shared / Instagram pause |
 | 2026-12-24 | `4fbbd56` | autofix: corrected held news |
-| 2026-12-24 | `f477c37` | facebook RN-1037 |
-| 2026-12-24 | `083d157` | posted RN-1037 |
-| 2026-12-24 | `ab7823f` | pick: written and posted |
-| 2026-12-24 | `52e7182` | pick: picked news saved |
-| 2026-12-24 | `9e07643` | stories shared / Instagram pause |
-| 2026-12-24 | `020f59b` | pick: picked news saved |
-| 2026-12-24 | `8e22ddf` | pick: list sent |
-| 2026-12-24 | `af14a0a` | stories shared / Instagram pause |
-| 2026-12-24 | `78338b4` | stories shared / Instagram pause |
-| 2026-12-24 | `106cafa` | stories shared / Instagram pause |
-| 2026-12-24 | `93a03b3` | powercut: notices written |
-| 2026-12-24 | `bb5b3d8` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
