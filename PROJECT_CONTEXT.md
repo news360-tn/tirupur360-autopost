@@ -88,6 +88,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `6488763` | Every reel ends with the same spoken line: Follow <page> Three Sixty for more local news; no spoken share request |
 | 2026-12-24 | `27e98c5` | YouTube upload on again for Tirupur: new login in the shared project |
 | 2026-12-24 | `35f0c5a` | stories shared / Instagram pause |
 | 2026-12-24 | `c3432d6` | stories shared / Instagram pause |
@@ -117,5 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `6a72fe6` | stories shared / Instagram pause |
 | 2026-12-24 | `ab58006` | stories shared / Instagram pause |
 | 2026-12-24 | `c22613b` | stories shared / Instagram pause |
-| 2026-12-24 | `388d485` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
