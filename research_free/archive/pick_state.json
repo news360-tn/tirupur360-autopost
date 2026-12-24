@@ -212,7 +212,8 @@
    "score": 11.9,
    "power_cut": false,
    "late_listed": true,
-   "listed_at": "2026-12-24T20:33:44.545616+05:30"
+   "listed_at": "2026-12-24T20:33:44.545616+05:30",
+   "picked_at": "2026-12-24T20:35:54.546706+05:30"
   },
   "Ce1c82bb": {
    "id": "Ce1c82bb",
@@ -224,7 +225,8 @@
    "category": "பொது",
    "score": 7.7,
    "power_cut": false,
-   "listed_at": "2026-12-24T20:33:44.545616+05:30"
+   "listed_at": "2026-12-24T20:33:44.545616+05:30",
+   "picked_at": "2026-12-24T20:35:54.546709+05:30"
   },
   "Cd9d6256": {
    "id": "Cd9d6256",
@@ -1496,8 +1498,22 @@
    ],
    "sent": false,
    "deadline": "2026-12-24T21:33:44.545616+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 2 of 17 by insights",
+    "ids": [
+     "C34c4970",
+     "Ce1c82bb"
+    ],
+    "topics": {
+     "C34c4970": "weather",
+     "Ce1c82bb": "other"
+    },
+    "at": "2026-12-24T20:35:54.546692+05:30"
+   },
+   "written": [
+    "C34c4970",
+    "Ce1c82bb"
+   ]
   }
  },
  "retry": {
