@@ -88,6 +88,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `6477f19` | Reels: a light sweep over the headline, chip and page name, the ticker drawn in, power-cut lightning and area names one by one; a condolence stays quiet |
+| 2026-12-24 | `a0976af` | autofix: corrected held news |
+| 2026-12-24 | `c84c316` | stories shared / Instagram pause |
+| 2026-12-24 | `b20792b` | stories shared / Instagram pause |
+| 2026-12-24 | `f9d1905` | powercut: notices written |
+| 2026-12-24 | `59fcc14` | stories shared / Instagram pause |
 | 2026-12-24 | `6beadf5` | Reels: header with fewer, bigger boxes; power-cut notice as one card, with the day, date and time on every area page |
 | 2026-12-24 | `f36e43b` | stories shared / Instagram pause |
 | 2026-12-24 | `89da34e` | stories shared / Instagram pause |
@@ -112,10 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `106cafa` | stories shared / Instagram pause |
 | 2026-12-24 | `93a03b3` | powercut: notices written |
 | 2026-12-24 | `bb5b3d8` | stories shared / Instagram pause |
-| 2026-12-24 | `03e05ee` | stories shared / Instagram pause |
-| 2026-12-24 | `1afe24b` | stories shared / Instagram pause |
-| 2026-12-24 | `f08fc92` | autofix: corrected held news |
-| 2026-12-24 | `5908f96` | stories shared / Instagram pause |
-| 2026-12-24 | `d64b685` | stories shared / Instagram pause |
-| 2026-12-24 | `58d1405` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
