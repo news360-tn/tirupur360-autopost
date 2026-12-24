@@ -88,6 +88,25 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-24 | `c75735f` | News writing: 32 written a day (was 25), so refused drafts no longer empty the evening; posts stay at 24-25 |
+| 2026-12-24 | `ab9c656` | stories shared / Instagram pause |
+| 2026-12-24 | `36772b3` | powercut: notices written |
+| 2026-12-24 | `ce97406` | stories shared / Instagram pause |
+| 2026-12-24 | `e151e58` | stories shared / Instagram pause |
+| 2026-12-24 | `325f251` | stories shared / Instagram pause |
+| 2026-12-24 | `59c400c` | stories shared / Instagram pause |
+| 2026-12-24 | `c9bddc3` | autofix: corrected held news |
+| 2026-12-24 | `9a10a07` | stories shared / Instagram pause |
+| 2026-12-24 | `c644f9d` | stories shared / Instagram pause |
+| 2026-12-24 | `5572ba1` | powercut: notices written |
+| 2026-12-24 | `6acc6cf` | stories shared / Instagram pause |
+| 2026-12-24 | `7afbfd3` | stories shared / Instagram pause |
+| 2026-12-24 | `f52451e` | stories shared / Instagram pause |
+| 2026-12-24 | `98adeb0` | stories shared / Instagram pause |
+| 2026-12-24 | `daab7e4` | stories shared / Instagram pause |
+| 2026-12-24 | `71cfb55` | stories shared / Instagram pause |
+| 2026-12-24 | `2d0b9d3` | powercut: notices written |
+| 2026-12-24 | `5b299ee` | stories shared / Instagram pause |
 | 2026-12-24 | `0fdbf4e` | YouTube: a power cut also uploads at night (after 22:00 and just after midnight) |
 | 2026-12-24 | `8b3cefc` | autofix: corrected held news |
 | 2026-12-24 | `b0c9541` | stories shared / Instagram pause |
@@ -99,23 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-24 | `e081cee` | powercut: notices written |
 | 2026-12-24 | `7ddd225` | stories shared / Instagram pause |
 | 2026-12-24 | `6488763` | Every reel ends with the same spoken line: Follow <page> Three Sixty for more local news; no spoken share request |
-| 2026-12-24 | `27e98c5` | YouTube upload on again for Tirupur: new login in the shared project |
-| 2026-12-24 | `35f0c5a` | stories shared / Instagram pause |
-| 2026-12-24 | `c3432d6` | stories shared / Instagram pause |
-| 2026-12-24 | `f06a73f` | autofix: corrected held news |
-| 2026-12-24 | `3b92869` | stories shared / Instagram pause |
-| 2026-12-24 | `15724f3` | stories shared / Instagram pause |
-| 2026-12-24 | `37cc14f` | powercut: notices written |
-| 2026-12-24 | `a5b1c11` | Reel header: the page name at its medium size again; a taller red band with the place half on its yellow edge; the boxes back to their 23 Dec size |
-| 2026-12-24 | `23b3afc` | stories shared / Instagram pause |
-| 2026-12-24 | `91c67d4` | facebook RN-1042 |
-| 2026-12-24 | `31170ba` | posted RN-1042 |
-| 2026-12-24 | `be398bb` | stories shared / Instagram pause |
-| 2026-12-24 | `87e604b` | pick: written and posted |
-| 2026-12-24 | `a26e61e` | pick: picked news saved |
-| 2026-12-24 | `91fd4f6` | stories shared / Instagram pause |
-| 2026-12-24 | `60f7d09` | stories shared / Instagram pause |
-| 2026-12-24 | `638885c` | stories shared / Instagram pause |
-| 2026-12-24 | `4c71aa8` | pick: picked news saved |
-| 2026-12-24 | `68d11cc` | pick: list sent |
 <!-- recent-changes:end -->
