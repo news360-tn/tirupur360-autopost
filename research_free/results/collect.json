@@ -3,12 +3,12 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/132-lakh-textbooks-ready-to-be-delivered-to-students/4413415",
-  "manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/1600-staff-on-dengue-prevention-mission/4413601",
-  "manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/merry-christmas/4413240",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/don-t-fall-prey-to-cyber-fraud-awareness-for-women-s-group/4413544",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/anganwadi-center-near-fire-to-garbage/4413602",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/uninterrupted-green-travel-in-drought/4413237",
+  "manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/interest-rates-small-businesses-concerned/4413424",
+  "manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/shivanmalai-theerthiruvizha-tank-needs-water/4413360",
+  "manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/removal-of-obstructed-cables-continues/4413348",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/merry-christmas/4413240",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/1600-staff-on-dengue-prevention-mission/4413601",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/132-lakh-textbooks-ready-to-be-delivered-to-students/4413415",
   "candidate filter: collected=6",
   "to write: 6 Tirupur district candidates (max 3 stories)",
   "round: top 3 of 6 candidates",
@@ -27,239 +27,238 @@
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
-  "too large for groq/openai/gpt-oss-120b - skipped for 30 min",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b: prompt ~23263 tokens, model takes 7000 - not sent",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~23263 tokens, model takes 4096 - not sent",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
   "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~22742 tokens, model takes 4096 - not sent",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~23037 tokens, model takes 4096 - not sent",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7",
-  "too large for groq/qwen/qwen3.8-27b - skipped for 30 min",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~22945 tokens, model takes 4096 - not sent",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3225 tokens, model takes 4096 - not sent",
+  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_",
+  "too large for groq/openai/gpt-oss-20b - skipped for 30 min",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3381 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' fo",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3246 tokens, model takes 4096 - not sent",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/allam-2-7b: groq allam-2-7b 400: {\"error\":{\"message\":\"Please reduce the length of the messages or completion.\",\"type\":\"invalid_reque",
-  "too large for groq/allam-2-7b - skipped for 30 min",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_genera",
   "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2688 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2729 tokens, model takes 4096 - not sent",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~3665 tokens, model takes 4096 - not sent",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "skip groq/allam-2-7b: groq allam-2-7b: prompt ~2667 tokens, model takes 4096 - not sent",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "அவிநாசி அருகே அங்கன்வாடி மையம் அருகே குப்பைகளுக்கு தீவைப்பு: கரும்புகையால் மக்கள் அவதி",
-   "english_headline": "Garbage set on fire near Anganwadi centre near Avinashi; smoke affects residents",
-   "category": "Civic Issues",
-   "location": "Rayan Kovil Colony, Velayuthampalayam panchayat, Avinashi, Tirupur district",
+   "tamil_headline": "திருப்பூர் மாவட்டத்தில் டெங்கு தடுப்பு பணியில் 1,600 ஊழியர்கள் ஈடுபாடு",
+   "english_headline": "1,600 workers deployed across Tirupur district in intensified dengue prevention drive",
+   "category": "Health",
+   "location": "தாராபுரம், Tirupur district",
    "importance": "High",
    "scope": "",
    "post_to": "Tirupur 360",
    "slides_spec": {
     "v": 3,
-    "cat": "சுகாதார எச்சரிக்கை",
-    "loc": "ராயன் கோவில் காலனி, அவிநாசி",
-    "hl1": "அவிநாசி அருகே குப்பைக்கு தீவைப்பு",
-    "hl2": "அங்கன்வாடி அருகே கரும்புகை",
+    "cat": "டெங்கு தடுப்பு",
+    "loc": "திருப்பூர் மாவட்டம்",
+    "hl1": "மாவட்டம் முழுவதும் டெங்கு தடுப்பு பணி",
+    "hl2": "1,600 ஊழியர்கள் ஈடுபாடு",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "என்ன பணி?",
       "lines": [
-       "ராயன் கோவில் காலனியில் அங்கன்வாடி மையம் அருகே குப்பை எரிப்பு",
-       "மர்ம நபர்கள் குப்பைகளுக்கு தீ வைத்தனர்",
-       "கரும்புகை பரவி பொதுமக்கள் அவதிக்குள்ளானார்கள்"
+       "வீடுகள், பள்ளி, கல்லூரி வளாகங்களில் புதர் அகற்றுதல்",
+       "கொசு மருந்து தெளித்தல் பணிகள் நடைபெறுகின்றன",
+       "<b>1,600</b> பணியாளர்கள் ஈடுபடுத்தப்பட்டுள்ளனர்"
       ]
      },
      {
-      "title": "உடல்நல பாதிப்பு",
+      "title": "கலெக்டர் ஆய்வு",
       "lines": [
-       "பிளாஸ்டிக், பாலிதீன், சானிட்டரி நாப்கின்கள் எரிந்ததால்",
-       "அருகில் வசிப்போருக்கு இருமல், சுவாசப் பிரச்னை",
-       "அருகில் அங்கன்வாடி மையம் உள்ளதால் குழந்தைகளுக்கு ஆபத்து"
+       "தாராபுரம் நேருநகர், நஞ்சியம்பாளையத்தில் ஆய்வு",
+       "கலெக்டர் முத்துக்குமரன் டிசம்பர் 24 ஆய்வு செய்தார்",
+       "விழிப்புணர்வு துண்டுப் பிரசுரங்களும் வழங்கப்பட்டன"
       ]
      },
      {
-      "title": "பொதுமக்கள்",
+      "title": "மக்கள் செய்ய",
       "lines": [
-       "குப்பை கொட்டுவதைத் தடுக்க வேண்டும்",
-       "தீ வைக்கும் நபர்களைக் கண்டறிய கண்காணிப்பு கேமரா அமைக்க",
-       "வேலாயுதம்பாளையம் ஊராட்சி நிர்வாகம் நடவடிக்கை எடுக்க கோரிக்கை"
+       "தண்ணீரை மூடி வைத்து, சுற்றுப்புறத்தைத் தூய்மையாக வையுங்கள்",
+       "காய்ச்சல் ஏற்பட்டால் அரசு மருத்துவமனை அல்லது ஆரம்ப சுகாதார"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "அவிநாசி அருகே அங்கன்வாடி மையம் அருகே குப்பைகளுக்கு மர்ம நபர்கள் தீ வைத்தனர். ராயன் கோவில் காலனியில் நடந்த இந்தச் சம்பவத்தால் கரும்புகை பரவியது. எரிந்த பிளாஸ்டிக், பாலிதீன் மற்றும் சானிட்டரி நாப்கின்களால் கடும் புகை மூட்டம் ஏற்பட்டது. இதனால் அருகில் வசிப்பவர்களுக்கு இருமல், சுவாசப் பிரச்னைகள் ஏற்பட்டன. அருகிலேயே அங்கன்வாடி மையம் உள்ளதால் குழந்தைகளின் உடல்நலமும் பாதிக்கப்படும் அபாயம் உள்ளது. குப்பைகளைக் கொட்டுவதைத் தடுக்கவும், தீ வைப்பவர்களைக் கண்டறியவும் கண்காணிப்பு கேமரா அமைத்து நடவடிக்கை எடுக்க வேண்டும் என வேலாயுதம்பாளையம் ஊராட்சி நிர்வாகத்துக்கு பொதுமக்கள் கோரிக்கை விடுத்துள்ளனர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 அவிநாசி அருகே அங்கன்வாடி மையம் அருகே குப்பைகளுக்கு தீவைப்பு\n\n📰 முழு விவரம்:\nஅவிநாசி அருகே ராயன் கோவில் காலனியில், அங்கன்வாடி மையம் அருகே கொட்டப்பட்டிருந்த குப்பைகளுக்கு மர்ம நபர்கள் தீ வைத்ததால், கரும்புகை பரவி பொதுமக்கள் அவதிக்குள்ளானார்கள்.\nவேலாயுதம்பாளையம் ஊராட்சிக்கு உட்பட்ட இப்பகுதியில் எரிந்த குப்பைகளில் இருந்த பிளாஸ்டிக், பாலிதீன் மற்றும் சானிட்டரி நாப்கின்களால் கடும் புகை மூட்டம் ஏற்பட்டது.\nஇதனால் அருகில் வசிப்பவர்களுக்கு இருமல், சுவாசப் பிரச்னைகள் ஏற்பட்டன. அருகிலேயே அங்கன்வாடி மையம் உள்ளதால் குழந்தைகளின் உடல்நலமும் பாதிக்கப்படும் அபாயம் ஏற்பட்டுள்ளது.\n👥 குப்பை கொட்டுவதைத் தடுக்கவும், தீ வைக்கும் நபர்களைக் கண்டறியவும் கண்காணிப்பு கேமரா அமைத்து நடவடிக்கை எடுக்க ஊராட்சி நிர்வாகத்துக்கு பொதுமக்கள் கோரிக்கை விடுத்துள்ளனர்.\n\nGarbage burnt near Anganwadi in Avinashi, smoke affects residents | Tiruppur news\n📍 ராயன் கோவில் காலனி, அவிநாசி, திருப்பூர் மாவட்டம் | 25 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Avinashi #TiruppurNews #திருப்பூர்",
-   "prompts": "A thick column of black smoke rises from a roadside heap of burning garbage in a Tamil Nadu village colony lane in Avinashi, Tirupur district. Plastic and polythene waste blaze and smoulder on the dirt ground at the edge of a quiet residential street. Behind the smoke stands a single-storey Anganwadi centre, a government childcare building with a tiled roof and a low front wall. A few residents, seen from behind and far away, stand at the lane edge covering their faces with cloth scarves and shielding their children. Simple mud-and-brick houses line the street, with a few plastic water pots and a dusty road. Daylight, hazy with grey-brown smoke drifting across the scene. Camera at eye level, 35 mm, wide enough to show the centre, the smoke and the houses. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a smouldering pile of garbage on bare earth beside a village colony wall, showing melted and half-burnt plastic bags, polythene sheets and crumpled waste lit by orange embers. Thick grey-black smoke curls upward and fills the frame. At the edge of the frame, the corner of a low brick wall and the plain pillar of an Anganwadi centre are visible, slightly out of focus. A bare foot and the hem of a sari of a passing resident, seen from behind, are blurred in the smoke. Daylight, dusty ground, no people's faces. Camera slightly high, 35 mm, shallow depth of field focused on the burning waste. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/anganwadi-center-near-fire-to-garbage/4413602",
+   "reel_script": "திருப்பூர் மாவட்டம் முழுவதும் டெங்கு கொசு ஒழிப்புப் பணிகள் தீவிரப்படுத்தப்பட்டுள்ளன. இதற்காக 1,600 பணியாளர்கள் ஈடுபடுத்தப்பட்டுள்ளனர். வீடுகள், பள்ளி, கல்லூரி வளாகங்களில் புதர்கள் அகற்றப்படுகின்றன; கொசு மருந்து தெளிக்கப்படுகிறது. தாராபுரம் நேருநகர், நஞ்சியம்பாளையம் பகுதிகளில் கலெக்டர் முத்துக்குமரன் டிசம்பர் 24ஆம் தேதி ஆய்வு செய்தார். பொதுமக்களுக்கு விழிப்புணர்வு துண்டுப் பிரசுரங்களையும் வழங்கினார். தண்ணீரை மூடி வைத்து, சுற்றுப்புறங்களைத் தூய்மையாகப் பராமரிக்க வேண்டும். காய்ச்சல் ஏற்பட்டால் உடனடியாக அரசு மருத்துவமனை அல்லது ஆரம்ப சுகாதார நிலையங்களை அணுகுங்கள். அவிநாசி அருகே தெக்கலூரில் ரோட்டரி சங்கம் சார்பில் விழிப்புணர்வு ஊர்வலமும் நடைபெற்றது. மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🦟 திருப்பூர் மாவட்டம் முழுவதும் டெங்கு தடுப்பு பணியில் 1,600 ஊழியர்கள்\n📍 இடம்: தாராபுரம் நேருநகர், நஞ்சியம்பாளையம்; அவிநாசி அருகே தெக்கலூர்\n👮 நடவடிக்கை: கலெக்டர் முத்துக்குமரன் டிசம்பர் 24 தாராபுரம் பகுதிகளில் ஆய்வு செய்து, விழிப்புணர்வு துண்டுப் பிரசுரங்களை வழங்கினார். எம்.எல்.ஏ. சத்தியபாமா, மாவட்ட சுகாதார அலுவலர் ஜெயந்தி உடனிருந்தனர்.\nℹ️ மக்கள் கவனத்திற்கு: தண்ணீரை மூடி வைத்து, சுற்றுப்புறங்களைத் தூய்மையாகப் பராமரியுங்கள். காய்ச்சல் ஏற்பட்டால் அரசு மருத்துவமனை அல்லது ஆரம்ப சுகாதார நிலையங்களை உடனே அணுகுங்கள்.\n📢 முதியவர்கள் உள்ள உங்கள் குடும்பத்தினருக்கு இந்த தகவலை அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nதிருப்பூர் மாவட்டம் முழுவதும் டெங்கு கொசு ஒழிப்புப் பணிகள் தீவிரப்படுத்தப்பட்டுள்ளன. இதற்காக 1,600 பணியாளர்கள் ஈடுபடுத்தப்பட்டு, வீடுகள், பள்ளி, கல்லூரி வளாகங்களில் புதர்கள் அகற்றுதல், கொசு மருந்து தெளித்தல் உள்ளிட்ட பணிகள் மேற்கொள்ளப்படுகின்றன.\n\nTirupur district dengue prevention, 1,600 workers deployed | Tiruppur news\n📍 திருப்பூர் மாவட்டம் | 26 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர்",
+   "prompts": "A group of around ten dengue-prevention workers in white uniforms and caps spray fogging machines down a residential street in Tirupur district, with a white fogging mist drifting between two-storey concrete houses with tiled roofs and small front gates. Workers in blue gloves and masks carry knapsack sprayers on their backs, and a few women from the neighbourhood stand at their doorways watching, seen from a distance. Along the roadside, an unused open water drum and a cleared patch of overgrown bushes are visible, and a few cyclists pass on the road. It is bright daylight with a clear sky and warm sun. Camera at eye level with a 35 mm lens, wide enough to show the street, houses and workers together. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a large black plastic water storage drum with its lid firmly sealed, placed beside a freshly cleared pile of cut bushes and dry leaves in a house courtyard in Tirupur district. A worker's gloved hand in blue rubber is seen placing a small bundle of leaflets near the drum, and a knapsack fogging sprayer rests on the ground nearby. Behind it, a low concrete compound wall and a neatly swept cement floor show the cleaned surroundings. Daylight, soft shadows, a clear morning. Camera at slightly high angle with a 50 mm lens, focusing on the sealed drum, the cleared bushes and the leaflets. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/1600-staff-on-dengue-prevention-mission/4413601",
    "published": "2026-12-25T22:30:03+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261225/471e4a366d6ee8e4.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261225/4d56cb433868ed33.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "தாராபுரம் அருகே பஞ்சப்பட்டியில் 443 மரக்கன்றுகள் நடவு",
-   "english_headline": "443 saplings planted at Panjapatti near Dharapuram as part of Tirupur green drive",
-   "category": "Weather & Agriculture",
-   "location": "Panjapatti near Dharapuram, Tirupur district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Tirupur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "பசுமை முயற்சி",
-    "loc": "பஞ்சப்பட்டி, தாராபுரம்",
-    "hl1": "தாராபுரம் அருகே 443 மரக்கன்றுகள் நடவு",
-    "hl2": "வறட்சியிலும் பசுமைப் பணி",
-    "slides": [
-     {
-      "title": "எங்கே நடப்பட்டது?",
-      "lines": [
-       "தாராபுரம் அருகே பஞ்சப்பட்டியில்",
-       "சுப்பிரமணியம் - பத்மாவதிக்கு சொந்தமான தோட்டத்தில்",
-       "300 செம்மரம், 140 மகோகனி, 3 கொடுக்காப்புளி"
-      ]
-     },
-     {
-      "title": "திட்டத்தின்",
-      "lines": [
-       "வெற்றி அறக்கட்டளை பல்வேறு பசுமை அமைப்புகளுடன் இணைந்து",
-       "2015ல் தொடங்கி இதுவரை 25 லட்சம் மரக்கன்றுகள் நடவு",
-       "300க்கும் மேற்பட்ட குறுங்காடுகள் உருவாக்கம்"
-      ]
-     },
-     {
-      "title": "அடுத்த இலக்கு",
-      "lines": [
-       "12வது கட்டமாக 2 லட்சம் மரக்கன்றுகள் நடவு இலக்கு",
-       "வறட்சி இருந்தாலும் நடவுப் பணி தொடர்கிறது",
-       "சொட்டுநீர்ப் பாசனத்துடன் வளர்க்க விவசாயிகள் ஆர்வம்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "தாராபுரம் அருகே பஞ்சப்பட்டியில் 443 மரக்கன்றுகள் நடப்பட்டன. சுப்பிரமணியம், பத்மாவதிக்கு சொந்தமான தோட்டத்தில் இந்தப் பணி நடைபெற்றது. 300 செம்மரம், 140 மகோகனி, 3 கொடுக்காப்புளி நடப்பட்டன. வெற்றி அறக்கட்டளை, பல்வேறு பசுமை அமைப்புகளுடன் இணைந்து இத்திட்டத்தை நடத்துகிறது. 2015ல் தொடங்கிய திட்டத்தில் இதுவரை 25 லட்சம் மரக்கன்றுகள் நடப்பட்டுள்ளன. இந்த ஆண்டு வறட்சி இருந்தாலும் பணிகள் தொடர்கின்றன. 12வது கட்டமாக 2 லட்சம் மரக்கன்றுகள் நடவு இலக்கு நிர்ணயிக்கப்பட்டுள்ளது. சொட்டுநீர்ப் பாசன வசதியுடன் மரக்கன்றுகளை வளர்க்க விவசாயிகள் ஆர்வம் காட்டுகின்றனர். தொடர்பு எண்கள், முழு விவரம் விவரப்பகுதியில் உள்ளன. மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌳 தாராபுரம் அருகே பஞ்சப்பட்டியில் 443 மரக்கன்றுகள் நடவு\n📍 இடம்: தாராபுரம் அருகே பஞ்சப்பட்டி\n📞 தொடர்புக்கு: 90470 86666 (திட்டக்குழு)\n🔖 இந்த விவரங்களை Save செய்து வைத்துக்கொள்ளுங்கள்.\n\n📰 முழு விவரம்:\nவெற்றி அறக்கட்டளை, பல்வேறு பசுமை அமைப்புகளுடன் இணைந்து 'வனத்துக்குள் திருப்பூர்' திட்டத்தை செயல்படுத்தி வருகிறது.\n2015ல் தொடங்கிய இத்திட்டத்தில் இதுவரை 25 லட்சம் மரக்கன்றுகள் நடப்பட்டு, 300க்கும் மேற்பட்ட குறுங்காடுகள் உருவாக்கப்பட்டுள்ளன.\nநடப்பாண்டு எல் நினோ தாக்கம், பருவமழை குறைவால் திருப்பூர் மாவட்டம் வறட்சியைச் சந்தித்தபோதும் நடவுப் பணிகள் தொடர்கின்றன.\nவிவசாயிகளின் நிலங்களை ஆய்வு செய்து, தகுதியான மரக்கன்றுகள் வழங்கி, பராமரிப்பு வழிகாட்டுதலும் அளிக்கப்படுகிறது.\n\n🌱 நடவு: சுப்பிரமணியம் - பத்மாவதிக்கு சொந்தமான தோட்டத்தில் 300 செம்மரம், 140 மகோகனி, 3 கொடுக்காப்புளி (மொத்தம் 443)\n🎯 அடுத்த இலக்கு: 12வது கட்டமாக 2 லட்சம் மரக்கன்றுகள்\nTirupur green drive 443 saplings Dharapuram | Tiruppur news\n📍 தாராபுரம், திருப்பூர் மாவட்டம் | 25 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Dharapuram #TiruppurNews #திருப்பூர்",
-   "prompts": "A group of farmers and green-drive volunteers plant young saplings in neat rows across a dry farm field at Panjapatti near Dharapuram in Tirupur district, Tamil Nadu. The field is an open agricultural plot with bare, slightly cracked brown soil, reflecting the drought the region is facing this year. Three to four people are seen from behind or far away, wearing simple cotton shirts, lungis and towels over their shoulders, bending over small pits as they set in saplings. Rows of young red sanders and mahogany saplings in small polythene bags stand waiting on the ground beside them. Scattered dry shrubs and a few distant palm or neem trees mark the edge of the farm under a bright, hazy morning daylight. The camera is at eye level, shot at 35 mm, wide enough to show the whole planting area and the small figures working within it. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of young mahogany and red sanders saplings newly planted in dry brown soil at a farm in Panjapatti near Dharapuram. Thin black drip irrigation pipes run along the ground between the rows, with small drip emitters beside each sapling to show the water-saving irrigation system. The soil around the stems is freshly dug and slightly darker, while the surrounding ground is pale and dry, reflecting the drought. A pair of hands in a faded cotton sleeve gently presses soil around one sapling, shot from behind and out of focus. Soft natural daylight falls across the leaves and the dry earth. The camera is close to ground level, shot at 35 mm, focused on the sapling and the drip pipe. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/uninterrupted-green-travel-in-drought/4413237",
-   "published": "2026-12-25T18:28:04+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261225/1f0b4d6093f22607.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261225/601351305233f295.jpg#ai"
-   ]
-  },
-  {
-   "tamil_headline": "திருப்பூர் கலெக்டர் அலுவலகத்தில் சைபர் மோசடி குறித்து மகளிர் குழுவுக்கு விழிப்புணர்வு",
-   "english_headline": "Tiruppur women's self-help groups get awareness on cyber fraud and safe online payments",
-   "category": "Government & Services",
-   "location": "Tiruppur city, Tiruppur district",
-   "importance": "Medium",
-   "scope": "district",
-   "post_to": "Tirupur 360",
-   "slides_spec": {
-    "v": 3,
-    "cat": "சைபர் விழிப்புணர்வு",
-    "loc": "திருப்பூர்",
-    "hl1": "திருப்பூரில் சைபர் மோசடி விழிப்புணர்வு",
-    "hl2": "OTP யாரிடமும் பகிராதீர்",
-    "slides": [
-     {
-      "title": "எங்கே நடந்தது?",
-      "lines": [
-       "திருப்பூர் கலெக்டர் அலுவலக கூட்ட அரங்கில்",
-       "மகளிர் சுய உதவிக்குழுவினருக்கு விழிப்புணர்வு",
-       "ரிசர்வ் வங்கி அதிகாரிகள் பேசினர்"
-      ]
-     },
-     {
-      "title": "என்ன அறிவுரை?",
-      "lines": [
-       "யு.பி.ஐ. உட்பட ஆன்லைன் பணப் பரிவர்த்தனையில் கவனம் தேவை",
-       "டிஜிட்டல் அரெஸ்ட் மிரட்டலுக்கு பயப்பட வேண்டாம்",
-       "<b>OTP</b> எண்களை யாரிடமும் பகிரக்கூடாது"
-      ]
-     },
-     {
-      "title": "என்ன செய்ய",
-      "lines": [
-       "மோசடி அழைப்பை உடனே துண்டிக்கவும்",
-       "சைபர் கிரைம் போலீசாரிடம் புகார் அளிக்கவும்",
-       "சுற்றியுள்ளவர்களுக்கும் இதுகுறித்து தெரிவிக்கவும்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "திருப்பூரில் மகளிர் சுய உதவிக்குழுவினருக்கு சைபர் மோசடி குறித்து விழிப்புணர்வு ஏற்படுத்தப்பட்டது. திருப்பூர் கலெக்டர் அலுவலக கூட்ட அரங்கில் இந்த நிகழ்ச்சி நடைபெற்றது. ரிசர்வ் வங்கி உதவி மேலாளர் ராமகிருஷ்ணன், முதுநிலை உதவியாளர் தீபா ஆகியோர் பேசினர். யு.பி.ஐ. உள்ளிட்ட ஆன்லைன் பணப் பரிவர்த்தனைகளை மிகுந்த கவனத்துடன் மேற்கொள்ள வேண்டும் என்று அவர்கள் அறிவுறுத்தினர். டிஜிட்டல் அரெஸ்ட் செய்வதாக மிரட்டி பணம் பறிக்கும் சைபர் குற்றவாளிகளிடம் எச்சரிக்கையாக இருக்க வேண்டும். மோசடி அழைப்புகளை உடனடியாகத் துண்டித்து, சைபர் கிரைம் போலீசாரிடம் புகார் அளிக்க வேண்டும். ஓ.டி.பி. எண்களை யாரிடமும் பகிரக்கூடாது. மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 திருப்பூரில் சைபர் மோசடியில் சிக்காதீர்கள்: மகளிர் குழுவுக்கு விழிப்புணர்வு\n📢 இந்த மோசடி பற்றி உங்கள் குடும்பத்தினர் அனைவருக்கும் எச்சரிக்கையாக அனுப்புங்கள்.\n\n📰 முழு விவரம்:\nதிருப்பூர் கலெக்டர் அலுவலக கூட்ட அரங்கில் மகளிர் சுய உதவிக்குழுவினருக்கு வங்கி ஆன்லைன் பணப் பரிவர்த்தனைகளைப் பாதுகாப்பாக மேற்கொள்வது குறித்து விழிப்புணர்வு ஏற்படுத்தப்பட்டது.\nரிசர்வ் வங்கி உதவி மேலாளர் ராமகிருஷ்ணன், முதுநிலை உதவியாளர் தீபா ஆகியோர் பேசினர்.\nயு.பி.ஐ. உள்ளிட்ட அனைத்து வகை ஆன்லைன் பணப் பரிவர்த்தனைகளையும் மிகுந்த கவனத்துடன் மேற்கொள்ள வேண்டும் என அறிவுறுத்தப்பட்டது.\nடிஜிட்டல் அரெஸ்ட் செய்வதாக மிரட்டி பணம் பறிக்கும் சைபர் குற்றவாளிகளிடம் எச்சரிக்கையாக இருக்க வேண்டும் என்றும், இதுபோன்ற மோசடி அழைப்புகளை உடனடியாகத் துண்டித்து சைபர் கிரைம் போலீசாரிடம் புகார் அளிக்க வேண்டும் என்றும் கூறப்பட்டது.\n🔐 வங்கிப் பரிவர்த்தனைக்காக மொபைலுக்கு வரும் ஓ.டி.பி. எண்களை யாரிடமும் பகிரக்கூடாது.\n👥 தங்களைச் சுற்றியுள்ளவர்களுக்கும் இதுகுறித்து விழிப்புணர்வு ஏற்படுத்த வேண்டும்.\n\nTiruppur cyber fraud awareness for women self-help groups | Tiruppur news\n📍 திருப்பூர் | 25 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர் #CyberSafety",
-   "prompts": "A row of women from Tiruppur self-help groups sit on plastic chairs in the meeting hall of the district collectorate, listening to a RBI assistant manager and a senior assistant speaking at a wooden table on a low stage. The hall is a plain government auditorium in Tiruppur city, with tube lights on the ceiling, cream walls, a large wooden table with a glass water jug and a microphone, and a few women holding notebooks and pens. Most of the audience wear crisp cotton saris in bright colours, some with their hair in braids and mobile phones resting on their laps. The two speakers wear formal sarees and shirts, one gesturing with a raised hand as if warning the audience. Seen from the back of the hall at eye level, the scene is bright and orderly, with daytime light coming through high windows. Captured with a 35 mm lens, wide enough to show the whole hall and the speakers. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a woman's hands holding a mobile phone on her lap, the screen showing an incoming SMS with a six-digit one-time password message, while a notebook and a pen rest beside it on a cotton sari. Behind her, slightly out of focus, a row of fellow self-help group members sit in a government meeting hall in Tiruppur, with cream walls and a tube light overhead. The phone's screen shows only a blurred notification with no readable text or numbers, emphasising the warning against sharing OTPs. Soft daylight from a window falls across the phone and her fingers. Captured with a 35 mm lens at slightly high eye level, shallow depth of field. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/don-t-fall-prey-to-cyber-fraud-awareness-for-women-s-group/4413544",
-   "published": "2026-12-25T21:28:03+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: known issue guilt_word_before_verdict: script calls a person guilty before any court verdict ('குற்றவாளிகளிடம்') - write கைது செய்யப்பட்டவர் / குற்றம் சாட்டப்பட்டவர் / மர்ம நபர்கள், and say who says it (போலீசார் தெரிவித்தனர்) - rewrite so it does not happen again",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261225/b8412905a442b953.jpg#ai",
-    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261225/85f318212f59a38a.jpg#ai"
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261225/1a4bb01846b86220.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261225/5dcda0014f937d1a.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "திருப்பூரில் கிறிஸ்துமஸ் பண்டிகை உற்சாகக் கொண்டாட்டம்",
+   "english_headline": "Christmas celebrated with joy across Tirupur city and district",
+   "category": "Temples & Events",
+   "location": "நல்லூர், Tirupur city and district",
+   "importance": "Medium",
+   "scope": "district",
+   "post_to": "Tirupur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "பண்டிகை",
+    "loc": "திருப்பூர்",
+    "hl1": "திருப்பூரில் கிறிஸ்துமஸ் கொண்டாட்டம்",
+    "hl2": "சிறப்பு திரளான பங்கேற்பு",
+    "slides": [
+     {
+      "title": "டிசம்பர் 25",
+      "lines": [
+       "டிசம்பர் <b>25</b> அன்று கிறிஸ்துமஸ் உற்சாகமாகக் கொண்டாடப்பட்டது",
+       "திருப்பூர் மாநகர் மற்றும் மாவட்டப் பகுதிகளில் கிறிஸ்தவர்கள்",
+       "புத்தாடை அணிந்து கேக், இனிப்புகள் வழங்கினர்"
+      ]
+     },
+     {
+      "title": "நள்ளிரவு வழிபாடு",
+      "lines": [
+       "டிசம்பர் <b>24</b> நள்ளிரவு தேவாலயங்களில்",
+       "ஏராளமானோர் குடும்பத்தினருடன் பங்கேற்று வழிபட்டனர்",
+       "டிசம்பர் 25 காலையிலும் சிறப்பு வழிபாடுகள் நடைபெற்றன"
+      ]
+     },
+     {
+      "title": "அலங்காரம்",
+      "lines": [
+       "வீடுகள், சர்ச்களில் கிறிஸ்துமஸ் மரம், குடில் அமைக்கப்பட்டது",
+       "தேவாலயங்கள் வண்ண மின் விளக்குகளால் அலங்கரிக்கப்பட்டன",
+       "கடந்த ஒரு வாரமாக அலங்காரப் பணிகள் நடைபெற்றன"
+      ]
+     },
+     {
+      "title": "சர்ச்களில் ஆராதனை",
+      "lines": [
+       "குமரன் சாலை, அவிநாசி சாலை, குமார் நகர் சர்ச்களில் ஆராதனை",
+       "நல்லூர், கோர்ட் சாலை சர்ச்களிலும் சிறப்பு ஆராதனை",
+       "பல சர்ச்களில் திரளான கிறிஸ்தவர்கள் பங்கேற்றனர்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "திருப்பூரில் கிறிஸ்துமஸ் பண்டிகை உற்சாகமாகக் கொண்டாடப்பட்டது. திருப்பூர் மாநகர் மற்றும் மாவட்டத்தின் பல்வேறு பகுதிகளில் கிறிஸ்தவர்கள் புத்தாடை அணிந்து மகிழ்ந்தனர். டிசம்பர் 24ஆம் தேதி நள்ளிரவு தேவாலயங்களில் சிறப்புத் திருப்பலி மற்றும் ஆராதனைகள் நடைபெற்றன. ஏராளமானோர் குடும்பத்தினருடன் பங்கேற்று வழிபட்டனர். டிசம்பர் 25ஆம் தேதி காலையிலும் பல சர்ச்களில் சிறப்பு வழிபாடுகள் நடைபெற்றன. வீடுகள் மற்றும் சர்ச்களில் கிறிஸ்துமஸ் மரங்கள், குடில்கள் அமைத்து அலங்கரிக்கப்பட்டிருந்தன. கேக், இனிப்புகள் வழங்கி வாழ்த்துகளைப் பரிமாறிக்கொண்டனர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🎄 திருப்பூரில் கிறிஸ்துமஸ் பண்டிகை உற்சாகக் கொண்டாட்டம்\n\n📰 முழு விவரம்:\nதிருப்பூர் மாநகர் மற்றும் மாவட்டத்தின் பல்வேறு பகுதிகளில் டிசம்பர் 25ஆம் தேதி கிறிஸ்துமஸ் பண்டிகை உற்சாகமாகக் கொண்டாடப்பட்டது.\nடிசம்பர் 24ஆம் தேதி நள்ளிரவு அனைத்து தேவாலயங்களிலும் சிறப்புத் திருப்பலி மற்றும் ஆராதனைகள் நடைபெற்றன. ஏராளமானோர் குடும்பத்தினருடன் பங்கேற்று வழிபட்டனர்.\nடிசம்பர் 25ஆம் தேதி காலையிலும் பல்வேறு சர்ச்களில் சிறப்பு வழிபாடுகள் நடைபெற்றன.\nகிறிஸ்தவர்கள் புத்தாடை அணிந்து, கேக், இனிப்புகள் வழங்கியும், வாழ்த்துகளைப் பரிமாறியும் மகிழ்ந்தனர்.\nவீடுகள், சர்ச்களில் கிறிஸ்துமஸ் மரங்கள், நட்சத்திரங்கள், குடில்கள் அமைக்கப்பட்டு, தேவாலயங்கள் வண்ண மின் விளக்குகளால் அலங்கரிக்கப்பட்டிருந்தன.\nதிருப்பூர் குமரன் சாலை, அவிநாசி சாலை, குமார் நகர், நல்லூர், கோர்ட் சாலை உள்ளிட்ட பல்வேறு சர்ச்களில் நடைபெற்ற சிறப்பு ஆராதனைகளில் திரளான கிறிஸ்தவர்கள் பங்கேற்றனர்.\n\nTirupur Christmas celebrations at churches | Tiruppur news\n📍 திருப்பூர் மாநகர் மற்றும் மாவட்டம் | 25 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #TiruppurNews #திருப்பூர் #Christmas",
+   "prompts": "A large crowd of Christian families in new clothes, the women in bright sarees and the men in shirts, stands outside a whitewashed Tirupur church with a tall twin-towered facade and a glowing cross on top, its arched doorways strung with coloured electric lights. Seen from behind at a slight distance, families hold cake boxes and sweets and greet each other on the church steps, while a few two-wheelers and an autorickshaw are parked along the edge of a city road lined with shops. Some people are carrying small prayer books and children hold balloons. It is bright daylight on the morning of 25 December, with a clear sky. The camera is at eye level, 35 mm, wide enough to show the church façade, the crowd and the road. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a traditional nativity crib (kudil) set up inside a church or home for Christmas, with a small figure of the infant placed in a straw-filled manger beneath a star hung on a string, surrounded by painted clay figures of shepherds and animals on a decorated table. Behind it, a Christmas tree is decorated with silver stars and tinsel and wrapped in coloured fairy lights, and a row of white candles burns on a cloth-covered table. No people are in focus, only the hands of a worshipper placing a figurine at the edge of the frame, seen from behind. Warm, soft evening light from the lights in the background, shot at eye level with a 35 mm lens and a shallow depth of field. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/merry-christmas/4413240",
+   "published": "2026-12-25T18:32:02+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261225/26edbd52eede8d9a.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261225/66ad4384021ae5db.jpg#ai"
+   ]
+  },
+  {
+   "tamil_headline": "குப்பாண்டம்பாளையத்தில் 1.32 லட்சம் பாடப்புத்தகங்கள் தயார்",
+   "english_headline": "1.32 lakh textbooks ready for students at Kuppandampalayam, Tirupur district, as schools reopen on 4 January",
+   "category": "Education",
+   "location": "Kuppandampalayam, Tirupur district",
+   "importance": "High",
+   "scope": "",
+   "post_to": "Tirupur 360",
+   "slides_spec": {
+    "v": 3,
+    "cat": "பாடப்புத்தகங்கள்",
+    "loc": "குப்பாண்டம்பாளையம்",
+    "hl1": "குப்பாண்டம்பாளையத்தில் புத்தகங்கள் தயார்",
+    "hl2": "ஜனவரி 4 முதல் பள்ளிகள்",
+    "slides": [
+     {
+      "title": "எவ்வளவு புத்தகம்?",
+      "lines": [
+       "மூன்றாம் பருவ பாடப்புத்தகங்கள் <b>1.32 லட்சம்</b> வரவழைப்பு",
+       "63,297 மாணவர்களுக்காக <b>1,32,776</b> புத்தகங்கள்",
+       "8ஆம் வகுப்பு வரையிலான மாணவர்களுக்கு வழங்கப்படும்"
+      ]
+     },
+     {
+      "title": "எங்கு இருப்பு?",
+      "lines": [
+       "தெற்கு வட்டாரப் புத்தகங்கள்: குப்பாண்டம்பாளையம்",
+       "வடக்கு வட்டாரப் புத்தகங்கள்: மேட்டுப்பாளையம் மாநகராட்சி",
+       "தமிழ்நாடு பாடநூல் கழகத்தில் இருந்து அனுப்பப்பட்டது"
+      ]
+     },
+     {
+      "title": "எப்போது",
+      "lines": [
+       "<b>ஜனவரி 4</b> முதல் பள்ளிகள் திறக்கப்படும்",
+       "<b>ஜனவரி 28</b> முதல் தாலுகா வாரியாகப் புத்தகங்கள் பிரிப்பு",
+       "பள்ளித் திறக்கும் நாளில் மாணவர்களுக்கு வழங்கப்படும்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "குப்பாண்டம்பாளையம் நடுநிலைப்பள்ளியில் 1.32 லட்சம் பாடப்புத்தகங்கள் மாணவர்களுக்கு வழங்கத் தயாராக உள்ளன. திருப்பூர் மாவட்டத்தில் ஜனவரி 4ஆம் தேதி பள்ளிகள் மீண்டும் திறக்கப்பட உள்ளன. அன்று முதல் 8ஆம் வகுப்பு வரையிலான மாணவர்களுக்கு மூன்றாம் பருவ பாடப்புத்தகங்கள் வழங்கப்படும். மொத்தம் 63,297 மாணவர்களுக்காக 1,32,776 புத்தகங்கள் வரவழைக்கப்பட்டுள்ளன. தெற்கு வட்டாரப் புத்தகங்கள் குப்பாண்டம்பாளையம் நடுநிலைப்பள்ளியிலும், வடக்கு வட்டாரப் புத்தகங்கள் மேட்டுப்பாளையம் மாநகராட்சி நடுநிலைப்பள்ளியிலும் இருப்பு வைக்கப்பட்டுள்ளன. ஜனவரி 28ஆம் தேதி முதல் தாலுகா வாரியாகப் புத்தகங்கள் பிரிக்கப்பட்டு ஒப்படைக்கப்படும். பள்ளித் தலைமை ஆசிரியர்கள் வகுப்பு வாரியாகப் பிரித்து மாணவர்களுக்கு வழங்குவர். மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "📚 குப்பாண்டம்பாளையத்தில் 1.32 லட்சம் பாடப்புத்தகங்கள் தயார்\n\n📰 முழு விவரம்:\nதிருப்பூர் மாவட்டத்தில் பள்ளிகள் திறக்கும்போது மாணவர்களுக்கு வழங்க 1.32 லட்சம் மூன்றாம் பருவ பாடப்புத்தகங்கள் வரவழைக்கப்பட்டுள்ளன.\nடிசம்பர் 24 முதல் ஜனவரி 3 வரை பள்ளிகளுக்கு விடுமுறை. ஜனவரி 4ஆம் தேதி பள்ளிகள் மீண்டும் திறக்கப்படும்.\nதமிழ்நாடு பாடநூல் கழகத்தில் இருந்து புத்தகங்கள் திருப்பூருக்கு அனுப்பப்பட்டுள்ளன.\nதெற்கு வட்டாரப் புத்தகங்கள் குப்பாண்டம்பாளையம் நடுநிலைப்பள்ளியிலும், வடக்கு வட்டாரப் புத்தகங்கள் மேட்டுப்பாளையம் மாநகராட்சி நடுநிலைப்பள்ளியிலும் இருப்பு வைக்கப்பட்டுள்ளன.\nமாவட்டத்தில் உள்ள அரசு, அரசு உதவி பெறும் தொடக்க, நடுநிலைப் பள்ளிகளில் பயிலும் 63,297 மாணவர்களுக்காக 1,32,776 புத்தகங்கள் வரவழைக்கப்பட்டுள்ளன.\nஜனவரி 28 முதல் தாலுகா வாரியாகப் புத்தகங்கள் பிரிக்கப்பட்டு வட்டாரக் கல்வி அலுவலர்கள், தலைமை ஆசிரியர்களிடம் ஒப்படைக்கப்படும். அவர்கள் வகுப்பு வாரியாகப் பிரித்து, பள்ளி திறக்கும் நாளில் மாணவர்களுக்கு வழங்குவர்.\nஇதற்கு முன் குப்பாண்டம்பாளையம் மாநகராட்சி நடுநிலைப்பள்ளிக்கு மூன்றாம் பருவ புதிய பாடப்புத்தகங்கள் தருவிக்கப்பட்டுள்ளன.\n\nTirupur 1.32 lakh textbooks ready, schools reopen Jan 4 | Tiruppur news\n📍 குப்பாண்டம்பாளையம், திருப்பூர் மாவட்டம் | 25 டிசம்பர் 2026\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#Tiruppur360 #Tiruppur #Kuppandampalayam #TiruppurNews #திருப்பூர்",
+   "prompts": "Officials from the primary education department in shirts and trousers stand beside tall stacks of new textbooks inside a storeroom of a government middle school in Kuppandampalayam, Tirupur district. Cardboard cartons of third-term books are piled on wooden shelves and on the floor, and a few bundles are tied with twine. Two officials are seen from behind, one with a clipboard, while a headmaster in a light cotton shirt checks the count. The room has whitewashed walls, a tiled floor, a ceiling fan and a window letting in soft daylight, with the school's two-storey block visible through the doorway. The scene is bright, clear daytime in late December, and the camera is at eye level with a 35 mm wide view that shows the full room and the books. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of an open cardboard carton on a wooden table inside a school storeroom in Kuppandampalayam, Tirupur. Neatly stacked new textbooks with bright covers and crisp pages fill the box, and a few loose copies lie beside it. A pile of bundled books sits behind, slightly out of focus, with a metal almirah and an electric fan at the edge of the frame. Soft daylight from a window falls across the books, and the air looks calm and orderly. No people are shown, only the hands of one official are visible at the edge, sorting the books. The camera is slightly high, at 35 mm, focused on the books and the stack behind them. Photorealistic on-the-spot press photograph from Tirupur city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject large and close in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/132-lakh-textbooks-ready-to-be-delivered-to-students/4413415",
+   "published": "2026-12-25T20:00:03+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: numbers not found in the article: 132776, 63297; caption misses facts of the article (put every one in 📰 முழு விவரம்): 8 ('அன்றைய தினம் முதல் 8ம் வகுப்பு வரையிலான மாணவர்களுக்கு மூன்றா'); 63 ('மாவட்டத்தில் உள்ள அரசு மற்றும் அரசு உதவி பெறும் தொடக்க, நடுந'); 297 ('மாவட்டத்தில் உள்ள அரசு மற்றும் அரசு உதவி பெறும் தொடக்க, நடுந'); 776 ('மாவட்டத்தில் உள்ள அரசு மற்றும் அரசு உதவி பெறும் தொடக்க, நடுந')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261225/baa17dfbaae8d1b7.jpg#ai",
+    "https://pub-ec316fa6a94f404c993596355ad19128.r2.dev/tirupur360/20261225/cc9deb9127f597c1.jpg#ai"
    ]
   }
  ]
