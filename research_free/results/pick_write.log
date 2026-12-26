@@ -1,237 +1,224 @@
 held power cuts that never posted do not count as filed: ['RN-952', 'RN-953']
-writing [N]: அண்ணா பூங்காவில் கேமரா பொருத்துங்க
-writing [N]: 108 ஆம்புலன்ஸ் டிரைவர் பணியிடத்துக்கு நேர்காணல்
-writing [N]: ‘மாநில கபடி; வென்றால் ரூ.2.3 லட்சம் பரிசு’
+writing [N]: விவசாய நிலங்களை மனையாக மாற்ற புதிய கட்டுப்பாடு: 3 துறை தடையி
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: ‘ வாழும் கலை’ சார்பில் மார்கழி சத்சங்கம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (30s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'திருப்பூர்', e.g. 'திருப்பூர்: ...' or 'திருப்பூர்-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+ok gemini/gemini-3.6-flash (55s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  copied sentences: the caption repeats 23 words in a row of the article - tell the same facts in your own short sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+ok gemini/gemini-3.5-flash (32s)
+attempt 2 gemini/gemini-3.5-flash: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 3 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+    "code": 503,
+    "message": "This model is currently experiencing high d
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b: prompt ~22754 tokens, model takes 8000 - not sent
-free models unavailable: no free model answered: groq openai/gpt-oss-20b: prompt ~22754 tokens, model takes 8000 - not sent
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok anthropic/claude-haiku-5-5
+ok gemini/gemini-3-flash-preview (9s)
+attempt 3 gemini/gemini-3-flash-preview: 1 problems
+  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21590s, gemini/gemini-3.5-fla
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 91 words; need 49-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3-flash-preview (8s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (34s)
+attempt 2 gemini/gemini-3-flash-preview: 1 problems
+  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (12s)
+factcheck by gemini/gemini-3-flash-preview: 3 problems
+  The date 'December 25' is not mentioned in the article
+  The draft states Sundarraj and Swathi Kannan 'started' the event, but the article says they 'welcomed' the gathering
+  Slide 3 incorrectly identifies the executives as 'Vanalayam executives' instead of 'Vanam organization executives'
+attempt 4 gemini/gemini-3-flash-preview: 3 problems
+  fact-check: The date 'December 25' is not mentioned in the article
+  fact-check: The draft states Sundarraj and Swathi Kannan 'started' the event, but the article says they 'welcomed' the gathering
+  fact-check: Slide 3 incorrectly identifies the executives as 'Vanalayam executives' instead of 'Vanam organization executives'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (24s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (13s)
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+attempt 3 gemini/gemini-3-flash-preview: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (15s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3-flash-preview (16s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (44s)
+factcheck by gemini/gemini-3-flash-preview: 4 problems
+  The reel_script omits the authority (DTCP) that introduced the rules.
+  The reel_script omits 'direct inspection' (நேரடி ஆய்வு) as a verification method alongside satellite imagery.
+  The reel_script uses 'இதையடுத்து' (following this), which incorrectly suggests the satellite imagery check occurs after the 35-day approval process.
+  The reel_script and slide 2 state that lands not cultivated for 3 years 'will be allowed' (அனுமதிக்கப்படும்) for conversion, while the article specifies they will only be 'considered' (பரிசீலிக்கப்படும்) for it.
+proofread rejected (4 problems)
+  fact-check: The reel_script omits the authority (DTCP) that introduced the rules.
+  fact-check: The reel_script omits 'direct inspection' (நேரடி ஆய்வு) as a verification method alongside satellite imagery.
+  fact-check: The reel_script uses 'இதையடுத்து' (following this), which incorrectly suggests the satellite imagery check occurs after the 35-day approval process.
+  fact-check: The reel_script and slide 2 state that lands not cultivated for 3 years 'will be allowed' (அனுமதிக்கப்படும்) for conversion, while the article specifies they will only be 'considered' (பரிசீலிக்கப்படும்) for it.
+viral: caption - திருப்பூரில் விவசாய நிலங்களை மனையாக மாற்ற புதிய கட்டுப்பாடு: 3 துறை சான்றிதழ் கட
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (11s)
+factcheck by gemini/gemini-3-flash-preview: 2 problems
+  The date 'December 25' (டிசம்பர் 25) is not mentioned in the article
+  The draft mentions 'worship methods' (வழிபாட்டு முறைகள்), which is not in the article
+attempt 5 gemini/gemini-3-flash-preview: 2 problems
+  fact-check: The date 'December 25' (டிசம்பர் 25) is not mentioned in the article
+  fact-check: The draft mentions 'worship methods' (வழிபாட்டு முறைகள்), which is not in the article
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (7s)
+library check: nothing fits
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+opening check: th_farming_1.jpg 82, th_farming_2.jpg 80, th_farming_3.jpg 80, th_farming_4.jpg 78
+ok gemini/gemini-3-flash-preview (11s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok gemini/gemini-3-flash-preview (8s)
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+attempt 6 gemini/gemini-3-flash-preview: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok gemini/gemini-3-flash-preview (10s)
+proofread rejected (1 problems)
   sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'திருப்பூர் அரசு மருத்துவமனை', e.g. 'திருப்பூர் அரசு மருத்துவமனை: ...' or 'திருப்பூர் அரசு மருத்துவமனை-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The reel_script says the Sardar Road entrance is where people drink at night and throw bottles, but the article says the Sardar Road entrance is not opened at all; the drinking happens at that entrance area, so this is roughly consistent, but the slide 'பூங்கா நிலவரம்' and caption omit nothing material.
-  The caption states the Rajendra Road and Sardar Road entrances, and says 'சர்தார் ரோடு நுழைவாயில் திறக்கப்படுவதில்லை' is placed in the same sentence as the entrance list, mixing two facts into one sentence.
-  The caption adds the tag 'Udumalaipettai Anna Park CCTV demand' in English, which is not a claim from the article but is acceptable as a footer; no factual error there.
-  The reel_script says 'மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்' which is the fixed closing and not a problem.
-  The slides_spec line 'அருகில் அரசுப் பள்ளி இருப்பதால் மாணவர்களும்' is an incomplete sentence with no clear meaning in Tamil.
-claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The reel_script says the Sardar Road entrance is where people drink at night and throw bottles, but the article says the Sardar Road entrance is not opened at all; the drinking happens at that entrance area, so this is roughly consistent, but the slide 'பூங்கா நிலவரம்' and caption omit nothing material.
-  fact-check: The caption states the Rajendra Road and Sardar Road entrances, and says 'சர்தார் ரோடு நுழைவாயில் திறக்கப்படுவதில்லை' is placed in the same sentence as the entrance list, mixing two facts into one sentence.
-  fact-check: The caption adds the tag 'Udumalaipettai Anna Park CCTV demand' in English, which is not a claim from the article but is acceptable as a footer; no factual error there.
-  fact-check: The reel_script says 'மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்' which is the fixed closing and not a problem.
-  fact-check: The slides_spec line 'அருகில் அரசுப் பள்ளி இருப்பதால் மாணவர்களும்' is an incomplete sentence with no clear meaning in Tamil.
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl1 is 41 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  reel_script has 80 words; need 49-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  hl2 is 32 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 75 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: every model is paused (gemini/gemini-3.6-flash 21571s, gemini/gemini-3.5-fla
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.6-flash 21571s, gemini/gemini-3.5-flash 21571s, gemini/gemini-3-flash-preview 21571s, groq/openai/gpt-oss-120b 1771s, groq/qwen/qwen3.8-27b 1772s, groq/openai/gpt-oss-20b 1772s) - tried again in the next round
-viral: voice send line, caption - திருப்பூர் அரசு மருத்துவமனையில் 108 ஆம்புலன்ஸ் டிரைவர், டெக்னீசியன் நேர்காணல்
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3283 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3283 tokens, model takes 4096 - not sent
-viral: caption - உடுமலை அண்ணா பூங்காவில் கண்காணிப்பு கேமரா பொருத்த கோரிக்கை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+viral: caption - பல்லடத்தில் 'வாழும் கலை' சார்பில் மார்கழி சத்சங்கம்: தெய்வீக இன்னிசையுடன் நடந்த 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
-ok gemini/gemini-3.5-flash (29s)
-attempt 1 gemini/gemini-3.5-flash: 2 problems
-  hl2 is 34 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('‘மாநில கபடி; வென்றால் ரூ.2.3 லட்சம் பரிசு’')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.5-flash 21570s, gemini/gemini-3.6-flash 21570s, gemini/ge
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  slide 1 line 2 is cut off mid-phrase ('ெண்கள் சாம்பியன்ஷிப்') - write a complete short phrase
-  reel_script has 77 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  known issue card_cut_mid_phrase: card cut off mid-phrase ('ர் பெண்கள் சாம்பியன்ஷிப்') - rewrite so it does not happen again
-library check: lib_ambulance_road_1.jpg 85, lib_hospital_building_1.jpg 80, lib_hospital_patient_1.jpg 75, lib_job_interview_1.jpg 10
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
-switching away from groq/allam-2-7b for 3 min
-image match: False the image shows a crowd of people in front of a hospital building, but there is no specific visual evidence of an interv
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  slide 1 line 2 is cut off mid-phrase ('ெண்கள் சாம்பியன்ஷிப்') - write a complete short phrase
-  reel_script leaves out the headline's key number(s) 3 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  known issue card_cut_mid_phrase: card cut off mid-phrase ('ர் பெண்கள் சாம்பியன்ஷிப்') - rewrite so it does not happen again
-ok anthropic/claude-haiku-5-5
-image match: True The image shows a crowd of people gathered outside a building labeled 'GOVURMENT MEDICAL HOSPITAL' (with signs for 'TIOR
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('‘மாநில கபடி; வென்றால் ரூ.2.3 லட்சம் பரிசு’')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-every free model is paused - waiting 170 s
-image match: False The image shows a classroom or examination setting with students and a stack of papers, not a medical college hospital c
-image match: False The image shows a stack of paperwork and documents on a desk with a pen, and blurred people sitting in the background. I
-image match: False The image shows a government medical college hospital with ambulances, but it does not depict any specific news event ab
-image match: True The image shows a government medical college hospital entrance with an ambulance and several people, which aligns with t
-images made: 3 for 'Tirupur Government Medical College Hospi'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261226-1238","first":"RN-1092"}
+ok gemini/gemini-3-flash-preview (7s)
+image match: True The photo depicts a layout boundary marker stone, application documents, and rolled site plans, representing land conver
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows the Tirpur District Collectorate building and parked cars, but there is no depiction of a specific news 
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'New DTCP rules for land conversion in Ti' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'New DTCP rules for land conversion in Ti'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261226-1446","first":"RN-1096"}
 posting job started at once
-library check: lib_cctv_footage_1.jpg 65
-writing [N]: ‘வீ த லீடர்ஸ்’ சார்பில் கிறிஸ்துமஸ் கேக்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-every free model is paused - waiting 117 s
-image match: False The image shows a gate with numerous discarded liquor bottles, but there is no contextual evidence confirming the specif
-image match: False The image shows a large iron gate with bottles on the ground, but there is no specific visual indicator confirming this 
-image match: False The image shows green bottles scattered on the ground near a locked gate with a padlock, but there is no visible context
-image match: False The image shows a locked gate and litter with bottles, but there is no depiction of a specific news event, a demand for 
-image match: False The image shows a dark street scene at night with streetlights and two people walking, which does not depict or match th
-image match: False The image shows a street at night with parked motorcycles and a gate, but there is no context of Anna Park, CCTV cameras
-images made: 3 for 'Udumalaipettai: demand for CCTV cameras '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261226-1238","first":"RN-1093"}
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.5-flash 21374s, gemini/gemini-3.6-flash 21374s, gemini/gemini-3-flash-preview 21374s, groq/openai/gpt-oss-120b 1575s, groq/qwen/qwen3.8-27b 1575s, groq/openai/gpt-oss-20b 1575s) - tried again in the next round
-viral: caption - திருச்சியில் மாநில கபடி: திருப்பூர் பெண்கள் அணி பங்கேற்பு
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3.5-flash 21374s, gemini/gemini-3.6-flash 21374s, gemini/ge
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
-  slides must have 3 or 4 items
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  slide 1 line 3 is cut off mid-phrase ('றிஸ்தவர்களுக்கு கேக்') - write a complete short phrase
-  numbers not found in the article: 2025
-  known issue card_cut_mid_phrase: card cut off mid-phrase ('ற கிறிஸ்தவர்களுக்கு கேக்') - rewrite so it does not happen again
-library check: mhs_kabaddi_women_1.jpg 95
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  slide 3 line 1 is cut off mid-phrase ('றிஸ்தவர்களுக்கு கேக்') - write a complete short phrase
-  known issue card_cut_mid_phrase: card cut off mid-phrase ('ற கிறிஸ்தவர்களுக்கு கேக்') - rewrite so it does not happen again
-image match: False The image shows a group of people including a man wearing a garland, which appears to be a felicitation or official gath
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  slide 1 line 1 is cut off mid-phrase (' வீதியில் உள்ள சர்ச்') - write a complete short phrase
-  slide 3 line 1 is cut off mid-phrase ('றிஸ்தவர்களுக்கு கேக்') - write a complete short phrase
-  numbers not found in the article: 2025
-  known issue card_cut_mid_phrase: card cut off mid-phrase ('ர்க் வீதியில் உள்ள சர்ச்') - rewrite so it does not happen again
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3.5-flash 21352s, gemini/gemini-3.6-flash 21352s, gemini/gemini-3-flash-preview 21353s, groq/openai/gpt-oss-120b 1553s, groq/qwen/qwen3.8-27b 1553s, groq/openai/gpt-oss-20b 1553s) - tried again in the next round
-viral: caption - அவிநாசியில் கிறிஸ்துமஸ் பிரார்த்தனையில் கேக் வழங்கல்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read ti
-image match: True The photo shows a women's kabaddi team in uniforms standing together, which aligns with the news story about a women's k
-images made: 3 for 'Tiruppur women's kabaddi team leaves for'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261226-1241","first":"RN-1094"}
-image match: True The image shows people gathered in front of a church with a cross, celebrating with cake distribution during what appear
-carousel news: one wide picture made for 'Christmas prayer and cake distribution h'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261226-1241","first":"RN-1095"}
+library check: nothing fits
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: True The image shows a classical music satsang with a singer, harmonium player, and a seated audience inside a hall, matching
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: True The image shows a traditional Indian musical instrument (harmonium) being played alongside a lit oil lamp decorated with
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows a large outdoor gathering under a pavilion with trees in the background, but there is no specific visual
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Art of Living Margazhi Satsang held in P' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Art of Living Margazhi Satsang held in P'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261226-1447","first":"RN-1097"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/new-regulation-to-convert-agricultural-lands-into-plots-3-sector-free-proofs-mandatory/4413457
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/margazhi-satsangam-on-behalf-of-art-of-living/4413505
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/christmas-cake-for-we-the-leaders/4413549
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/interview-for-the-post-of-108-ambulance-driver/4413299
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/set-up-a-camera-in-anna-park/4413302
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/state-kabaddi-rs-23-lakh-prize-if-won/4413583
-candidate filter: collected=6
-to write: 6 Tirupur district candidates (max 4 stories)
-round: top 4 of 6 candidates
-candidates waiting: 6 Tirupur; time left 79 min
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/margazhi-satsangam-on-behalf-of-art-of-living/4413505
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/new-regulation-to-convert-agricultural-lands-into-plots-3-sector-free-proofs-mandatory/4413457
+candidate filter: collected=2
+to write: 2 Tirupur district candidates (max 2 stories)
+round: top 2 of 2 candidates
+candidates waiting: 2 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
 posting job started at once
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 12})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 15})
-carousel news (low-interest): wide picture for 'Christmas prayer and cake distribution h'
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 16})
-candidate loop ended: left 2, tried={'N': 4}, done={'N': 4}, time left 74 min
-filed: 4 Tirupur district stories (target 4), reels only
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 5})
+candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 72 min
+filed: 2 Tirupur district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":4,"updated":2} 
-stories: 4
+All News sheet: {"ok":true,"added":0,"updated":2} 
+stories: 2
