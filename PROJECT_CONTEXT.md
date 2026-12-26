@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-26 | `4d61469` | Picture library: the picking job has the key of the private copy too |
+| 2026-12-26 | `50ceb7c` | powercut: notices written |
+| 2026-12-26 | `027952e` | stories shared / Instagram pause |
+| 2026-12-26 | `400ee0d` | pick: written and posted |
+| 2026-12-26 | `0b65e42` | pick: picked news saved |
+| 2026-12-26 | `8125a40` | stories shared / Instagram pause |
+| 2026-12-26 | `b513d96` | stories shared / Instagram pause |
+| 2026-12-26 | `4228363` | pick: picked news saved |
+| 2026-12-26 | `87e9116` | pick: list sent |
+| 2026-12-26 | `0ec4105` | stories shared / Instagram pause |
+| 2026-12-26 | `78962a0` | stories shared / Instagram pause |
+| 2026-12-26 | `727431e` | stories shared / Instagram pause |
+| 2026-12-26 | `72f3a44` | stories shared / Instagram pause |
+| 2026-12-26 | `4122c2a` | powercut: notices written |
+| 2026-12-26 | `93e79df` | stories shared / Instagram pause |
+| 2026-12-26 | `4c89a4b` | stories shared / Instagram pause |
+| 2026-12-26 | `bbb72af` | autofix: corrected held news |
+| 2026-12-26 | `95e52ed` | stories shared / Instagram pause |
+| 2026-12-26 | `302fbf6` | stories shared / Instagram pause |
+| 2026-12-26 | `ef295e2` | powercut: notices written |
+| 2026-12-26 | `41f8257` | facebook RN-1093 |
+| 2026-12-26 | `bc14ac3` | posted RN-1093 |
+| 2026-12-26 | `3414f53` | stories shared / Instagram pause |
+| 2026-12-26 | `7cfdfad` | stories shared / Instagram pause |
+| 2026-12-26 | `5a2a057` | stories shared / Instagram pause |
+| 2026-12-26 | `731f5bf` | stories shared / Instagram pause |
 | 2026-12-26 | `868ed46` | First comment on every news, source and link above the hashtags, correction box on the end card, copy and child-name checks |
 | 2026-12-26 | `3382ff0` | stories shared / Instagram pause |
 | 2026-12-26 | `103b102` | autofix: corrected held news |
 | 2026-12-26 | `f3118d0` | stories shared / Instagram pause |
-| 2026-12-26 | `5c6f519` | Picture library: opening picture per kind of news, one-day rest, private copy with a read-only key |
-| 2026-12-26 | `3087ac4` | powercut: notices written |
-| 2026-12-26 | `1e02ae3` | stories shared / Instagram pause |
-| 2026-12-26 | `82b36b2` | stories shared / Instagram pause |
-| 2026-12-26 | `ebf910d` | stories shared / Instagram pause |
-| 2026-12-26 | `204a3a9` | stories shared / Instagram pause |
-| 2026-12-26 | `6e295f4` | stories shared / Instagram pause |
-| 2026-12-26 | `e6b18e2` | stories shared / Instagram pause |
-| 2026-12-26 | `751a3c8` | stories shared / Instagram pause |
-| 2026-12-26 | `d8958c8` | stories shared / Instagram pause |
-| 2026-12-26 | `cbc4235` | powercut: notices written |
-| 2026-12-26 | `590c2c4` | stories shared / Instagram pause |
-| 2026-12-26 | `482bad8` | facebook RN-1092 |
-| 2026-12-26 | `94d06c3` | posted RN-1092 |
-| 2026-12-26 | `c5a2bfb` | pick: written and posted |
-| 2026-12-26 | `0270897` | pick: picked news saved |
-| 2026-12-26 | `c414eb7` | stories shared / Instagram pause |
-| 2026-12-26 | `9c985c8` | autofix: corrected held news |
-| 2026-12-26 | `4fdf912` | stories shared / Instagram pause |
-| 2026-12-26 | `4933a68` | pick: picked news saved |
-| 2026-12-26 | `d0ad74d` | pick: list sent |
-| 2026-12-26 | `d6925a1` | stories shared / Instagram pause |
-| 2026-12-26 | `d15655b` | stories shared / Instagram pause |
-| 2026-12-26 | `571f960` | stories shared / Instagram pause |
-| 2026-12-26 | `48d4e04` | powercut: notices written |
-| 2026-12-26 | `0edb7b4` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
