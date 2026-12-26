@@ -181,7 +181,8 @@
    "score": 12.8,
    "power_cut": false,
    "listed_at": "2026-12-26T22:11:26.468283+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-27T00:36:29.042338+05:30"
   },
   "Cc6d7473": {
    "id": "Cc6d7473",
@@ -195,7 +196,8 @@
    "power_cut": false,
    "late_listed": true,
    "listed_at": "2026-12-26T22:11:26.468283+05:30",
-   "writer_retries": 1
+   "writer_retries": 1,
+   "picked_at": "2026-12-27T00:36:29.042344+05:30"
   },
   "C4aabe98": {
    "id": "C4aabe98",
@@ -283,7 +285,8 @@
    "category": "பொது",
    "score": 9.9,
    "power_cut": false,
-   "listed_at": "2026-12-27T00:34:11.517102+05:30"
+   "listed_at": "2026-12-27T00:34:11.517102+05:30",
+   "picked_at": "2026-12-27T00:36:29.042349+05:30"
   },
   "Ced466a5": {
    "id": "Ced466a5",
@@ -1242,8 +1245,25 @@
    ],
    "sent": false,
    "deadline": "2026-12-27T01:34:11.517102+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 28 by insights",
+    "ids": [
+     "C4526b68",
+     "Cc6d7473",
+     "Cec20121"
+    ],
+    "topics": {
+     "C4526b68": "crime",
+     "Cc6d7473": "accident",
+     "Cec20121": "weather"
+    },
+    "at": "2026-12-27T00:36:29.042316+05:30"
+   },
+   "written": [
+    "C4526b68",
+    "Cc6d7473",
+    "Cec20121"
+   ]
   }
  },
  "retry": {
