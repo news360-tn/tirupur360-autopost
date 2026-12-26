@@ -88,6 +88,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-26 | `a1c2f62` | Rasipalan: whole sentences only, one lucky list for cover, voice and caption, cards inside the mat, long names fit; Pudukottai notice page address |
+| 2026-12-26 | `e9cfc93` | stories shared / Instagram pause |
+| 2026-12-26 | `8402e26` | stories shared / Instagram pause |
 | 2026-12-26 | `5a61b9d` | End card: no condolence line on the release or bail of an accused person |
 | 2026-12-26 | `7104d65` | facebook RN-1097 |
 | 2026-12-26 | `4eb9b1a` | posted RN-1097 |
@@ -115,7 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-26 | `bc14ac3` | posted RN-1093 |
 | 2026-12-26 | `3414f53` | stories shared / Instagram pause |
 | 2026-12-26 | `7cfdfad` | stories shared / Instagram pause |
-| 2026-12-26 | `5a2a057` | stories shared / Instagram pause |
-| 2026-12-26 | `731f5bf` | stories shared / Instagram pause |
-| 2026-12-26 | `868ed46` | First comment on every news, source and link above the hashtags, correction box on the end card, copy and child-name checks |
 <!-- recent-changes:end -->
