@@ -87,34 +87,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-26 | `dbf9ed5` | Picture library: ready pictures used in reels where one shows the news very closely (off until checked) |
-| 2026-12-26 | `3f7b064` | stories shared / Instagram pause |
-| 2026-12-26 | `75aaaef` | stories shared / Instagram pause |
-| 2026-12-26 | `1f60bd0` | stories shared / Instagram pause |
-| 2026-12-26 | `cc8a00a` | facebook RN-1085 |
-| 2026-12-26 | `b02e894` | posted RN-1085 |
-| 2026-12-26 | `a7b3e97` | stories shared / Instagram pause |
-| 2026-12-26 | `f520bb5` | powercut: notices written |
-| 2026-12-26 | `ed6c637` | stories shared / Instagram pause |
-| 2026-12-26 | `75d74ec` | goldrate posted |
-| 2026-12-26 | `1b5bf78` | autofix: corrected held news |
-| 2026-12-26 | `5ba045e` | facebook RN-1082 |
-| 2026-12-26 | `57396ea` | posted RN-1082 |
-| 2026-12-26 | `27e5c92` | stories shared / Instagram pause |
-| 2026-12-26 | `b839eff` | stories shared / Instagram pause |
-| 2026-12-26 | `11a8abf` | stories shared / Instagram pause |
-| 2026-12-26 | `9dfd6af` | stories shared / Instagram pause |
-| 2026-12-26 | `a180a50` | powercut: notices written |
-| 2026-12-26 | `b49e1b3` | stories shared / Instagram pause |
-| 2026-12-26 | `e591b34` | stories shared / Instagram pause |
-| 2026-12-26 | `801c70a` | stories shared / Instagram pause |
-| 2026-12-26 | `202b481` | stories shared / Instagram pause |
-| 2026-12-26 | `4f8a9c2` | Docs: schedule, limits, pictures and status as the code runs now |
-| 2026-12-26 | `9170da5` | Tests: a check of the names on new commits |
-| 2026-12-26 | `b747d8a` | Pictures: the scene prompt asks for 3 pictures; a missing one no longer holds the news |
-| 2026-12-26 | `4b9dd69` | YouTube titles: cut at a word end, search word from the headline |
-| 2026-12-26 | `6ad1f6e` | Gold rate: a 22K move over 3.5% waits for a second read, as on Coimbatore |
-| 2026-12-26 | `1d04c3a` | autofix: corrected held news |
-| 2026-12-26 | `a7fbf5e` | stories shared / Instagram pause |
-| 2026-12-26 | `fc633e5` | autofix: corrected held news |
+| 2026-12-26 | `2aa42f9` | Picture library: two vision models must agree; switched on. New pictures: the check has free models left |
+| 2026-12-26 | `2aae117` | stories shared / Instagram pause |
+| 2026-12-26 | `9fba9d7` | autofix: corrected held news |
+| 2026-12-26 | `beb6d20` | autofix: corrected held news |
+| 2026-12-26 | `a88ecf6` | stories shared / Instagram pause |
+| 2026-12-26 | `dc3bd40` | powercut: notices written |
+| 2026-12-26 | `4b8cef5` | stories shared / Instagram pause |
+| 2026-12-26 | `17d09e5` | stories shared / Instagram pause |
+| 2026-12-26 | `e8cb5bd` | stories shared / Instagram pause |
+| 2026-12-26 | `afb9e9a` | stories shared / Instagram pause |
+| 2026-12-26 | `c0f2bd5` | stories shared / Instagram pause |
+| 2026-12-26 | `eb9f9e6` | stories shared / Instagram pause |
+| 2026-12-26 | `68d3922` | stories shared / Instagram pause |
+| 2026-12-26 | `3760a40` | powercut: notices written |
+| 2026-12-26 | `7974afa` | stories shared / Instagram pause |
+| 2026-12-26 | `50154ac` | autofix: corrected held news |
+| 2026-12-26 | `e3006fd` | facebook RN-1090 |
+| 2026-12-26 | `ed4cb86` | posted RN-1090 |
+| 2026-12-26 | `7581041` | stories shared / Instagram pause |
+| 2026-12-26 | `72075f0` | stories shared / Instagram pause |
+| 2026-12-26 | `441528e` | powercut: notices written |
+| 2026-12-26 | `3764c5b` | facebook RN-1089 |
+| 2026-12-26 | `97829d7` | posted RN-1089 |
+| 2026-12-26 | `1c3da1f` | stories shared / Instagram pause |
+| 2026-12-26 | `8f41c58` | stories shared / Instagram pause |
+| 2026-12-26 | `f57961d` | stories shared / Instagram pause |
+| 2026-12-26 | `27149c0` | stories shared / Instagram pause |
+| 2026-12-26 | `54799b3` | autofix: corrected held news |
+| 2026-12-26 | `4565d0e` | stories shared / Instagram pause |
+| 2026-12-26 | `e07e6b3` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
