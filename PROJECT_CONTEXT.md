@@ -88,6 +88,9 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-26 | `a23df38` | First comment and end card: 'news video link' instead of 'Reel link' |
+| 2026-12-26 | `6259139` | stories shared / Instagram pause |
+| 2026-12-26 | `77fbbad` | autofix: corrected held news |
 | 2026-12-26 | `a1c2f62` | Rasipalan: whole sentences only, one lucky list for cover, voice and caption, cards inside the mat, long names fit; Pudukottai notice page address |
 | 2026-12-26 | `e9cfc93` | stories shared / Instagram pause |
 | 2026-12-26 | `8402e26` | stories shared / Instagram pause |
@@ -115,7 +118,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-26 | `302fbf6` | stories shared / Instagram pause |
 | 2026-12-26 | `ef295e2` | powercut: notices written |
 | 2026-12-26 | `41f8257` | facebook RN-1093 |
-| 2026-12-26 | `bc14ac3` | posted RN-1093 |
-| 2026-12-26 | `3414f53` | stories shared / Instagram pause |
-| 2026-12-26 | `7cfdfad` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
