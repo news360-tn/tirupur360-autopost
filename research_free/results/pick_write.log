@@ -1,239 +1,87 @@
-writing [N]: கோடையில் குடிநீருக்கு இடைஞ்சல் வருமா? மாநகராட்சி அதிகாரிகள் 
-writing [N]: புறவழிச்சாலையில் அதிகரிக்கும் விபத்து முன்னெச்சரிக்கை நடவடிக
+writing [N]: தூர்வாரப்படாத கழிவுநீர் கால்வாய்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+writing [N]: விளை நிலத்தை பாதிக்கும் தொழிற்சாலை வேண்டாம் கிராம மக்கள் ‘கற
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: நோட்டீஸ்! அனுமதியற்ற கட்டடங்களுக்கு... மாநகராட்சி அதிகாரிகள்
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
 ok gemini/gemini-3.1-flash-lite (3s)
-attempt 1 gemini/gemini-3.1-flash-lite: 4 problems
-  hl2 is 36 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 50 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script has numbers without their meaning (7, 8, 11, 28); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  hl1 (the first headline on screen) must name the place 'திருப்பூர் மாநகராட்சி', e.g. 'திருப்பூர் மாநகராட்சி: ...' or 'திருப்பூர் மாநகராட்சி-இல் ...' - viewers share news of their own area
-ok gemini/gemini-3.1-flash-lite (1s)
-hl1 shortened at a natural break: 'திருப்பூர் மாநகராட்சி: 7 கட்டடங்களுக்கு நோட்டீஸ்' -> 'திருப்பூர் 7 கட்டடங்களுக்கு நோட்டீஸ்'
-repair 1 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
-  reel_script has numbers without their meaning (7, 8, 11, 28); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-ok gemini/gemini-3-flash-preview (9s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  reel_script has 85 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption needs 5 hashtags (Instagram max), has 6
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+attempt 1 gemini/gemini-3.1-flash-lite: 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (1 problems)
   reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('புறவழிச்சாலையில் அதிகரிக்கும் விபத்து முன்னெச்சரிக்கை நடவடிக்கை தேவை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-ok gemini/gemini-3.6-flash (25s)
-attempt 1 gemini/gemini-3.6-flash: 1 problems
-  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+viral: caption - சேவூர் அருகே தொழிற்சாலை அனுமதி ரத்து: விளை நிலங்களை பாதுகாக்க விவசாயிகள் தீர்மான
+ok gemini/gemini-3.1-flash-lite (2s)
+picture library: the private copy is used
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  slides must have 3 or 4 items
 ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
 ok gemini/gemini-3.1-flash-lite (2s)
-proofread rejected (1 problems)
-  hl2 is 33 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-viral: caption - திருப்பூரில் கோடையில் குடிநீர் தட்டுப்பாடு வருமா? பில்லூர் அணையில் அதிகாரிகள் ஆய
-ok gemini/gemini-3.1-flash-lite (1s)
-picture library: the private copy is used
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: lib_water_pots_queue_1.jpg 65, tn_dam_level_01.jpg 80, tn_drinking_water_01.jpg 50
-library check, gemini-3.5-flash-lite: RuntimeError 503
-opening check: th_water_1.jpg 85, th_water_2.jpg 88, th_water_3.jpg 45, th_water_4.jpg 90
-imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
 ok gemini/gemini-3.1-flash-lite (0s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  reel_script has numbers without their meaning (7, 8, 11, 28); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 5229, cached 0, cache write 0, out 633)
-claude repair 1 anthropic/claude-haiku-5-5: 1 -> 2 problems
-  reel_script has 76 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script has numbers without their meaning (7, 8, 11, 28); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: caption - திருப்பூர் மாநகராட்சியில் அனுமதியற்ற 7 கட்டடங்களுக்கு நோட்டீஸ்: ஒரு கட்டடத்திற்க
-image match: False The image shows a large concrete dam with water level markers, but it does not show any Tirupur Corporation officials in
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok gemini/gemini-3.1-flash-lite (2s)
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok gemini/gemini-3.1-flash-lite (3s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script has 53 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('புறவழிச்சாலையில் அதிகரிக்கும் விபத்து முன்னெச்சரிக்கை நடவடிக்கை தேவை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 4472, cached 0, cache write 0, out 1550)
-claude repair 1 anthropic/claude-haiku-5-5: 2 -> 1 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('புறவழிச்சாலையில் அதிகரிக்கும் விபத்து முன்னெச்சரிக்கை நடவடிக்கை தேவை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: caption - பல்லடம் புறவழிச்சாலையில் தொடரும் விபத்துகள்: ரூ.54 கோடி பணிகள் இன்னும் முடியவில்
-second try not made for 'Tirupur Corporation officials inspect Pi' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok gemini/gemini-3.1-flash-lite (5s)
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The photo shows a man looking at the Pillur dam, but there is no evidence of Tirupur Corporation officials conducting an
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Tirupur Corporation officials inspect Pi' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for 'Tirupur Corporation officials inspect Pi'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2040","first":"RN-1118"}
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - திருப்பூர் வி.ஆர்.பி.நகரில் தூர்வாரப்படாத கழிவுநீர் கால்வாய்: துர்நாற்றத்தால் மக
+ok gemini/gemini-3.1-flash-lite (1s)
+library check, gemini-3.5-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
+library check: tn_farmer_general_01.jpg 75, tn_industry_general_01.jpg 20
+opening check: th_farming_2.jpg 82, th_farming_3.jpg 78, th_farming_4.jpg 80, th_farming_1.jpg 80
+image match: True The image clearly shows a person holding a paper with the heading 'Resolution', which corresponds to the described news 
+image match: False The image shows four men looking out over a landscape of fields from a high vantage point, but there are no signs, meeti
+image match: False The image shows a group of men looking out over a rural landscape, but there is no specific visual evidence of a town me
+images made: 3 for 'Farmers in Kanadangulampudur near Sevur '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2243","first":"RN-1121"}
 posting job started at once
-library check: nothing fits
-opening check: th_accident_1.jpg 95, th_accident_2.jpg 85, th_accident_3.jpg 70, th_accident_4.jpg 90, th_accident_5.jpg 80, th_accident_6.jpg 94, th_accident_7.jpg 85, th_accident_8.jpg 90
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The image shows a close-up of a traffic light pole on a dusty roadside under construction, but it does not provide enoug
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Accidents rise on Palladam bypass road a' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The image shows a large construction site with cranes and multi-lane roads, which does not depict the specific Indian to
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Accidents rise on Palladam bypass road a' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for 'Accidents rise on Palladam bypass road a'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2041","first":"RN-1119"}
-library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
-library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
-library check, gemini-3.6-flash: RuntimeError 429
-library check, gemini-3.5-flash: ReadTimeout HTTPSConnectionPool(host='generativelang
-library check: nothing fits
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The image shows a man holding documents in front of an under-construction building, but there is no contextual text or d
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Tirupur Corporation issues notices to 7 ' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: True The image shows a government notice regarding unauthorized construction posted on a shuttered building, which aligns wit
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The image shows a street scene in an Asian country, possibly Bangladesh, with commercial buildings and pedestrians, whic
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Tirupur Corporation issues notices to 7 ' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for 'Tirupur Corporation issues notices to 7 '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2044","first":"RN-1120"}
+library check: lib_open_drain_1.jpg 95, lib_lake_desilting_1.jpg 0, tn_garbage_01.jpg 89, tn_sewage_01.jpg 98
+opening check: th_civic_1.jpg 85, th_civic_2.jpg 95, th_civic_3.jpg 75, th_civic_4.jpg 40
+images made: 3 for 'Sewage canal in VRP Nagar, Tirupur remai'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2243","first":"RN-1122"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-news/foreigner-not-to-stay-illegally-in-tiruppur-says-centre/4414917
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/weed-tourism-in-thirumoorthimalai-lack-of-facilities/4414834
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/villagers-don-t-want-factory-that-affects-crop-land-kharar/4415053
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/will-there-be-a-drinking-water-interruption-in-the-summer/4415050
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/notice-for-unapproved-buildings-municipal-corporation-officials-activate/4415052
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/increasing-number-of-accidents-on-the-bypass-requires-precautionary-measures/4414937
-candidate filter: collected=6
-to write: 6 Tirupur district candidates (max 3 stories)
-round: top 3 of 6 candidates
-candidates waiting: 6 Tirupur; time left 79 min
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/4415180/isn-t-it-a-highway
+manual link added: https://pukaarpetti.dailythanthi.com/sewage/news-69699
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/villagers-don-t-want-factory-that-affects-crop-land-kharar/4415053
+candidate filter: collected=5
+to write: 5 Tirupur district candidates (max 2 stories)
+round: top 2 of 5 candidates
+candidates waiting: 5 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
+try (N) manual=True: https://pukaarpetti.dailythanthi.com/sewage/news-69699
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
 posting job started at once
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 7})
-candidate loop ended: left 3, tried={'N': 3}, done={'N': 3}, time left 73 min
-filed: 3 Tirupur district stories (target 3), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+candidate loop ended: left 3, tried={'N': 2}, done={'N': 2}, time left 78 min
+filed: 2 Tirupur district stories (target 2), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":6,"updated":0} 
-stories: 3
+All News sheet: {"ok":true,"added":2,"updated":3} 
+stories: 2
