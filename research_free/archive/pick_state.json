@@ -164,7 +164,8 @@
    "category": "சாலை",
    "score": 6.9,
    "power_cut": false,
-   "listed_at": "2026-12-27T22:38:32.384084+05:30"
+   "listed_at": "2026-12-27T22:38:32.384084+05:30",
+   "picked_at": "2026-12-28T00:36:56.110791+05:30"
   },
   "C4c39cd8": {
    "id": "C4c39cd8",
@@ -214,7 +215,8 @@
    "category": "மழை / வானிலை",
    "score": 11.9,
    "power_cut": false,
-   "listed_at": "2026-12-28T00:33:46.583514+05:30"
+   "listed_at": "2026-12-28T00:33:46.583514+05:30",
+   "picked_at": "2026-12-28T00:36:56.110790+05:30"
   },
   "C7a76073": {
    "id": "C7a76073",
@@ -226,7 +228,8 @@
    "category": "விபத்து",
    "score": 11.200000000000001,
    "power_cut": false,
-   "listed_at": "2026-12-28T00:33:46.583514+05:30"
+   "listed_at": "2026-12-28T00:33:46.583514+05:30",
+   "picked_at": "2026-12-28T00:36:56.110787+05:30"
   },
   "Cb0f8aff": {
    "id": "Cb0f8aff",
@@ -1516,8 +1519,25 @@
    ],
    "sent": false,
    "deadline": "2026-12-28T01:33:46.583514+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 21 by insights",
+    "ids": [
+     "C7a76073",
+     "Ca0ffb4b",
+     "Ceeb8c8b"
+    ],
+    "topics": {
+     "C7a76073": "accident",
+     "Ca0ffb4b": "weather",
+     "Ceeb8c8b": "civic"
+    },
+    "at": "2026-12-28T00:36:56.110777+05:30"
+   },
+   "written": [
+    "C7a76073",
+    "Ca0ffb4b",
+    "Ceeb8c8b"
+   ]
   }
  },
  "retry": {},
