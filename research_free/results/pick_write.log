@@ -1,7 +1,9 @@
-writing [N]: வரத்து அதிகரிப்பால் 
-பெரிய வெங்காயம் விலை சரிவு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: கோடையில் குடிநீருக்கு இடைஞ்சல் வருமா? மாநகராட்சி அதிகாரிகள் 
+writing [N]: புறவழிச்சாலையில் அதிகரிக்கும் விபத்து முன்னெச்சரிக்கை நடவடிக
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -12,233 +14,226 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: கொசு ஒழிப்பு ஊழியர்களுக்கு நிர்ணய சம்பளம் கிடைக்குமா
-writing [N]: விவசாயிகள் தினம் விழிப்புணர்வு கூட்டம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: நோட்டீஸ்! அனுமதியற்ற கட்டடங்களுக்கு... மாநகராட்சி அதிகாரிகள்
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-too large for groq/openai/gpt-oss-120b - skipped for 30 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7
-too large for groq/qwen/qwen3.8-27b - skipped for 30 min
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~22912 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~22912 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-hl1 shortened at a natural break: 'கொசு ஒழிப்புப் பணியாளர்களுக்கு நிர்ணய சம்பளம் கோரிக்கை' -> 'கொசு ஒழிப்புப் சம்பளம் கோரிக்கை'
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok gemini/gemini-3.1-flash-lite (3s)
+attempt 1 gemini/gemini-3.1-flash-lite: 4 problems
+  hl2 is 36 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 50 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script has numbers without their meaning (7, 8, 11, 28); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
   hl1 (the first headline on screen) must name the place 'திருப்பூர் மாநகராட்சி', e.g. 'திருப்பூர் மாநகராட்சி: ...' or 'திருப்பூர் மாநகராட்சி-இல் ...' - viewers share news of their own area
-ok gemini/gemini-3-flash-preview (12s)
-attempt 1 gemini/gemini-3-flash-preview: 4 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  hl2 is 32 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): உடுமலை ('உடுமலை: மடத்துக்குளம் அருகே மெட்ராத்தியில், விவசாயிகள் தினத்')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~23116 tokens, model takes 4096 - not sent
-free models unavailable: no free model answered: groq allam-2-7b: prompt ~23116 tokens, model takes 4096 - not sent
-hl1 shortened at a natural break: 'மடத்துக்குளம் மெட்ராத்தியில் விழிப்புணர்வு' -> 'மடத்துக்குளம் விழிப்புணர்வு'
-hl2 shortened at a natural break: 'விவசாயிகள் தினச் சிறப்பு கூட்டம்' -> 'விவசாயிகள் சிறப்பு கூட்டம்'
-ok anthropic/claude-haiku-5-5
-hl1 shortened at a natural break: 'திருப்பூர் மாநகராட்சி: கொசு ஒழிப்பு ஊழியர்கள் சம்பள கோரிக்கை' -> 'திருப்பூர் மாநகராட்சி சம்பள கோரிக்கை'
-hl2 shortened at a natural break: 'தினசரி ரூ.920 சம்பளம் கோரிக்கை' -> 'தினசரி ரூ.920 சம்பளம்'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3302 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3302 tokens, model takes 4096 - not sent
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  reel_script says the resolution is that 'Rs.920 daily salary should be paid' was passed as a resolution, which is accurate, but the caption's Tamil headline and slides place the Rs.920 demand under the mosquito-workers union demand while the article says the meeting was of AITUC-DPC workers' union; the reel_script states 'ஏ.ஐ.டி.யு.சி. தொழிற்சங்கம் இதை வலியுறுத்தியுள்ளது' which is supported, so no error there
-  reel_script omits the article's key speakers and the stated purpose that the demand covers the fixed wage for mosquito-larvae eradication workers (கொசுப்புழு ஒழிப்புப் பணியாளர்கள்) - it says 'கொசு ஒழிப்புத் தொழிலாளர்கள்' which is a slight narrowing but not a factual error
-  slides_spec 'எங்கே கூட்டம்?' slide and reel_script attribute the meeting to 'தலைமை பொதுக்குழு உறுப்பினர் ஆனந்தி' presiding, consistent with the article; however the reel_script's first sentence 'நிர்ணய சம்பளம் கோரிக்கை' is an ungrammatical/unclear Tamil phrasing for the demand
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: reel_script says the resolution is that 'Rs.920 daily salary should be paid' was passed as a resolution, which is accurate, but the caption's Tamil headline and slides place the Rs.920 demand under the mosquito-workers union demand while the article says the meeting was of AITUC-DPC workers' union; the reel_script states 'ஏ.ஐ.டி.யு.சி. தொழிற்சங்கம் இதை வலியுறுத்தியுள்ளது' which is supported, so no error there
-  fact-check: reel_script omits the article's key speakers and the stated purpose that the demand covers the fixed wage for mosquito-larvae eradication workers (கொசுப்புழு ஒழிப்புப் பணியாளர்கள்) - it says 'கொசு ஒழிப்புத் தொழிலாளர்கள்' which is a slight narrowing but not a factual error
-  fact-check: slides_spec 'எங்கே கூட்டம்?' slide and reel_script attribute the meeting to 'தலைமை பொதுக்குழு உறுப்பினர் ஆனந்தி' presiding, consistent with the article; however the reel_script's first sentence 'நிர்ணய சம்பளம் கோரிக்கை' is an ungrammatical/unclear Tamil phrasing for the demand
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 72 words; need 50-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-hl1 shortened at a natural break: 'திருப்பூர் கொசு ஒழிப்புப் பணியாளர்களுக்கு ரூ.920 சம்பளம் கோரிக்கை' -> 'திருப்பூர் கொசு ரூ.920 சம்பளம் கோரிக்கை'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-hl1 shortened at a natural break: 'மெட்ராத்தியில் விவசாயிகள் விழிப்புணர்வு கூட்டம்' -> 'மெட்ராத்தியில் விழிப்புணர்வு கூட்டம்'
-hl2 shortened at a natural break: 'காளான், பயோகாஸ், இயற்கை வேளாண்மை' -> 'காளான் இயற்கை வேளாண்மை'
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): உடுமலை ('உடுமலை: மடத்துக்குளம் அருகே மெட்ராத்தியில், விவசாயிகள் தினத்')
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-free fact-check unavailable, using Claude: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. P
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The tamil_headline and reel_script say 'ரூ.920 தினசரி சம்பளம் கோரிக்கை' / 'ரூ.920 தினசரி சம்பளம் வழங்க வேண்டும்' as the wage demand, but the article only says per the contract (ஒப்பந்தப்படி) a daily Rs.920 wage should be paid; this is consistent, but the reel_script omits that the union's demand concerns the 'நிர்ணயிக்கப்பட்ட' wage — minor. More importantly, the caption says the meeting was attended by 'ஆனந்தி தலைமை' and lists speakers, which is fine, but the reel_script says 'பல தீர்மானங்கள்' is not stated; the article lists specific resolutions only as 'உள்ளிட்ட' (including), so 'பல தீர்மானங்கள்' in slides_spec is an overstatement and not in the article.
-  The slides_spec 'யார் கோரினர்?' slide claims the demand was made 'கொசுப்புழு ஒழிப்புப் பணியாளர்கள் சார்பில்' (on behalf of mosquito-larvicide workers) and that the union made it at the Tiruppur corporation workers' behalf; the article says the union urged it, which is not exactly stated as being on the workers' behalf, but this is a reasonable paraphrase.
-  The reel_script omits the speakers Shekar, Rajendran, Senthilkumar and Vadivel Kennedy's party role as stated in the article; it mentions only Natarajan and Shekar, and the article's important content (the Communist Party district secretary role) is not an arrest or result, so this is acceptable.
-  The reel_script calls Shekar 'மாநிலச் செயலாளர்' without the AITUC qualifier, which is an acceptable shortening.
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The tamil_headline and reel_script say 'ரூ.920 தினசரி சம்பளம் கோரிக்கை' / 'ரூ.920 தினசரி சம்பளம் வழங்க வேண்டும்' as the wage demand, but the article only says per the contract (ஒப்பந்தப்படி) a daily Rs.920 wage should be paid; this is consistent, but the reel_script omits that the union's demand concerns the 'நிர்ணயிக்கப்பட்ட' wage — minor. More importantly, the caption says the meeting was attended by 'ஆனந்தி தலைமை' and lists speakers, which is fine, but the reel_script says 'பல தீர்மானங்கள்' is not stated; the article lists specific resolutions only as 'உள்ளிட்ட' (including), so 'பல தீர்மானங்கள்' in slides_spec is an overstatement and not in the article.
-  fact-check: The slides_spec 'யார் கோரினர்?' slide claims the demand was made 'கொசுப்புழு ஒழிப்புப் பணியாளர்கள் சார்பில்' (on behalf of mosquito-larvicide workers) and that the union made it at the Tiruppur corporation workers' behalf; the article says the union urged it, which is not exactly stated as being on the workers' behalf, but this is a reasonable paraphrase.
-  fact-check: The reel_script omits the speakers Shekar, Rajendran, Senthilkumar and Vadivel Kennedy's party role as stated in the article; it mentions only Natarajan and Shekar, and the article's important content (the Communist Party district secretary role) is not an arrest or result, so this is acceptable.
-  fact-check: The reel_script calls Shekar 'மாநிலச் செயலாளர்' without the AITUC qualifier, which is an acceptable shortening.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3450 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3450 tokens, model takes 4096 - not sent
-viral: caption - திருப்பூர் மாநகராட்சி கொசுப்புழு ஒழிப்புப் பணியாளர்களுக்கு நிர்ணய சம்பளம் கோரிக்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/allam-2-7b: groq allam-2-7b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' fo
-ok anthropic/claude-haiku-5-5
-hl1 shortened at a natural break: 'மெட்ராத்தியில் விவசாயிகள் விழிப்புணர்வு கூட்டம்' -> 'மெட்ராத்தியில் விழிப்புணர்வு கூட்டம்'
-hl2 shortened at a natural break: 'காளான், இயற்கை வேளாண்மை பயிற்சி' -> 'காளான் வேளாண்மை பயிற்சி'
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 83 words; need 50-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_genera
-proofread skipped: no free model answered: groq openai/gpt-oss-20b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_validate_failed","failed_generation":""}}
-
-viral: caption - மடத்துக்குளம் அருகே மெட்ராத்தியில் விவசாயிகள் தின விழிப்புணர்வு கூட்டம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
-picture library: the private copy is used
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-library check: tn_council_tax_01.jpg 35, tn_fever_dengue_01.jpg 30, tn_petition_grievance_01.jpg 30
-image match: False The image shows a formal indoor meeting or press conference with officials seated at a table and a flag in the backgroun
-fail groq/allam-2-7b: groq allam-2-7b 429: {"error":{"message":"Rate limit reached for model `allam-2-7b` in organization `org_01m7a2v9kzesta8
-switching away from groq/allam-2-7b for 3 min
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok anthropic/claude-haiku-5-5
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-20b: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20b` in organization `org_
-too large for groq/openai/gpt-oss-20b - skipped for 30 min
-free models unavailable: no free model answered: groq openai/gpt-oss-20b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-20
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 74 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-image match: True The photo shows a meeting in an indoor hall where a speaker is addressing attendees, including municipal corporation wor
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-every free model is paused - waiting 157 s
-image match: False The image shows a document titled 'RESOLLLUTION' on a desk with a microphone and a pitcher, unrelated to Tirupur Corpora
-image match: False the photo shows a desk with documents, a kettle, and a glass, unrelated to the news story about Tirupur Corporation work
-image match: False The image shows a large group of people seated in a hall during a meeting or assembly with a flag in the background, but
-image match: False The image shows a conference or meeting with a flag in the background and men sitting in rows listening, which does not 
-images made: 3 for 'Tirupur Corporation mosquito larvae work'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1638","first":"RN-1114"}
-posting job started at once
-writing [N]: காகிதத்தில் பள்ளி; காத்திருப்பில் மாணவியர்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: every model is paused (gemini/gemini-3-flash-preview 21554s, gemini/gemini-3.6-flash 21489s, gem
-image match: False The image shows a meeting with an educational poster about earth/farming, but the location and specific event context ca
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 shortened at a natural break: 'திருப்பூர் மாநகராட்சி: 7 கட்டடங்களுக்கு நோட்டீஸ்' -> 'திருப்பூர் 7 கட்டடங்களுக்கு நோட்டீஸ்'
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
+  reel_script has numbers without their meaning (7, 8, 11, 28); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+ok gemini/gemini-3-flash-preview (9s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
   reel_script has 85 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-image match: True The image shows a group of farmers and women attending an awareness meeting with an educational poster on display, match
-carousel news: one wide picture made for 'Awareness meeting for farmers on Farmers'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1638","first":"RN-1115"}
-ok anthropic/claude-haiku-5-5
-hl2 shortened at a natural break: 'கட்டுமானம் இன்னும் தொடங்கவில்லை' -> 'கட்டுமானம் தொடங்கவில்லை'
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 82 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-every free model is paused - waiting 101 s
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3206 tokens, model takes 4096 - not sent
-free fact-check unavailable, using Claude: no free model answered: groq allam-2-7b: prompt ~3206 tokens, model takes 4096 - not sent
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: every model is paused (gemini/gemini-3-flash-preview 21425s, gemini/gemini-3.6-flash 21359s, gemini/gemini-3.5-flash 21359s, groq/openai/gpt-oss-120b 1562s, groq/qwen/qwen3.8-27b 1562s, groq/openai/gpt-oss-20b 1625s) - tried again in the next round
-viral: caption - திருப்பூர் வடக்கில் பெண்கள் மேல்நிலைப் பள்ளி: கட்டுமானம் தொடங்கவில்லை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The reel_script and slides_spec say the price cut applies to 'Tirupur district' broadly, while the article attributes the market details to specific markets; this is minor, but the headline's 'Tirupur district' is consistent with the article, so no issue there.
-  The reel_script states that the onion arrival is at 'Tirupur, Palladam, Avinashi' markets and that the stock comes 'from other states' - consistent with the article, so this is not a problem.
-  The reel_script omits the article's note that second- and third-grade onions also sell at no less than Rs.100 per kg, which is an important price fact linked to the demand shift.
-  The reel_script and caption say the 'Rs.140' small onion price is current, while the article says it has been at Rs.140 for about one and a half months; the draft's 'தொடர்ந்து உயர்ந்து வருகிறது' (keeps rising) is not stated in the article, which describes the price as stable at Rs.140 for that period, so this is an invented/incorrect trend claim.
-  The slides_spec line 'சின்ன வெங்காய விலை தொடர்ந்து உயர்ந்து வருகிறது' repeats the same unsupported claim that the small onion price is continuously rising, which differs from the article's description of a steady Rs.140 price over a month and a half.
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The reel_script and slides_spec say the price cut applies to 'Tirupur district' broadly, while the article attributes the market details to specific markets; this is minor, but the headline's 'Tirupur district' is consistent with the article, so no issue there.
-  fact-check: The reel_script states that the onion arrival is at 'Tirupur, Palladam, Avinashi' markets and that the stock comes 'from other states' - consistent with the article, so this is not a problem.
-  fact-check: The reel_script omits the article's note that second- and third-grade onions also sell at no less than Rs.100 per kg, which is an important price fact linked to the demand shift.
-  fact-check: The reel_script and caption say the 'Rs.140' small onion price is current, while the article says it has been at Rs.140 for about one and a half months; the draft's 'தொடர்ந்து உயர்ந்து வருகிறது' (keeps rising) is not stated in the article, which describes the price as stable at Rs.140 for that period, so this is an invented/incorrect trend claim.
-  fact-check: The slides_spec line 'சின்ன வெங்காய விலை தொடர்ந்து உயர்ந்து வருகிறது' repeats the same unsupported claim that the small onion price is continuously rising, which differs from the article's description of a steady Rs.140 price over a month and a half.
-ok anthropic/claude-haiku-5-5
-image match: False The image shows students standing near a road watching buses, not a school construction site or news report related to T
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 81 words; need 58-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-skip groq/allam-2-7b: groq allam-2-7b: prompt ~3265 tokens, model takes 4096 - not sent
-proofread skipped: no free model answered: groq allam-2-7b: prompt ~3265 tokens, model takes 4096 - not sent
-viral: caption - திருப்பூர் மாவட்டத்தில் பெரிய வெங்காயம் விலை கிலோவுக்கு ரூ.20 வரை குறைந்தது
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-image match: False The image shows three students with backpacks looking at an unpaved road or construction site with vehicles in the backg
-carousel news: one wide picture made for 'Girls' higher secondary school announced'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1640","first":"RN-1116"}
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-library check: mhs_onion_stock_1.jpg 95, tn_auction_market_01.jpg 60, tn_vegetable_price_01.jpg 40
-image match: True The image shows a large quantity of red onions at a market setting, likely in India, which aligns with news about onion 
-image match: False The image shows a bustling local market with various produce like tomatoes and grains, but it cannot verify specific oni
-image match: False The image shows a bustling outdoor market with sacks of produce like onions and tomatoes, but it does not specifically d
-images made: 3 for 'Big onion prices drop up to Rs.20 per kg'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-1641","first":"RN-1117"}
+  caption needs 5 hashtags (Instagram max), has 6
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('புறவழிச்சாலையில் அதிகரிக்கும் விபத்து முன்னெச்சரிக்கை நடவடிக்கை தேவை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+ok gemini/gemini-3.6-flash (25s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  hl1 is 48 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (1 problems)
+  hl2 is 33 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+viral: caption - திருப்பூரில் கோடையில் குடிநீர் தட்டுப்பாடு வருமா? பில்லூர் அணையில் அதிகாரிகள் ஆய
+ok gemini/gemini-3.1-flash-lite (1s)
+picture library: the private copy is used
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+library check: lib_water_pots_queue_1.jpg 65, tn_dam_level_01.jpg 80, tn_drinking_water_01.jpg 50
+library check, gemini-3.5-flash-lite: RuntimeError 503
+opening check: th_water_1.jpg 85, th_water_2.jpg 88, th_water_3.jpg 45, th_water_4.jpg 90
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok gemini/gemini-3.1-flash-lite (0s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  reel_script has numbers without their meaning (7, 8, 11, 28); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 5229, cached 0, cache write 0, out 633)
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 2 problems
+  reel_script has 76 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script has numbers without their meaning (7, 8, 11, 28); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - திருப்பூர் மாநகராட்சியில் அனுமதியற்ற 7 கட்டடங்களுக்கு நோட்டீஸ்: ஒரு கட்டடத்திற்க
+image match: False The image shows a large concrete dam with water level markers, but it does not show any Tirupur Corporation officials in
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok gemini/gemini-3.1-flash-lite (2s)
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok gemini/gemini-3.1-flash-lite (3s)
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  reel_script has 53 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('புறவழிச்சாலையில் அதிகரிக்கும் விபத்து முன்னெச்சரிக்கை நடவடிக்கை தேவை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 4472, cached 0, cache write 0, out 1550)
+claude repair 1 anthropic/claude-haiku-5-5: 2 -> 1 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('புறவழிச்சாலையில் அதிகரிக்கும் விபத்து முன்னெச்சரிக்கை நடவடிக்கை தேவை') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - பல்லடம் புறவழிச்சாலையில் தொடரும் விபத்துகள்: ரூ.54 கோடி பணிகள் இன்னும் முடியவில்
+second try not made for 'Tirupur Corporation officials inspect Pi' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok gemini/gemini-3.1-flash-lite (5s)
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The photo shows a man looking at the Pillur dam, but there is no evidence of Tirupur Corporation officials conducting an
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Tirupur Corporation officials inspect Pi' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Tirupur Corporation officials inspect Pi'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2040","first":"RN-1118"}
+posting job started at once
+library check: nothing fits
+opening check: th_accident_1.jpg 95, th_accident_2.jpg 85, th_accident_3.jpg 70, th_accident_4.jpg 90, th_accident_5.jpg 80, th_accident_6.jpg 94, th_accident_7.jpg 85, th_accident_8.jpg 90
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows a close-up of a traffic light pole on a dusty roadside under construction, but it does not provide enoug
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Accidents rise on Palladam bypass road a' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows a large construction site with cranes and multi-lane roads, which does not depict the specific Indian to
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Accidents rise on Palladam bypass road a' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Accidents rise on Palladam bypass road a'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2041","first":"RN-1119"}
+library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
+library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
+library check, gemini-3.6-flash: RuntimeError 429
+library check, gemini-3.5-flash: ReadTimeout HTTPSConnectionPool(host='generativelang
+library check: nothing fits
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows a man holding documents in front of an under-construction building, but there is no contextual text or d
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Tirupur Corporation issues notices to 7 ' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: True The image shows a government notice regarding unauthorized construction posted on a shuttered building, which aligns wit
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows a street scene in an Asian country, possibly Bangladesh, with commercial buildings and pedestrians, whic
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Tirupur Corporation issues notices to 7 ' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Tirupur Corporation issues notices to 7 '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261227-2044","first":"RN-1120"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/new-technological-research-a-revival-for-the-knitwear-industry/4413969
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/startup-article-next-trip-to-coimbatore-tirupur/4413710
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/school-on-paper-students-in-waiting/4414317
-manual link added: https://www.dinamalar.com/news/kalvimalar-news/school-exists-only-on-paper-girl-students-left-waiting/84799
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/will-mosquito-repellents-get-fixed-salaries/4414259
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/farmers-day-awareness-meet/4414648
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/26/வரத்து-அதிகரிப்பால்-பெரிய-வெங்காயம்-விலை-சரிவு
-candidate filter: collected=7
-to write: 7 Tirupur district candidates (max 4 stories)
-round: top 4 of 7 candidates
-candidates waiting: 7 Tirupur; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-news/foreigner-not-to-stay-illegally-in-tiruppur-says-centre/4414917
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/weed-tourism-in-thirumoorthimalai-lack-of-facilities/4414834
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/villagers-don-t-want-factory-that-affects-crop-land-kharar/4415053
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/will-there-be-a-drinking-water-interruption-in-the-summer/4415050
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/notice-for-unapproved-buildings-municipal-corporation-officials-activate/4415052
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/increasing-number-of-accidents-on-the-bypass-requires-precautionary-measures/4414937
+candidate filter: collected=6
+to write: 6 Tirupur district candidates (max 3 stories)
+round: top 3 of 6 candidates
+candidates waiting: 6 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
 posting job started at once
-try (N) manual=True: https://www.dinamalar.com/news/kalvimalar-news/school-exists
-carousel news (low-interest): wide picture for 'Awareness meeting for farmers on Farmers'
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
-carousel news (low-interest): wide picture for 'Girls' higher secondary school announced'
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 13})
-candidate loop ended: left 3, tried={'N': 4}, done={'N': 4}, time left 75 min
-filed: 4 Tirupur district stories (target 4), reels only
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 7})
+candidate loop ended: left 3, tried={'N': 3}, done={'N': 3}, time left 73 min
+filed: 3 Tirupur district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":1,"updated":6} 
-stories: 4
+All News sheet: {"ok":true,"added":6,"updated":0} 
+stories: 3
