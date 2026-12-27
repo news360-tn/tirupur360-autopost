@@ -90,6 +90,19 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-27 | `f6083c3` | Fact-check: the article's day words, home towns and day numbers no longer hold right news |
+| 2026-12-27 | `76aaab9` | stories shared / Instagram pause |
+| 2026-12-27 | `2065f95` | stories shared / Instagram pause |
+| 2026-12-27 | `db5a6ba` | facebook RN-1117 |
+| 2026-12-27 | `cc21989` | posted RN-1117 |
+| 2026-12-27 | `a92ce8f` | stories shared / Instagram pause |
+| 2026-12-27 | `50c85e4` | autofix: corrected held news |
+| 2026-12-27 | `e7c18b2` | powercut: notices written |
+| 2026-12-27 | `49256f1` | stories shared / Instagram pause |
+| 2026-12-27 | `b9bc642` | autofix: corrected held news |
+| 2026-12-27 | `be8b4e7` | facebook RN-1111 |
+| 2026-12-27 | `297ad1d` | posted RN-1111 |
+| 2026-12-27 | `10f75b6` | stories shared / Instagram pause |
 | 2026-12-27 | `bb2707f` | Rasipalan and gold rate: not on Madurai, Ranipet, Kallakurichi yet |
 | 2026-12-27 | `3368771` | stories shared / Instagram pause |
 | 2026-12-27 | `dbabfe3` | stories shared / Instagram pause |
@@ -107,17 +120,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-27 | `e09b597` | stories shared / Instagram pause |
 | 2026-12-27 | `f09ab6f` | powercut: notices written |
 | 2026-12-27 | `15b11fe` | facebook RN-1114 |
-| 2026-12-27 | `d1116d5` | posted RN-1114 |
-| 2026-12-27 | `adcc075` | stories shared / Instagram pause |
-| 2026-12-27 | `1a5cd81` | facebook RN-1109 |
-| 2026-12-27 | `16481c1` | posted RN-1109 |
-| 2026-12-27 | `1c0e693` | stories shared / Instagram pause |
-| 2026-12-27 | `9404625` | stories shared / Instagram pause |
-| 2026-12-27 | `d1e70a9` | stories shared / Instagram pause |
-| 2026-12-27 | `e09d824` | powercut: notices written |
-| 2026-12-27 | `124888b` | stories shared / Instagram pause |
-| 2026-12-27 | `b7825d3` | autofix: corrected held news |
-| 2026-12-27 | `7cc35fa` | stories shared / Instagram pause |
-| 2026-12-27 | `dbf30ce` | stories shared / Instagram pause |
-| 2026-12-27 | `27d5d5a` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
