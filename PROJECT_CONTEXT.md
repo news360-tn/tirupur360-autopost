@@ -88,34 +88,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-26 | `5a70c20` | Rasipalan and gold reels: bigger words, the panchangam times side by side, the gold rates on screen from the first frame |
-| 2026-12-26 | `f09adb3` | stories shared / Instagram pause |
-| 2026-12-26 | `a381569` | stories shared / Instagram pause |
-| 2026-12-26 | `0843342` | powercut: notices written |
-| 2026-12-26 | `735ab0d` | stories shared / Instagram pause |
-| 2026-12-26 | `e03cb0f` | stories shared / Instagram pause |
-| 2026-12-26 | `a23df38` | First comment and end card: 'news video link' instead of 'Reel link' |
-| 2026-12-26 | `6259139` | stories shared / Instagram pause |
-| 2026-12-26 | `77fbbad` | autofix: corrected held news |
-| 2026-12-26 | `a1c2f62` | Rasipalan: whole sentences only, one lucky list for cover, voice and caption, cards inside the mat, long names fit; Pudukottai notice page address |
-| 2026-12-26 | `e9cfc93` | stories shared / Instagram pause |
-| 2026-12-26 | `8402e26` | stories shared / Instagram pause |
-| 2026-12-26 | `5a61b9d` | End card: no condolence line on the release or bail of an accused person |
-| 2026-12-26 | `7104d65` | facebook RN-1097 |
-| 2026-12-26 | `4eb9b1a` | posted RN-1097 |
-| 2026-12-26 | `4d61469` | Picture library: the picking job has the key of the private copy too |
-| 2026-12-26 | `50ceb7c` | powercut: notices written |
-| 2026-12-26 | `027952e` | stories shared / Instagram pause |
-| 2026-12-26 | `400ee0d` | pick: written and posted |
-| 2026-12-26 | `0b65e42` | pick: picked news saved |
-| 2026-12-26 | `8125a40` | stories shared / Instagram pause |
-| 2026-12-26 | `b513d96` | stories shared / Instagram pause |
-| 2026-12-26 | `4228363` | pick: picked news saved |
-| 2026-12-26 | `87e9116` | pick: list sent |
-| 2026-12-26 | `0ec4105` | stories shared / Instagram pause |
-| 2026-12-26 | `78962a0` | stories shared / Instagram pause |
-| 2026-12-26 | `727431e` | stories shared / Instagram pause |
-| 2026-12-26 | `72f3a44` | stories shared / Instagram pause |
-| 2026-12-26 | `4122c2a` | powercut: notices written |
-| 2026-12-26 | `93e79df` | stories shared / Instagram pause |
+| 2026-12-27 | `96b5d7f` | Fewer paid AI calls for power cuts, same checks |
+| 2026-12-27 | `f55216c` | facebook RN-1106 |
+| 2026-12-27 | `3c8131e` | posted RN-1106 |
+| 2026-12-27 | `dba5c71` | facebook RN-1110 |
+| 2026-12-27 | `25b57d5` | posted RN-1110 |
+| 2026-12-27 | `0d96302` | stories shared / Instagram pause |
+| 2026-12-27 | `0b355dd` | pick: written and posted |
+| 2026-12-27 | `b1bbfbb` | facebook RN-1105 |
+| 2026-12-27 | `2b01c20` | posted RN-1105 |
+| 2026-12-27 | `9ac9a66` | pick: picked news saved |
+| 2026-12-27 | `466f450` | powercut: notices written |
+| 2026-12-27 | `67fab2d` | stories shared / Instagram pause |
+| 2026-12-27 | `a6aa55b` | autofix: corrected held news |
+| 2026-12-27 | `1a7ded4` | pick: picked news saved |
+| 2026-12-27 | `419d215` | pick: list sent |
+| 2026-12-27 | `4c165ff` | stories shared / Instagram pause |
+| 2026-12-27 | `e444266` | stories shared / Instagram pause |
+| 2026-12-27 | `09f84c4` | stories shared / Instagram pause |
+| 2026-12-27 | `151c3c7` | stories shared / Instagram pause |
+| 2026-12-27 | `2298184` | powercut: notices written |
+| 2026-12-27 | `0c66af0` | stories shared / Instagram pause |
+| 2026-12-27 | `86b9d6a` | stories shared / Instagram pause |
+| 2026-12-27 | `35e50f4` | stories shared / Instagram pause |
+| 2026-12-27 | `e6669c8` | stories shared / Instagram pause |
+| 2026-12-27 | `7f93d20` | stories shared / Instagram pause |
+| 2026-12-27 | `0d9729a` | autofix: corrected held news |
+| 2026-12-27 | `12ac6bc` | stories shared / Instagram pause |
+| 2026-12-27 | `44b1d6c` | powercut: notices written |
+| 2026-12-27 | `95be73c` | stories shared / Instagram pause |
+| 2026-12-27 | `0fdb5bb` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
