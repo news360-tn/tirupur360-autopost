@@ -1,9 +1,7 @@
-writing [N]: கணியூர் ஸ்ரீ ஐயப்ப சுவாமி கோவிலில் 108 சங்காபிேஷகம்
-writing [N]: வெளிநாட்டவர் சட்டவிரோதமாக தங்கக் கூடாது மத்திய அரசு அறிவிப்ப
+writing [N]: 12 ஜோதிர்லிங்கம் தரிசனம்: லிங்கத் திருமேனிக்கு அபிேஷகம் செய்
+writing [N]: ரயில்வே ஸ்டேஷனில் மேற்கூரை இல்லாமல் சிரமம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-writing [N]: முதியோர் காப்பீடு திட்ட சிறப்பு பதிவு முகாம்
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -16,16 +14,6 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -41,154 +29,175 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
+writing [N]: சரண் மெடிக்கல் சென்டரில் இலவச மருத்துவ முகாம்
 ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (3s)
 attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('மாலை, 3:00 மணிக்கு, செண்டை மேளம் முழங்க, குதிரை வாகனத்தில் ஸ'); 5 ('நேற்று காலை, 5:15 மணிக்கு, நடை திறப்பு, காலை, 8:30 மணிக்கு, '); 15 ('நேற்று காலை, 5:15 மணிக்கு, நடை திறப்பு, காலை, 8:30 மணிக்கு, ')
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-attempt 1 gemini/gemini-3.1-flash-lite: 0 problems
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The reel_script and slides_spec incorrectly state that the 108 Sangabhishekam took place on December 26; the article states it took place 'yesterday' (December 27).
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  fact-check: The reel_script and slides_spec incorrectly state that the 108 Sangabhishekam took place on December 26; the article states it took place 'yesterday' (December 27).
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: voice send line, caption - அவிநாசியில் முதியோர் காப்பீட்டுத் திட்ட சிறப்பு முகாம்: 500 பேர் பதிவு
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 27 ('ரோடு, போயம்பாளையம் பஸ் ஸ்டாப் அருகில் உள்ள ஸ்ரீ சரண் மெடிக்க')
+  copied sentences: the caption repeats 20 words in a row of the article - tell the same facts in your own short sentences
 ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3-flash-preview (8s)
-attempt 1 gemini/gemini-3-flash-preview: 3 problems
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 78 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 50 ('விதிமுறைகளை மீறி சட்டவிரோத குடியேறிகளுக்கு வேலைவாய்ப்பு, தங்')
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+ok gemini/gemini-3-flash-preview (7s)
 ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (1 problems)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 27 ('ரோடு, போயம்பாளையம் பஸ் ஸ்டாப் அருகில் உள்ள ஸ்ரீ சரண் மெடிக்க')
+viral: voice send line, caption - திருப்பூர் போயம்பாளையத்தில் இலவச மருத்துவ முகாம்: டிசம்பர் 31 வரை ஆலோசனை
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+attempt 1 gemini/gemini-3-flash-preview: 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
 imagegen (wide): cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-ok gemini/gemini-3.1-flash-lite (1s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The reel_script and caption incorrectly state that the 108 Sangabhishekam and the 5:15 AM/8:30 AM events happened on December 26. According to the article, these events happened 'நேற்று' (December 26 is the day before the article, so 'நேற்று' refers to December 26, but the article distinguishes the events of the 26th from the events of 'நேற்று'). The article states the 26th was for Ganapathi Homam and Arattu, while 'நேற்று' (December 27) was for the Sangabhishekam.
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  fact-check: The reel_script and caption incorrectly state that the 108 Sangabhishekam and the 5:15 AM/8:30 AM events happened on December 26. According to the article, these events happened 'நேற்று' (December 26 is the day before the article, so 'நேற்று' refers to December 26, but the article distinguishes the events of the 26th from the events of 'நேற்று'). The article states the 26th was for Ganapathi Homam and Arattu, while 'நேற்று' (December 27) was for the Sangabhishekam.
+ok gemini/gemini-3.1-flash-lite (2s)
 imagegen (wide): pollinations 402
 imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
-  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 50 ('விதிமுறைகளை மீறி சட்டவிரோத குடியேறிகளுக்கு வேலைவாய்ப்பு, தங்')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-image match: True The image shows a large indoor registration camp setting with many elderly attendees and computers, matching the event o
-ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 4068, cached 0, cache write 0, out 1622)
-claude repair 1 anthropic/claude-haiku-5-5: 2 -> 1 problems
-  reel_script has 86 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-carousel news: one wide picture made for 'Special registration camp for elderly in'
-ok gemini/gemini-3.1-flash-lite (6s)
-repair 2 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
-  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-hl2 shortened at a natural break: 'சட்டவிரோத குடியேறிகளுக்குத் தடை' -> 'சட்டவிரோத தடை'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0414","first":"RN-1126"}
-posting job started at once
-ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 4972, cached 0, cache write 0, out 1243)
-claude repair 1 anthropic/claude-haiku-5-5: 2 -> 2 problems
-  reel_script has 44 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 50 ('விதிமுறைகளை மீறி சட்டவிரோத குடியேறிகளுக்கு வேலைவாய்ப்பு, தங்')
-writing [N]: காங்கயம் இன மாடுகள் ரூ.16 லட்சத்துக்கு விற்பனை
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: caption - மடத்துக்குளம் கணியூர் ஸ்ரீ ஐயப்பன் கோவிலில் 108 சங்காபிஷேக பூஜை: ஏராளமான பக்தர்க
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread rejected (3 problems)
-  slide 2 title longer than 18 characters
-  reel_script has 74 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 50 ('விதிமுறைகளை மீறி சட்டவிரோத குடியேறிகளுக்கு வேலைவாய்ப்பு, தங்')
-viral: caption - திருப்பூரில் சட்டவிரோத குடியேறிகளுக்கு வேலை, தங்குமிடம் கொடுத்தால் ரூ.50,000 அபர
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (2s)
-picture library: the private copy is used
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  hl2 is 32 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): திருப்பூர் ('திருப்பூர்: காங்கயம் இன மாடுகளுக்கான சந்தை, ஞாயிறு தோறும் கா'); 20 ('மாடுகள் 20 ஆயிரம் ரூபாய் முதல், 99 ஆயிரம் ரூபாய் வரை விற்றன.'); 99 ('மாடுகள் 20 ஆயிரம் ரூபாய் முதல், 99 ஆயிரம் ரூபாய் வரை விற்றன.'); 12 ('கிடாரி கன்று, 12 ஆயிரம் முதல் 40 ஆயிரம் வரை விற்றது.'); 40 ('கிடாரி கன்று, 12 ஆயிரம் முதல் 40 ஆயிரம் வரை விற்றது.')
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 shortened at a natural break: 'ரூ.16 லட்சத்துக்கு 36 கால்நடைகள்' -> 'ரூ.16 லட்சத்துக்கு 36'
-ok gemini/gemini-3.1-flash-lite (2s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - உடுமலை ரயில் நிலையத்தில் மேற்கூரை இல்லை: வெயிலில் தவிக்கும் பயணிகள்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 ok gemini/gemini-3.1-flash-lite (2s)
+image match: False The image shows a doctor standing in a clinic or waiting room talking to patients, but there is no specific visual evide
+imagegen (wide): pollinations 402
+imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second wide try not made for 'Free medical camp at Sri Saran Medical C' (the first one is used): no wide picture made: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This
+carousel news: one wide picture made for 'Free medical camp at Sri Saran Medical C'
+ok gemini/gemini-3.1-flash-lite (19s)
+attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
+  hl2 is 33 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  copied sentences: the caption repeats 14 words in a row of the article - tell the same facts in your own short sentences
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0800","first":"RN-1132"}
+ok gemini/gemini-3.1-flash-lite (2s)
+posting job started at once
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
+picture library: the private copy is used
+writing [N]: கொசுத் தொல்லை தாங்க முடியல... தெருவிளக்கு எரியல!
+library check: lib_train_platform_1.jpg 85, mhs_train_inside_1.jpg 65, lib_railway_station_small_1.jpg 80, tn_special_train_01.jpg 50
+library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
+ok gemini/gemini-3.1-flash-lite (6s)
 proofread rejected (1 problems)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('மாடுகள் 20 ஆயிரம் ரூபாய் முதல், 99 ஆயிரம் ரூபாய் வரை விற்றன.'); 99 ('மாடுகள் 20 ஆயிரம் ரூபாய் முதல், 99 ஆயிரம் ரூபாய் வரை விற்றன.'); 12 ('கிடாரி கன்று, 12 ஆயிரம் முதல் 40 ஆயிரம் வரை விற்றது.'); 40 ('கிடாரி கன்று, 12 ஆயிரம் முதல் 40 ஆயிரம் வரை விற்றது.')
-viral: caption - காங்கயம் சந்தையில் 36 காங்கயம் இன மாடுகள் ரூ.16 லட்சத்துக்கு விற்பனை
-library check: lib_ayyappa_devotees_1.jpg 95, tn_ayyappa_01.jpg 95, tn_hill_pepper_coffee_01.jpg 20, tn_temple_01.jpg 90
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - திருப்பூர் புதூர் பிரிவில் 12 ஜோதிர்லிங்க தரிசனம்: ஆயிரக்கணக்கான பக்தர்கள் பங்கே
+ok gemini/gemini-3.1-flash-lite (7s)
+attempt 1 gemini/gemini-3.1-flash-lite: 4 problems
+  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 53 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  numbers not found in the article: 6
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): அவிநாசி ('அவிநாசி அருகே தேவராயன்பாளையத்தில் மயானத்துக்கு சொந்தமான இடம்')
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (4s)
+hl2 shortened at a natural break: 'அதிகரிக்கும் குடிமைப் பாதிப்புகள்' -> 'அதிகரிக்கும் பாதிப்புகள்'
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
+  reel_script has 78 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  reel_script has 51 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+library check, gemini-3.1-flash-lite: ReadTimeout HTTPSConnectionPool(host='generativelang
+library check, gemini-3.6-flash: RuntimeError 429
+library check, gemini-3.5-flash: RuntimeError 429
+opening check: nothing fits
 imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok gemini/gemini-3.1-flash-lite (15s)
-image match: False The image depicts a generic temple scene with a central deity and devotees, but it does not show the specific '108 Sanga
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for '108 Sangabhishekam ritual held at Kaniyu' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for '108 Sangabhishekam ritual held at Kaniyu'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0416","first":"RN-1127"}
-imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-writing [N]: சக் ஷம் அமைப்பு சார்பில் செயற்கை அவயம் வழங்கல்
-image match: False The image shows a large cattle market scene with various breeds of cattle and multiple people, but it cannot be verified
-imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second wide try not made for '36 Kangeyam breed cattle sold for Rs. 16' (the first one is used): no wide picture made: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This
-carousel news: one wide picture made for '36 Kangeyam breed cattle sold for Rs. 16'
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 4915, cached 0, cache write 0, out 390)
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
+  reel_script has 42 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
-  copied sentences: the caption repeats 16 words in a row of the article - tell the same facts in your own short sentences
+proofread rejected (3 problems)
+  hl2 is 33 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  slide 1 title longer than 18 characters
+  reel_script has 81 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+viral: caption - திருப்பூரில் ஆக்கிரமிப்பு, கழிவுநீர் தேக்கம், தெருவிளக்கு எரியாததால் மக்கள் அவதி
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok gemini/gemini-3.1-flash-lite (2s)
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The photo clearly shows extensive platform roofing above the waiting passengers, contradicting the news story about a la
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Lack of platform roofing at Udumalaipett' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The photo clearly shows a station platform with an extensive roof covering.
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Lack of platform roofing at Udumalaipett' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image clearly shows extensive platform roofing at the railway station, contradicting the news story about a lack of 
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Lack of platform roofing at Udumalaipett' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Lack of platform roofing at Udumalaipett'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0802","first":"RN-1133"}
+writing [N]: தளி ரோடு பஸ் ஸ்டாப்பில் நெரிசல் போக்குவரத்து ஸ்தம்பிப்பு
+library check: lib_open_drain_2.jpg 95, tn_garbage_01.jpg 65, tn_sewage_01.jpg 80
+ok gemini/gemini-3.1-flash-lite (4s)
+attempt 1 gemini/gemini-3.1-flash-lite: 4 problems
+  slide 1 line 1 is cut off mid-phrase ('டு நூலகம் பஸ் ஸ்டாப்') - write a complete short phrase
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('தளி ரோடு பஸ் ஸ்டாப்பில் நெரிசல் போக்குவரத்து ஸ்தம்பிப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('ி ரோடு நூலகம் பஸ் ஸ்டாப்') - rewrite so it does not happen again
 ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
+  slide 1 line 1 is cut off mid-phrase ('டு நூலகம் பஸ் ஸ்டாப்') - write a complete short phrase
+  known issue card_cut_mid_phrase: card cut off mid-phrase ('ி ரோடு நூலகம் பஸ் ஸ்டாப்') - rewrite so it does not happen again
+ok gemini/gemini-3.1-flash-lite (1s)
+repair not done: the repair changed nothing
+ok anthropic/claude-haiku-5-5 (paid call 2 of this run: in 3910, cached 0, cache write 0, out 506)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0416","first":"RN-1128"}
-library check: nothing fits
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
+claude repair 1 anthropic/claude-haiku-5-5: 2 -> 0 problems
+opening check: th_civic_2.jpg 88, th_civic_3.jpg 82, th_civic_4.jpg 79, th_civic_1.jpg 85
 ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - திருப்பூரில் 23 பயனாளிகளுக்கு ரூ.1.77 லட்சம் மதிப்பிலான செயற்கை அவயங்கள் வழங்கல்
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
+proofread rejected (3 problems)
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('தளி ரோடு பஸ் ஸ்டாப்பில் நெரிசல் போக்குவரத்து ஸ்தம்பிப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: voice send line, caption - உடுமலை தளி ரோடு பஸ் ஸ்டாப்பில் போக்குவரத்து நெரிசல்: வாகன ஓட்டிகள் அவதி
 ok gemini/gemini-3.1-flash-lite (2s)
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The image shows a garment factory or textile workshop with workers, not a political announcement or legal event related 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -197,7 +206,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-second try not made for 'Central Government announces ₹50,000 pen' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+image match: False The image shows a street in India with functional streetlights on concrete bases, not matching the specific news story a
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -206,7 +215,10 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: False The image shows a passport and documents on a desk in what appears to be an office or print shop, not a news event relat
+second try not made for 'Residents in Tirupur face issues with en' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Residents in Tirupur face issues with en'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0803","first":"RN-1134"}
+library check: tn_temple_01.jpg 75
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -215,7 +227,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-second try not made for 'Central Government announces ₹50,000 pen' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+image match: False The image shows a large crowd gathered for a Hindu religious event featuring an ornate chariot with a deity (likely Lord
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -224,7 +236,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: False The image shows a building with stored bags and people standing outside, not related to any central government penalty a
+second try not made for '12 Jyotirlinga Darshan in Tirupur: Thous' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -233,41 +245,127 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-second try not made for 'Central Government announces ₹50,000 pen' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for 'Central Government announces ₹50,000 pen'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0418","first":"RN-1129"}
-imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+image match: False The image shows a religious setup with brass urns and horse statues in the background, not thousands of devotees partici
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-writing [N]: திருமூர்த்திமலையில் களை கட்டிய சுற்றுலா: வசதிகள் இல்லாமல் பா
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  hl1 is 43 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): திருப்பூர் ('தற்போது குறைவான பஸ்களே இருப்பதால், திருப்பூர், கோவை உள்ளிட்ட')
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for '12 Jyotirlinga Darshan in Tirupur: Thous' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: True The image depicts a massive gathering of devotees participating in a ritual surrounding a glowing golden shrine, which a
+images made: 3 for '12 Jyotirlinga Darshan in Tirupur: Thous'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0804","first":"RN-1135"}
+writing [N]: ரைஸ் மில்லில் பணம் திருடிய வாலிபர் கைது
+library check: lib_traffic_jam_1.jpg 85, tn_traffic_01.jpg 75
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+opening check: th_road_1.jpg 25, th_road_3.jpg 85, th_road_4.jpg 78
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+switching away from gemini/gemini-3.1-flash-lite for 1 min
+ok gemini/gemini-3.5-flash-lite (3s)
+attempt 1 gemini/gemini-3.5-flash-lite: 3 problems
+  reel_script leaves out the headline's key number(s) 000, 26000 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  reel_script has 75 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'குண்டடம்', e.g. 'குண்டடம்: ...' or 'குண்டடம்-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3.5-flash-lite (1s)
+hl1 shortened at a natural break: 'குண்டடம்: ரைஸ் மில்லில் திருடிய வாலிபர் கைது' -> 'குண்டடம்: ரைஸ் மில்லில் வாலிபர் கைது'
+repair 1 gemini/gemini-3.5-flash-lite: 3 -> 1 problems
+  reel_script leaves out the headline's key number(s) 000, 26000 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+ok gemini/gemini-3.5-flash-lite (0s)
+repair 2 gemini/gemini-3.5-flash-lite: 1 -> 2 problems
+  reel_script leaves out the headline's key number(s) 000, 26000 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  reel_script has 44 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok anthropic/claude-haiku-5-5 (paid call 3 of this run: in 2998, cached 0, cache write 0, out 384)
+ok gemini/gemini-3.5-flash-lite (0s)
+factcheck by gemini/gemini-3.5-flash-lite: 0 problems
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 0 problems
+ok gemini/gemini-3.5-flash-lite (1s)
+ok gemini/gemini-3.5-flash-lite (0s)
+factcheck by gemini/gemini-3.5-flash-lite: 0 problems
+proofread by gemini/gemini-3.5-flash-lite: 0 problems
+viral: voice send line, caption - தாராபுரம் குண்டடம் ரைஸ் மில்லில் ரூ.26 ஆயிரம் திருடிய வாலிபர் கைது: பதுங்கியிருந
+image match: False The image shows a bus on a street with some motorcycles and pedestrians, but there is no specific visual evidence of hea
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok gemini/gemini-3.5-flash-lite (2s)
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Traffic congestion at Thali Road bus sto' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image match: False The image shows a crowded road with buses and cars, but there is no specific visual evidence confirming the location is 
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+second try not made for 'Traffic congestion at Thali Road bus sto' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Traffic congestion at Thali Road bus sto'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0806","first":"RN-1136"}
+writing [N]: பாதை ஆக்கிரமிப்பை அகற்றக்கோரி தொடர் உண்ணாவிரத போராட்டம்
+ok gemini/gemini-3.5-flash-lite (2s)
+attempt 1 gemini/gemini-3.5-flash-lite: 2 problems
+  hl2 is 34 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 96 words; need 51-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok gemini/gemini-3.1-flash-lite (1s)
-hl1 shortened at a natural break: 'திருமூர்த்திமலையில் சுற்றுலாப் பயணிகள் அவதி' -> 'திருமூர்த்திமலையில் பயணிகள் அவதி'
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-image match: True The image shows people gathered around a table displaying artificial limbs, which aligns with the news story about artif
+hl2 shortened at a natural break: 'ஆக்கிரமிப்பை அகற்றக் கோரிக்கை' -> 'ஆக்கிரமிப்பை கோரிக்கை'
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  reel_script has 49 words; need 51-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('பாதை ஆக்கிரமிப்பை அகற்றக்கோரி தொடர் உண்ணாவிரத போராட்டம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
 ok gemini/gemini-3.1-flash-lite (1s)
-hl1 shortened at a natural break: 'திருமூர்த்திமலையில் சுற்றுலாப் பயணிகள் அவதி' -> 'திருமூர்த்திமலையில் பயணிகள் அவதி'
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-hl1 shortened at a natural break: 'திருமூர்த்திமலையில் சுற்றுலாப் பயணிகள் அவதி' -> 'திருமூர்த்திமலையில் பயணிகள் அவதி'
-carousel news: one wide picture made for 'Artificial limbs worth Rs. 1.77 lakh pro'
-ok anthropic/claude-haiku-5-5 (paid call 3 of this run: in 4367, cached 0, cache write 0, out 788)
+hl2 shortened at a natural break: 'ஆக்கிரமிப்பை அகற்றக் கோரிக்கை' -> 'ஆக்கிரமிப்பை கோரிக்கை'
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  reel_script has 47 words; need 51-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script must tell how the story ENDED, as the article's last lines say ('பாதை ஆக்கிரமிப்பை அகற்றக்கோரி தொடர் உண்ணாவிரத போராட்டம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+hl2 shortened at a natural break: 'பாதை ஆக்கிரமிப்பை அகற்றக் கோரிக்கை' -> 'பாதை அகற்றக் கோரிக்கை'
+ok anthropic/claude-haiku-5-5 (paid call 4 of this run: in 4044, cached 0, cache write 0, out 1986)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 claude repair 1 anthropic/claude-haiku-5-5: 1 -> 0 problems
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0418","first":"RN-1130"}
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (5s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - திருமூர்த்திமலையில் அடிப்படை வசதிகள் இன்றி சுற்றுலாப் பயணிகள் அவதி: சிறப்பு பஸ்க
-ok gemini/gemini-3.1-flash-lite (2s)
-library check: tn_petition_grievance_01.jpg 10, tn_tourism_01.jpg 45
+ok gemini/gemini-3.1-flash-lite (24s)
+proofread rejected (1 problems)
+  hl2 is 34 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+viral: caption - காங்கேயம் அருகே பாதை ஆக்கிரமிப்பை அகற்றக்கோரி தொடர் உண்ணாவிரத போராட்டம்
+ok gemini/gemini-3.5-flash-lite (2s)
+library check: tn_protest_01.jpg 75
+opening check: th_protest_1.jpg 85, th_protest_2.jpg 70, th_protest_3.jpg 80, th_protest_4.jpg 70
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -276,7 +374,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: False The image shows a dense crowd and heavy traffic congestion on a road lined with trees, but there are no visible contextu
+image match: False The image shows a natural dirt path in a dry environment with no people, protests, or indication of political events.
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -285,7 +383,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-second try not made for 'Tourists suffer at Thirumoorthi Hills du' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+second try not made for 'Fast unto death protest begins in Karakk' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -294,7 +392,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: False The image shows a playground viewed through bars, unrelated to the news story about Thirumoorthi Hills amenities and tra
+image match: False The image shows a large group of people gathered in an arid, open desert-like landscape, whereas the news story refers t
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -303,61 +401,45 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-second try not made for 'Tourists suffer at Thirumoorthi Hills du' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The image shows a large crowd of people and vehicles waiting near a body of water or ferry crossing, which does not depi
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Tourists suffer at Thirumoorthi Hills du' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for 'Tourists suffer at Thirumoorthi Hills du'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0420","first":"RN-1131"}
+second try not made for 'Fast unto death protest begins in Karakk' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'Fast unto death protest begins in Karakk'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0808","first":"RN-1137"}
+posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/trouble-handling-battery-vehicles-expected-to-create-new-mechanics/4414985
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/light-bulb-scheme-for-drug-addicts/4415225
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/free-medical-camp-at-saran-medical-centre/4414945
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/weed-tourism-in-thirumoorthimalai-lack-of-facilities/4414834
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/artificial-insemination-on-behalf-of-saksham/4415217
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/kangayam-breed-cows-sold-for-rs-16-lakhs/4415211
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/foreigner-not-to-stay-illegally-in-tiruppur-says-centre/4414917
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/old-age-insurance-scheme-special-registration-camp/4415223
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/108-sangabhisarasam-at-sri-ayyappa-swamy-temple-ganiyur/4414866
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/continued-hunger-strike-demanding-removal-of-road-encroachment/4415321
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/young-man-steals-money-at-rice-mill-arrested/4415322
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/traffic-jams-at-thali-road-bus-stop/4414838
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/can-t-stand-the-mosquito-menace-don-t-light-the-street-lights/4414790
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/12-jyotirlinga-darshan-adoration-of-lingam-thirumeni-devotees-paravasam/4415222
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/the-difficulty-of-not-having-a-roof-at-the-railway-station/4414837
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/free-medical-camp-at-saran-medical-centre/4414945
 candidate filter: collected=9
 to write: 9 Tirupur district candidates (max 6 stories)
 round: top 6 of 9 candidates
 candidates waiting: 9 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/foreigner-not
-carousel news (low-interest): wide picture for 'Special registration camp for elderly in'
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+carousel news (low-interest): wide picture for 'Free medical camp at Sri Saran Medical C'
 auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 1})
 posting job started at once
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-carousel news (low-interest): wide picture for '36 Kangeyam breed cattle sold for Rs. 16'
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 6})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 5})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 8})
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-carousel news (low-interest): wide picture for 'Artificial limbs worth Rs. 1.77 lakh pro'
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 7})
 auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 10})
-candidate loop ended: left 3, tried={'N': 6}, done={'N': 6}, time left 74 min
+NOT filed (N) ரைஸ் மில்லில் பணம் திருடிய வாலிபர் கைது: duplicate after write
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 12})
+posting job started at once
+candidate loop ended: left 2, tried={'N': 7}, done={'N': 6}, time left 71 min
 filed: 6 Tirupur district stories (target 6), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":5,"updated":4} 
+All News sheet: {"ok":true,"added":6,"updated":3} 
 stories: 6
