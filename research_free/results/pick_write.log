@@ -1,10 +1,12 @@
-writing [N]: அகத்தியர் ஜெயந்தி விழாவில் தொழில் வளம் சிறக்க யாகம்
-writing [N]: மத அறக்கட்டளைகளுக்கு ஒரே மாதிரி சட்டம் வேண்டும் யுவசேனா வேண்
+writing [N]: திருமுருக பக்தர்கள் பேரவை 49ம் ஆண்டு பாதயாத்திரை விழா
+writing [N]: தனித்திறன் தேர்வு போட்டி இன்று வரை அவகாசம்
+writing [N]: பனை மரங்கள் பராமரிப்பு பணி பனை காக்கும் நண்பர்கள் தீவிரம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-writing [N]: வேர் ஒன்று... விழுதுகள் 95: திருப்பூரில் ஐந்து தலைமுறை கண்ட 
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -20,11 +22,6 @@ fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -45,116 +42,100 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  day word wrong: the draft says நாளை but its day (27 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-ok gemini/gemini-3.1-flash-lite (5s)
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  reel_script has 56 words; need 57-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  hl1 (the first headline on screen) must name the place 'கே. செட்டிபாளையம்', e.g. 'கே. செட்டிபாளையம்: ...' or 'கே. செட்டிபாளையம்-இல் ...' - viewers share news of their own area
 ok gemini/gemini-3.1-flash-lite (3s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  day word wrong: the draft says நாளை but its day (27 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script has 52 words; need 57-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கே. செட்டிபாளையம்' and the news itself, e.g. 'கே. செட்டிபாளையம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok gemini/gemini-3.1-flash-lite (0s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script has 55 words; need 57-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கே. செட்டிபாளையம்' and the news itself, e.g. 'கே. செட்டிபாளையம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  day word wrong: the draft says நாளை but its day (27 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-ok gemini/gemini-3-flash-preview (9s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  reel_script has 103 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
+  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  copied sentences: the caption repeats 15 words in a row of the article - tell the same facts in your own short sentences
+ok gemini/gemini-3.1-flash-lite (3s)
+attempt 1 gemini/gemini-3.1-flash-lite: 4 problems
   sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  numbers not found in the article: 1000, 8, 9
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 40 ('திருப்பூர்: திருப்பூர் பனைகாக்கும் நண்பர்கள் அமைப்பு சார்பில')
+  copied sentences: the caption repeats 12 words in a row of the article - tell the same facts in your own short sentences
 ok gemini/gemini-3.1-flash-lite (1s)
+hl2 shortened at a natural break: 'டிசம்பர் 28 பழனிக்கு புறப்பாடு' -> 'டிசம்பர் 28 பழனிக்கு'
 ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The caption mentions the date 28 December 2026, which is not in the article and is not the current date (27 December 2026).
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  fact-check: The caption mentions the date 28 December 2026, which is not in the article and is not the current date (27 December 2026).
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 2 gemini/gemini-3.1-flash-lite: 2 problems
-  reel_script has 56 words; need 57-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கே. செட்டிபாளையம்' and the news itself, e.g. 'கே. செட்டிபாளையம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok gemini/gemini-3.1-flash-lite (0s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கே. செட்டிபாளையம்' and the news itself, e.g. 'கே. செட்டிபாளையம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok gemini/gemini-3.1-flash-lite (1s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
 ok gemini/gemini-3.1-flash-lite (5s)
-attempt 2 gemini/gemini-3.1-flash-lite: 2 problems
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  day word wrong: the draft says நாளை but its day (27 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The caption mentions the date as 28 December 2026, but the article was published on 27 December 2026. The draft incorrectly identifies the date as the following day.
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  fact-check: The caption mentions the date as 28 December 2026, but the article was published on 27 December 2026. The draft incorrectly identifies the date as the following day.
-ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 4407, cached 0, cache write 0, out 507)
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  day word wrong: the draft says நாளை but its day (27 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-ok gemini/gemini-3.1-flash-lite (1s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The caption mentions the date as 28 December 2026, but the article does not provide a date for the petition, and the prompt implies the article was published on 27 December 2026; stating a specific date for the petition is an invented detail.
-claude repair 1 anthropic/claude-haiku-5-5: 2 -> 1 problems
-  fact-check: The caption mentions the date as 28 December 2026, but the article does not provide a date for the petition, and the prompt implies the article was published on 27 December 2026; stating a specific date for the petition is an invented detail.
-ok gemini/gemini-3.1-flash-lite (3s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 2 problems
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  day word wrong: the draft says நாளை but its day (27 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-ok gemini/gemini-3.1-flash-lite (3s)
-proofread by gemini/gemini-3.1-flash-lite: 2 problems
-viral: caption - மத அறக்கட்டளைகளுக்கு ஒரே மாதிரி சட்டம்: திருப்பூரில் யுவசேனா மாநில தலைவர் கோரிக்
+proofread rejected (1 problems)
+  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+viral: caption - அவிநாசியில் திருமுருக பக்தர்கள் பேரவை 49-ம் ஆண்டு பாதயாத்திரை விழா: பழனிக்கு டிச
 ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (2s)
-attempt 3 gemini/gemini-3.1-flash-lite: 2 problems
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  day word wrong: the draft says நாளை but its day (27 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+imagegen (wide): cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen (wide): pollinations 402
+imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+image match: True The image shows a large group of devotees participating in a padayatra pilgrimage, carrying pots on their heads toward a
+carousel news: one wide picture made for 'Avinashi Thirumuruga Bakthargal Peravai '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-1237","first":"RN-1143"}
+posting job started at once
+writing [N]: பாரம்பரியம் காக்க... பானைகளில் பொங்கலிட குறையாத ஆர்வம்: உற்ப
+ok gemini/gemini-3.5-flash (35s)
+attempt 1 gemini/gemini-3.5-flash: 2 problems
+  hl2 is 35 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script must tell how the story ENDED, as the article's last lines say ('தனித்திறன் தேர்வு போட்டி இன்று வரை அவகாசம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+ok gemini/gemini-3.1-flash-lite (3s)
+attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
+  reel_script must end with exactly: மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
+  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 500 ('கிராமத்திற்கு, 500 பொங்கல் பானைகள் விற்று வந்தது.')
+ok gemini/gemini-3.1-flash-lite (2s)
+hl2 shortened at a natural break: 'விண்ணப்பிக்க டிசம்பர் 27 கடைசி நாள்' -> 'விண்ணப்பிக்க 27 கடைசி நாள்'
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('தனித்திறன் தேர்வு போட்டி இன்று வரை அவகாசம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (2s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The reel_script contains a contradiction: it states December 28 is the last day, but then says the deadline was extended to December 27.
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  fact-check: The reel_script contains a contradiction: it states December 28 is the last day, but then says the deadline was extended to December 27.
+ok gemini/gemini-3.1-flash-lite (1s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 3512, cached 0, cache write 0, out 624)
+claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
+  reel_script has 76 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (38s)
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (22s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - உடுமலை: பொங்கல் பண்டிகையை முன்னிட்டு மண்பானை உற்பத்தி தீவிரம்; ரூ.150 முதல் விற்
 ok gemini/gemini-3.1-flash-lite (2s)
 picture library: the private copy is used
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
 ok gemini/gemini-3.1-flash-lite (2s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
-  day word wrong: the draft says நாளை but its day (27 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+proofread rejected (4 problems)
+  reel_script must tell how the story ENDED, as the article's last lines say ('தனித்திறன் தேர்வு போட்டி இன்று வரை அவகாசம்') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  sentence 1 (one-line story) has 17 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script sentence 1 has 17 words (more than 16): the hook is heard in the first 3-5 seconds - state the main fact (who, what, where, when) in one short sentence and move the other details to sentence 2
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 14 ('14 முதல் 24ம் தேதி வரை விண்ணப்பிக்க அவகாசம் வழங்கப்பட்டிருந்')
+viral: caption - உடுமலையில் பத்தாம் வகுப்பு மாணவர்களுக்கு ரூ.10,000 உதவித்தொகை தேர்வு: விண்ணப்பிக
+library check, gemini-3.5-flash-lite: RuntimeError 503
 ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
-  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  day word wrong: the draft says நாளை but its day (27 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-library check: tn_petition_grievance_01.jpg 35
-imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+library check: tn_pongal_01.jpg 92
 imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-ok gemini/gemini-3.1-flash-lite (21s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 3 problems
-  reel_script must end with exactly: மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
-  reel_script has 53 words; need 57-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கே. செட்டிபாளையம்' and the news itself, e.g. 'கே. செட்டிபாளையம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok anthropic/claude-haiku-5-5 (paid call 3 of this run: in 3567, cached 0, cache write 0, out 1645)
-claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
-  day word wrong: the draft says நாளை but its day (27 Dec) is over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
-ok anthropic/claude-haiku-5-5 (paid call 4 of this run: in 3580, cached 0, cache write 0, out 450)
-claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கே. செட்டிபாளையம்' and the news itself, e.g. 'கே. செட்டிபாளையம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+ok gemini/gemini-3.1-flash-lite (3s)
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 3 problems
+  reel_script leaves out the headline's key number(s) 60 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+  reel_script has 55 words; need 57-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 19 ('அவ்வகையகில், ஆண்டிபாளையம் குளத்தில் கடந்த 2018–19 ஆண்டுகளில்'); 10 ('அவ்வகையகில், ஆண்டிபாளையம் குளத்தில் கடந்த 2018–19 ஆண்டுகளில்')
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: caption - கே. செட்டிபாளையத்தில் அகத்தியர் ஜெயந்தி விழா: தொழில் வளம் சிறக்க மகா யாகம்
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-ok anthropic/claude-haiku-5-5 (paid call 4 of this run: in 1565, cached 0, cache write 22629, out 2091)
-hl2 shortened at a natural break: '95 வாரிசுகள் பிறந்த நாள் விழா' -> '95 வாரிசுகள் பிறந்த விழா'
-image match: False The image shows a man standing inside what appears to be a post office or an administrative office, but it does not depi
+image match: True The image shows artisanal clay pot production, which aligns with the preparations typically intensified for seasonal fes
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -163,7 +144,28 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-second try not made for 'Yuva Sena State President from Tirupur p' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+image match: True The image shows a large-scale outdoor production and drying area for traditional clay pots, which aligns with seasonal p
+images made: 3 for 'Udumalaipettai: Clay pot production inte'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-1239","first":"RN-1144"}
+library check: lib_exam_hall_1.jpg 95, tn_exam_01.jpg 85, tn_humanity_01.jpg 12, tn_scholarship_loan_01.jpg 12
+opening check: th_education_1.jpg 85, th_education_2.jpg 90, th_education_3.jpg 88, th_education_4.jpg 45
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 2 gemini/gemini-3.1-flash-lite: 3 -> 1 problems
+  numbers not found in the article: 8
+ok gemini/gemini-3.1-flash-lite (3s)
+attempt 2 gemini/gemini-3.1-flash-lite: 2 problems
+  numbers not found in the article: 1000, 9
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 40 ('திருப்பூர்: திருப்பூர் பனைகாக்கும் நண்பர்கள் அமைப்பு சார்பில')
+image match: False The image shows a crowd of people entering a government school building, but it does not depict any exam context or news
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -172,86 +174,35 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
+second try not made for 'CM Talent Search Exam for 10th govt scho' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+images made: 3 for 'CM Talent Search Exam for 10th govt scho'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-1240","first":"RN-1145"}
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  reel_script has 48 words; need 57-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 19 ('அவ்வகையகில், ஆண்டிபாளையம் குளத்தில் கடந்த 2018–19 ஆண்டுகளில்'); 10 ('அவ்வகையகில், ஆண்டிபாளையம் குளத்தில் கடந்த 2018–19 ஆண்டுகளில்')
+ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-claude rewrite anthropic/claude-haiku-5-5: 0 problems
-ok gemini/gemini-3.1-flash-lite (2s)
-image match: False The image shows a document and a police station sign, but does not depict the specific news story regarding the Yuva Sen
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Yuva Sena State President from Tirupur p' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok gemini/gemini-3.1-flash-lite (31s)
-proofread rejected (2 problems)
-  hl2 is 29 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-viral: caption - விஜயாபுரம் ரத்தினம்மாள் 105 வயது: 5 தலைமுறை குடும்பம் பிறந்த நாள் கொண்டாட்டம்
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (7s)
 ok gemini/gemini-3.1-flash-lite (1s)
-image match: False The image shows a group of people waiting in a hallway or building interior, which does not depict the specific politica
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'Yuva Sena State President from Tirupur p' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for 'Yuva Sena State President from Tirupur p'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0836","first":"RN-1138"}
-posting job started at once
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - ஆண்டிபாளையம் குளக்கரையில் பனை மரங்கள் பராமரிப்பு: 60 மரங்களில் காய்ந்த ஓலைகள் அக
+ok gemini/gemini-3.1-flash-lite (19s)
 library check: nothing fits
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-writing [N]: போதை ஆசாமிகளுக்கு ‘ஒளி விளக்கு’ திட்டம்
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  hl2 is 37 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  hl1 (the first headline on screen) must name the place 'கணியாம்பூண்டி', e.g. 'கணியாம்பூண்டி: ...' or 'கணியாம்பூண்டி-இல் ...' - viewers share news of their own area
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 shortened at a natural break: 'ஐ.எம்.ஏ. நிர்வாகிகள் பதவியேற்பு' -> 'ஐ.எம்.ஏ. பதவியேற்பு'
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கணியாம்பூண்டி' and the news itself, e.g. 'கணியாம்பூண்டி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  reel_script has 52 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok anthropic/claude-haiku-5-5 (paid call 5 of this run: in 4431, cached 0, cache write 0, out 457)
-claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
-  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: caption - போதை பழக்கத்திலிருந்து மீட்க ‘ஒளிவிளக்கு’ திட்டம்: ஐ.எம்.ஏ. மாநில தலைவர் அறிவிப்
-ok gemini/gemini-3.1-flash-lite (2s)
-image match: False The image depicts a family gathering around a birthday cake with an elderly woman, but there are far fewer than 95 peopl
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok gemini/gemini-3.1-flash-lite (2s)
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-second try not made for '105-year-old Rathinammal of Vijayapuram ' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+image match: False The image shows a group of men standing and taking pictures near palm trees by a lake, but there is no maintenance work,
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -260,7 +211,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: False The image shows a small cupcake and a person's hands/viewpoint, but it cannot be verified to depict the specific centena
+second try not made for 'Palm tree maintenance at Andipalayam lak' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -269,7 +220,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-second try not made for '105-year-old Rathinammal of Vijayapuram ' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
+image match: False The image shows a single palm tree base with scattered twigs, but does not depict maintenance work, clearing activities,
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -278,7 +229,7 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-image match: False The photo does not show 95 descendants across five generations, nor is there any clear visual confirmation of a 105-year
+second try not made for 'Palm tree maintenance at Andipalayam lak' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
 imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
@@ -287,127 +238,35 @@ imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
 
 imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
 
-second try not made for '105-year-old Rathinammal of Vijayapuram ' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-images made: 3 for '105-year-old Rathinammal of Vijayapuram '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0837","first":"RN-1139"}
-imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The image shows a large ornate temple setting with multiple deities, whereas Agathiyar Jayanthi celebrations typically f
-imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second wide try not made for 'Agathiyar Jayanthi celebrations in K. Ch' (the first one is used): no wide picture made: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This
-carousel news: one wide picture made for 'Agathiyar Jayanthi celebrations in K. Ch'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0837","first":"RN-1140"}
-library check: nothing fits
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-writing [N]: பேட்டரி வாகனங்களை கையாள்வதில் சிக்கல் புதிய மெக்கானிக்குகளை 
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok gemini/gemini-3.1-flash-lite (2s)
-attempt 1 gemini/gemini-3.1-flash-lite: 5 problems
-  hl2 is 32 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script must tell how the story ENDED, as the article's last lines say ('பேட்டரி வாகனங்களை கையாள்வதில் சிக்கல் புதிய மெக்கானிக்குகளை உருவாக்க எதிர்பார்ப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  hl1 (the first headline on screen) must name the place 'பல்லடம்', e.g. 'பல்லடம்: ...' or 'பல்லடம்-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('அவ்வகையில், நாடு முழுவதும் தேர்வு செய்யப்பட்ட தேசிய நெடுஞ்சா'); 4 ('அவ்வகையில், நாடு முழுவதும் தேர்வு செய்யப்பட்ட தேசிய நெடுஞ்சா')
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok gemini/gemini-3.1-flash-lite (2s)
-hl1 shortened at a natural break: 'பல்லடம்: பேட்டரி வாகன மெக்கானிக்குகள் பற்றாக்குறை' -> 'பல்லடம் மெக்கானிக்குகள் பற்றாக்குறை'
-repair 1 gemini/gemini-3.1-flash-lite: 5 -> 2 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('பேட்டரி வாகனங்களை கையாள்வதில் சிக்கல் புதிய மெக்கானிக்குகளை உருவாக்க எதிர்பார்ப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('அவ்வகையில், நாடு முழுவதும் தேர்வு செய்யப்பட்ட தேசிய நெடுஞ்சா'); 4 ('அவ்வகையில், நாடு முழுவதும் தேர்வு செய்யப்பட்ட தேசிய நெடுஞ்சா')
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script must tell how the story ENDED, as the article's last lines say ('பேட்டரி வாகனங்களை கையாள்வதில் சிக்கல் புதிய மெக்கானிக்குகளை உருவாக்க எதிர்பார்ப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok anthropic/claude-haiku-5-5 (paid call 6 of this run: in 4629, cached 0, cache write 0, out 647)
-claude repair 1 anthropic/claude-haiku-5-5: 1 -> 1 problems
-  reel_script has 77 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread rejected (2 problems)
-  reel_script must tell how the story ENDED, as the article's last lines say ('பேட்டரி வாகனங்களை கையாள்வதில் சிக்கல் புதிய மெக்கானிக்குகளை உருவாக்க எதிர்பார்ப்பு') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('அவ்வகையில், நாடு முழுவதும் தேர்வு செய்யப்பட்ட தேசிய நெடுஞ்சா'); 4 ('அவ்வகையில், நாடு முழுவதும் தேர்வு செய்யப்பட்ட தேசிய நெடுஞ்சா')
-viral: caption - பல்லடத்தில் பேட்டரி வாகன மெக்கானிக்குகள் பற்றாக்குறை: புதிய பயிற்சி மையங்கள் அமை
-image match: False The image shows a conference or training setting with an audience in uniform and a speaker on stage, which does not depi
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok gemini/gemini-3.1-flash-lite (6s)
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second try not made for 'IMA to launch 'Oli Vilakku' scheme to re' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone"
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: True The image clearly shows a document with the title 'Oli Vilakku Scheme Project', and medical professionals in the backgro
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: True The image shows a large auditorium filled with an audience facing a stage where several people are seated, suggesting an
-images made: 3 for 'IMA to launch 'Oli Vilakku' scheme to re'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0839","first":"RN-1141"}
-imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-image match: False The image shows people near a charging station, not a shortage of mechanics or driver protests for training centers.
-imagegen (wide): black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-imagegen (wide): black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-second wide try not made for 'Shortage of battery vehicle mechanics in' (the first one is used): no wide picture made: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This
-carousel news: one wide picture made for 'Shortage of battery vehicle mechanics in'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-0839","first":"RN-1142"}
+image match: True The photo shows a person maintaining a palm tree by the lakeside, which matches the event of palm tree maintenance at An
+images made: 3 for 'Palm tree maintenance at Andipalayam lak'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-1244","first":"RN-1146"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/tirumuruga-devotees-assembly-49th-annual-padayatra-festival/4415049
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/palm-guard-friends-intensify-care-of-palm-trees/4414942
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/to-preserve-the-tradition-pongal-interest-in-pots-workers-who-are-serious-about-production/4414835
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/trouble-handling-battery-vehicles-expected-to-create-new-mechanics/4414985
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/light-bulb-scheme-for-drug-addicts/4415225
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/yuva-sena-calls-for-uniform-law-for-religious-trusts/4415224
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/root-one-roots-9-1-an-old-woman-seen-for-five-generations-in-tiruppur/4415100
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/vocational-sacrifice-on-agathiyar-jayanti/4414984
-candidate filter: collected=8
-to write: 8 Tirupur district candidates (max 5 stories)
-round: top 5 of 8 candidates
-candidates waiting: 8 Tirupur; time left 79 min
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/ai-robotic-joint-therapy-at-revathi-medical-centre/4414941
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/don-t-burn-bats-in-gardens-horticulture-department-s-advice/4414836
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/ayyappa-devotees-annadana-mahotsavam/4414987
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/to-preserve-the-tradition-pongal-interest-in-pots-workers-who-are-serious-about-production/4414835
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/palm-guard-friends-intensify-care-of-palm-trees/4414942
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/tirumuruga-devotees-assembly-49th-annual-padayatra-festival/4415049
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/duration-of-specialty-selection-competition-till-date/4414750
+candidate filter: collected=7
+to write: 7 Tirupur district candidates (max 4 stories)
+round: top 4 of 7 candidates
+candidates waiting: 7 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})
+carousel news (low-interest): wide picture for 'Avinashi Thirumuruga Bakthargal Peravai '
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 1})
 posting job started at once
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 6})
-carousel news (low-interest): wide picture for 'Agathiyar Jayanthi celebrations in K. Ch'
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 3})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
 auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 7})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 10})
-carousel news (low-interest): wide picture for 'Shortage of battery vehicle mechanics in'
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 11})
-candidate loop ended: left 3, tried={'N': 5}, done={'N': 5}, time left 73 min
-filed: 5 Tirupur district stories (target 5), reels only
+candidate loop ended: left 3, tried={'N': 4}, done={'N': 4}, time left 72 min
+filed: 4 Tirupur district stories (target 4), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":6,"updated":2} 
-stories: 5
+All News sheet: {"ok":true,"added":4,"updated":3} 
+stories: 4
