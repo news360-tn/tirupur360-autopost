@@ -101,6 +101,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `7f803b9` | Suicide news recognised without the word (method held, helpline added, article text checked before the pick); reviews of books, films and stories are never written |
+| 2026-12-29 | `055e854` | stories shared / Instagram pause |
+| 2026-12-29 | `c5f2c2b` | powercut: notices written |
+| 2026-12-29 | `885acef` | stories shared / Instagram pause |
+| 2026-12-29 | `7e515bb` | stories shared / Instagram pause |
+| 2026-12-29 | `7172730` | stories shared / Instagram pause |
+| 2026-12-29 | `5ce26f4` | stories shared / Instagram pause |
 | 2026-12-29 | `970c1e5` | Website: news posted as a poster is sent to the website too (only reels were sent since the posters began on 28 Dec) |
 | 2026-12-29 | `e27d64e` | Names, streets and how to apply: an accused person's home street is left out, nobody under 18 is named in sad news, an adult accused may be named, official portal / phone / e-mail of job and scheme news reach the caption |
 | 2026-12-29 | `2b8c421` | Pictures: NVIDIA prompt cut to 800 characters, one timeout or a too-long prompt no longer switches the model off, plainer second try after its content filter |
@@ -124,11 +131,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `f548756` | stories shared / Instagram pause |
 | 2026-12-29 | `51c6ea8` | stories shared / Instagram pause |
 | 2026-12-29 | `c0db946` | stories shared / Instagram pause |
-| 2026-12-29 | `2c4b737` | powercut: notices written |
-| 2026-12-29 | `7dc3f89` | stories shared / Instagram pause |
-| 2026-12-29 | `81c1dae` | stories shared / Instagram pause |
-| 2026-12-29 | `5d31bb1` | stories shared / Instagram pause |
-| 2026-12-29 | `1a402c3` | stories shared / Instagram pause |
-| 2026-12-29 | `8e43795` | autofix: corrected held news |
-| 2026-12-29 | `46c1d4b` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
