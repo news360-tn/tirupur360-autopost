@@ -63,7 +63,8 @@
    "score": 13.39,
    "power_cut": true,
    "suicide": false,
-   "listed_at": "2026-12-29T20:34:41.245728+05:30"
+   "listed_at": "2026-12-29T20:34:41.245728+05:30",
+   "picked_at": "2026-12-29T20:38:31.178063+05:30"
   },
   "C201cb55": {
    "id": "C201cb55",
@@ -77,7 +78,8 @@
    "power_cut": false,
    "suicide": false,
    "late_listed": true,
-   "listed_at": "2026-12-29T20:34:41.245728+05:30"
+   "listed_at": "2026-12-29T20:34:41.245728+05:30",
+   "picked_at": "2026-12-29T20:38:31.178065+05:30"
   },
   "Cf0feb3a": {
    "id": "Cf0feb3a",
@@ -106,7 +108,8 @@
    "score": 11.440000000000001,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2026-12-29T20:34:41.245728+05:30"
+   "listed_at": "2026-12-29T20:34:41.245728+05:30",
+   "picked_at": "2026-12-29T20:38:31.178068+05:30"
   },
   "C9dd86b4": {
    "id": "C9dd86b4",
@@ -119,7 +122,8 @@
    "score": 9.9,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2026-12-29T20:34:41.245728+05:30"
+   "listed_at": "2026-12-29T20:34:41.245728+05:30",
+   "picked_at": "2026-12-29T20:38:31.178066+05:30"
   },
   "C40fd28b": {
    "id": "C40fd28b",
@@ -132,7 +136,8 @@
    "score": 8.9,
    "power_cut": false,
    "suicide": false,
-   "listed_at": "2026-12-29T20:34:41.245728+05:30"
+   "listed_at": "2026-12-29T20:34:41.245728+05:30",
+   "picked_at": "2026-12-29T20:38:31.178069+05:30"
   },
   "Cc444ff0": {
    "id": "Cc444ff0",
@@ -1183,8 +1188,31 @@
    ],
    "sent": false,
    "deadline": "2026-12-29T21:34:41.245728+05:30",
-   "decided": null,
-   "written": []
+   "decided": {
+    "how": "automatic: top 3 of 9 by insights + 1 of a must topic + 1 power cut",
+    "ids": [
+     "Cce82262",
+     "C201cb55",
+     "C9dd86b4",
+     "C0ed1ff0",
+     "C40fd28b"
+    ],
+    "topics": {
+     "Cce82262": "power_cut",
+     "C201cb55": "weather",
+     "C9dd86b4": "civic",
+     "C0ed1ff0": "accident",
+     "C40fd28b": "jobs"
+    },
+    "at": "2026-12-29T20:38:31.178052+05:30"
+   },
+   "written": [
+    "C0ed1ff0",
+    "C201cb55",
+    "C40fd28b",
+    "C9dd86b4",
+    "Cce82262"
+   ]
   }
  },
  "retry": {},
