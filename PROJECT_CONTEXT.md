@@ -102,6 +102,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `1f8630d` | Posters: every news gets its own design - colours by subject, layout by kind of news and amount of text, never the look of the page's last posters; a name's initial stays with the name; a verb is not said twice |
+| 2026-12-29 | `4ccad05` | autofix: corrected held news |
+| 2026-12-29 | `67e7a94` | autofix: corrected held news |
+| 2026-12-29 | `da54066` | stories shared / Instagram pause |
+| 2026-12-29 | `08ae984` | stories shared / Instagram pause |
 | 2026-12-29 | `cbc8f03` | A date without a year is read near the day the news was published: a notice of last January is never taken for next January |
 | 2026-12-29 | `9c1203d` | stories shared / Instagram pause |
 | 2026-12-29 | `02d1d5e` | stories shared / Instagram pause |
@@ -127,9 +132,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `1e5bac5` | posted RN-1193 |
 | 2026-12-29 | `9e07286` | An adult listed before a boy of 17 is not taken for the child; a book review already in the Sheet is held |
 | 2026-12-29 | `962ed38` | stories shared / Instagram pause |
-| 2026-12-29 | `b40a454` | pick: written and posted |
-| 2026-12-29 | `0401ba9` | pick: picked news saved |
-| 2026-12-29 | `0544e95` | powercut: daily report |
-| 2026-12-29 | `84ed4bc` | powercut: notices written |
-| 2026-12-29 | `9eceebb` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
