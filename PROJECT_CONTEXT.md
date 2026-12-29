@@ -102,6 +102,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `2bf6beb` | Posters without a news picture get a suiting topic picture instead of the drawn scene (60 pictures, posters only) |
 | 2026-12-29 | `69793b6` | Political news is posted again like any other district news (neutral words, gossip columns stay out); poster look for news360.tn |
 | 2026-12-29 | `8a6ac79` | stories shared / Instagram pause |
 | 2026-12-29 | `defb1fc` | stories shared / Instagram pause |
@@ -131,5 +132,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `5fd7c89` | stories shared / Instagram pause |
 | 2026-12-29 | `04362b9` | stories shared / Instagram pause |
 | 2026-12-29 | `1bc55d7` | powercut: notices written |
-| 2026-12-29 | `5f3b39d` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
