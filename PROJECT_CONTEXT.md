@@ -102,6 +102,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `bd74071` | The opening headline is no longer shortened into another meaning: it stays whole on two or three lines, only describing words are left out |
+| 2026-12-29 | `04e6460` | stories shared / Instagram pause |
+| 2026-12-29 | `dbb9612` | stories shared / Instagram pause |
+| 2026-12-29 | `75c21fe` | powercut: notices written |
 | 2026-12-29 | `72c0f86` | stories shared / Instagram pause |
 | 2026-12-29 | `31fdea8` | Poster design test: the drawing needs a browser, the test job has none |
 | 2026-12-29 | `1f8630d` | Posters: every news gets its own design - colours by subject, layout by kind of news and amount of text, never the look of the page's last posters; a name's initial stays with the name; a verb is not said twice |
@@ -128,8 +132,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `4264455` | Posters: one page for a simple news, 2 or 3 airy pages for the rest, big letters, no detail left out or cut; list numbers stay with their line; heads in the photo are never cut; drawing 5 times faster |
 | 2026-12-29 | `27071d8` | stories shared / Instagram pause |
 | 2026-12-29 | `818d933` | pick: picked news saved |
-| 2026-12-29 | `854cb86` | pick: list sent |
-| 2026-12-29 | `22cfbec` | autofix: corrected held news |
-| 2026-12-29 | `1a526fd` | facebook RN-1193 |
-| 2026-12-29 | `1e5bac5` | posted RN-1193 |
 <!-- recent-changes:end -->
