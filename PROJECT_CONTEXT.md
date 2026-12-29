@@ -105,6 +105,11 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `67528e3` | By-election, Prime Minister and court news that names our own town is local news again, not dropped as state-wide |
+| 2026-12-29 | `d8c1b2b` | stories shared / Instagram pause |
+| 2026-12-29 | `ac8810d` | stories shared / Instagram pause |
+| 2026-12-29 | `4b3aae4` | autofix: corrected held news |
+| 2026-12-29 | `e251fec` | stories shared / Instagram pause |
 | 2026-12-29 | `bced174` | Every post is compared with its source article: right dates for evening uploads, no claim, office, case or other district the article does not give, day words and doubled dates put right, send lines that fit the news |
 | 2026-12-29 | `cfc954e` | stories shared / Instagram pause |
 | 2026-12-29 | `e2e3357` | stories shared / Instagram pause |
@@ -130,9 +135,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `ad18cd9` | Two January notices refused by mistake (power cut on 2 January, job camp on 8 January) are offered again |
 | 2026-12-29 | `f991385` | A January date read in December is next year's: job camps and power cuts of January are no longer refused as over |
 | 2026-12-29 | `2fc6a30` | stories shared / Instagram pause |
-| 2026-12-29 | `8e5a0fe` | powercut: notices written |
-| 2026-12-29 | `856f1a1` | stories shared / Instagram pause |
-| 2026-12-29 | `2bf6beb` | Posters without a news picture get a suiting topic picture instead of the drawn scene (60 pictures, posters only) |
-| 2026-12-29 | `69793b6` | Political news is posted again like any other district news (neutral words, gossip columns stay out); poster look for news360.tn |
-| 2026-12-29 | `8a6ac79` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
