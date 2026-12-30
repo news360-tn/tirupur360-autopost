@@ -1,1 +1,56 @@
-03:06:51 0 held news to fix: []
+05:03:16 1 held news to fix: ['RN-1247']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+no connection to gemini/gemini-3-flash-preview after 3 tries - skipped for 3 min
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
+  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('இரண்டு லட்சத்துக்கும் மேற்பட்ட விசைத்தறிகள், 35 ஆயிரத்துக்கு')
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 3 problems
+  The reel_script mentions 6,145 students joined in 2026, but the article specifies this happened only in March 2026.
+  The reel_script states 35,000 weavers were affected, whereas the article states there are 35,000 weavers in total, not that all were affected by the specific issues mentioned.
+  The slides_spec and caption claim 6,145 students joined, but the article specifies this happened only in March 2026.
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 3 problems
+  fact-check: The reel_script mentions 6,145 students joined in 2026, but the article specifies this happened only in March 2026.
+  fact-check: The reel_script states 35,000 weavers were affected, whereas the article states there are 35,000 weavers in total, not that all were affected by the specific issues mentioned.
+  fact-check: The slides_spec and caption claim 6,145 students joined, but the article specifies this happened only in March 2026.
+ok gemini/gemini-3.1-flash-lite (6s)
+ok gemini/gemini-3.1-flash-lite (1s)
+factcheck by gemini/gemini-3.1-flash-lite: 3 problems
+  The reel_script claims 6,145 students joined in 2026, but the article specifies this number was only for the month of March.
+  The reel_script claims 35,000 weavers were affected by price hikes, whereas the article states 35,000 is the total number of weavers in the region, not the number affected by the price hike.
+  The reel_script states 'மக்கள் நீதிமன்றத்தை நாடும் சூழல் ஏற்பட்டது' (a situation arose where people approached the court), whereas the article says 'மக்கள் நீதிமன்றத்தை நாடும் நிலையும் உருவானது' (a state/condition arose), which is a subtle but distinct difference in reporting a potential vs an actual event; however, the main issue is that the reel_script treats the complaint as a proven fact rather than a situation that emerged.
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 3 problems
+  fact-check: The reel_script claims 6,145 students joined in 2026, but the article specifies this number was only for the month of March.
+  fact-check: The reel_script claims 35,000 weavers were affected by price hikes, whereas the article states 35,000 is the total number of weavers in the region, not the number affected by the price hike.
+  fact-check: The reel_script states 'மக்கள் நீதிமன்றத்தை நாடும் சூழல் ஏற்பட்டது' (a situation arose where people approached the court), whereas the article says 'மக்கள் நீதிமன்றத்தை நாடும் நிலையும் உருவானது' (a state/condition arose), which is a subtle but distinct difference in reporting a potential vs an actual event; however, the main issue is that the reel_script treats the complaint as a proven fact rather than a situation that emerged.
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 2 gemini/gemini-3.1-flash-lite: 1 problems
+  reel_script has 59 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+ok gemini/gemini-3.1-flash-lite (2s)
+repair not done: the repair changed nothing
+ok gemini/gemini-3.1-flash-lite (24s)
+repair not done: the repair changed nothing
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - திருப்பூர் 2026: விசைத்தறி, விவசாயம், கல்வி உள்ளிட்ட துறைகளின் ஓர் அலசல்
+05:07:34 RN-1247 NOT fixed (try 1 of 2 ): still held: held: location is only the district - the town from the article is missing
