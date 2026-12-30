@@ -112,34 +112,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `461fc17` | A town name that exists twice is read by its article; a news our own check refuses never stops the page; the fact check uses only the article |
+| 2026-12-30 | `c3bac29` | stories shared / Instagram pause |
+| 2026-12-30 | `c05829a` | powercut: notices written |
+| 2026-12-30 | `5a6632c` | facebook RN-1218 |
+| 2026-12-30 | `d8d3d8c` | posted RN-1218 |
+| 2026-12-30 | `34ca726` | stories shared / Instagram pause |
+| 2026-12-30 | `16db92b` | stories shared / Instagram pause |
+| 2026-12-30 | `6f33775` | stories shared / Instagram pause |
+| 2026-12-30 | `4424658` | stories shared / Instagram pause |
+| 2026-12-30 | `bed60ac` | autofix: corrected held news |
+| 2026-12-30 | `4c9ae1b` | stories shared / Instagram pause |
+| 2026-12-30 | `06aa596` | stories shared / Instagram pause |
+| 2026-12-30 | `84e3fe7` | powercut: notices written |
+| 2026-12-30 | `36c5486` | stories shared / Instagram pause |
+| 2026-12-30 | `66cf046` | pick: written and posted |
+| 2026-12-30 | `4132e65` | pick: picked news saved |
+| 2026-12-30 | `02653e8` | pick: list sent |
+| 2026-12-30 | `91baea4` | stories shared / Instagram pause |
+| 2026-12-30 | `f50e960` | facebook RN-1216 |
+| 2026-12-30 | `1926a0b` | posted RN-1216 |
+| 2026-12-30 | `2ba09c6` | stories shared / Instagram pause |
+| 2026-12-30 | `865de09` | stories shared / Instagram pause |
+| 2026-12-30 | `dc20482` | powercut: notices written |
+| 2026-12-30 | `c995499` | stories shared / Instagram pause |
+| 2026-12-30 | `f9c2fd3` | autofix: corrected held news |
+| 2026-12-30 | `d1af737` | facebook RN-1215 |
+| 2026-12-30 | `501c8be` | posted RN-1215 |
 | 2026-12-30 | `04e29b1` | stories shared / Instagram pause |
 | 2026-12-30 | `64f645d` | A page tells only its own district's news: no story without a place of ours, towns of the sister districts are known, a leader's name is no town, the article is read once more before posting; an MP's seat the article does not give is left out |
 | 2026-12-30 | `d8d7893` | stories shared / Instagram pause |
-| 2026-12-30 | `1e7095e` | stories shared / Instagram pause |
-| 2026-12-30 | `35873a2` | stories shared / Instagram pause |
-| 2026-12-30 | `b8c273f` | powercut: notices written |
-| 2026-12-30 | `b1abadb` | stories shared / Instagram pause |
-| 2026-12-30 | `9d3dbe7` | stories shared / Instagram pause |
-| 2026-12-30 | `1f63842` | stories shared / Instagram pause |
-| 2026-12-30 | `c504d63` | stories shared / Instagram pause |
-| 2026-12-30 | `46e8a0a` | pick: written and posted |
-| 2026-12-30 | `a851e40` | pick: picked news saved |
-| 2026-12-30 | `7f95bb6` | pick: list sent |
-| 2026-12-30 | `546a601` | autofix: corrected held news |
-| 2026-12-30 | `2b7b4e3` | facebook RN-1213 |
-| 2026-12-30 | `9d12041` | posted RN-1213 |
-| 2026-12-30 | `c22ad6c` | stories shared / Instagram pause |
-| 2026-12-30 | `c4b4e67` | powercut: notices written |
-| 2026-12-30 | `b1c87cf` | stories shared / Instagram pause |
-| 2026-12-30 | `d9b1d71` | stories shared / Instagram pause |
-| 2026-12-30 | `757f5be` | A town of ours that is another district's by the story's place line (Athur, Chengalpattu) is refused before posting |
-| 2026-12-30 | `86be102` | stories shared / Instagram pause |
-| 2026-12-30 | `7148977` | posted RN-1211 |
-| 2026-12-30 | `b5aa12c` | stories shared / Instagram pause |
-| 2026-12-30 | `9ff4309` | stories shared / Instagram pause |
-| 2026-12-30 | `adb246b` | stories shared / Instagram pause |
-| 2026-12-30 | `8870c8a` | powercut: notices written |
-| 2026-12-30 | `4444ea7` | stories shared / Instagram pause |
-| 2026-12-30 | `185dae8` | autofix: corrected held news |
-| 2026-12-30 | `765e1c1` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
