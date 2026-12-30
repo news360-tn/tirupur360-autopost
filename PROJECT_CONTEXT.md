@@ -107,6 +107,13 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `c4f2582` | Poster section, colours and topic picture also from words with a case ending (கோவிலில், ரயிலுக்கு); a poster picture of another faith or a wrong mood is refused |
+| 2026-12-30 | `101eec7` | powercut: notices written |
+| 2026-12-30 | `13aa36d` | autofix: corrected held news |
+| 2026-12-30 | `0519f13` | stories shared / Instagram pause |
+| 2026-12-30 | `37af5b3` | stories shared / Instagram pause |
+| 2026-12-30 | `3577588` | stories shared / Instagram pause |
+| 2026-12-30 | `da9192a` | posted RN-1206 |
 | 2026-12-30 | `09ab723` | A court news has the court label on its poster |
 | 2026-12-30 | `7cd0032` | stories shared / Instagram pause |
 | 2026-12-30 | `4d49e56` | stories shared / Instagram pause |
@@ -130,11 +137,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `054dcd7` | stories shared / Instagram pause |
 | 2026-12-30 | `f4fcfc4` | stories shared / Instagram pause |
 | 2026-12-30 | `36c373b` | autofix: corrected held news |
-| 2026-12-30 | `f535e01` | stories shared / Instagram pause |
-| 2026-12-30 | `bb1d927` | powercut: notices written |
-| 2026-12-30 | `69c7293` | stories shared / Instagram pause |
-| 2026-12-30 | `6108e5e` | posted RN-1223 |
-| 2026-12-30 | `3ebaa8f` | stories shared / Instagram pause |
-| 2026-12-30 | `ab08281` | stories shared / Instagram pause |
-| 2026-12-30 | `d70ca74` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
