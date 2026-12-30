@@ -107,6 +107,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `09ab723` | A court news has the court label on its poster |
+| 2026-12-30 | `7cd0032` | stories shared / Instagram pause |
+| 2026-12-30 | `4d49e56` | stories shared / Instagram pause |
+| 2026-12-30 | `63b18db` | stories shared / Instagram pause |
 | 2026-12-30 | `6d6e556` | Posters look like news posters: brush-stroke headlines, colours and layout from the news; reel or poster decided by the kind of news and its score; the under-18 guard reads a bare age; the writer reads the newest queue |
 | 2026-12-30 | `8bb8e86` | powercut: notices written |
 | 2026-12-30 | `ed95a50` | posted RN-1204 |
@@ -133,8 +137,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `3ebaa8f` | stories shared / Instagram pause |
 | 2026-12-30 | `ab08281` | stories shared / Instagram pause |
 | 2026-12-30 | `d70ca74` | stories shared / Instagram pause |
-| 2026-12-30 | `22293bd` | autofix: corrected held news |
-| 2026-12-30 | `1844ec8` | stories shared / Instagram pause |
-| 2026-12-30 | `9923255` | powercut: notices written |
-| 2026-12-30 | `20b4c7e` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
