@@ -1,212 +1,382 @@
-writing [N]: ரூ.33 கோடி நலத்திட்ட உதவி அமைச்சர் வழங்கினார்
+writing [N]: உத்தமபாளையம் அரசு மேல்நிலைப் பள்ளியில் பசுமைப் பள்ளித் திட்ட
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-writing [N]: இருசக்கர வாகன ஆலோசகர் நலச்சங்க பொதுக்குழு கூடியது
-writing [N]: 2 படங்கள்
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
+writing [N]: திருநீலகண்புரம் கோவிலில் அம்மை அழைக்கும் நிகழ்ச்சி
+writing [N]: அடுத்த தலைமுறை பற்றி சிந்திப்பது த.வெ.க. ஆட்சி: அமைச்சர் அரு
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.6-flash
-ok gemini/gemini-3.6-flash (42s)
-attempt 1 gemini/gemini-3.6-flash: 2 problems
-  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  copied sentences: the caption repeats 19 words in a row of the article - tell the same facts in your own short sentences
-ok gemini/gemini-3.6-flash (42s)
-attempt 1 gemini/gemini-3.6-flash: 2 problems
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  copied sentences: the caption repeats 18 words in a row of the article - tell the same facts in your own short sentences
-ok gemini/gemini-3.1-flash-lite (6s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The reel_script and slides_spec omit the specific constituencies of the MLAs (Tiruppur North Sathyabama and Dharapuram Sathyabama) mentioned in the article, which is required for accuracy when listing multiple MLAs with the same name.
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  fact-check: The reel_script and slides_spec omit the specific constituencies of the MLAs (Tiruppur North Sathyabama and Dharapuram Sathyabama) mentioned in the article, which is required for accuracy when listing multiple MLAs with the same name.
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (1s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (3s)
-ok gemini/gemini-3.5-flash (39s)
-attempt 1 gemini/gemini-3.5-flash: 1 problems
-  copied sentences: the caption repeats 16 words in a row of the article - tell the same facts in your own short sentences
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  reel_script has 53 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (3s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The reel_script and slides_spec fail to mention the full names of the MLAs (Tiruppur North Sathyabama and Dharapuram Sathyabama) as provided in the article, leading to ambiguity regarding the two different MLAs named Sathyabama.
-proofread rejected (1 problems)
-  fact-check: The reel_script and slides_spec fail to mention the full names of the MLAs (Tiruppur North Sathyabama and Dharapuram Sathyabama) as provided in the article, leading to ambiguity regarding the two different MLAs named Sathyabama.
-viral: caption - பல்லடம் அருகே ரூ.33 கோடி நலத்திட்ட உதவிகள்: 2,067 பேருக்கு இலவச வீட்டுமனைப் பட்ட
-fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 503: {
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing h
-ok gemini/gemini-3.5-flash-lite (1s)
-repair 2 gemini/gemini-3.5-flash-lite: 1 -> 3 problems
-  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 18 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script sentence 1 has 18 words (more than 16): the hook is heard in the first 3-5 seconds - state the main fact (who, what, where, when) in one short sentence and move the other details to sentence 2
-ok gemini/gemini-3.5-flash-lite (8s)
-proofread by gemini/gemini-3.5-flash-lite: 3 problems
-viral: caption - திருப்பூரில் மார்கழி இசை, நாட்டிய விழா: கோவில் வளாகங்களில் பரதநாட்டியம், வாய்ப்ப
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3-flash-preview (7s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0037","first":"RN-1234"}
-posting job started at once
-ok gemini/gemini-3.5-flash (30s)
-picture library: the private copy is used
-writing [N]: செட்டிபாளையம் கோவிலுக்கு பக்தர்கள் மாவிளக்கு ஊர்வலம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-library check: lib_welfare_aid_1.jpg 85, tn_humanity_01.jpg 20, tn_patta_land_01.jpg 85, tn_welfare_02.jpg 20
-opening check: th_government_2.jpg 95, th_government_3.jpg 80, th_government_4.jpg 78, th_government_1.jpg 70
-ok gemini/gemini-3-flash-preview (11s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
-fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
   "error": {
     "code": 503,
-    "message": "This model is currently experiencing h
-imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok groq/openai/gpt-oss-120b (1s)
-repair not done: the repair changed nothing
-imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
-ok groq/openai/gpt-oss-120b (0s)
-repair not done: the repair changed nothing
-hl1 stays whole (42 letters): 'செட்டிபாளையத்தில் மாகாளியம்மன் கோவில் விழா'
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+    "message": "This model is currently experiencing high d
+ok gemini/gemini-3-flash-preview (10s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  not as in the article: slide 3 line 2 names 'முதல்வர் செயல்படுகிறார்', the article does not give this name - leave the name out, never add an office holder from your own knowledge
+  reel_script has 84 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('இதற்குத் தீர்வு காணும் வகையில் காவல்துறையில் 35 ஆயிரம் காலி ')
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
 ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (31 letters): '300க்கும் மேற்பட்டோர் பங்கேற்பு'
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-image match: True The scene shows welfare booklets being prepared, which suits the story. However, the text on the covers ('WELFARE TIALTS
-image match: refused - garbled letters on a board
-ok gemini/gemini-3-flash-preview (13s)
-factcheck by gemini/gemini-3-flash-preview: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
-hl2 stays whole (31 letters): '300க்கும் மேற்பட்டோர் பங்கேற்பு'
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-ok groq/openai/gpt-oss-120b (4s)
-hl2 stays whole (31 letters): '300க்கும் மேற்பட்டோர் பங்கேற்பு'
-proofread rejected (3 problems)
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-viral: caption - அவிநாசியில் இருசக்கர வாகன ஆலோசகர் சங்க பொதுக்குழு: 300க்கும் மேற்பட்டோர் பங்கேற்
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-second try not made for 'Welfare assistance worth Rs 33 crore dis' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
+  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('இதற்குத் தீர்வு காணும் வகையில் காவல்துறையில் 35 ஆயிரம் காலி ')
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing 
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ..., 'finishReason': 'CONTENT_FILTERED'}]}
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-image match: True The scene shows a large audience gathered under a tent for an official distribution event, which suits the story well. T
-images made: 3 for 'Welfare assistance worth Rs 33 crore dis'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0038","first":"RN-1235"}
-writing [N]: இன்ஸ்பெக்டர்கள் அதிரடி மாற்றம்
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+ok gemini/gemini-3.1-flash-lite (12s)
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  reel_script leaves out the headline's key number(s) 000, 35000 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3.1-flash-lite (2s)
+hl2 stays whole (39 letters): '35,000 போலீஸ் பணியிடங்கள் நிரப்பப்படும்'
+proofread rejected (2 problems)
+  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('இதற்குத் தீர்வு காணும் வகையில் காவல்துறையில் 35 ஆயிரம் காலி ')
+viral: caption - பல்லடத்தில் ரூ.33 கோடி நலத்திட்ட உதவிகள்: 35,000 போலீஸ் பணியிடங்கள் நிரப்பப்படும
 ok gemini/gemini-3-flash-preview (7s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0038","first":"RN-1236"}
-ok gemini/gemini-3-flash-preview (11s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  numbers not found in the article: 9
-  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+picture library: the private copy is used
+ok gemini/gemini-3-flash-preview (9s)
+attempt 1 gemini/gemini-3-flash-preview: 3 problems
+  hl2 is 37 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 75 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  numbers not found in the article: 28
 ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (3s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The reel_script and slides_spec omit several inspectors mentioned in the article (Rajeshwari - Special Branch, Selvam - Thali, Jayadevi - Dharapuram All Women Police Station), which constitutes missing important facts.
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
+ok gemini/gemini-3.1-flash-lite (2s)
 proofread rejected (1 problems)
-  fact-check: The reel_script and slides_spec omit several inspectors mentioned in the article (Rajeshwari - Special Branch, Selvam - Thali, Jayadevi - Dharapuram All Women Police Station), which constitutes missing important facts.
-viral: caption - திருப்பூர் மாவட்டத்தில் இன்ஸ்பெக்டர்கள் அதிரடி மாற்றம்: டி.ஐ.ஜி. உத்தரவு
-ok gemini/gemini-3-flash-preview (8s)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+viral: caption - திருநீலகண்டபுரம் மாகாளியம்மன் கோவில் பொங்கல் விழா: டிசம்பர் 30 அம்மை அழைக்கும் ந
+ok gemini/gemini-3-flash-preview (26s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+attempt 1 gemini/gemini-3-flash-preview: 0 problems
+library check: lib_welfare_aid_1.jpg 85, tn_humanity_01.jpg 0, tn_jobs_01.jpg 0, tn_welfare_02.jpg 80
+ok gemini/gemini-3.1-flash-lite (2s)
+proofread rejected (1 problems)
+  reel_script has 72 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+viral: caption - வெள்ளக்கோவில் அரசுப் பள்ளியில் அசத்தல்: மாணவர்களின் உணவுக்குத் தோட்டத்திலேயே விள
+ok gemini/gemini-3-flash-preview (5s)
+opening check: th_jobs_2.jpg 85, th_jobs_3.jpg 80, th_jobs_4.jpg 84, th_jobs_1.jpg 80
+ok gemini/gemini-3-flash-preview (9s)
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: pollinations 402: {"success":false,"error":{"message":"This request needs $0.0020 available. One balance must cover it. Complete a Quest (https://enter.pollinations.ai/quests?ref=agent_low_balance_quests) or top up (ht
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene depicts police officers and welfare items (bicycles and sewing machines) which fits the distribution of welfar
+image match: refused - garbled letters on a board
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+second try not made for 'Minister Arunraj distributes ₹33 crore w' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ..., 'finishReason': 'CONTENT_FILTERED'}]}
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene shows a large audience gathered in an auditorium for an official distribution event, which suits the story abo
+images made: 3 for 'Minister Arunraj distributes ₹33 crore w'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0439","first":"RN-1240"}
+posting job started at once
+writing [N]: கைத்தறி நெசவாளா்களின் வாரிசுகள் உதவித்தொகை பெற விண்ணப்பிக்கல
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 4 problems
+  reel_script must end with exactly: மேலும் செய்திகளுக்கு திருப்பூர் த்ரீ சிக்ஸ்டி பக்கத்தை பின்தொடருங்கள்.
+  reel_script has 52 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script has numbers without their meaning (2); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  hl1 (the first headline on screen) must name the place 'திருப்பூர்', e.g. 'திருப்பூர்: ...' or 'திருப்பூர்-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3.1-flash-lite (1s)
+hl1 stays whole (41 letters): 'திருப்பூர்: கைத்தறி வாரிசுகள் கவனத்திற்கு'
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
+  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0440","first":"RN-1241"}
+ok gemini/gemini-3.1-flash-lite (0s)
+hl1 stays whole (41 letters): 'திருப்பூர்: கைத்தறி வாரிசுகள் கவனத்திற்கு'
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+hl1 stays whole (41 letters): 'திருப்பூர்: கைத்தறி வாரிசுகள் கவனத்திற்கு'
+hl1 stays whole (41 letters): 'திருப்பூர்: கைத்தறி வாரிசுகள் கவனத்திற்கு'
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0440","first":"RN-1242"}
+writing [N]: சாலை விபத்தில் விவசாயி உயிரிழப்பு
+writing [N]: பல்லடத்தில் ரூ.33 கோடி மதிப்பில் நலத்திட்ட உதவிகள்: அமைச்சா்
+ok gemini/gemini-3.1-flash-lite (2s)
 ok gemini/gemini-3.1-flash-lite (3s)
+attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
+  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): தாராபுரம் ('சட்டப்பேரவை உறுப்பினா்கள் ராம்குமாா் (பல்லடம்), வி.சத்தியபாம'); 8 ('கடந்த காலங்களைப்போல அல்லாமல், தற்போது சட்டப்பேரவை உறுப்பினா்')
+  copied sentences: the caption repeats 15 words in a row of the article - tell the same facts in your own short sentences
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+attempt 1 gemini/gemini-3.1-flash-lite: 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (38s)
+hl1 stays whole (41 letters): 'திருப்பூர்: கைத்தறி வாரிசுகள் கவனத்திற்கு'
+proofread rejected (2 problems)
+  reel_script has 48 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script has numbers without their meaning (1, 2, 3); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+viral: voice send line, caption - திருப்பூர்: கைத்தறி நெசவாளர் வாரிசுகள் கல்வி உதவித்தொகை பெற விண்ணப்பிக்கலாம்
+ok gemini/gemini-3.1-flash-lite (33s)
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
+library check: lib_weaving_yarn_1.jpg 95, tn_humanity_01.jpg 25, tn_scholarship_loan_01.jpg 45
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+ok gemini/gemini-3.1-flash-lite (2s)
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - பல்லடத்தில் ரூ.33 கோடி மதிப்பிலான நலத்திட்ட உதவிகள்: 3,307 பயனாளிகளுக்கு அமைச்சர
+ok gemini/gemini-3.1-flash-lite (1s)
+image match: True The scene depicts a government office (District Collectorate), which suits the story about scholarship applications, but
+image match: refused - garbled letters on a board
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: voice send line, caption - வெள்ளக்கோவில் அருகே லாரி மோதி விவசாயி உயிரிழப்பு
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+second try not made for 'Handloom weavers' wards in Tirupur can a' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
+ok gemini/gemini-3.1-flash-lite (1s)
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene depicts a government office building (District Collectorate), which suits a story about educational scholarshi
+image match: refused - garbled letters on a board
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+second try not made for 'Handloom weavers' wards in Tirupur can a' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
+images made: 3 for 'Handloom weavers' wards in Tirupur can a'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0441","first":"RN-1243"}
+writing [N]: பெண்ணைத் தாக்கியவருக்கு 3 மாதங்கள் சிறை
+library check: tn_death_condolence_01.jpg 35
+ok gemini/gemini-3.1-flash-lite (5s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  hl1 (the first headline on screen) must name the place 'பலவஞ்சிபாளையம்', e.g. 'பலவஞ்சிபாளையம்: ...' or 'பலவஞ்சிபாளையம்-இல் ...' - viewers share news of their own area
+ok gemini/gemini-3.1-flash-lite (0s)
+hl1 stays whole (44 letters): 'பலவஞ்சிபாளையம்: பெண்ணைத் தாக்கியவருக்கு சிறை'
+opening check: th_accident_4.jpg 85, th_accident_5.jpg 80, th_accident_7.jpg 75, th_accident_8.jpg 70, th_accident_1.jpg 50, th_accident_2.jpg 75, th_accident_6.jpg 50, th_accident_3.jpg 65
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The image shows a vehicle wheel and debris on a road, which suits a news story about a road accident involving a lorry.
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene shows a road with a lorry, police officers, and citizens, which fits the context of an accident story on a roa
+images made: 3 for 'Farmer dies after being hit by a lorry n'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0442","first":"RN-1244"}
+writing [N]: அவிநாசியில் ஜனவரி 2-இல் மின்தடை
+cut share: headline, English headline time, voice (owner form), caption, cover box/cat, cover town hl1/loc - அவிநாசி பகுதியில் (ஜனவரி 2) நாளை மறுநாள் மின்தடை: காலை 10 மணி முதல் பிற்பகல் 3 மணி வரை
+writing [N]: ஜன. 2ம் தேதி மின் நிறுத்தம்
+cut share: headline, English headline time, voice (owner form), caption, cover box/cat, cover town hl1/loc - அவிநாசி பகுதியில் (ஜனவரி 2) நாளை மறுநாள் மின்தடை: காலை 10.00 மணி முதல் மதியம் 3.00 மணி வரை
+writing [N]: ஏரிப்பாளையம் கோவில் பூச்சாட்டு விழா
+writing [N]: திருப்பூர் 360 டிகிரி
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  hl2 is 37 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+ok gemini/gemini-3.1-flash-lite (0s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
+  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  slides_spec.loc 'திருப்பூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 35 ('இரண்டு லட்சத்துக்கும் மேற்பட்ட விசைத்தறிகள், 35 ஆயிரத்துக்கு')
+ok gemini/gemini-3.1-flash-lite (1s)
+proofread rejected (1 problems)
+  caption full details are too short - at least 3-4 sentences with every fact of the article
+viral: caption - அவிநாசி ஏரிப்பாளையம் ஸ்ரீ மாகாளியம்மன் கோவில் பூச்சாட்டு விழா: நூற்றுக்கும் மேற்
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
+ok gemini/gemini-3.1-flash-lite (1s)
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+writing [N]: திருப்பூர் நாளைய நிகழ்ச்சி 31/12/2026
+ok gemini/gemini-3.1-flash-lite (2s)
+attempt 1 gemini/gemini-3.1-flash-lite: 4 problems
+  slides must have 3 or 4 items
+  hl2 is 37 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  reel_script has 44 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  day word wrong: the draft says நாளை but its day (31 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+ok gemini/gemini-3.1-flash-lite (1s)
+repair 1 gemini/gemini-3.1-flash-lite: 4 -> 1 problems
+  day word wrong: the draft says நாளை but its day (31 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+hl1 stays whole (44 letters): 'பலவஞ்சிபாளையம்: பெண்ணைத் தாக்கியவருக்கு சிறை'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The article states the event is on 31/12/2026 (tomorrow relative to the publication date of 30/12/2026), but the headline, reel_script, slides_spec, and caption incorrectly refer to the event as happening 'today' (இன்று).
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
+  fact-check: The article states the event is on 31/12/2026 (tomorrow relative to the publication date of 30/12/2026), but the headline, reel_script, slides_spec, and caption incorrectly refer to the event as happening 'today' (இன்று).
+ok gemini/gemini-3.1-flash-lite (2s)
+hl1 stays whole (44 letters): 'பலவஞ்சிபாளையம்: பெண்ணைத் தாக்கியவருக்கு சிறை'
+proofread rejected (1 problems)
+  slide 2 title longer than 18 characters
+viral: caption - திருப்பூர் பலவஞ்சிபாளையத்தில் பெண்ணைத் தாக்கியவருக்கு 3 மாதங்கள் சிறை மற்றும் அப
+ok gemini/gemini-3.1-flash-lite (2s)
+hl2 stays whole (33 letters): 'நாளை (டிசம்பர் 31) காலை 7 மணிக்கு'
+attempt 2 gemini/gemini-3.1-flash-lite: 2 problems
+  reel_script has 42 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  day word wrong: the draft says நாளை but its day (31 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+ok gemini/gemini-3.1-flash-lite (1s)
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (33 letters): 'நாளை (டிசம்பர் 31) காலை 7 மணிக்கு'
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  day word wrong: the draft says நாளை but its day (31 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (34 letters): 'இன்று (டிசம்பர் 31) காலை 7 மணிக்கு'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+hl2 stays whole (34 letters): 'இன்று (டிசம்பர் 31) காலை 7 மணிக்கு'
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (29 letters): 'இன்று காலை 7 மணிக்கு தொடக்கம்'
+proofread rejected (1 problems)
+  hl2 has the day word 'இன்று' with no date - write the day as an explicit date (e.g. 'டிசம்பர் 15'), counted from the article's PUBLISHED day
+viral: caption - அவிநாசி கோவிலில் இன்று (டிசம்பர் 31) திருவாசகம் முற்றோதல் நிகழ்ச்சி
+fail gemini/gemini-3.1-flash-lite: gemini gemini-3.1-flash-lite 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, pleas
+switching away from gemini/gemini-3.1-flash-lite for 1 min
+ok gemini/gemini-3.1-flash-lite (1s)
+library check: tn_assault_01.jpg 25, tn_goondas_jail_02.jpg 85
+ok gemini/gemini-3.5-flash-lite (2s)
+fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene correctly shows a court building with people walking in, but the text on the upper facade reads 'TIRUPUR DISTR
+image match: refused - garbled letters on a board
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+ok gemini/gemini-3.5-flash-lite (1s)
+factcheck by gemini/gemini-3.5-flash-lite: 2 problems
+  The reel_script mixes different facts from the article into a single ungrammatical/confusing sentence (combining textile downturn with education student enrollment increase).
+  The reel_script states that 2027's main goals are technological education and a garbage-free district, but omits important core facts of the article such as the textile industry's struggles, agricultural challenges, and overall review of the district.
+proofread rejected (2 problems)
+  fact-check: The reel_script mixes different facts from the article into a single ungrammatical/confusing sentence (combining textile downturn with education student enrollment increase).
+  fact-check: The reel_script states that 2027's main goals are technological education and a garbage-free district, but omits important core facts of the article such as the textile industry's struggles, agricultural challenges, and overall review of the district.
+viral: caption - 2026-ல் திருப்பூர்: விசைத்தறி, விவசாயம், கல்வி, குப்பை மேலாண்மை குறித்த அலசல்
+ok gemini/gemini-3.5-flash-lite (2s)
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+second try not made for 'Tirupur court sentences man to 3 months ' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
+fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene depicts a courtroom with a stack of papers and a police officer, which appropriately suits a story about a cou
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+fail gemini/gemini-3.5-flash-lite: gemini gemini-3.5-flash-lite 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing h
+switching away from gemini/gemini-3.5-flash-lite for 1 min
+ok groq/openai/gpt-oss-120b (2s)
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The scene shows a gate with a building in the background matching the location context, but the signs feature garbled, m
+image match: refused - garbled letters on a board
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+second try not made for 'Tirupur court sentences man to 3 months ' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
+images made: 3 for 'Tirupur court sentences man to 3 months '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0445","first":"RN-1245"}
 library check: nothing fits
 imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
 imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-image match: True The scene depicts police officers, which is relevant to the story, but the license plate on the vehicle contains garbled
+image match: True The scene depicts a temple gathering with people dressed in traditional white clothing, matching the news story about a 
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+image match: True The illustration shows a stack of palm-leaf manuscripts on a stand, which is appropriate for a Thiruvasagam recitation (
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
+imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ..., 'finishReason': 'CONTENT_FILTERED'}]}
+image match: True The scene depicts people entering a temple courtyard in South India, fitting the news topic. However, the large sign abo
 image match: refused - garbled letters on a board
 imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
 imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-second try not made for 'Police Inspectors transferred in Tirupur' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-ok gemini/gemini-3-flash-preview (58s)
-factcheck by gemini/gemini-3-flash-preview: 3 problems
-  The reel_script incorrectly attributes the number '100+' to the Maavilakku procession, while the article states it refers to the people who kept Pongal
-  The reel_script misses the temple festival committee and village public who made the arrangements, and the name of the performing group (Pavalakkodi Kummi group)
-  The reel_script misses several events mentioned in the article: the Uchikala Pooja, today's Amman street procession, the music program, and tomorrow's special poojas
-image match: True The scene shows paperwork on a desk and a person in a uniform typical of police-related administrative orders, fitting t
-image match: refused - garbled letters on a board
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 3629, cached 0, cache write 0, out 2237)
-hl1 stays whole (42 letters): 'செட்டிபாளையத்தில் மாகாளியம்மன் கோவில் விழா'
-claude repair 1 anthropic/claude-haiku-5-5: 3 -> 1 problems
-  reel_script has 83 words; need 47-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-hl1 stays whole (42 letters): 'செட்டிபாளையத்தில் மாகாளியம்மன் கோவில் விழா'
-ok gemini/gemini-3.1-flash-lite (2s)
-hl1 stays whole (42 letters): 'செட்டிபாளையத்தில் மாகாளியம்மன் கோவில் விழா'
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - செட்டிபாளையம் மாகாளியம்மன் கோவில் பொங்கல் விழா: பக்தர்கள் மாவிளக்கு ஊர்வலம் மற்ற
-ok gemini/gemini-3.1-flash-lite (1s)
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-second try not made for 'Police Inspectors transferred in Tirupur' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-image match: True The scene shows police officers outside what appears to be a police station, fitting the news story about police inspect
-image match: refused - garbled letters on a board
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-imagegen: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artifacts': [{'base64': ...
-second try not made for 'Police Inspectors transferred in Tirupur' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
-images made: 3 for 'Police Inspectors transferred in Tirupur'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0040","first":"RN-1237"}
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0040","first":"RN-1238"}
+second try not made for 'Thiruvasagam Mutrodhal event at Avinashi' (the first one is used): all image models failed: all image models failed: black-forest-labs/flux.2-klein-4b no image (CONTENT_FILTERED): {'artif
+images made: 3 for 'Thiruvasagam Mutrodhal event at Avinashi'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0446","first":"RN-1246"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0446","first":"RN-1247"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/tiruppur-today-s-show-31122026-continuation/4417679
+manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/tiruppur-360-degrees/4417494
 manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/eripalayam-temple-floral-ceremony/4417912
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/mother-s-invitation-ceremony-at-tirunelakanpuram-temple/4417763
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-news/tvk-govt-thinking-of-the-next-generation-minister-arun-raj/4417805
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/change-of-inspector/4417913
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/mavilakku-procession-to-chettipalayam-temple-devotees/4417767
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/rs-33-crores-provided-by-the-minister-of-state-for-welfare/4417945
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/4417766/2-pictures
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/general-body-of-bicycle-consultants-welfare-association-meets/4417910
-candidate filter: collected=8
-to write: 8 Tirupur district candidates (max 5 stories)
-round: top 5 of 8 candidates
-candidates waiting: 8 Tirupur; time left 79 min
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/30/%E0%AE%85%E0%AE%B5%E0%AE%BF%E0%AE%A8%E0%AE%BE%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D-%E0%AE%9C%E0%AE%A9%E0%AE%B5%E0%AE%B0%E0%AE%BF-2-%E0%AE%87%E0%AE%B2%E0%AF%8D-%E0%AE%AE%E0%AE%BF%E0%AE%A9%E0%AF%8D%E0%AE%A4%E0%AE%9F%E0%AF%88
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/power-outage-on-january-2/4417946
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/30/பெண்ணைத்-தாக்கியவருக்கு-3-மாதங்கள்-சிறை
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/30/சாலை-விபத்தில்-விவசாயி-உயிரிழப்பு-23
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/30/welfare-assistance-worth-rs-33-crore-distributed-in-palladam-by-minister-kg-arunraj
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/30/descendants-of-handloom-weavers-may-apply-for-scholarships
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/tiruppur/2026/Dec/30/உத்தமபாளையம்-அரசு-மேல்நிலைப்-பள்ளியில்-பசுமைப்-பள்ளித்-திட்டம்
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/tvk-govt-thinking-of-the-next-generation-minister-arun-raj/4417805
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/mother-s-invitation-ceremony-at-tirunelakanpuram-temple/4417763
+candidate filter: collected=12
+to write: 12 Tirupur district candidates (max 9 stories)
+round: top 9 of 12 candidates
+candidates waiting: 12 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 0 of 1 stories ({})
-posting job started at once
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/tvk-govt-thin
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
 auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 2})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+posting job started at once
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
 auto images: 0 of 1 stories ({'fal-ai/flux/schnell': 2})
-auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 5})
-auto images: 0 of 1 stories ({'fal-ai/flux/schnell': 5})
-candidate loop ended: left 3, tried={'N': 5}, done={'N': 5}, time left 75 min
-filed: 5 Tirupur district stories (target 5), reels only
+auto images: 0 of 1 stories ({'fal-ai/flux/schnell': 2})
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 4})
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
+NOT filed (N) பல்லடத்தில் ரூ.33 கோடி மதிப்பில் நலத்திட்ட உதவிகள்: duplicate after write
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 6})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/tir
+NOT filed (N) அவிநாசியில் ஜனவரி 2-இல் மின்தடை: duplicate before write - every area is already filed for that day (RN-1239)
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+NOT filed (N) ஜன. 2ம் தேதி மின் நிறுத்தம்: duplicate before write - every area is already filed for that day (RN-1239)
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+NOT filed (N) ஏரிப்பாளையம் கோவில் பூச்சாட்டு விழா: duplicate after write
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 9})
+auto images: 1 of 1 stories ({'fal-ai/flux/schnell': 12})
+auto images: 0 of 1 stories ({'fal-ai/flux/schnell': 12})
+candidate loop ended: left 0, tried={'N': 12}, done={'N': 8}, time left 71 min
+filed: 8 Tirupur district stories (target 9), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":5,"updated":3} 
-stories: 5
+All News sheet: {"ok":true,"added":8,"updated":4} 
+stories: 8
