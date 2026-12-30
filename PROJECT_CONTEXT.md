@@ -113,6 +113,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `7f2b22f` | A town name that exists twice is read by its article; a news our own check refuses never stops the page; the fact check uses only the article |
 | 2026-12-30 | `461fc17` | A town name that exists twice is read by its article; a news our own check refuses never stops the page; the fact check uses only the article |
 | 2026-12-30 | `c3bac29` | stories shared / Instagram pause |
 | 2026-12-30 | `c05829a` | powercut: notices written |
@@ -142,5 +143,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-30 | `501c8be` | posted RN-1215 |
 | 2026-12-30 | `04e29b1` | stories shared / Instagram pause |
 | 2026-12-30 | `64f645d` | A page tells only its own district's news: no story without a place of ours, towns of the sister districts are known, a leader's name is no town, the article is read once more before posting; an MP's seat the article does not give is left out |
-| 2026-12-30 | `d8d7893` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
