@@ -115,6 +115,14 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-31 | `d4c7821` | A thief's home town does not make a theft our news; the day in a dateline is read |
+| 2026-12-31 | `c67d63c` | stories shared / Instagram pause |
+| 2026-12-31 | `4f4dad4` | posted RN-1247 |
+| 2026-12-31 | `f790a9c` | stories shared / Instagram pause |
+| 2026-12-31 | `aeaaa0b` | autofix: corrected held news |
+| 2026-12-31 | `d1d02dc` | stories shared / Instagram pause |
+| 2026-12-31 | `05ec13b` | powercut: notices written |
+| 2026-12-31 | `b01a7bc` | stories shared / Instagram pause |
 | 2026-12-31 | `9d8c535` | Cinema news only when it happens in our district |
 | 2026-12-31 | `8a5b0e5` | stories shared / Instagram pause |
 | 2026-12-31 | `3835aa5` | stories shared / Instagram pause |
@@ -137,12 +145,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-31 | `a1c2158` | stories shared / Instagram pause |
 | 2026-12-31 | `aac8f97` | stories shared / Instagram pause |
 | 2026-12-31 | `4bd0d73` | stories shared / Instagram pause |
-| 2026-12-31 | `75292e6` | stories shared / Instagram pause |
-| 2026-12-31 | `5a385b7` | autofix: corrected held news |
-| 2026-12-31 | `63e916a` | powercut: notices written |
-| 2026-12-31 | `00bc58e` | stories shared / Instagram pause |
-| 2026-12-31 | `18bc361` | powercut: notices written |
-| 2026-12-31 | `c93b312` | autofix: corrected held news |
-| 2026-12-31 | `8339ed5` | stories shared / Instagram pause |
-| 2026-12-31 | `6a6a326` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
