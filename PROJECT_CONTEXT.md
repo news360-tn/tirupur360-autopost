@@ -116,6 +116,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-31 | `cdebf32` | A LINK comment gets the full news link as a private message; the reel's voice, end card, caption and first comment say so |
+| 2026-12-31 | `6c4de9e` | stories shared / Instagram pause |
+| 2026-12-31 | `0f79be2` | stories shared / Instagram pause |
+| 2026-12-31 | `2a76f9f` | autofix: corrected held news |
+| 2026-12-31 | `c86a011` | powercut: notices written |
+| 2026-12-31 | `2abd755` | stories shared / Instagram pause |
+| 2026-12-31 | `a119e24` | stories shared / Instagram pause |
+| 2026-12-31 | `4b56a4a` | posted RN-1257 |
+| 2026-12-31 | `9b2335f` | posted RN-1252 |
+| 2026-12-31 | `5576631` | posted RN-1251 |
 | 2026-12-31 | `43c8a83` | Check whether a page may answer a LINK comment with a message (nothing is sent) |
 | 2026-12-31 | `589c3df` | A second paper's report is stopped, a day word keeps its own date, a scheme's age stays, a leader is no town |
 | 2026-12-31 | `0e9984d` | stories shared / Instagram pause |
@@ -136,14 +146,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-31 | `0fd55a9` | stories shared / Instagram pause |
 | 2026-12-31 | `d4c7821` | A thief's home town does not make a theft our news; the day in a dateline is read |
 | 2026-12-31 | `c67d63c` | stories shared / Instagram pause |
-| 2026-12-31 | `4f4dad4` | posted RN-1247 |
-| 2026-12-31 | `f790a9c` | stories shared / Instagram pause |
-| 2026-12-31 | `aeaaa0b` | autofix: corrected held news |
-| 2026-12-31 | `d1d02dc` | stories shared / Instagram pause |
-| 2026-12-31 | `05ec13b` | powercut: notices written |
-| 2026-12-31 | `b01a7bc` | stories shared / Instagram pause |
-| 2026-12-31 | `9d8c535` | Cinema news only when it happens in our district |
-| 2026-12-31 | `8a5b0e5` | stories shared / Instagram pause |
-| 2026-12-31 | `3835aa5` | stories shared / Instagram pause |
-| 2026-12-31 | `ec3c1f2` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
