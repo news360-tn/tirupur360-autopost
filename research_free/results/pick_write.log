@@ -1,20 +1,12 @@
-writing [N]: ஆண்டாள் நாச்சியாருக்கு திருக்கல்யாண வைபவம்
-writing [N]: புதிய தொழிலாளருக்கு ஊக்கத்தொகை ஜன. 2ல் நாடு முழுதும் நிகழ்ச்
+writing [N]: பாரம்பரிய முறையில் சுண்ணாம்பு உற்பத்தி தீவிரம்! பண்டிகை சீசன
+writing [N]: புதர் மண்டி காணப்படும் அணை கரை கட்டுமானங்களை சேதமாகும் அவலம்
+writing [N]: திறக்கப்படாமல் வீணாகும் ஒன்றிய அலுவலக கட்டடம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-writing [N]: ஸ்ரீ அன்னபூர்ணா 24வது கிளை திருப்பூரில் கோலாகல துவக்கம்
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -25,273 +17,128 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (9s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+ok gemini/gemini-3.1-flash-lite (0s)
+repair not done: the repair changed nothing
+ok gemini/gemini-3.1-flash-lite (1s)
+repair not done: the repair changed nothing
+hl2 stays whole (30 letters): 'கட்டுமானங்கள் சேதமாகும் அபாயம்'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 2 problems
+  The article does not state that farmers have requested the removal of bushes; it states that the author/article is asking the Public Works Department to take action.
+  The caption mentions the date as 31 December 2026, which is not in the article and does not follow from the publication date of 30 December 2026.
+ok anthropic/claude-haiku-5-5 (paid call 1 of this run: in 4058, cached 0, cache write 0, out 1585)
+hl2 stays whole (30 letters): 'கட்டுமானங்கள் சேதமாகும் அபாயம்'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+claude repair 1 anthropic/claude-haiku-5-5: 2 -> 0 problems
+hl2 stays whole (30 letters): 'கட்டுமானங்கள் சேதமாகும் அபாயம்'
+ok gemini/gemini-3.1-flash-lite (2s)
+hl2 stays whole (30 letters): 'கட்டுமானங்கள் சேதமாகும் அபாயம்'
+ok gemini/gemini-3.1-flash-lite (0s)
+factcheck by gemini/gemini-3.1-flash-lite: 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - உடுமலை திருமூர்த்தி அணை கரைகளில் புதர் மண்டி கட்டுமானங்கள் சேதம்: அகற்றக் கோரிக்
+ok gemini/gemini-3.6-flash (26s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): உடுமலை ('உடுமலை: மடத்துக்குளம் ஊராட்சி ஒன்றிய அலுவலகம், ரூ.6.15 கோடி '); 65 ('இதனால், ஊராட்சி ஒன்றிய அலுவலகம், மடத்துக்குளத்திலுள்ள தனியார')
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (35 letters): '6 மாதங்களாகத் திறக்கப்படாமல் பூட்டு'
+repair 1 gemini/gemini-3.1-flash-lite: 2 -> 2 problems
+  reel_script has 72 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 65 ('இதனால், ஊராட்சி ஒன்றிய அலுவலகம், மடத்துக்குளத்திலுள்ள தனியார')
+ok gemini/gemini-3-flash-preview (8s)
+ok gemini/gemini-3.1-flash-lite (1s)
+hl2 stays whole (35 letters): '6 மாதங்களாகத் திறக்கப்படாமல் பூட்டு'
+repair 2 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 65 ('இதனால், ஊராட்சி ஒன்றிய அலுவலகம், மடத்துக்குளத்திலுள்ள தனியார')
+hl2 stays whole (35 letters): '6 மாதங்களாகத் திறக்கப்படாமல் பூட்டு'
+hl2 stays whole (35 letters): '6 மாதங்களாகத் திறக்கப்படாமல் பூட்டு'
+ok gemini/gemini-3.6-flash (30s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  hl1 is 42 characters (max 40) - write a SHORTER COMPLETE phrase with fewer words that still ends with its key word (what happened: e.g. 'X அருகே வீட்டில் கொள்ளை'); never stop a phrase in the middle
+ok gemini/gemini-3.1-flash-lite (2s)
+hl2 stays whole (35 letters): '6 மாதங்களாகத் திறக்கப்படாமல் பூட்டு'
+proofread by gemini/gemini-3.1-flash-lite: 1 problems
+viral: caption - மடத்துக்குளத்தில் ரூ.6.15 கோடியில் கட்டப்பட்ட புதிய ஒன்றிய அலுவலகம்: 6 மாதங்களாக
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-ok gemini/gemini-3.1-flash-lite (5s)
-attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  hl1 (the first headline on screen) must name the place 'திருப்பூர்', e.g. 'திருப்பூர்: ...' or 'திருப்பூர்-இல் ...' - viewers share news of their own area
-  copied sentences: the caption repeats 18 words in a row of the article - tell the same facts in your own short sentences
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0836","first":"RN-1255"}
 ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (31 letters): 'பிரதமர் மோடி தொடங்கி வைக்கிறார்'
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 2 problems
-  The reel_script incorrectly states that 3.5 lakh workers will receive the incentive, whereas the article states the incentive is provided to employers for hiring new workers, and the 3.5 lakh figure refers to the total number of existing members in the region.
-  The reel_script incorrectly states that the incentive is credited to the workers' bank accounts, whereas the article specifies it is credited to the bank accounts of eligible entrepreneurs (employers) and workers, and specifically mentions the incentive for employers is for hiring new workers.
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
-  fact-check: The reel_script incorrectly states that 3.5 lakh workers will receive the incentive, whereas the article states the incentive is provided to employers for hiring new workers, and the 3.5 lakh figure refers to the total number of existing members in the region.
-  fact-check: The reel_script incorrectly states that the incentive is credited to the workers' bank accounts, whereas the article specifies it is credited to the bank accounts of eligible entrepreneurs (employers) and workers, and specifically mentions the incentive for employers is for hiring new workers.
-ok gemini/gemini-3.1-flash-lite (1s)
-hl1 stays whole (41 letters): 'திருப்பூர்: ஊக்கத்தொகை வழங்கும் நிகழ்ச்சி'
-hl2 stays whole (31 letters): 'பிரதமர் மோடி தொடங்கி வைக்கிறார்'
-repair 2 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
-  reel_script has 52 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok gemini/gemini-3.1-flash-lite (5s)
-hl2 stays whole (38 letters): 'திருப்பூர் ஏற்றுமதியாளர்கள் சங்கத்தில்'
-attempt 2 gemini/gemini-3.1-flash-lite: 2 problems
-  reel_script has 57 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-ok gemini/gemini-3.1-flash-lite (0s)
-hl2 stays whole (38 letters): 'திருப்பூர் ஏற்றுமதியாளர்கள் சங்கத்தில்'
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script has 54 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (0s)
-hl2 stays whole (38 letters): 'திருப்பூர் ஏற்றுமதியாளர்கள் சங்கத்தில்'
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The reel_script incorrectly states that 3.5 lakh workers will benefit, whereas the article states that 3.5 lakh workers are members under the regional PF office, not that all of them will receive the incentive.
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 1 problems
-  fact-check: The reel_script incorrectly states that 3.5 lakh workers will benefit, whereas the article states that 3.5 lakh workers are members under the regional PF office, not that all of them will receive the incentive.
-hl2 stays whole (38 letters): 'திருப்பூர் ஏற்றுமதியாளர்கள் சங்கத்தில்'
-hl2 stays whole (38 letters): 'திருப்பூர் ஏற்றுமதியாளர்கள் சங்கத்தில்'
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
-  slide 2 title longer than 18 characters
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'உடுமலை', e.g. 'உடுமலை: ...' or 'உடுமலை-இல் ...' - viewers share news of their own area
-ok gemini/gemini-3.1-flash-lite (1s)
-hl2 stays whole (38 letters): 'திருப்பூர் ஏற்றுமதியாளர்கள் சங்கத்தில்'
-proofread by gemini/gemini-3.1-flash-lite: 1 problems
-viral: caption - திருப்பூரில் ஜனவரி 2-ல் விக்சித் பாரத் ரோஜ்கர் திட்ட ஊக்கத்தொகை வழங்கும் நிகழ்ச்
-ok gemini/gemini-3.1-flash-lite (0s)
-hl1 stays whole (41 letters): 'உடுமலை: ஆண்டாள் நாச்சியார் திருக்கல்யாணம்'
-ok gemini/gemini-3.1-flash-lite (2s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0539","first":"RN-1248"}
 posting job started at once
-writing [N]: ஒரு ஆடையின் பயணம், நூலிழையில் தொடங்குகிறது. ஆனால் அது பயணிக்
-fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
-hl1 stays whole (41 letters): 'உடுமலை: ஆண்டாள் நாச்சியார் திருக்கல்யாணம்'
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
 ok gemini/gemini-3.1-flash-lite (3s)
-ok gemini/gemini-3.1-flash-lite (2s)
-hl1 stays whole (41 letters): 'உடுமலை: ஆண்டாள் நாச்சியார் திருக்கல்யாணம்'
-proofread rejected (1 problems)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-viral: caption - உடுமலை குறிஞ்சேரி ஸ்ரீ ஆண்டாள் நாச்சியார் கோவிலில் ஜனவரி 10-ல் திருக்கல்யாண வைபவ
-ok gemini/gemini-3.1-flash-lite (1s)
-factcheck by gemini/gemini-3.1-flash-lite: 2 problems
-  The slide claims '8 to 12 percent profit' due to tax exemptions, but the article states that '8 to 12 percent tax burden' will become zero, which is a reduction in costs, not a direct profit increase.
-  The slide headline 'Rs 46,000 crore target' is incorrect as the article states this is the achieved export value for the 2025-26 fiscal year, not a target.
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  fact-check: The slide claims '8 to 12 percent profit' due to tax exemptions, but the article states that '8 to 12 percent tax burden' will become zero, which is a reduction in costs, not a direct profit increase.
-  fact-check: The slide headline 'Rs 46,000 crore target' is incorrect as the article states this is the achieved export value for the 2025-26 fiscal year, not a target.
-ok gemini/gemini-3.1-flash-lite (6s)
-attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
-  hl2 is 30 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  copied sentences: the caption repeats 19 words in a row of the article - tell the same facts in your own short sentences
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The slides_spec claims that trade agreements will lead to '8 to 12 percent tax burden' (8 முதல் 12 சதவீதம் வரிச்சுமை), whereas the article states that the tax burden will be reduced to zero, and the 8 to 12 percent refers to the current tax burden that will be eliminated.
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  fact-check: The slides_spec claims that trade agreements will lead to '8 to 12 percent tax burden' (8 முதல் 12 சதவீதம் வரிச்சுமை), whereas the article states that the tax burden will be reduced to zero, and the 8 to 12 percent refers to the current tax burden that will be eliminated.
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (2s)
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0540","first":"RN-1249"}
-writing [N]: வித்யாசாகர் பள்ளி நிகழ்ச்சி இறையன்பு பங்கேற்பு
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 1 problems
-  The slide 'ரூ.46 ஆயிரம் கோடி இலக்கு' (Rs 46,000 crore target) is incorrect as the article states this is an achieved figure, not a target.
-proofread rejected (1 problems)
-  fact-check: The slide 'ரூ.46 ஆயிரம் கோடி இலக்கு' (Rs 46,000 crore target) is incorrect as the article states this is an achieved figure, not a target.
-viral: caption - திருப்பூர் பின்னலாடை ஏற்றுமதி ரூ.46 ஆயிரம் கோடியாக உயர்வு: புதிய உச்சம் தொட்ட சா
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (4s)
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'கூலிபாளையம்', e.g. 'கூலிபாளையம்: ...' or 'கூலிபாளையம்-இல் ...' - viewers share news of their own area
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script has 47 words; need 51-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (0s)
-writing [N]: 5.8 மெட்ரிக் டன் பருத்தி ரூ.5.30 லட்சத்துக்கு ஏலம்
-fail gemini/gemini-3.1-flash-lite: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread rejected (1 problems)
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-viral: caption - திருப்பூர் வித்யாசாகர் பள்ளியில் விழிப்புணர்வு நிகழ்ச்சி: முன்னாள் தலைமைச் செயலா
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 1 gemini/gemini-3.1-flash-lite: 4 problems
-  slides must have 3 or 4 items
-  numbers not found in the article: 529883
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 29 ('மொத்தம் ரூ.5 லட்சத்து 29 ஆயிரத்து 883-க்கு பருத்தி விற்பனையா'); 883 ('மொத்தம் ரூ.5 லட்சத்து 29 ஆயிரத்து 883-க்கு பருத்தி விற்பனையா')
-  copied sentences: the caption repeats 13 words in a row of the article - tell the same facts in your own short sentences
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (2s)
-repair 1 gemini/gemini-3.1-flash-lite: 4 -> 2 problems
-  reel_script leaves out the headline's key number(s) 30 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  numbers not found in the article: 529883
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 2 problems
-  reel_script leaves out the headline's key number(s) 24 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  reel_script has 55 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 3 problems
-  reel_script leaves out the headline's key number(s) 30 (date / time / count / amount) - say them; shorten by dropping repetition and side details instead
-  reel_script has 44 words; need 45-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  numbers not found in the article: 529883
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0541","first":"RN-1250"}
-writing [N]: நகரம் விரிகிறது... மதிப்பு உயர்கிறது
-ok gemini/gemini-3.1-flash-lite (1s)
-ok gemini/gemini-3.1-flash-lite (5s)
-attempt 2 gemini/gemini-3.1-flash-lite: 1 problems
-  slides must have 3 or 4 items
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 2 gemini/gemini-3.1-flash-lite: 2 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (5s)
-attempt 1 gemini/gemini-3.1-flash-lite: 2 problems
-  hl2 is 34 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  reel_script has 56 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
-ok gemini/gemini-3.1-flash-lite (1s)
-repair 1 gemini/gemini-3.1-flash-lite: 2 -> 1 problems
-  reel_script has 58 words; need 60-66 (the key facts once each, in about 40-45 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok gemini/gemini-3.1-flash-lite (2s)
-proofread rejected (2 problems)
-  reel_script has the day word 'இன்று' with no date - write the day as an explicit date (e.g. 'டிசம்பர் 15'), counted from the article's PUBLISHED day
-  slide 1 line 3 longer than 60 characters
-viral: caption - திருப்பூரில் ஸ்ரீ அன்னபூர்ணா உணவகத்தின் 24-வது கிளை திறப்பு: ஒரே நேரத்தில் 200 ப
-ok gemini/gemini-3.1-flash-lite (0s)
-ok gemini/gemini-3.1-flash-lite (1s)
+writing [N]: தாராபுரத்தில் 3 நாள் ஆதார் சிறப்பு முகாம்
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0836","first":"RN-1256"}
+ok gemini/gemini-3.1-flash-lite (4s)
+ok gemini/gemini-3.1-flash-lite (9s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 2 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+proofread by gemini/gemini-3.1-flash-lite: 0 problems
+viral: caption - உடுமலை அருகே பொங்கலை முன்னிட்டு கல் சுண்ணாம்பு உற்பத்தி தீவிரம்: 1 கிலோ ரூ.50-க்
+ok gemini/gemini-3.1-flash-lite (5s)
+factcheck by gemini/gemini-3.1-flash-lite: 1 problems
+  The caption mentions the camp ends on January 1, but the article states it is a 3-day camp starting December 30, which would end on January 1 only if it includes the 30th, 31st, and 1st. However, the article says 'நேற்று' (Dec 30), 'இன்றும்' (Dec 31), 'நாளையும்' (Jan 1), which is correct, but the draft caption implies a 3-day duration starting Dec 30, which is technically correct but the article does not explicitly name January 1 as the end date.
+attempt 1 gemini/gemini-3.1-flash-lite: 1 problems
+  fact-check: The caption mentions the camp ends on January 1, but the article states it is a 3-day camp starting December 30, which would end on January 1 only if it includes the 30th, 31st, and 1st. However, the article says 'நேற்று' (Dec 30), 'இன்றும்' (Dec 31), 'நாளையும்' (Jan 1), which is correct, but the draft caption implies a 3-day duration starting Dec 30, which is technically correct but the article does not explicitly name January 1 as the end date.
+ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (1s)
 picture library: the private copy is used
 library check: nothing fits
-ok gemini/gemini-3.1-flash-lite (1s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - அவிநாசி கூட்டுறவு சங்கத்தில் 5.8 மெட்ரிக் டன் பருத்தி ரூ.5.30 லட்சத்துக்கு ஏலம்
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (2s)
-ok gemini/gemini-3.1-flash-lite (0s)
-factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - திருப்பூர் ரியல் எஸ்டேட்: 2027-ல் அடுக்குமாடி குடியிருப்புகள் மற்றும் புறநகர் பக
-ok gemini/gemini-3.1-flash-lite (2s)
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-flash-latest, gemini-3.5-flash-lite
-image match: True The scene depicts a restaurant opening with people gathered outside a restaurant entrance, which matches the news story 
-image match: True The illustration depicts a bakery or restaurant counter which fits the subject of opening a restaurant branch, and the b
-image match: True The scene depicts a restaurant building with people and cars, fitting the story about a new restaurant branch, but the l
-image match: refused - garbled letters on a board
-image match: True The scene depicts a crowd outside a modern building and parking lot, fitting for a restaurant opening event. There are n
-images made: 3 for 'Sri Annapoorna opens 24th branch in Tiru'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0546","first":"RN-1251"}
-library check: nothing fits
-writing [N]: 7 அம்ச கோரிக்கைகளுக்காக தொழிலாளர் உண்ணாவிரதம்
-image match: True The image shows a construction site with apartment buildings and development activity, which suits the story about real 
-ok gemini/gemini-3.1-flash-lite (3s)
-attempt 1 gemini/gemini-3.1-flash-lite: 3 problems
-  hl2 is 31 characters (max 28) - write a SHORTER COMPLETE phrase that keeps its verb / key word at the end
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  copied sentences: the caption repeats 21 words in a row of the article - tell the same facts in your own short sentences
-ok gemini/gemini-3.1-flash-lite (2s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
-repair 1 gemini/gemini-3.1-flash-lite: 3 -> 0 problems
+repair 1 gemini/gemini-3.1-flash-lite: 1 -> 0 problems
+image match: True The illustration depicts traditional workers near a lime kiln with piles of white lime stones, which directly suits the 
 ok gemini/gemini-3.1-flash-lite (1s)
 ok gemini/gemini-3.1-flash-lite (0s)
 factcheck by gemini/gemini-3.1-flash-lite: 0 problems
 proofread by gemini/gemini-3.1-flash-lite: 0 problems
-viral: caption - திருப்பூரில் 7 அம்ச கோரிக்கைகளை வலியுறுத்தி நுகர்பொருள் வாணிபக் கழகத் தொழிலாளர்க
-image match: True The construction helmet and architectural blueprint fit the real estate outlook story, but the text on the blueprint is 
+viral: voice send line, caption - தாராபுரத்தில் 3 நாள் ஆதார் சிறப்பு முகாம்: வாசவி மஹாலில் திருத்தங்களை மேற்கொள்ளல
+ok gemini/gemini-3.1-flash-lite (2s)
+image match: True The illustration depicts traditional lime production (chunam/white lime used for whitewashing and traditional purposes),
+image match: True The illustration depicts traditional lime kilns and stacks in an arid, rural landscape, which matches the subject of tra
+images made: 3 for 'Traditional lime kiln workers near Uduma'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0838","first":"RN-1257"}
+library check: tn_welfare_02.jpg 15
+opening check: th_government_3.jpg 85, th_government_4.jpg 70, th_government_1.jpg 65
+image match: True The illustration shows a stack of application forms and paperwork, which correctly suits a news story about an Aadhar sp
+image match: True The scene depicts people entering a building, which fits the context of a camp, but the text on the signs is completely 
 image match: refused - garbled letters on a board
-ok gemini/gemini-3.1-flash-lite (1s)
-image match: True The scene shows construction blueprints, a hardhat, and buildings under construction, which directly matches the real es
-image match: True The image shows a newly paved suburban road leading towards apartment buildings under development, which directly matche
-images made: 3 for 'Tirupur real estate trends: 2027 outlook'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0546","first":"RN-1252"}
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0546","first":"RN-1253"}
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261231-0546","first":"RN-1254"}
+image match: True The top sign says "VASAL HHALL AADHAR SLUET DHARAPUAMM" instead of "VASAVI MAHAL AADHAR SPECIAL CAMP" (though the lower 
+image match: refused - garbled letters on a board
+images made: 3 for '3-day Aadhar special camp begins in Dhar'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261231-0839","first":"RN-1258"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/traditional-lime-production-intensifies-festive-season-expected/4417294
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/union-office-building-wasted-without-opening/4417352
-manual link added (reserve): https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/workers-go-on-hunger-strike-for-7-point-demands/4417765
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/the-city-expands-the-value-rises/4417493
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/5-8-metric-tonne-cotton-rs-auctioned-for-5-30-lakhs/4417911
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/vidyasagar-school-programme/4417761
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/the-journey-of-a-garment-begins-with-the-thread-but-the-thread-it-travels-does-not-end-with-the-border-of-a-country-a-garment-that-crosses-many-hands-a-cotton-field-a-cotton-mill-a-knitting-machine-a-dyeing-machine-a-sewing-machine-thousands-of-miles/4417681
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/incentive-for-new-workers-to-be-held-across-the-country-on-jan-2/4417421
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/sri-annapurna-24th-branch-inaugurated-at-tiruppur/4417762
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/thirukkalyana-ceremony-for-andal-nachiyar/4417296
-candidate filter: collected=10
-to write: 10 Tirupur district candidates (max 7 stories)
-round: top 7 of 10 candidates
-candidates waiting: 10 Tirupur; time left 79 min
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-erode/3-day-aadhaar-special-camp-at-dharapuram/4418039
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/union-office-building-wasted-without-opening/4417352
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/traditional-lime-production-intensifies-festive-season-expected/4417294
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/damage-to-embankment-structures-seen-in-bush-market/4417358
+candidate filter: collected=4
+to write: 4 Tirupur district candidates (max 4 stories)
+round: top 4 of 4 candidates
+candidates waiting: 4 Tirupur; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/incentive-for
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
 auto images: 0 of 1 stories ({})
 posting job started at once
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-erod
 auto images: 0 of 1 stories ({})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-NOT filed (N) ஒரு ஆடையின் பயணம், நூலிழையில் தொடங்குகிறது. ஆனால் : duplicate after write
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 0 of 1 stories ({})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-tiru
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
-candidate loop ended: left 2, tried={'N': 8}, done={'N': 7}, time left 72 min
-filed: 7 Tirupur district stories (target 7), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+candidate loop ended: left 0, tried={'N': 4}, done={'N': 4}, time left 76 min
+filed: 4 Tirupur district stories (target 4), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":9,"updated":1} 
-stories: 7
+All News sheet: {"ok":true,"added":2,"updated":2} 
+stories: 4
