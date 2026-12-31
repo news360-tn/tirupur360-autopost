@@ -116,6 +116,23 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-31 | `589c3df` | A second paper's report is stopped, a day word keeps its own date, a scheme's age stays, a leader is no town |
+| 2026-12-31 | `0e9984d` | stories shared / Instagram pause |
+| 2026-12-31 | `1fe240e` | stories shared / Instagram pause |
+| 2026-12-31 | `1617803` | stories shared / Instagram pause |
+| 2026-12-31 | `7082eba` | stories shared / Instagram pause |
+| 2026-12-31 | `dca8aa9` | stories shared / Instagram pause |
+| 2026-12-31 | `ed71faa` | powercut: notices written |
+| 2026-12-31 | `90de1a6` | autofix: corrected held news |
+| 2026-12-31 | `58767a6` | stories shared / Instagram pause |
+| 2026-12-31 | `7080c17` | stories shared / Instagram pause |
+| 2026-12-31 | `305875d` | stories shared / Instagram pause |
+| 2026-12-31 | `c18e1ab` | powercut: notices written |
+| 2026-12-31 | `38376fc` | stories shared / Instagram pause |
+| 2026-12-31 | `8b34960` | posted RN-1248 |
+| 2026-12-31 | `ad1bf81` | stories shared / Instagram pause |
+| 2026-12-31 | `df0e473` | stories shared / Instagram pause |
+| 2026-12-31 | `0fd55a9` | stories shared / Instagram pause |
 | 2026-12-31 | `d4c7821` | A thief's home town does not make a theft our news; the day in a dateline is read |
 | 2026-12-31 | `c67d63c` | stories shared / Instagram pause |
 | 2026-12-31 | `4f4dad4` | posted RN-1247 |
@@ -129,21 +146,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-31 | `3835aa5` | stories shared / Instagram pause |
 | 2026-12-31 | `ec3c1f2` | stories shared / Instagram pause |
 | 2026-12-31 | `d5c2566` | stories shared / Instagram pause |
-| 2026-12-31 | `e47502e` | stories shared / Instagram pause |
-| 2026-12-31 | `f8cd5ed` | powercut: notices written |
-| 2026-12-31 | `3d6e5ec` | stories shared / Instagram pause |
-| 2026-12-31 | `c2ca4b9` | posted RN-1241 |
-| 2026-12-31 | `18b9c92` | stories shared / Instagram pause |
-| 2026-12-31 | `4ef1173` | autofix: corrected held news |
-| 2026-12-31 | `73e3927` | stories shared / Instagram pause |
-| 2026-12-31 | `af98f0f` | stories shared / Instagram pause |
-| 2026-12-31 | `2312246` | stories shared / Instagram pause |
-| 2026-12-31 | `fb0ffec` | powercut: notices written |
-| 2026-12-31 | `138680e` | facebook RN-1237 |
-| 2026-12-31 | `304cac0` | posted RN-1237 |
-| 2026-12-31 | `2fecc3d` | stories shared / Instagram pause |
-| 2026-12-31 | `ef3a683` | goldrate posted |
-| 2026-12-31 | `a1c2158` | stories shared / Instagram pause |
-| 2026-12-31 | `aac8f97` | stories shared / Instagram pause |
-| 2026-12-31 | `4bd0d73` | stories shared / Instagram pause |
 <!-- recent-changes:end -->
